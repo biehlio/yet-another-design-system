@@ -1,0 +1,22 @@
+[
+  {
+    "group": "Design Tokens",
+    "name": "Colors",
+    "slug": "colors"
+  },
+  {
+    "group": "Components",
+    "name": "Button",
+    "slug": "button"
+  },
+  {
+    "group": "Components",
+    "name": "Card",
+    "slug": "card"
+  },
+  {
+    "group": "Components",
+    "name": "Switch",
+    "slug": "switch"
+  }
+]

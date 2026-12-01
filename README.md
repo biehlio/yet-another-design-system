@@ -1,42 +1,50 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Yet Another Design System
 
-## Getting Started
+The showcase reads `src/lib/catalog.json` from Git. Payload is an optional local editor: SQLite, CMS credentials and even the CMS dependencies are **not** needed to build or serve the showcase.
 
-Use Node 24 LTS and pnpm 10.30.3. Run `pnpm install --frozen-lockfile`, then `pnpm dev`. The live sidebar requires a read-only Notion integration with `NOTION_API_KEY`, `NOTION_DB_DESIGN_TOKENS` and `NOTION_DB_COMPONENTS`. For local verification without account access, use the fixture below.
+## Run the showcase
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-## Verify the demo and Storybook
-
-Run these checks from the repo root in a disposable checkout. The fixture provides synthetic Notion rows only to the process that loads it. **Do not deploy the fixture build**; builds still need network access for the JetBrains Mono font.
+Use Node 24 LTS (24.22.3 or newer for Payload) and pnpm 10.30.3. From the repo root:
 
 ```sh
+pnpm install --frozen-lockfile
+pnpm dev           # http://localhost:3000/button/
+# In a separate terminal:
+pnpm storybook     # http://localhost:6006
+```
+
+## Edit the catalog with Payload
+
+The `cms` directory is a separate Next.js app. On a fresh checkout, run:
+
+```sh
+cd cms
+pnpm install --frozen-lockfile
+# One time only: generate a private local secret without overwriting an existing one.
+(umask 077; set -C; printf 'PAYLOAD_SECRET=%s\n' "$(openssl rand -hex 32)" > .env.local)
+pnpm seed
+pnpm dev
+```
+
+Open <http://127.0.0.1:3001/admin> and create your first local user. Seed imports missing slugs from the checked-in snapshot; it does not overwrite existing entries. The starter catalog contains Colors, Button, Card and Switch. These are navigation entries for the current demo, not a list of released registry packages.
+
+Edit **Catalog** entries (name, unique slug, group and position) and check **Published** on those to include. To update the showcase, run from the repo root:
+
+```sh
+pnpm --dir cms run export
+git diff -- src/lib/catalog.json
+```
+
+The export contains only published names, groups and slugs, sorted by position then slug. Unpublishing the last entry exports an empty list: the homepage remains available, but there are no catalog links or item pages. The slugs `404` and `index` are reserved. Review the snapshot and commit it with the release. An admin edit alone cannot change the public site. SQLite data and the secret stay in `cms` and are ignored by Git. No data is imported from or written to a Notion workspace.
+
+## Verify a release
+
+```sh
+pnpm --dir cms test    # round-trip and validation checks with disposable SQLite databases
 pnpm lint && pnpm typecheck
-NODE_OPTIONS='--require=./tests/fixtures/notion.cjs' pnpm build
+pnpm build             # emits the static site in out/; fetches JetBrains Mono at build time
 pnpm build-storybook
+pnpm start             # local preview of out/ using Python 3
 ```
 
-Serve the built app and stories in separate terminals:
-
-```sh
-NODE_OPTIONS='--require=./tests/fixtures/notion.cjs' pnpm start
-# In another terminal:
-python3 -m http.server 6006 --bind 127.0.0.1 --directory storybook-static
-```
-
-With Google Chrome installed, run `pnpm test:smoke http://localhost:3000 http://localhost:6006`. This exercises the notification demo, switch, light/dark menu, and primary Button story. These checks passed at Next 14.2.13, 15.5.29, and 16.4.6. The first checkpoint used Storybook 8; the latter two use Storybook 11's Next/Vite adapter. The pinned shadcn CLI is available via `pnpm exec shadcn`; updating it does not replace the project's copied components or Tailwind 3 theme.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+In a separate terminal, serve the built stories with `python3 -m http.server 6006 --bind 127.0.0.1 --directory storybook-static`. With Google Chrome installed, run `pnpm test:smoke http://localhost:3000 http://localhost:6006` to exercise the sidebar, demo Switch, light/dark menu and primary Button story. Only `out/` is needed on the static host; do not deploy the CMS, SQLite database, or local preview server.

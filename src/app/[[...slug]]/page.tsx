@@ -1,3 +1,6 @@
+import catalog from "@/lib/catalog.json";
+
+
 import { Button } from "@/components/ui/button";
 import { Switch } from "@/components/ui/switch";
 import {
@@ -11,6 +14,11 @@ import {
 import { cn } from "@/lib/utils";
 import React from "react";
 import { IconBell, IconCheck } from "@tabler/icons-react";
+
+// The homepage is always a real export path, even with no published entries.
+export function generateStaticParams() {
+  return [{ slug: [] }, ...catalog.map(({ slug }) => ({ slug: [slug] }))];
+}
 
 const notifications = [
   {
@@ -27,8 +35,9 @@ const notifications = [
   },
 ];
 
-export default async function Page({ params }: { params: Promise<{ slug: string }> }) {
+export default async function Page({ params }: { params: Promise<{ slug?: string[] }> }) {
   const { slug } = await params;
+  if (!slug?.length) return <main className="flex flex-col p-8" />;
   return (
     <div className="flex flex-col p-8">
       <p>page for {slug}</p>

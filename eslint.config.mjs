@@ -4,7 +4,7 @@ import typescript from 'eslint-config-next/typescript';
 import storybook from 'eslint-plugin-storybook';
 
 export default defineConfig([
-  globalIgnores(['storybook-static/**']),
+  globalIgnores(['storybook-static/**', 'cms/**']),
   ...next,
   ...typescript,
   ...storybook.configs['flat/recommended'],

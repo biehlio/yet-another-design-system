@@ -4,7 +4,7 @@ import Link, { LinkProps } from "next/link";
 import React, { useState, createContext, useContext } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { IconMenu2, IconX } from "@tabler/icons-react";
-import { useParams } from "next/navigation";
+import { usePathname } from "next/navigation";
 
 interface Links {
   label: string;
@@ -171,7 +171,7 @@ export const SidebarLink = ({
   className?: string;
   props?: LinkProps;
 }) => {
-  const params = useParams();
+  const pathname = usePathname();
   const { open, animate } = useSidebar();
   return (
     <Link
@@ -179,7 +179,7 @@ export const SidebarLink = ({
       className={cn(
         "group/sidebar flex items-center justify-start gap-2 rounded-md px-4 py-2",
         className,
-        params.slug === link.href.replace("/", "") &&
+        pathname.replace(/\/$/, "") === link.href &&
           "bg-accent text-accent-foreground",
       )}
       {...props}
