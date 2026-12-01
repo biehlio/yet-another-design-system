@@ -34,10 +34,23 @@ try {
     await toggle.click();
     assert.equal(await toggle.getAttribute('aria-checked'), 'true');
   }
+  await page.goto(new URL('/#card', demo).href);
+  const cardPublished = catalog.some(entry => entry.group === 'Components' && entry.slug === 'card');
+  const cardSection = page.getByRole('region', { name: 'Card', exact: true });
+  if (cardPublished) {
+    await cardSection.waitFor({ timeout: 3000 });
+    assert.match(await cardSection.locator('[data-install-command]').innerText(), /\/card#[a-f0-9]{40}$/);
+    await cardSection.getByRole('heading', { name: 'Type specimen' }).waitFor();
+    for (const text of ['JetBrains Mono', 'Aa Bb Cc', 'Weight 500']) await cardSection.getByText(text, { exact: true }).waitFor();
+  }
   for (const theme of ['Dark', 'Light']) {
     await page.getByRole('button', { name: 'Toggle theme' }).click();
     await page.getByRole('menuitem', { name: theme, exact: true }).click();
     await page.locator(`html.${theme.toLowerCase()}`).waitFor();
+    if (cardPublished) {
+      const surface = cardSection.locator('[data-card-preview]');
+      assert.equal(await surface.evaluate(el => getComputedStyle(el).backgroundColor), theme === 'Dark' ? 'rgb(12, 10, 9)' : 'rgb(238, 238, 226)');
+    }
   }
   await page.goto(new URL('/iframe.html?id=components-button--primary&viewMode=story', stories).href);
   await page.getByRole('button', { name: 'Primary button' }).waitFor();

@@ -12,5 +12,15 @@
       {"path": "src/components/ui/button.tsx", "type": "registry:ui", "target": "@ui/yads-button.tsx"},
       {"path": "src/components/ui/button.module.css", "type": "registry:file", "target": "@ui/button.module.css"}
     ]
+  }, {
+    "name": "card",
+    "type": "registry:ui",
+    "title": "Card",
+    "description": "A square, monospaced surface with optional header, title, description, content and footer.",
+    "dependencies": ["clsx", "@fontsource-variable/jetbrains-mono@5.3.0"],
+    "files": [
+      {"path": "src/components/ui/card.tsx", "type": "registry:ui", "target": "@ui/yads-card.tsx"},
+      {"path": "src/components/ui/card.module.css", "type": "registry:file", "target": "@ui/card.module.css"}
+    ]
   }]
 }

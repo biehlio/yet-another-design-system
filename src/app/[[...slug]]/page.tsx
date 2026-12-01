@@ -1,5 +1,6 @@
 import catalog from "@/lib/catalog.json";
 import Link from "next/link";
+import { CardShowcase } from '@/components/card-showcase';
 import { ButtonShowcase } from "@/components/button-showcase";
 
 import { Button } from "@/components/ui/button";
@@ -39,13 +40,19 @@ const notifications = [
 export default async function Page({ params }: { params: Promise<{ slug?: string[] }> }) {
   const { slug } = await params;
   if (!slug?.length) {
-    if (!catalog.some(entry => entry.slug === 'button' && entry.group === 'Components')) return <main />;
-    return <ButtonShowcase command={`pnpm dlx shadcn@4.23.1 add biehlio/yet-another-design-system/button#${process.env.YADS_REGISTRY_REVISION}`} />;
+    return <main className="min-w-0 flex-1 space-y-16 overflow-auto p-6 md:p-12">
+      {catalog.filter(entry => entry.group === 'Components').map(({ slug }) => {
+        if (slug === 'button') return <ButtonShowcase key={slug} />;
+        if (slug === 'card') return <CardShowcase key={slug} />;
+        return null;
+      })}
+    </main>;
   }
   return (
     <div className="flex flex-col p-8">
       <p>page for {slug}</p>
       {slug[0] === 'button' && <Link className="underline" href="/#button">Try and install Button</Link>}
+      {slug[0] === 'card' && <Link className="underline" href="/#card">View and install Card</Link>}
       <section className="py-8">
         <Button>Button</Button>
         <Button variant="secondary">Secondary</Button>
