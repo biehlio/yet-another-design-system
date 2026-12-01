@@ -1,5 +1,6 @@
 import catalog from "@/lib/catalog.json";
-
+import Link from "next/link";
+import { ButtonShowcase } from "@/components/button-showcase";
 
 import { Button } from "@/components/ui/button";
 import { Switch } from "@/components/ui/switch";
@@ -37,10 +38,14 @@ const notifications = [
 
 export default async function Page({ params }: { params: Promise<{ slug?: string[] }> }) {
   const { slug } = await params;
-  if (!slug?.length) return <main className="flex flex-col p-8" />;
+  if (!slug?.length) {
+    if (!catalog.some(entry => entry.slug === 'button' && entry.group === 'Components')) return <main />;
+    return <ButtonShowcase command={`pnpm dlx shadcn@4.23.1 add biehlio/yet-another-design-system/button#${process.env.YADS_REGISTRY_REVISION}`} />;
+  }
   return (
     <div className="flex flex-col p-8">
       <p>page for {slug}</p>
+      {slug[0] === 'button' && <Link className="underline" href="/#button">Try and install Button</Link>}
       <section className="py-8">
         <Button>Button</Button>
         <Button variant="secondary">Secondary</Button>
