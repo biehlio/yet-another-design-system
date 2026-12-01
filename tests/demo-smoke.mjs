@@ -6,7 +6,10 @@ if (!demo || !stories) throw new Error('Pass the demo and Storybook base URLs');
 const browser = await chromium.launch({ channel: 'chrome' });
 try {
   const page = await browser.newPage();
-  await page.goto(new URL('/button', demo).href);
+  await page.goto(new URL('/', demo).href);
+  await page.getByRole('link', { name: 'Colors', exact: true }).waitFor();
+  await page.getByRole('link', { name: 'Button', exact: true }).click();
+  await page.waitForURL(new URL('/button', demo).href);
   await page.getByRole('button', { name: 'Mark all as read' }).waitFor();
   const toggle = page.getByRole('switch');
   assert.equal(await toggle.getAttribute('aria-checked'), 'false');

@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "engines": {
-    "node": ">=22.12.0"
+    "node": "24.x"
   },
   "packageManager": "pnpm@10.30.3",
   "scripts": {
@@ -11,7 +11,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint .",
-    "typecheck": "tsc --noEmit",
+    "typecheck": "next typegen && tsc --noEmit",
     "test:smoke": "node tests/demo-smoke.mjs",
     "storybook": "storybook dev -p 6006",
     "build-storybook": "storybook build"
