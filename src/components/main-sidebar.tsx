@@ -1,5 +1,4 @@
-import React, { useState } from "react";
-import { Sidebar, SidebarBody, SidebarLink } from "./ui/sidebar";
+import { Sidebar, SidebarBody } from "./ui/sidebar";
 import SidebarLinkGroup from "./sidebar-link-group";
 
 export default async function MainSidebar() {

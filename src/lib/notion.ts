@@ -1,6 +1,16 @@
 import { DesignToken, Component } from "./types";
 
-const fetchNotionData = async (url: string, body: string): Promise<any> => {
+type CatalogRow = {
+  id: string;
+  properties: {
+    status: { status: { name: string } };
+    name: { title: { text: { content: string } }[] };
+    slug: { formula: { string: string } };
+    href: { formula: { string: string } };
+  };
+};
+
+const fetchNotionData = async <T = CatalogRow>(url: string, body: string): Promise<{ results: T[] }> => {
   const options = {
     method: "POST",
     headers: {
@@ -48,7 +58,7 @@ export const getDesignTokens = async (): Promise<DesignToken[]> => {
     );
 
     // Map the results to an array of DesignToken objects
-    const designTokens: DesignToken[] = data.results.map((result: any) => ({
+    const designTokens: DesignToken[] = data.results.map((result) => ({
       status: result.properties.status.status.name,
       name: result.properties.name.title[0].text.content,
       slug: result.properties.slug.formula.string,
@@ -84,7 +94,7 @@ export const getComponents = async (): Promise<Component[]> => {
     );
 
     // Map the results to an array of Component objects
-    const components: Component[] = data.results.map((result: any) => ({
+    const components: Component[] = data.results.map((result) => ({
       status: result.properties.status.status.name,
       name: result.properties.name.title[0].text.content,
       slug: result.properties.slug.formula.string,
@@ -101,7 +111,7 @@ export const getComponents = async (): Promise<Component[]> => {
 
 export const getPageMD = async (pageId: string): Promise<string> => {
   try {
-    const data = await fetchNotionData(
+    const data = await fetchNotionData<{ properties: { Content: { rich_text: { plain_text: string }[] } } }>(
       `https://api.notion.com/v1/pages/${pageId}`,
       JSON.stringify({
         include: "children",

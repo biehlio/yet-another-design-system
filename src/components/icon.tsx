@@ -1,7 +1,5 @@
 import {
-  IconChevronDown,
   IconColorSwatch,
-  IconHandFinger,
   IconTypography,
 } from "@tabler/icons-react";
 
