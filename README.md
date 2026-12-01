@@ -2,23 +2,29 @@ This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-
 
 ## Getting Started
 
-First, run the development server:
-
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+Use Node 24 LTS and pnpm 10.30.3. Run `pnpm install --frozen-lockfile`, then `pnpm dev`. The live sidebar requires a read-only Notion integration with `NOTION_API_KEY`, `NOTION_DB_DESIGN_TOKENS` and `NOTION_DB_COMPONENTS`. For local verification without account access, use the fixture below.
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Verify the demo and Storybook
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Run these checks from the repo root in a disposable checkout. The fixture provides synthetic Notion rows only to the process that loads it. **Do not deploy the fixture build**; builds still need network access for the JetBrains Mono font.
+
+```sh
+pnpm lint && pnpm typecheck
+NODE_OPTIONS='--require=./tests/fixtures/notion.cjs' pnpm build
+pnpm build-storybook
+```
+
+Serve the built app and stories in separate terminals:
+
+```sh
+NODE_OPTIONS='--require=./tests/fixtures/notion.cjs' pnpm start
+# In another terminal:
+python3 -m http.server 6006 --bind 127.0.0.1 --directory storybook-static
+```
+
+With Google Chrome installed, run `pnpm test:smoke http://localhost:3000 http://localhost:6006`. This exercises the notification demo, switch, light/dark menu, and primary Button story. These checks passed at Next 14.2.13, 15.5.29, and 16.4.6. The first checkpoint used Storybook 8; the latter two use Storybook 11's Next/Vite adapter. The pinned shadcn CLI is available via `pnpm exec shadcn`; updating it does not replace the project's copied components or Tailwind 3 theme.
 
 ## Learn More
 
