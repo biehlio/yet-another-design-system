@@ -2,7 +2,7 @@
 
 import { useState } from 'react';
 
-export function ShowcaseInstall({ item, snippet }: { item: 'button' | 'card'; snippet: string }) {
+export function ShowcaseInstall({ item, snippet }: { item: 'button' | 'card' | 'switch'; snippet: string }) {
   const [notice, setNotice] = useState('');
   const command = `pnpm dlx shadcn@4.23.1 add biehlio/yet-another-design-system/${item}#${process.env.YADS_REGISTRY_REVISION}`;
   async function copy() {

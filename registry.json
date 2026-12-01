@@ -22,5 +22,15 @@
       {"path": "src/components/ui/card.tsx", "type": "registry:ui", "target": "@ui/yads-card.tsx"},
       {"path": "src/components/ui/card.module.css", "type": "registry:file", "target": "@ui/card.module.css"}
     ]
+  }, {
+    "name": "switch",
+    "type": "registry:ui",
+    "title": "Switch",
+    "description": "An accessible on/off control with scoped light/dark styles, keyboard focus and disabled states.",
+    "dependencies": ["@radix-ui/react-switch", "clsx"],
+    "files": [
+      {"path": "src/components/ui/switch.tsx", "type": "registry:ui", "target": "@ui/yads-switch.tsx"},
+      {"path": "src/components/ui/switch.module.css", "type": "registry:file", "target": "@ui/switch.module.css"}
+    ]
   }]
 }

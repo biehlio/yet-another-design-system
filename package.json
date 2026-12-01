@@ -13,6 +13,7 @@
     "lint": "eslint .",
     "typecheck": "next typegen && tsc --noEmit",
     "test:smoke": "node tests/demo-smoke.mjs",
+    "test:switch": "node tests/switch-smoke.mjs",
     "storybook": "storybook dev -p 6006",
     "build-storybook": "storybook build"
   },

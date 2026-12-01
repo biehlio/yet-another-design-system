@@ -1,6 +1,7 @@
 import catalog from "@/lib/catalog.json";
 import Link from "next/link";
 import { CardShowcase } from '@/components/card-showcase';
+import { SwitchShowcase } from '@/components/switch-showcase';
 import { ButtonShowcase } from "@/components/button-showcase";
 
 import { Button } from "@/components/ui/button";
@@ -44,6 +45,7 @@ export default async function Page({ params }: { params: Promise<{ slug?: string
       {catalog.filter(entry => entry.group === 'Components').map(({ slug }) => {
         if (slug === 'button') return <ButtonShowcase key={slug} />;
         if (slug === 'card') return <CardShowcase key={slug} />;
+        if (slug === 'switch') return <SwitchShowcase key={slug} />;
         return null;
       })}
     </main>;
@@ -53,6 +55,7 @@ export default async function Page({ params }: { params: Promise<{ slug?: string
       <p>page for {slug}</p>
       {slug[0] === 'button' && <Link className="underline" href="/#button">Try and install Button</Link>}
       {slug[0] === 'card' && <Link className="underline" href="/#card">View and install Card</Link>}
+      {slug[0] === 'switch' && <Link className="underline" href="/#switch">Try and install Switch</Link>}
       <section className="py-8">
         <Button>Button</Button>
         <Button variant="secondary">Secondary</Button>
@@ -83,14 +86,14 @@ function CardDemo({ className, ...props }: CardProps) {
         <div className="flex items-center space-x-4 rounded-md border p-4">
           <IconBell />
           <div className="flex-1 space-y-1">
-            <p className="text-sm font-medium leading-none">
+            <label htmlFor="demo-notifications" className="text-sm font-medium leading-none">
               Push Notifications
-            </p>
+            </label>
             <p className="text-sm text-muted-foreground">
               Send notifications to device.
             </p>
           </div>
-          <Switch />
+          <Switch id="demo-notifications" />
         </div>
         <div>
           {notifications.map((notification, index) => (
