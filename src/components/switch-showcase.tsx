@@ -19,6 +19,9 @@ const sections = [
   ['switch-installation', 'Installation'],
   ['switch-submission', 'Native form submission'],
   ['switch-required', 'Required validation'],
+  ['switch-reset-uncontrolled', 'Uncontrolled reset'],
+  ['switch-reset-controlled', 'Controlled reset'],
+  ['switch-external-form', 'External form association'],
 ] as const;
 const revision = `https://github.com/biehlio/yet-another-design-system/blob/${process.env.YADS_REGISTRY_REVISION}`;
 const source = `${revision}/src/components/ui`;

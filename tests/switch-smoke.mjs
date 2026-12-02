@@ -7,7 +7,7 @@ import { chromium } from 'playwright-core';
 const manifest = registrySchema.parse(JSON.parse(readFileSync(new URL('../registry.json', import.meta.url))));
 const item = manifest.items.find(item => item.name === 'switch');
 assert.ok(item);
-assert.deepEqual(item.dependencies, ['@radix-ui/react-switch', 'clsx']);
+assert.deepEqual(item.dependencies, ['@radix-ui/react-switch@^1.3.3', 'clsx']);
 assert.deepEqual(item.files.map(file => file.target), ['@ui/yads-switch.tsx', '@ui/switch.module.css']);
 for (const file of item.files) {
   // Include new sources awaiting commit, but never ignored/generated files.

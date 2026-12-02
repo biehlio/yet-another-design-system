@@ -147,3 +147,130 @@ export const SubmissionDark: Story = {
   globals: { theme: 'dark' },
 };
 export const RequiredDark: Story = { ...Required, globals: { theme: 'dark' } };
+
+function resetPlay(controlled: boolean) {
+  return async ({ canvasElement }: { canvasElement: HTMLElement }) => {
+    const canvas = within(canvasElement);
+    const example = within(
+      canvas.getByRole('region', {
+        name: controlled ? 'Controlled reset' : 'Uncontrolled reset',
+      }),
+    );
+    const preview = within(
+      example.getByRole('region', { name: 'Live preview' }),
+    );
+    const on = preview.getByRole('switch', { name: 'Initially on' });
+    const off = preview.getByRole('switch', { name: 'Initially off' });
+    const reset = preview.getByRole('button', { name: 'Reset settings' });
+    const submit = preview.getByRole('button', { name: 'Submit settings' });
+    const form = submit.closest('form')!;
+    const state = async (initial: boolean) => {
+      await waitFor(() =>
+        expect(on).toHaveAttribute('aria-checked', String(initial)),
+      );
+      await expect(off).toHaveAttribute('aria-checked', String(!initial));
+      if (controlled)
+        await expect(
+          preview.getByRole('status', { name: 'Parent state' }),
+        ).toHaveTextContent(
+          initial
+            ? 'Parent state: on=true, off=false'
+            : 'Parent state: on=false, off=true',
+        );
+      await expect(Array.from(new FormData(form).entries())).toEqual(
+        initial ? [['initialOn', 'on']] : [['initialOff', 'weekly']],
+      );
+      await userEvent.click(submit);
+      await expect(
+        preview.getByRole('status', { name: 'Form result' }),
+      ).toHaveTextContent(
+        initial
+          ? 'Submitted FormData: [["initialOn","on"]]'
+          : 'Submitted FormData: [["initialOff","weekly"]]',
+      );
+    };
+    await state(true);
+    await userEvent.click(reset);
+    await state(true);
+    for (let i = 0; i < 2; i++) {
+      await userEvent.click(preview.getByText('Initially on', { exact: true }));
+      await userEvent.click(off);
+      await state(false);
+      await userEvent.click(reset);
+      await state(true);
+      await userEvent.click(reset);
+      await state(true);
+    }
+  };
+}
+
+export const UncontrolledReset: Story = { play: resetPlay(false) };
+export const ControlledReset: Story = { play: resetPlay(true) };
+export const ExternalForm: Story = {
+  play: async ({ canvasElement }) => {
+    const canvas = within(canvasElement);
+    const example = within(
+      canvas.getByRole('region', { name: 'External form association' }),
+    );
+    const preview = within(
+      example.getByRole('region', { name: 'Live preview' }),
+    );
+    const toggle = preview.getByRole('switch', {
+      name: 'External safety alerts',
+    });
+    const submit = preview.getByRole('button', {
+      name: 'Submit external setting',
+    });
+    const reset = preview.getByRole('button', {
+      name: 'Reset external setting',
+    });
+    const form = submit.closest('form')!;
+    const entries: [string, FormDataEntryValue][][] = [];
+    const record = () => entries.push(Array.from(new FormData(form).entries()));
+    form.addEventListener('submit', record);
+    try {
+      await expect(toggle.closest('form')).toBeNull();
+      for (let i = 0; i < 2; i++) {
+        await userEvent.click(submit);
+        await expect(entries).toHaveLength(i);
+        await expect(preview.getByRole('alert')).toHaveTextContent(
+          'Enable external safety alerts',
+        );
+        await expect(toggle).toHaveFocus();
+        await userEvent.keyboard(' ');
+        await expect(toggle).toHaveAttribute('aria-checked', 'true');
+        await userEvent.click(submit);
+        await expect(entries).toHaveLength(i + 1);
+        await expect(entries[i]).toEqual([['externalSafety', 'enabled']]);
+        await expect(
+          preview.getByRole('status', { name: 'Form result' }),
+        ).toHaveTextContent(
+          'Submitted FormData: [["externalSafety","enabled"]]',
+        );
+        await userEvent.click(reset);
+        await waitFor(() =>
+          expect(toggle).toHaveAttribute('aria-checked', 'false'),
+        );
+        await expect(Array.from(new FormData(form).entries())).toEqual([]);
+        await expect(preview.queryByRole('alert')).toBeNull();
+        await userEvent.click(reset);
+        await expect(toggle).toHaveAttribute('aria-checked', 'false');
+        await expect(Array.from(new FormData(form).entries())).toEqual([]);
+      }
+    } finally {
+      form.removeEventListener('submit', record);
+    }
+  },
+};
+export const UncontrolledResetDark: Story = {
+  ...UncontrolledReset,
+  globals: { theme: 'dark' },
+};
+export const ControlledResetDark: Story = {
+  ...ControlledReset,
+  globals: { theme: 'dark' },
+};
+export const ExternalFormDark: Story = {
+  ...ExternalForm,
+  globals: { theme: 'dark' },
+};

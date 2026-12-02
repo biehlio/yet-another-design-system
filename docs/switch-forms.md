@@ -2,7 +2,9 @@
 
 Part of #26; follows the shell/playground interfaces in
 [`switch-documentation.md`](switch-documentation.md). #35 owns reset and external
-form association; neither is demonstrated or claimed here.
+form association; neither is demonstrated or claimed by this slice. Historical
+#34 evidence below is retained; [#35's reset documentation](switch-reset.md)
+supersedes the dependency-range and remaining-form-work notes.
 
 ## Implementation boundaries
 
