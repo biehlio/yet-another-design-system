@@ -143,3 +143,46 @@ intentionally unstyled: only Switch carries its scoped dark palette.
   not a cross-browser or screen-reader audit.
 - Self-review against AGENTS/CONTEXT, #26 and #36 found no scope/standards blockers.
   Independent final review and public pinned installation remain parent-owned.
+
+## Final acceptance: independent bbb36f6 validation and harness cleanup
+
+This section supersedes the earlier pending-publication/review status above.
+Independent clone evidence in
+`/tmp/yads-switch-final-validation-bbb36f6/REPORT.md` verifies **38/38 integration
+gates** for `bbb36f62ab123fcd23bd17283b54ce551b54975a`, including real public
+GitHub-selector delivery of all 13 clipboard gallery/form modules, the exact
+rendered `pnpm dlx shadcn@4.23.1 add` command in a separate fresh fixture,
+byte-identical installed Switch/CSS artifacts, and HTTP 200 for all three rendered
+revision-pinned resource links. The full suite and public-delivery evidence belong
+to **bbb36f6**, not the subsequent cleanup revision; product code is unchanged.
+Independent Spec review reported **0 issues**. The Standards P2 duplicated fixture
+scaffolding finding is now fixed by `tests/helpers/switch-consumer-scaffold.mjs`:
+only the four common Vite/Next file writes moved; clipboard collection,
+`examples.tsx` composition, assertions and fresh-registry lifecycle remain intact.
+
+Cleanup validation passed against the validator-owned, already-built bbb36f6 docs
+at `http://127.0.0.1:60029` (read-only use; no rebuild or server shutdown):
+
+```sh
+pnpm lint
+for file in tests/helpers/switch-consumer-scaffold.mjs tests/switch-{forms-,gallery-,reset-,}registry-consumer.mjs; do
+  node --check "$file"
+done
+for test in switch-registry-consumer switch-gallery-registry-consumer switch-forms-registry-consumer switch-reset-registry-consumer; do
+  node "tests/$test.mjs" http://127.0.0.1:60029
+done
+RADIX_SWITCH_VERSION=1.3.3 node tests/switch-reset-registry-consumer.mjs http://127.0.0.1:60029
+git diff --check
+```
+
+All four local fresh consumers and the explicit 1.3.3 reset consumer passed real
+shadcn installation, TypeScript/Vite/Next-RSC builds and their unchanged browser
+assertions. A temporary byte-comparison probe also passed all 16 comparisons of
+the helper's generated files against the four original scaffold writers. Logs:
+`/tmp/yads-switch-cleanup-lint.log`,
+`/tmp/yads-switch-cleanup-switch-*-registry-consumer.log` and
+`/tmp/yads-switch-cleanup-reset-floor.log`. Consumer-owned preview processes were
+stopped by the existing cleanup lifecycle. The prior full 38-gate suite was not
+rerun for this test-harness-only extraction. The **final HEAD public pin remains
+parent-owned and must be rechecked**; this cleanup does not claim its revision is
+published or its rendered install/resource pins have passed public validation.

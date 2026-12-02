@@ -1,10 +1,11 @@
 import assert from 'node:assert/strict';
 import { execFile } from 'node:child_process';
 import { promisify } from 'node:util';
-import { mkdir, readFile, writeFile } from 'node:fs/promises';
+import { readFile, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { chromium } from 'playwright-core';
 import { withFreshRegistry } from './helpers/fresh-registry.mjs';
+import { writeSwitchConsumerScaffold } from './helpers/switch-consumer-scaffold.mjs';
 import {
   assertSwitchReset,
   assertSwitchExternal,
@@ -65,30 +66,7 @@ export default function Examples() { return <main style={{ maxWidth: "50rem", ma
 </main>; }
 `,
       );
-      await writeFile(
-        join(consumer, 'src/main.tsx'),
-        `import { createRoot } from 'react-dom/client';
-import Examples from './examples';
-createRoot(document.getElementById('root')!).render(<Examples />);
-`,
-      );
-      await mkdir(join(consumer, 'app'));
-      await writeFile(
-        join(consumer, 'app/layout.tsx'),
-        `import type { ReactNode } from 'react';
-export default function Layout({ children }: { children: ReactNode }) { return <html lang="en"><body>{children}</body></html>; }
-`,
-      );
-      await writeFile(
-        join(consumer, 'app/page.tsx'),
-        `import Examples from '../src/examples';
-export default function Page() { return <Examples />; }
-`,
-      );
-      await writeFile(
-        join(consumer, 'next.config.mjs'),
-        'export default { output: "export" };\n',
-      );
+      await writeSwitchConsumerScaffold(consumer);
     },
     async (url, consumer) => {
       if (radixVersion) {
