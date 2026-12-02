@@ -4,11 +4,13 @@ import { CardShowcase } from '@/components/card-showcase';
 import { SwitchShowcase } from '@/components/switch-showcase';
 import { ButtonShowcase } from '@/components/button-showcase';
 import { LandingPage } from '@/components/landing-page';
+import { InputShowcase } from '@/components/input-showcase';
 
 const showcases = new Map([
   ['button', <ButtonShowcase key="button" />],
   ['card', <CardShowcase key="card" />],
   ['switch', <SwitchShowcase key="switch" />],
+  ['input', <InputShowcase key="input" />],
 ]);
 
 type PageProps = { params: Promise<{ slug?: string[] }> };

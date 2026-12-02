@@ -84,6 +84,21 @@ separate. Local registry consumer tests exercise the current candidate, **not**
 an unpublished GitHub-pinned revision. Recheck public install/source links after
 publishing that revision.
 
+## Input documentation
+
+`/input/` includes a labeled live email playground, native disabled/readOnly and
+invalid states, helper/error associations, uncontrolled form submission/reset,
+scoped CSS customization, accessible API tables and responsive section navigation.
+Input is an independent registry item: its native props/ref, stylesheet and font
+install without another primitive, Tailwind or global theme CSS. Copy source
+contains complete installed-path modules. **Components / Input** in Storybook
+covers controlled edits, keyboard/ref focus, disabled/readOnly, errors and forms.
+
+See [Input verification](docs/input-documentation.md) for reproduction and delivery
+caveats. After building, run `pnpm test:input`, `pnpm test:input:registry` and
+`pnpm test:input:storybook`; these tests allocate their own ephemeral loopback
+servers and close only their own listeners.
+
 ## Storybook reference
 
 Figma work is deferred for the current release (issues #9, #15, #16 and #17). Storybook documents code-side appearance and behavior; it is not a claim of Figma parity and has no placeholder design links.
