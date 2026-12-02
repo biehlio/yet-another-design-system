@@ -7,12 +7,14 @@ import { DialogShowcase } from '@/components/dialog-showcase';
 import { LabelShowcase } from '@/components/label-showcase';
 import { CheckboxShowcase } from '@/components/checkbox-showcase';
 import { LandingPage } from '@/components/landing-page';
+import { DropdownMenuShowcase } from '@/components/dropdown-menu-showcase';
 import { InputShowcase } from '@/components/input-showcase';
 
 const showcases = new Map([
   ['button', <ButtonShowcase key="button" />],
   ['card', <CardShowcase key="card" />],
   ['switch', <SwitchShowcase key="switch" />],
+  ['dropdown-menu', <DropdownMenuShowcase key="dropdown-menu" />],
   ['dialog', <DialogShowcase key="dialog" />],
   ['label', <LabelShowcase key="label" />],
   ['checkbox', <CheckboxShowcase key="checkbox" />],

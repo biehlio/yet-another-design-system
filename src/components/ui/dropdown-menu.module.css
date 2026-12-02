@@ -1,0 +1,107 @@
+.content {
+  --yads-menu-background: #f7f7ef;
+  --yads-menu-foreground: #121212;
+  --yads-menu-border: #a7ad99;
+  --yads-menu-highlight: #ffe97a;
+  --yads-menu-highlight-foreground: #121212;
+  color-scheme: light;
+  box-sizing: border-box;
+  z-index: 50;
+  min-width: 10rem;
+  max-width: min(24rem, calc(100vw - 1rem));
+  max-height: var(--radix-dropdown-menu-content-available-height);
+  overflow: auto;
+  border: 1px solid var(--yads-menu-border);
+  border-radius: 0;
+  padding: 0.25rem;
+  background: var(--yads-menu-background);
+  color: var(--yads-menu-foreground);
+  box-shadow: 4px 4px 0 rgb(18 18 18 / 15%);
+  font:
+    400 0.875rem/1.5 "JetBrains Mono Variable",
+    monospace;
+  text-align: start;
+}
+.content[data-yads-theme="dark"] {
+  --yads-menu-background: #20221d;
+  --yads-menu-foreground: #eeeee2;
+  --yads-menu-border: #555b48;
+  color-scheme: dark;
+}
+.item {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 2rem;
+  padding: 0.375rem 0.5rem;
+  border-radius: 0;
+  outline: none;
+  cursor: default;
+  user-select: none;
+  overflow-wrap: anywhere;
+  text-decoration: none;
+  color: inherit;
+}
+.item[data-highlighted],
+.item[data-state="open"] {
+  background: var(--yads-menu-highlight);
+  color: var(--yads-menu-highlight-foreground);
+}
+.item[data-highlighted] {
+  outline: 1px solid currentColor;
+  outline-offset: -1px;
+}
+.item[data-disabled] {
+  pointer-events: none;
+  opacity: 0.45;
+}
+.inset {
+  padding-left: 2rem;
+}
+.indicator {
+  position: absolute;
+  left: 0.5rem;
+  display: inline-flex;
+  align-items: center;
+}
+.check,
+.chevron {
+  width: 1rem;
+  height: 1rem;
+  flex-shrink: 0;
+}
+.chevron {
+  margin-left: auto;
+}
+.radio {
+  width: 0.5rem;
+  height: 0.5rem;
+  fill: currentColor;
+}
+.label {
+  padding: 0.375rem 0.5rem;
+  font-weight: 600;
+}
+.label.inset {
+  padding-left: 2rem;
+}
+.separator {
+  height: 1px;
+  margin: 0.25rem -0.25rem;
+  background: var(--yads-menu-border);
+}
+.shortcut {
+  margin-left: auto;
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  opacity: 0.7;
+}
+@media (forced-colors: active) {
+  .item[data-highlighted] {
+    outline: 2px solid Highlight;
+  }
+  .separator {
+    background: CanvasText;
+  }
+}

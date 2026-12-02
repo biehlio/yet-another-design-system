@@ -84,6 +84,20 @@ separate. Local registry consumer tests exercise the current candidate, **not**
 an unpublished GitHub-pinned revision. Recheck public install/source links after
 publishing that revision.
 
+## Dropdown Menu documentation
+
+`/dropdown-menu/` documents the independently installable `dropdown-menu` item:
+contextual actions and an export submenu, controlled checkbox/radio preferences,
+scoped palette customization, accessibility/API references and responsive section
+navigation. Copy source includes complete installed-path React modules. Portaled
+menus and submenus retain the trigger’s nearest light/dark scope without site
+CSS or a theme provider. The existing site theme menu uses the same public API.
+
+See [Dropdown Menu verification](docs/dropdown-menu-documentation.md) for commands,
+registry-consumer coverage and delivery caveats. Storybook adds **Components /
+Dropdown Menu** with actions, preferences, dark, keyboard, selection and scoped
+portal interaction stories.
+
 ## Label documentation
 
 `/label/` uses the shared `DocumentationPage` / `PageNavigation` reader shell
