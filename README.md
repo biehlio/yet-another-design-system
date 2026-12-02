@@ -44,7 +44,7 @@ pnpm seed
 pnpm dev
 ```
 
-Open <http://127.0.0.1:3001/admin> and create your first local user. Seed imports missing slugs from the checked-in snapshot; it does not overwrite existing entries. The starter catalog contains Colors, Button, Card and Switch. These are navigation entries for the current demo, not a list of released registry packages.
+Open <http://127.0.0.1:3001/admin> and create your first local user. Seed imports missing slugs from the checked-in snapshot; it does not overwrite existing entries. The starter catalog comes from the checked-in catalog snapshot. These are navigation entries for the current showcase, not a list of released registry packages.
 
 Edit **Catalog** entries (name, unique slug, group and position) and check **Published** on those to include. To update the showcase, run from the repo root:
 
@@ -84,6 +84,17 @@ separate. Local registry consumer tests exercise the current candidate, **not**
 an unpublished GitHub-pinned revision. Recheck public install/source links after
 publishing that revision.
 
+## Label documentation
+
+`/label/` uses the shared `DocumentationPage` / `PageNavigation` reader shell
+with a live native-input example, revision-pinned resources/install command,
+required/helper-text and customization examples, accessibility/API reference
+and responsive section navigation. Label forwards native label props and refs;
+it has no input-state or variant API.
+Installation includes scoped typography and fonts with no theme step or Radix
+dependency. See [Label verification](docs/label-documentation.md) for the native
+primitive choice and the self-hosting browser/installed-registry checks.
+
 ## Checkbox documentation
 
 `/checkbox/` uses the shared `DocumentationPage` shell with Button and Switch:
@@ -121,6 +132,7 @@ Run `pnpm dev:local` and open its printed Storybook URL, or run Storybook separa
 - **Components / Button**: six variants, four sizes, accessible icon button, disabled and keyboard-focus checks, variant/size matrix, playground and loading lifecycle. Controls change the actual component props. **Button Gallery** and **Button Links** provide focused comparison/customization and direct-anchor/pending/Slot interaction stories.
 - **Components / Card**: composed, header/content and content-only surfaces, without artificial interactive states.
 - **Components / Switch**: labeled on/off, both disabled states, uncontrolled usage and a keyboard-focus check. Controls and checked state stay in sync.
+- **Components / Label**: native input association, click/keyboard focus, required/helper text, customization, native props/ref and fixed dark reference.
 - **Components / Checkbox**: checked/unchecked/indeterminate, all disabled states, uncontrolled and keyboard usage, select-all, native forms, customization and a scoped Dark reference. Controls update the real state; native labels need no other registry item.
 - **Examples / Notification Card**: the actual landing demo, with pointer and keyboard interaction stories covering read/reset and focus handoff. It is not an installable registry item.
 
