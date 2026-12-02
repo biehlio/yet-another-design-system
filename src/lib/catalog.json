@@ -21,6 +21,26 @@
   },
   {
     "group": "Components",
+    "name": "Dialog",
+    "slug": "dialog"
+  },
+  {
+    "group": "Components",
+    "name": "Checkbox",
+    "slug": "checkbox"
+  },
+  {
+    "group": "Components",
+    "name": "Input",
+    "slug": "input"
+  },
+  {
+    "group": "Components",
+    "name": "Label",
+    "slug": "label"
+  },
+  {
+    "group": "Components",
     "name": "Dropdown Menu",
     "slug": "dropdown-menu"
   }
