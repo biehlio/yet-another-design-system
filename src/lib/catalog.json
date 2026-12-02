@@ -23,5 +23,10 @@
     "group": "Components",
     "name": "Checkbox",
     "slug": "checkbox"
+  },
+  {
+    "group": "Components",
+    "name": "Input",
+    "slug": "input"
   }
 ]

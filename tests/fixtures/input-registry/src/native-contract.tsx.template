@@ -1,0 +1,29 @@
+'use client';
+
+import { useRef, useState } from 'react';
+import { Input } from '@/components/ui/yads-input';
+
+export default function NativeContract() {
+  const ref = useRef<HTMLInputElement>(null);
+  const [events, setEvents] = useState('');
+  const [submitted, setSubmitted] = useState('');
+  return <section aria-label="Native contract">
+    <button type="button" onClick={() => ref.current?.focus()}>Focus forwarded ref</button>
+    <form id="native-form" onSubmit={event => {
+      event.preventDefault();
+      setSubmitted(JSON.stringify(Object.fromEntries(new FormData(event.currentTarget))));
+    }}>
+      <label htmlFor="editable-native">Editable native</label>
+      <Input ref={ref} id="editable-native" name="editable" defaultValue="original" placeholder="Your value" data-contract="forwarded" autoComplete="off" maxLength={40} onChange={() => setEvents('changed')} onBlur={() => setEvents('blurred')} onFocus={() => setEvents('focused')} />
+      <label htmlFor="readonly-native">Read only native</label>
+      <Input id="readonly-native" name="readonly" readOnly defaultValue="retained" />
+      <label htmlFor="disabled-native">Disabled native</label>
+      <Input id="disabled-native" name="disabled" disabled defaultValue="omitted" />
+      <button type="submit">Submit native contract</button>
+      <button type="reset">Reset native contract</button>
+    </form>
+    <label htmlFor="external-native">External native</label>
+    <Input id="external-native" name="external" form="native-form" defaultValue="associated" />
+    <p data-events>{events}</p><p data-submitted style={{ overflowWrap: 'anywhere' }}>{submitted}</p>
+  </section>;
+}
