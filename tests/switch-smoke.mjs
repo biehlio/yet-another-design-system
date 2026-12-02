@@ -40,6 +40,9 @@ try {
     await page.getByRole('button', { name: 'Toggle theme' }).click();
     await page.getByRole('menuitem', { name: theme, exact: true }).click();
     await page.locator(`html.${theme.toLowerCase()}`).waitFor();
+    // Radix restores trigger focus asynchronously when the menu unmounts.
+    // Wait for that contract before deliberately moving focus to the form.
+    await page.waitForFunction(() => document.activeElement?.textContent?.trim() === 'Toggle theme');
     assert.equal(await toggle.getAttribute('aria-checked'), 'false');
     await section.getByText('Off', { exact: true }).waitFor();
     await disabled.focus();
