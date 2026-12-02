@@ -18,6 +18,8 @@ export default function FormContract() {
       <button type="reset">Reset contract</button>
     </form>
     <label><Checkbox form="external-form" name="external" defaultChecked />External value</label>
+    {/* Simulate JavaScript callers bypassing the exported TypeScript contract. */}
+    <Checkbox {...({ asChild: true, children: 'Ignored', dangerouslySetInnerHTML: { __html: '<b>Ignored</b>' } } as {})} aria-label="Owned content" defaultChecked />
     <p role="status">{result}</p>
   </section>;
 }

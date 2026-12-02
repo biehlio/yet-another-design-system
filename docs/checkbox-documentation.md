@@ -7,7 +7,9 @@ inline decorative check/dash SVG and a scoped CSS module. The registry installs
 `@radix-ui/react-checkbox` and `clsx`; it does not install the Radix umbrella,
 a Label/Input registry item, global theme, font or icon dependency. Checkbox owns
 its semantic button and indicator, so public CheckboxProps omit unsupported
-`asChild` and `children`; labels belong outside the component.
+`asChild`, `children` and `dangerouslySetInnerHTML`; labels belong outside the
+component. Unsupported runtime composition/content values cannot replace the
+owned root or indicator.
 
 ## Documentation contract
 
@@ -87,7 +89,8 @@ the worker's tool allowlist.
   add command over an ephemeral loopback URL. Asserts installed files,
   dependencies and client directive, then runs tsc and a Vite production build.
   `tests/checkbox-props.typecheck.tsx` checks the normal Root props/ref and rejects
-  asChild/children with @ts-expect-error in both local and installed modules.
+  asChild/children/dangerouslySetInnerHTML with @ts-expect-error in both local and
+  installed modules; runtime bypass coverage confirms the owned root/indicator.
   Chrome checks the same outcomes plus ref.focus(), default value `on`, controlled
   form reset and explicit external-form submission. Screenshots:
   `/tmp/yads-checkbox-consumer-{light,dark}-{1280,390,320}.png`.

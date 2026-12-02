@@ -55,6 +55,11 @@ createRoot(document.getElementById('root')!).render(<main>${examples.join('\n')}
       assert.equal(await mixed.isDisabled(), true);
       assert.equal(await mixed.getAttribute('aria-checked'), 'mixed');
       const contract = page.getByRole('region', { name: 'Native form contract', exact: true });
+      const owned = contract.getByRole('checkbox', { name: 'Owned content' });
+      assert.equal(await owned.evaluate(el => el.tagName), 'BUTTON');
+      assert.equal(await owned.locator('svg').count(), 1);
+      assert.equal(await owned.locator('b').count(), 0);
+      assert.equal(await owned.innerText(), '');
       await contract.getByRole('button', { name: 'Focus via ref' }).click();
       const defaultValue = contract.getByRole('checkbox', { name: 'Default value' });
       assert.equal(await defaultValue.evaluate(el => el === document.activeElement && el.tagName === 'BUTTON'), true);

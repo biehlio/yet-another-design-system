@@ -19,3 +19,5 @@ export const supported = <Checkbox {...props} ref={ref} />;
 export const unsupportedAsChild = <Checkbox asChild />;
 // @ts-expect-error Checkbox owns its decorative indicator; labels belong outside.
 export const unsupportedChildren = <Checkbox><span>Label</span></Checkbox>;
+// @ts-expect-error Checkbox owns its indicator; caller HTML would conflict with children.
+export type UnsupportedHTML = CheckboxProps['dangerouslySetInnerHTML'];
