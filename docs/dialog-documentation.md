@@ -104,3 +104,26 @@ SHA and require a post-publication check. No push, PR or hosted Storybook is par
 of this change. Screen-reader and real mobile-device checks remain manual;
 automation verifies semantic associations, focus and browser layout, not spoken
 output or every software-keyboard combination.
+
+## Review-fix verification
+
+Verified `cc4caba44da1d76106f05ac38587f19d7bbd04c6` after restricting Content's
+unsupported `asChild`/`forceMount` API. All commands passed:
+
+```sh
+pnpm lint
+pnpm typecheck
+pnpm build
+pnpm build-storybook
+node tests/dialog-smoke.mjs http://127.0.0.1:54730
+node tests/dialog-registry-consumer.mjs http://127.0.0.1:54730
+node tests/dialog-storybook.mjs http://127.0.0.1:54731
+```
+
+The last three used fresh production exports on owned ephemeral loopback ports.
+Builds and browser tests ran serially under the exclusive validation slot;
+Chrome was closed during consumer dependency installation and Vite/Next builds.
+The installed consumer passed the public type regressions, untyped runtime prop
+probe, retained ref/native-attribute checks and Next/RSC server-import build.
+All six Storybook stories passed. Owned browsers and preview servers were closed
+afterward. Independent source re-review cleared both original findings.
