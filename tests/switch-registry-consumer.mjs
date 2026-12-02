@@ -3,6 +3,19 @@ import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { chromium } from 'playwright-core';
 import { withFreshRegistry } from './helpers/fresh-registry.mjs';
+import { gallerySections, assertStateComparison, assertLabelRecipes, assertOwnershipAndGroups, assertCustomization } from './switch-gallery-assertions.mjs';
+import { assertSwitchSubmission } from './switch-forms-assertions.mjs';
+import { assertSwitchRequired } from './switch-required-assertions.mjs';
+import { assertSwitchReset, assertSwitchExternal } from './switch-reset-assertions.mjs';
+
+const integratedSections = [
+  ...gallerySections,
+  ['switch-submission', 'Native form submission'],
+  ['switch-required', 'Required validation'],
+  ['switch-reset-uncontrolled', 'Uncontrolled reset'],
+  ['switch-reset-controlled', 'Controlled reset'],
+  ['switch-external-form', 'External form association'],
+];
 
 const demo = process.argv[2];
 if (!demo)
@@ -71,12 +84,29 @@ try {
         .getByLabel('Description', { exact: true })
         .fill('Supporting description');
       await copy('whitespace');
+      const imports = [];
+      const examples = [];
+      for (const [id, name] of integratedSections) {
+        const section = docs.getByRole('region', { name, exact: true });
+        assert.equal(await section.getByRole('button', { name: 'Expand source' }).getAttribute('aria-expanded'), 'false');
+        await section.getByRole('button', { name: 'Copy source' }).click();
+        const source = await docs.evaluate(() => navigator.clipboard.readText());
+        assert.match(source, /^"use client";/);
+        assert.match(source, /from "@\/components\/ui\/yads-switch"/);
+        await writeFile(join(consumer, `src/${id}.tsx`), source);
+        const component = `Integrated${imports.length}`;
+        imports.push(`import ${component} from './${id}';`);
+        for (const label of [name, `${name} repeated`]) {
+          examples.push(`<section aria-label=${JSON.stringify(label)}><h2>${label}</h2><div role="region" aria-label="Live preview"><${component} /></div></section>`);
+        }
+      }
       await writeFile(
         join(consumer, 'src/examples.tsx'),
         `import Configured from './configured';
 import Disabled from './disabled';
 import Blank from './blank';
 import Whitespace from './whitespace';
+${imports.join('\n')}
 export default function Examples() { return <main>
   <section aria-label="First instance"><Configured /></section>
   <section aria-label="Second instance"><Configured /></section>
@@ -85,6 +115,7 @@ export default function Examples() { return <main>
   <button type="button">After disabled</button>
   <section aria-label="Blank label"><Blank /></section>
   <section aria-label="Whitespace label"><Whitespace /></section>
+  ${examples.join('\n')}
 </main>; }
 `,
       );
@@ -121,6 +152,7 @@ export default function Page() { return <Examples />; }
       );
       assert.match(serverPage, /First instance/);
       assert.match(serverPage, /Supporting description/);
+      for (const [, name] of integratedSections) assert.ok(serverPage.includes(name));
       const page = await context.newPage();
       const errors = [];
       page.on('pageerror', (error) => errors.push(error.message));
@@ -268,6 +300,26 @@ export default function Page() { return <Examples />; }
           });
         }
       }
+      // All gallery and form modules coexist with the configured playground copies.
+      await page.setViewportSize({ width: 1280, height: 900 });
+      const repeatedSnapshots = new Map();
+      for (const [, name] of integratedSections) {
+        repeatedSnapshots.set(name, await page.getByRole('region', { name: `${name} repeated`, exact: true }).ariaSnapshot());
+      }
+      await assertStateComparison(page);
+      await assertLabelRecipes(page);
+      await assertOwnershipAndGroups(page);
+      await assertCustomization(page, 'dark');
+      const previewFor = name => page.getByRole('region', { name, exact: true }).getByRole('region', { name: 'Live preview', exact: true });
+      await assertSwitchSubmission(page, previewFor('Native form submission'));
+      await assertSwitchRequired(page, previewFor('Required validation'));
+      await assertSwitchReset(page, previewFor('Uncontrolled reset'));
+      await assertSwitchReset(page, previewFor('Controlled reset'), true);
+      await assertSwitchExternal(page, previewFor('External form association'));
+      for (const [, name] of integratedSections) {
+        assert.equal(await page.getByRole('region', { name: `${name} repeated`, exact: true }).ariaSnapshot(), repeatedSnapshots.get(name), `${name}: repeated module state/labels/form results remain isolated`);
+      }
+      assert.deepEqual(await page.locator('[aria-describedby], label[for], [form]').evaluateAll(nodes => nodes.flatMap(node => (node.getAttribute('aria-describedby') || node.getAttribute('for') || node.getAttribute('form') || '').split(/\s+/).filter(id => id && !document.getElementById(id)))), [], 'Integrated copied ID references resolve');
       assert.deepEqual(errors, []);
     },
     { item: 'switch', nextBuild: true, githubSelector },

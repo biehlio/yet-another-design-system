@@ -85,11 +85,8 @@ export default function Example() {
         <span className="text-xs">Configure. Preview. Copy.</span>
       </div>
       <p className="text-sm leading-relaxed">
-        This playground is controlled: <code>checked</code> and{' '}
-        <code>onCheckedChange</code> keep the preview and controls in sync. Copy
-        source starts with the current checked state. Defaults: off, enabled,
-        “Push notifications”, “Receive updates about your account.”, label after
-        the switch.
+        Configure this controlled switch, then copy its current state.{' '}
+        <a href="#switch-api" className="underline underline-offset-4">Defaults and API</a>.
       </p>
       <ExampleFrame
         source={source}
