@@ -67,7 +67,7 @@ and unchanged; see `button-documentation.md` for their commands.
 
 The registry check copies **all eight actual collapsed-source clipboard modules**
 into the existing minimal Vite fixture. The new
-`tests/helpers/fresh-button-registry.mjs` builds the current local registry payload,
+`tests/helpers/fresh-registry.mjs` builds the current local registry payload,
 serves it on loopback, and uses real `shadcn@4.23.1 add` to install Button in that
 fresh consumer. It checks dependencies, targets, TypeScript and production build,
 then reuses visible-outcome assertions against the installed examples. It also

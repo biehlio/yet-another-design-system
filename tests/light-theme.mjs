@@ -93,7 +93,7 @@ try {
     check(await button.evaluate(el => getComputedStyle(el).outlineColor) === colors.ring, `${variant} focus matches token`);
   }
   await page.goto(new URL('/switch/', base).href);
-  const toggle = page.getByRole('switch', { name: 'Push notifications' });
+  const toggle = page.getByRole('region', { name: 'Usage playground', exact: true }).getByRole('region', { name: 'Live preview', exact: true }).getByRole('switch', { name: 'Push notifications' });
   for (const checked of [false, true]) {
     if (checked) await toggle.click();
     const sample = await toggle.evaluate(el => ({ track: getComputedStyle(el).backgroundColor, thumb: getComputedStyle(el.firstElementChild).backgroundColor }));
