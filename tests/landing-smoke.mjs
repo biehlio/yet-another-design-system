@@ -63,12 +63,13 @@ try {
       await section.getByRole('button', { name: 'Copy command' }).click();
       assert.equal(await page.evaluate(() => navigator.clipboard.readText()), await section.locator('[data-install-command]').innerText());
       await section.getByRole('heading', { name: slug === 'button' ? 'Usage playground' : 'Use in React' }).waitFor();
-      assert.match(await section.locator('pre').innerText(), new RegExp(`@/components/ui/yads-${slug}`));
+      const example = slug === 'button' ? section.getByRole('region', { name: 'Usage playground' }) : section;
+      assert.match(await example.locator('pre').innerText(), new RegExp(`@/components/ui/yads-${slug}`));
       if (slug === 'button') {
         await section.getByRole('combobox', { name: 'Variant', exact: true }).selectOption('outline');
         await section.getByRole('combobox', { name: 'Size', exact: true }).selectOption('icon');
-        await section.getByRole('button', { name: 'Expand source' }).click();
-        assert.match(await section.locator('pre').innerText(), /variant="outline"[\s\S]*size="icon"/);
+        await example.getByRole('button', { name: 'Expand source' }).click();
+        assert.match(await example.locator('pre').innerText(), /variant="outline"[\s\S]*size="icon"/);
         await section.getByRole('checkbox', { name: 'Disabled' }).check();
         assert.ok(await section.getByRole('button', { name: 'Add item' }).isDisabled());
       }

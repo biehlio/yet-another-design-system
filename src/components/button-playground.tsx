@@ -19,6 +19,7 @@ const defaults = {
   size: 'default' as (typeof sizes)[number],
   label: 'Add item',
   disabled: false,
+  loading: false,
   fullWidth: false,
   iconPlacement: 'none' as (typeof iconPlacements)[number],
 };
@@ -52,9 +53,10 @@ function AddIcon() {
 export function ButtonPlayground() {
   const titleId = useId();
   const [options, setOptions] = useState(defaults);
-  const { variant, size, label, disabled, fullWidth, iconPlacement } = options;
+  const { variant, size, label, disabled, loading, fullWidth, iconPlacement } = options;
   const iconOnly = size === 'icon' || iconPlacement === 'only';
   const accessibleLabel = label.trim() ? label : 'Add item';
+  const needsAccessibleLabel = iconOnly || !label.trim();
   const leadingIcon = iconOnly || iconPlacement === 'start';
   const trailingIcon = !iconOnly && iconPlacement === 'end';
   const source = `import { Button } from "@/components/ui/yads-button";
@@ -63,7 +65,7 @@ export default function Example() {
   return (
     <Button
       variant="${variant}"
-      size="${size}"${disabled ? '\n      disabled' : ''}${fullWidth ? '\n      style={{ width: "100%" }}' : ''}${iconOnly ? `\n      aria-label={${jsxString(accessibleLabel)}}` : ''}
+      size="${size}"${disabled ? '\n      disabled' : ''}${loading ? '\n      loading' : ''}${fullWidth ? '\n      style={{ width: "100%" }}' : ''}${needsAccessibleLabel ? `\n      aria-label={${jsxString(accessibleLabel)}}` : ''}
     >${leadingIcon ? `\n      ${iconSource}` : ''}${!iconOnly ? `\n      {${jsxString(label)}}` : ''}${trailingIcon ? `\n      ${iconSource}` : ''}
     </Button>
   );
@@ -86,8 +88,9 @@ export default function Example() {
             variant={variant}
             size={size}
             disabled={disabled}
+            loading={loading}
             style={fullWidth ? { width: '100%' } : undefined}
-            aria-label={iconOnly ? accessibleLabel : undefined}
+            aria-label={needsAccessibleLabel ? accessibleLabel : undefined}
           >
             {leadingIcon && <AddIcon />}
             {!iconOnly && label}
@@ -171,7 +174,9 @@ export default function Example() {
             </div>
             <p className="text-xs">
               Icon-only buttons use the label as their accessible name (or “Add
-              item” when blank). The icon size always displays only an icon.
+              item” when blank). Empty or whitespace-only labels always fall
+              back to “Add item”, including leading/trailing icons and no icon.
+              The icon size always displays only an icon.
             </p>
             <div className="flex flex-wrap items-center gap-x-6 gap-y-4">
               <label className="flex items-center gap-2">
@@ -183,6 +188,16 @@ export default function Example() {
                   }
                 />
                 Disabled
+              </label>
+              <label className="flex items-center gap-2">
+                <input
+                  type="checkbox"
+                  checked={loading}
+                  onChange={(event) =>
+                    setOptions({ ...options, loading: event.target.checked })
+                  }
+                />
+                Loading
               </label>
               <label className="flex items-center gap-2">
                 <input
