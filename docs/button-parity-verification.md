@@ -1,8 +1,55 @@
 # Button documentation parity: acceptance record
 
 Scope: #24 integrates #20–#23 against #19’s agreed coverage/usability checklist.
-Candidate: `feat/button-docs-finish`, based on `51d2b30`. No Button core/public
-export changes, Card/Switch migration, landing visual changes or deployment.
+The initial #24 worktree was `feat/button-docs-finish`, based on `51d2b30`.
+The integrated product candidate is `0cbf996d271c300e4599f0c0e83f4cf29db9e0c2`
+on `feat/button-documentation-parity`. No Card/Switch migration, landing visual
+changes, merge into master or deployment is included.
+
+## Final independent acceptance
+
+A clean-clone validation of the integrated product candidate passed frozen
+installation, local tests (6/6), typecheck, lint, Next static export, Storybook
+build, all page/playground/gallery/link browser suites, all three local registry
+consumer suites, all Storybook suites (32 core stories plus gallery/link stories,
+both themes), and the landing/Switch/catalog regression suites. Development-React
+hydration passed on both the homepage and Button route. No timing flakes were
+observed in this independent run.
+
+Published delivery was then verified using the exact displayed command in a fresh
+consumer, not a local registry substitute:
+
+```sh
+pnpm dlx shadcn@4.23.1 add biehlio/yet-another-design-system/button#0cbf996d271c300e4599f0c0e83f4cf29db9e0c2
+```
+
+The installed public entry, client implementation, variants and CSS were
+byte-identical to that candidate. Actual clipboard examples passed TypeScript,
+Vite and Next/RSC builds, including server-side `buttonVariants()` calls. All three
+consumer behavioral suites also passed with their install target set to the
+published GitHub selector. Revision-pinned GitHub component source, style source,
+and Storybook setup URLs returned HTTP 200; the README anchor exists.
+
+Independent two-axis review of `347d2a4...0cbf996` found **no Spec findings** and
+**no hard Standards violations**. Standards noted one nonblocking maintenance
+issue: the playground consumer suite duplicates setup from the shared fresh
+registry helper. This is accepted as follow-up cleanup, not a product acceptance
+failure; a consolidation should preserve the additional Next/RSC coverage and
+process-group cleanup. Previous blocking findings (blank-label accessible names
+and pending keyboard-focus visibility) were fixed and regression-tested.
+
+Final evidence was retained locally under `/tmp/yads-final-validation-0cbf996/`
+(command/log summary and screenshots). These local paths are not portable CI
+artifacts. Representative screenshots include desktop opening/API, narrow
+light/dark layouts, the mobile section menu, and public-installed gallery/links.
+Chrome-only evidence and no screen-reader session remain limitations. Hosted
+Storybook is unconfigured; the clearly labeled setup resource is intentional.
+No source/test changes were made by the independent validation worker. Subsequent
+acceptance-record edits do not change the tested product or registry sources.
+
+The sections below retain the earlier #24 worktree evidence and its then-current
+publication limitations for provenance; the public-delivery checks above supersede
+those limitations.
 
 ## Coverage and evidence
 
