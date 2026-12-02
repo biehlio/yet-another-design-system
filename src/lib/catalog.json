@@ -38,5 +38,10 @@
     "group": "Components",
     "name": "Label",
     "slug": "label"
+  },
+  {
+    "group": "Components",
+    "name": "Checkbox",
+    "slug": "checkbox"
   }
 ]

@@ -123,6 +123,18 @@ Installation includes scoped typography and fonts with no theme step or Radix
 dependency. See [Label verification](docs/label-documentation.md) for the native
 primitive choice and the self-hosting browser/installed-registry checks.
 
+## Checkbox documentation
+
+`/checkbox/` follows the Button documentation layout: a live controlled playground,
+revision-pinned installation, indeterminate select-all, native form/disabled
+examples, customization, accessibility and API reference, with responsive section
+navigation. Copy source includes complete installed-path React modules. Checkbox
+ships scoped light/dark CSS and individual Radix Checkbox + clsx dependencies;
+no global theme, Label or icon package is required. See
+[Checkbox verification](docs/checkbox-documentation.md) for exact browser,
+Storybook and fresh-registry consumer commands and the upstream external-form
+reset limitation. Nested-form reset is supported and verified.
+
 ## Storybook reference
 
 Figma work is deferred for the current release (issues #9, #15, #16 and #17). Storybook documents code-side appearance and behavior; it is not a claim of Figma parity and has no placeholder design links.
@@ -134,6 +146,7 @@ Run `pnpm dev:local` and open its printed Storybook URL, or run Storybook separa
 - **Components / Switch**: labeled on/off, both disabled states, uncontrolled usage and a keyboard-focus check. Controls and checked state stay in sync.
 - **Components / Dialog**: information, keyboard focus trap/return, controlled local confirmation, scoped Dark, long content and initially-open references. See [Dialog documentation and verification](docs/dialog-documentation.md) for installation and focused browser/registry checks.
 - **Components / Label**: native input association, click/keyboard focus, required/helper text, customization, native props/ref and fixed dark reference.
+- **Components / Checkbox**: checked/unchecked/indeterminate, all disabled states, uncontrolled and keyboard usage, select-all, native forms, customization and a scoped Dark reference. Controls update the real state; native labels need no other registry item.
 - **Examples / Notification Card**: the actual landing demo, with pointer and keyboard interaction stories covering read/reset and focus handoff. It is not an installable registry item.
 
 Use the **Theme** toolbar for light/dark. Each component also has a fixed **Dark** reference story. Themes are scoped per canvas so a Dark story does not recolor its neighbors in autodocs. Preview typography is loaded from the checked-in dependency rather than Google Fonts. Open the interaction stories in Canvas to run their `play` assertions.

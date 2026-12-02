@@ -5,6 +5,7 @@ import { SwitchShowcase } from '@/components/switch-showcase';
 import { ButtonShowcase } from '@/components/button-showcase';
 import { DialogShowcase } from '@/components/dialog-showcase';
 import { LabelShowcase } from '@/components/label-showcase';
+import { CheckboxShowcase } from '@/components/checkbox-showcase';
 import { LandingPage } from '@/components/landing-page';
 import { DropdownMenuShowcase } from '@/components/dropdown-menu-showcase';
 import { InputShowcase } from '@/components/input-showcase';
@@ -17,6 +18,7 @@ const showcases = new Map([
   ['dropdown-menu', <DropdownMenuShowcase key="dropdown-menu" />],
   ['input', <InputShowcase key="input" />],
   ['label', <LabelShowcase key="label" />],
+  ['checkbox', <CheckboxShowcase key="checkbox" />],
 ]);
 
 type PageProps = { params: Promise<{ slug?: string[] }> };
