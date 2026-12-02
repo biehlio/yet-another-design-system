@@ -1,0 +1,5 @@
+/* No Tailwind or site styles: only the installed Checkbox CSS. */
+body { margin: 1rem; background: #eeeede; color: #121212; font-family: monospace; }
+.dark body { background: #0c0a09; color: #fafaf7; }
+main { max-width: 36rem; }
+section { margin-bottom: 2rem; }
