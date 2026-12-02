@@ -145,8 +145,13 @@ try {
     for (const width of [1440, 1024, 768, 390, 320]) {
       await page.setViewportSize({ width, height: 900 });
       for (const [id] of sections) {
-        await page.goto(new URL(`/switch/#${id}`, base).href);
+        const fragment = new URL(`/switch/#${id}`, base).href;
+        // Start a fresh document: same-document goto/reload can race Next's
+        // pending history restoration and reload the previous fragment.
+        await page.goto('about:blank');
+        await page.goto(fragment);
         await page.reload();
+        assert.equal(page.url(), fragment, 'Fresh reload retains the requested fragment');
         await aligned(id, width);
       }
       if (width < 1280) {
