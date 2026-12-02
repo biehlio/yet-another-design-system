@@ -34,5 +34,15 @@
       {"path": "src/components/ui/switch.tsx", "type": "registry:ui", "target": "@ui/yads-switch.tsx"},
       {"path": "src/components/ui/switch.module.css", "type": "registry:file", "target": "@ui/switch.module.css"}
     ]
+  }, {
+    "name": "checkbox",
+    "type": "registry:ui",
+    "title": "Checkbox",
+    "description": "A square Radix checkbox with checked, unchecked and indeterminate states, native forms and scoped light/dark CSS.",
+    "dependencies": ["@radix-ui/react-checkbox", "clsx"],
+    "files": [
+      {"path": "src/components/ui/checkbox.tsx", "type": "registry:ui", "target": "@ui/yads-checkbox.tsx"},
+      {"path": "src/components/ui/checkbox.module.css", "type": "registry:file", "target": "@ui/checkbox.module.css"}
+    ]
   }]
 }

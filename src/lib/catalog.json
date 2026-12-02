@@ -18,5 +18,10 @@
     "group": "Components",
     "name": "Switch",
     "slug": "switch"
+  },
+  {
+    "group": "Components",
+    "name": "Checkbox",
+    "slug": "checkbox"
   }
 ]

@@ -19,6 +19,9 @@
     "test:button:page": "node tests/button-page-smoke.mjs",
     "test:button:registry": "node tests/button-registry-consumer.mjs",
     "test:switch": "node tests/switch-smoke.mjs",
+    "test:checkbox": "node tests/checkbox-smoke.mjs",
+    "test:checkbox:registry": "node tests/checkbox-registry-consumer.mjs",
+    "test:checkbox:storybook": "node tests/checkbox-storybook.mjs",
     "test:theme": "node tests/theme-hydration.mjs",
     "test:landing": "node tests/landing-smoke.mjs",
     "test:storybook": "node tests/storybook-smoke.mjs",
@@ -27,6 +30,7 @@
   },
   "dependencies": {
     "@fontsource-variable/jetbrains-mono": "5.3.0",
+    "@radix-ui/react-checkbox": "^1.4.1",
     "@radix-ui/react-dropdown-menu": "^2.1.1",
     "@radix-ui/react-slot": "^1.1.0",
     "@radix-ui/react-switch": "^1.1.0",

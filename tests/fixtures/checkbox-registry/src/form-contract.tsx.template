@@ -1,0 +1,23 @@
+import { useRef, useState } from 'react';
+import { Checkbox } from '@/components/ui/yads-checkbox';
+
+export default function FormContract() {
+  const ref = useRef<HTMLButtonElement>(null);
+  const [checked, setChecked] = useState(false);
+  const [result, setResult] = useState('Not submitted.');
+  return <section aria-label="Native form contract">
+    <button type="button" onClick={() => ref.current?.focus()}>Focus via ref</button>
+    <form id="external-form" onReset={() => setChecked(false)} onSubmit={event => {
+      event.preventDefault();
+      setResult(JSON.stringify(Array.from(new FormData(event.currentTarget).entries())));
+    }}>
+      <label><Checkbox name="default-value" defaultChecked ref={ref} />Default value</label>
+      <label><Checkbox name="mixed" defaultChecked="indeterminate" />Mixed value</label>
+      <label><Checkbox name="controlled" checked={checked} onCheckedChange={value => setChecked(value === true)} />Controlled value</label>
+      <button type="submit">Submit contract</button>
+      <button type="reset">Reset contract</button>
+    </form>
+    <label><Checkbox form="external-form" name="external" defaultChecked />External value</label>
+    <p role="status">{result}</p>
+  </section>;
+}

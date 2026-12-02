@@ -3,12 +3,14 @@ import catalog from '@/lib/catalog.json';
 import { CardShowcase } from '@/components/card-showcase';
 import { SwitchShowcase } from '@/components/switch-showcase';
 import { ButtonShowcase } from '@/components/button-showcase';
+import { CheckboxShowcase } from '@/components/checkbox-showcase';
 import { LandingPage } from '@/components/landing-page';
 
 const showcases = new Map([
   ['button', <ButtonShowcase key="button" />],
   ['card', <CardShowcase key="card" />],
   ['switch', <SwitchShowcase key="switch" />],
+  ['checkbox', <CheckboxShowcase key="checkbox" />],
 ]);
 
 type PageProps = { params: Promise<{ slug?: string[] }> };
