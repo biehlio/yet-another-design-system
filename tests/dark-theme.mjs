@@ -56,7 +56,7 @@ try {
   await page.goto(new URL('/card/', base).href);
   assert.equal(await page.locator('[data-card-preview]').evaluate(el => getComputedStyle(el).backgroundColor), tokens.card);
   await page.goto(new URL('/switch/', base).href);
-  const toggle = page.getByRole('switch', { name: 'Push notifications' });
+  const toggle = page.getByRole('region', { name: 'Usage playground', exact: true }).getByRole('region', { name: 'Live preview', exact: true }).getByRole('switch', { name: 'Push notifications' });
   for (const checked of [false, true]) {
     if (checked) await toggle.click();
     const colors = await toggle.evaluate(el => ({
