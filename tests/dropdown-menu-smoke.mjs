@@ -27,6 +27,21 @@ try {
   await page
     .getByRole("heading", { name: "Dropdown Menu", level: 1, exact: true })
     .waitFor();
+  const documentation = page.getByRole("region", {
+    name: "Dropdown Menu",
+    exact: true,
+  });
+  assert.equal(await documentation.getAttribute("id"), "dropdown-menu");
+  assert.equal(
+    await documentation.getAttribute("aria-labelledby"),
+    "dropdown-menu-title",
+  );
+  assert.equal(
+    await documentation
+      .locator("h1#dropdown-title #dropdown-menu-title")
+      .innerText(),
+    "Dropdown Menu",
+  );
   const install = page.getByRole("region", {
     name: "Installation",
     exact: true,

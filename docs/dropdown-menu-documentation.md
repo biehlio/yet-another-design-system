@@ -1,9 +1,9 @@
 # Dropdown Menu documentation and verification
 
 Issue #31 promotes the existing Dropdown Menu API to an independent registry
-item. The site theme menu remains its existing consumer; Button, Card and Switch
-are unchanged. shadcn MCP metadata and its checkbox example were inspected by the
-supervisor: they informed composition (Root, Trigger, Content, Label, Separator,
+item. The site theme menu remains its existing consumer; this feature does not
+change the Button, Card or Switch primitives. shadcn MCP metadata and its checkbox
+example were inspected by the supervisor: they informed composition (Root, Trigger, Content, Label, Separator,
 controlled CheckboxItem), not a replacement of the existing individual Radix API.
 
 ## Reader and install contracts
@@ -11,9 +11,15 @@ controlled CheckboxItem), not a replacement of the existing individual Radix API
 `/dropdown-menu/` follows Button’s reader layout: introduction/resources → live
 actions and export example → revision-pinned installation → controlled editor
 preferences → palette/portal customization → accessibility → API table. It reuses
-ExampleFrame and Button page CSS without altering Button. Section navigation
-tracks reading position, with a desktop rail and native mobile disclosure,
-Escape/destination focus, heading fragments and post-font fragment alignment.
+ExampleFrame and the shared `docs/DocumentationPage` shell and
+`documentation-page.module.css`. Its static section list uses the shared
+`PageNavigation`, not a Dropdown-specific navigation implementation. Section
+navigation tracks reading position, with a desktop rail and native mobile
+disclosure, Escape/destination focus, heading fragments and post-font fragment
+alignment. The outer `dropdown-menu` section and existing `dropdown-title` heading
+ID remain stable; its title link supplies `dropdown-menu-title` for the shell’s
+automatic accessible label. Existing section fragments and their order are
+unchanged.
 
 Every Copy source includes a complete client React module importing
 `@/components/ui/yads-dropdown-menu`, plus inline trigger/preview styling; no
@@ -116,7 +122,10 @@ Screenshots: `/tmp/yads-dropdown-menu-{light,dark}-{1440,768,390,320}.png`,
 `/tmp/yads-dropdown-menu-storybook-*.png`. Build warnings about Storybook chunks
 and Vite ignoring client directives in a client-only build are non-fatal.
 
-## Candidate verification record
+## Historical candidate verification record
+
+These receipts predate the merge of #37 and the shared-shell migration. They are
+not validation of the merged candidate.
 
 Executed in this worktree on base `538f431`, Node `24.10.0`, pnpm `10.30.3`:
 
@@ -176,5 +185,25 @@ Broad previously passing suites were not needlessly rerun for this focused fix.
 These checks validate the **local candidate**, not an unpublished GitHub-pinned
 revision. Install/source/setup links use the build’s Git SHA; rebuild from the
 committed candidate and recheck the public command after publication. No push,
-PR, merge or deployment is performed by this task. Independent review remains
-the supervisor’s acceptance gate.
+PR merge or deployment is performed by this task. Independent review remains the
+supervisor’s acceptance gate.
+
+## Shared-shell migration after #37
+
+Merged `origin/master` at `9a63935f276095f82d9caf4d6c2552370d426c8b`
+without rebasing (merge commit `4925fcfb8677099908ed0e7b7bdb65054419bee1`).
+Retained #37’s Switch showcase, tests, dependency floor `^1.3.3`, shared-file
+renames, helpers and scripts. The Switch smoke test retains all new playground
+locators and assertions plus the theme-trigger focus-return wait before deliberate
+keyboard focus moves to the form.
+
+Dropdown Menu now uses the shared documentation wrapper and static sections;
+the duplicate navigation file was removed. The primitive, scoped CSS, three
+examples, slot-safe `asChild` composition, refs and portal-theme behavior are
+unchanged. The page smoke test additionally checks the shared wrapper’s accessible
+label and preserved heading ID.
+
+This migration ran only cheap Git/source checks and `node --check` syntax checks.
+No install, build, browser, typecheck or lint was run; merged-candidate runtime
+validation and independent review remain with the supervisor’s serialized rollout.
+The historical receipts above must not be treated as a post-merge pass.
