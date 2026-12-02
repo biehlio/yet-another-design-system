@@ -40,12 +40,17 @@ DialogOverlay.displayName = 'DialogOverlay';
 
 const DialogContent = React.forwardRef<
   React.ComponentRef<typeof DialogPrimitive.Content>,
-  React.ComponentPropsWithoutRef<typeof DialogPrimitive.Content>
+  Omit<React.ComponentPropsWithoutRef<typeof DialogPrimitive.Content>, 'asChild' | 'forceMount'>
 >(({ className, children, ...props }, ref) => {
   const theme = React.useContext(DialogTheme);
+  // The built-in close requires a div, and the owned portal follows open state.
+  // Discard unsupported props from untyped callers as well as excluding them in TS.
+  const contentProps: React.ComponentPropsWithoutRef<typeof DialogPrimitive.Content> = { ...props };
+  delete contentProps.asChild;
+  delete contentProps.forceMount;
   return <DialogPortal>
     <DialogOverlay />
-    <DialogPrimitive.Content {...props} ref={ref} data-yads-dialog-theme={theme} className={`${styles.content} ${theme} ${className ?? ''}`}>
+    <DialogPrimitive.Content {...contentProps} ref={ref} data-yads-dialog-theme={theme} className={`${styles.content} ${theme} ${className ?? ''}`}>
       {children}
       <DialogPrimitive.Close type="button" className={styles.close} aria-label="Close dialog">
         <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="m6 6 12 12M6 18 18 6" /></svg>

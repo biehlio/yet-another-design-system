@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { execFile, spawn } from 'node:child_process';
-import { cp, mkdtemp, readFile, rm } from 'node:fs/promises';
+import { cp, mkdir, mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
 import { createServer } from 'node:http';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
@@ -71,8 +71,30 @@ export async function withFreshDialogRegistry(prepare, verify) {
     // Examples explicitly install the separately released Button item.
     const button = await run(join(process.cwd(), 'node_modules/.bin/shadcn'), ['add', `${registryBase}/button.json`, '--yes', '--cwd', consumer], { timeout: 180_000, maxBuffer: 5_000_000 });
     console.log(button.stdout, button.stderr);
+    const typeChecks = await readFile(new URL('../dialog-types.tsx', import.meta.url), 'utf8');
+    await writeFile(join(consumer, 'src/dialog-types.tsx'), typeChecks.replace('../src/components/ui/yads-dialog', '@/components/ui/yads-dialog'));
     await command(['exec', 'tsc', '--noEmit'], consumer);
     await command(['exec', 'vite', 'build'], consumer);
+    // Verify the installed client module can be imported directly by an RSC page.
+    await mkdir(join(consumer, 'app'));
+    await writeFile(join(consumer, 'app/layout.tsx'), `import type { ReactNode } from 'react';
+export default function Layout({ children }: { children: ReactNode }) {
+  return <html lang="en"><body>{children}</body></html>;
+}
+`);
+    await writeFile(join(consumer, 'app/page.tsx'), `import { Dialog, DialogTrigger, DialogContent, DialogTitle, DialogDescription } from '@/components/ui/yads-dialog';
+export default function Page() {
+  return <main><h1>Server rendered Dialog</h1><Dialog>
+    <DialogTrigger>Server dialog trigger</DialogTrigger>
+    <DialogContent><DialogTitle>Server dialog title</DialogTitle><DialogDescription>Client primitives imported from a server component.</DialogDescription></DialogContent>
+  </Dialog></main>;
+}
+`);
+    await writeFile(join(consumer, 'next.config.mjs'), 'export default { output: "export", experimental: { cpus: 1 } };\n');
+    await command(['exec', 'next', 'build'], consumer);
+    const serverPage = await readFile(join(consumer, 'out/index.html'), 'utf8');
+    assert.match(serverPage, /Server rendered Dialog/);
+    assert.match(serverPage, /Server dialog trigger/);
     const reservation = createServer();
     await new Promise((resolve) => reservation.listen(0, '127.0.0.1', resolve));
     const port = reservation.address().port;

@@ -10,12 +10,12 @@ const props = [
   ['Dialog', 'open / defaultOpen', 'boolean / false', 'Controlled or uncontrolled visibility. Use onOpenChange(open) with open.'],
   ['Dialog', 'modal', 'boolean / true', 'Modal traps focus and blocks background interactions. Non-modal opts out; most uses should retain true.'],
   ['DialogTrigger / DialogClose', 'asChild', 'boolean / false', 'Merge behavior into one ref-forwarding child; otherwise renders a native button.'],
-  ['DialogContent', 'ref, className, style', 'HTMLDivElement / not set', 'Ref and native div attributes reach the panel. Content includes its own portal, overlay and named close button.'],
+  ['DialogContent', 'ref, className, style', 'HTMLDivElement / not set', 'Always renders a div; asChild and forceMount are not supported. Includes its own portal, overlay and named close button.'],
   ['DialogContent', 'onOpenAutoFocus / onCloseAutoFocus', 'event callbacks / Radix defaults', 'Focus first focusable child on open and trigger on close; preventDefault only when providing a sensible alternative.'],
   ['DialogContent', 'onEscapeKeyDown / onPointerDownOutside / onInteractOutside', 'event callbacks / dismiss', 'Radix events; preventDefault can stop dismissal. Do not remove every way to close.'],
   ['DialogTitle / DialogDescription', 'children, ref, native attributes', 'ReactNode / not set', 'Required meaningful title and normally a description. Render h2 and p; IDs associate them with Content.'],
   ['DialogHeader / DialogFooter', 'children, ref, native attributes', 'ReactNode / not set', 'Layout-only divs, no dialog semantics.'],
-  ['DialogPortal / DialogOverlay', 'Radix primitive props', 'body container / not forced', 'Advanced manual composition. Do not wrap DialogContent in a second portal or add a second overlay.'],
+  ['DialogPortal / DialogOverlay', 'Radix primitive props', 'body container / not forced', 'Used internally by DialogContent. Do not wrap Content in a second portal or add a second overlay.'],
 ] as const;
 
 export function DialogShowcase() {
@@ -57,13 +57,13 @@ export function DialogShowcase() {
       </section>
       <section id="dialog-api" tabIndex={-1} aria-labelledby="dialog-api-title" className={`${styles.reference} space-y-4`}>
         <h2 id="dialog-api-title" className="text-xl font-semibold"><a href="#dialog-api">API reference</a></h2>
-        <p>All exports come from <code>@/components/ui/yads-dialog</code>. Root, Trigger, Close, Portal and Overlay retain Radix Dialog props. Styled elements forward refs and native attributes. Content renders a div with <code>role=&quot;dialog&quot;</code>; Title renders h2 and Description renders p. Native IDs, ARIA attributes, data attributes, styles and event handlers are forwarded.</p>
+        <p>All exports come from <code>@/components/ui/yads-dialog</code>. Root, Trigger, Close, Portal and Overlay retain Radix Dialog props. Styled elements forward refs and native attributes. Content always renders a div with <code>role=&quot;dialog&quot;</code> and does not support <code>asChild</code> or <code>forceMount</code>; Title renders h2 and Description renders p. Native IDs, ARIA attributes, data attributes, styles and event handlers are forwarded.</p>
         <div className={styles.tableScroll} role="region" aria-label="Dialog API" tabIndex={0}>
           <table><caption className="sr-only">Dialog props and defaults</caption><thead><tr><th scope="col">Export</th><th scope="col">Props</th><th scope="col">Type / default</th><th scope="col">Behavior</th></tr></thead>
             <tbody>{props.map(([name, prop, type, description]) => <tr key={`${name}-${prop}`}><th scope="row">{name}</th><td><code>{prop}</code></td><td>{type}</td><td>{description}</td></tr>)}</tbody>
           </table>
         </div>
-        <p>Radix <code>forceMount</code> is an advanced animation escape hatch, not a visibility switch: the caller must manage hidden-state styling and modal side effects. The built-in Content does not expose independent overlay props. Use the primitive exports for fully custom portal/overlay composition.</p>
+        <p>Content owns its portal, overlay and close button, and mounts only while open. It does not expose independent portal/overlay props. Unsupported <code>asChild</code> and <code>forceMount</code> values from untyped callers are ignored; they cannot change the div or mount closed content.</p>
       </section>
       <section id="dialog-responsive" tabIndex={-1} aria-labelledby="dialog-responsive-title" className={`${styles.reference} space-y-4`}>
         <h2 id="dialog-responsive-title" className="text-xl font-semibold"><a href="#dialog-responsive">Responsive behavior</a></h2>
