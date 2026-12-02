@@ -7,7 +7,7 @@ import { withFreshDialogRegistry } from './helpers/fresh-dialog-registry.mjs';
 
 const base = process.argv[2];
 if (!base) throw new Error('Pass a current built showcase URL; this tests the LOCAL registry, not an unpublished GitHub revision');
-const browser = await chromium.launch({ channel: 'chrome' });
+let browser = await chromium.launch({ channel: 'chrome' });
 try {
   const context = await browser.newContext({ permissions: ['clipboard-read', 'clipboard-write'], reducedMotion: 'reduce' });
   const docs = await context.newPage();
@@ -16,16 +16,22 @@ try {
   const hostileDescription = 'A literal </DialogDescription> stays text, not markup.';
   await docs.getByRole('textbox', { name: 'Title', exact: true }).fill(hostileTitle);
   await docs.getByRole('textbox', { name: 'Description', exact: true }).fill(hostileDescription);
+  const sources = [];
+  for (const name of ['Usage playground', 'Controlled confirmation']) {
+    const section = docs.getByRole('region', { name, exact: true });
+    assert.equal(await section.getByRole('button', { name: 'Expand source' }).getAttribute('aria-expanded'), 'false');
+    await section.getByRole('button', { name: 'Copy source' }).click();
+    const source = await docs.evaluate(() => navigator.clipboard.readText());
+    assert.match(source, /from "@\/components\/ui\/yads-dialog"/);
+    assert.match(source, /from "@\/components\/ui\/yads-button"/);
+    assert.match(source, /export default function/);
+    sources.push(source);
+  }
+  // Keep Chrome out of dependency installation and production builds.
+  await browser.close();
+  browser = undefined;
   await withFreshDialogRegistry(async consumer => {
-    const sections = ['Usage playground', 'Controlled confirmation'];
-    for (const [index, name] of sections.entries()) {
-      const section = docs.getByRole('region', { name, exact: true });
-      assert.equal(await section.getByRole('button', { name: 'Expand source' }).getAttribute('aria-expanded'), 'false');
-      await section.getByRole('button', { name: 'Copy source' }).click();
-      const source = await docs.evaluate(() => navigator.clipboard.readText());
-      assert.match(source, /from "@\/components\/ui\/yads-dialog"/);
-      assert.match(source, /from "@\/components\/ui\/yads-button"/);
-      assert.match(source, /export default function/);
+    for (const [index, source] of sources.entries()) {
       await writeFile(join(consumer, 'src', `example${index}.tsx`), source);
     }
     await writeFile(join(consumer, 'src/main.tsx'), `import { useRef, useState } from 'react';
@@ -38,10 +44,11 @@ function Probe() {
   const content = useRef<HTMLDivElement>(null);
   const title = useRef<HTMLHeadingElement>(null);
   const [background, setBackground] = useState(0);
+  const untypedProps = JSON.parse('{"asChild":true,"forceMount":true}');
   return <>
     <button type="button" onClick={() => setBackground(n => n + 1)}>Background action {background}</button>
     <Dialog defaultOpen><DialogTrigger>Reopen probe</DialogTrigger>
-      <DialogContent ref={content} style={{ width: 'min(40rem, calc(100% - 2rem))', '--yads-dialog-border': '#ff0000' } as React.CSSProperties} data-probe="forwarded" onOpenAutoFocus={event => { event.preventDefault(); content.current?.focus(); }}>
+      <DialogContent {...untypedProps} ref={content} style={{ width: 'min(40rem, calc(100% - 2rem))', '--yads-dialog-border': '#ff0000' } as React.CSSProperties} data-probe="forwarded" onOpenAutoFocus={event => { event.preventDefault(); content.current?.focus(); }}>
         <DialogTitle ref={title}>Installed ref probe</DialogTitle><DialogDescription>Refs and native attributes reach their elements.</DialogDescription>
         <button type="button" onClick={() => { content.current!.dataset.refChecked = String(title.current?.tagName === 'H2'); }}>Check refs</button>
         {Array.from({ length: 30 }, (_, i) => <p key={i}>Long content note {i + 1}</p>)}
@@ -52,13 +59,18 @@ function Probe() {
 createRoot(document.getElementById('root')!).render(<main><div id="scope" className="light"><Information /><Confirmation /><Probe /></div></main>);
 `);
   }, async url => {
-    const page = await context.newPage();
+    browser = await chromium.launch({ channel: 'chrome' });
+    const consumerContext = await browser.newContext({ reducedMotion: 'reduce' });
+    const page = await consumerContext.newPage();
     const errors = [];
     page.on('pageerror', error => errors.push(error.message));
     await page.goto(url);
     const probe = page.getByRole('dialog', { name: 'Installed ref probe' });
     await probe.waitFor();
     assert.equal(await probe.getAttribute('data-probe'), 'forwarded');
+    assert.equal(await probe.evaluate(el => el.tagName), 'DIV', 'Untyped asChild cannot replace the panel or crash Slot');
+    assert.equal(await probe.getAttribute('asChild'), null);
+    assert.equal(await probe.getAttribute('forceMount'), null);
     assert.equal(await probe.evaluate(el => el === document.activeElement), true, 'Content ref used for initial focus');
     await probe.getByRole('button', { name: 'Check refs' }).click();
     assert.equal(await probe.getAttribute('data-ref-checked'), 'true');
@@ -69,6 +81,7 @@ createRoot(document.getElementById('root')!).render(<main><div id="scope" classN
     const box = await background.boundingBox();
     await page.mouse.click(box.x + 4, box.y + 4);
     await probe.waitFor({ state: 'detached' });
+    assert.equal(await page.locator('[data-probe]').count(), 0, 'Untyped forceMount cannot keep closed content mounted');
     assert.equal(await background.count(), 1);
     await page.waitForFunction(() => document.activeElement?.textContent === 'Reopen probe');
     for (const theme of ['light', 'dark']) {
@@ -90,5 +103,5 @@ createRoot(document.getElementById('root')!).render(<main><div id="scope" classN
     await page.keyboard.press('Escape');
     assert.deepEqual(errors, []);
   });
-  console.log('Passed: actual collapsed clipboard modules, real shadcn Dialog add (no Button dependency), explicit Button add, fresh TypeScript/Vite build, refs/defaultOpen/native props, long content, blocked background, escaped source, local completion and scoped portal themes without site CSS/Tailwind.');
-} finally { await browser.close(); }
+  console.log('Passed: actual collapsed clipboard modules, real shadcn Dialog add (no Button dependency), explicit Button add, fresh TypeScript/Vite + Next/RSC builds, unsupported-prop guards, refs/defaultOpen/native props, long content, blocked background, escaped source, local completion and scoped portal themes without site CSS/Tailwind.');
+} finally { await browser?.close(); }

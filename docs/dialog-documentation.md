@@ -16,7 +16,11 @@ No Tailwind, site theme variables, Button, Input, Label or icon package is neede
 Examples explicitly import the separately installed, released `yads-button` item.
 Root and primitive props support controlled/uncontrolled state, modal focus
 management, Escape/outside dismissal, refs and native attributes. The default
-Content includes its body portal, overlay and a named close button.
+Content always renders a div and includes its body portal, overlay and a named
+close button. Its public props exclude `asChild` and `forceMount`: the wrapper
+owns both the div/close structure and its open-state portal lifecycle. Untyped
+callers' unsupported values are discarded, not passed to Radix. Content mounts
+only while open; independent portal/overlay configuration is not supported.
 
 Each Dialog has a hidden theme anchor. The nearest `.light`/`.dark` ancestor is
 observed for class changes and carried to Content across its body portal. The
@@ -47,7 +51,7 @@ checkout must have its **own directory** of dependencies (not a root symlink):
 ```sh
 pnpm install --frozen-lockfile
 pnpm lint
-pnpm typecheck
+pnpm typecheck # includes tests/dialog-types.tsx public-prop regression checks
 pnpm build
 pnpm build-storybook
 python3 -u -m http.server 0 --bind 127.0.0.1 --directory out
@@ -73,13 +77,19 @@ removes passing scratch files. Failures retain the consumer path; set
   examples from the clipboard, including hostile literal title/description
   input. It builds the local registry and runs real shadcn 4.23.1 `add` into a
   disposable consumer, first verifying Dialog installs independently of Button,
-  then explicitly installing Button for the examples. It typechecks and builds
-  Vite with **no Tailwind or showcase CSS**, runs the same behavior assertions
+  then explicitly installing Button for the examples. It checks the installed
+  public types (including `@ts-expect-error` for unsupported `asChild` and
+  `forceMount`), builds Vite with **no Tailwind or showcase CSS**, and builds a
+  Next static-export consumer whose server page directly imports the installed
+  client Dialog module. It then runs the same behavior assertions
   under local light/dark ancestors at 1280/390/320px, checks ref forwarding,
-  defaultOpen, native attributes, custom CSS tokens, long-content scrolling and
-  prevention of background activation. The fixture's small body styles are not
+  defaultOpen, native attributes, custom CSS tokens, long-content scrolling,
+  prevention of background activation and safe rejection of unsupported props
+  passed from untyped JavaScript. Valid div refs and native attributes remain
+  covered. The fixture's small body styles are not
   component styling. Vite's ignored `use client` bundling notices are expected
-  in this non-RSC consumer.
+  in the Vite consumer. Chrome is closed during dependency installation and both
+  consumer builds to avoid idle browser memory usage.
 - `dialog-storybook` checks all six stories and waits for keyboard/controlled
   play assertions to finish. It verifies locally scoped Dark through the body
   portal, initially-open state, long-content scrolling and mobile boundaries.
