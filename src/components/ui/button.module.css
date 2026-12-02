@@ -1,6 +1,6 @@
 .button {
-  --ink: #121212; --paper: #fafafa; --yellow: #ffe97a; --line: #121212;
-  --surface: #eeeede; --accent: #cbcba4; --danger: #fc4642; --ring: #0a0a0a;
+  --ink: #121212; --paper: #fafafa; --yellow: #ffe97a; --line: #727a60;
+  --surface: #f7f7ef; --accent: #d9dcc8; --danger: #b93632; --ring: #0a0a0a;
   display: inline-flex; align-items: center; justify-content: center; gap: .5rem;
   white-space: nowrap; font: 500 .875rem/1.25rem 'JetBrains Mono Variable', monospace;
   border: 1px solid transparent; border-radius: 0; box-sizing: border-box;
@@ -8,19 +8,19 @@
   transition: background-color .15s, color .15s;
 }
 :global(.dark) .button {
-  --ink: #ffe97a; --paper: #17130d; --yellow: #292625; --line: #292625;
-  --surface: #0c0a09; --accent: #292625; --danger: #7f1d1d; --ring: #fdba74;
+  --ink: #ffe97a; --paper: #181916; --yellow: #303329; --line: #727a60;
+  --surface: #20221d; --accent: #3c402f; --danger: #a83232; --ring: #ffe97a;
 }
 .button:focus-visible { outline: 2px solid var(--ring); outline-offset: 2px; }
 .button:disabled { pointer-events: none; opacity: .5; }
 .default { background: var(--ink); color: var(--paper); }
 .secondary { background: var(--yellow); color: #171717; }
-:global(.dark) .secondary { color: #fafaf7; }
+:global(.dark) .secondary { color: #eeeee2; }
 .destructive { background: var(--danger); color: #fafafa; }
 .outline { border-color: var(--line); background: var(--surface); }
 .ghost, .link { background: transparent; }
 .outline, .ghost { color: #121212; }
-:global(.dark) :is(.outline, .ghost) { color: #fafaf7; }
+:global(.dark) :is(.outline, .ghost) { color: #eeeee2; }
 .link { color: var(--ink); text-underline-offset: 4px; }
 .link:hover { text-decoration: underline; }
 .default:hover { background: color-mix(in srgb, var(--ink) 90%, transparent); }

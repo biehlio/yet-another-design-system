@@ -23,8 +23,8 @@ export function ButtonShowcase() {
           <Button variant={variant} size={size} disabled={disabled} aria-label={icon ? 'Add item' : undefined} onClick={() => setNotice('Item added.')}>{icon ? '+' : 'Add item'}</Button>
         </div>
         <div className="flex flex-wrap items-center gap-4 text-sm">
-          <label>Variant <select className="border bg-background p-1" value={variant} onChange={e => setVariant(variants.find(v => v === e.target.value) ?? 'default')}>{variants.map(v => <option key={v}>{v}</option>)}</select></label>
-          <label>Size <select className="border bg-background p-1" value={size} onChange={e => setSize(sizes.find(v => v === e.target.value) ?? 'default')}>{sizes.map(v => <option key={v}>{v}</option>)}</select></label>
+          <label>Variant <select className="border border-input bg-background p-1" value={variant} onChange={e => setVariant(variants.find(v => v === e.target.value) ?? 'default')}>{variants.map(v => <option key={v}>{v}</option>)}</select></label>
+          <label>Size <select className="border border-input bg-background p-1" value={size} onChange={e => setSize(sizes.find(v => v === e.target.value) ?? 'default')}>{sizes.map(v => <option key={v}>{v}</option>)}</select></label>
           <label><input type="checkbox" checked={disabled} onChange={e => setDisabled(e.target.checked)} /> Disabled</label>
         </div>
         <ShowcaseInstall item="button" snippet={snippet} />

@@ -32,9 +32,9 @@ export default async function Page({ params }: PageProps) {
   return <main id="main-content" className="min-w-0 flex-1 p-6 md:p-12">
     {showcase ?? <section className="mx-auto max-w-3xl space-y-6">
       <h1 className="text-5xl font-bold tracking-tight">{entry?.name ?? 'Catalog'}</h1>
-      <p>The component previews use warm off-white surfaces, near-black borders and a yellow accent, with light and dark modes.</p>
+      <p>Warm paper in light mode. Layered graphite and soft ivory in dark mode. A yellow accent connects both.</p>
       <div className="grid grid-cols-2 gap-4 sm:grid-cols-4" aria-label="Theme colors">
-        {['background', 'foreground', 'primary', 'secondary'].map(token => <div key={token} className="space-y-2">
+        {['background', 'foreground', 'primary', 'secondary', 'card', 'popover', 'muted', 'accent'].map(token => <div key={token} className="space-y-2">
           <div className="h-24 border border-border" style={{ backgroundColor: `hsl(var(--${token}))` }} />
           <p className="text-sm">{token}</p>
         </div>)}

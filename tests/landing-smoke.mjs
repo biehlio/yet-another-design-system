@@ -20,7 +20,7 @@ try {
     await page.getByRole('menuitem', { name: theme, exact: true }).click();
     await page.locator(`html.${theme.toLowerCase()}`).waitFor();
     const card = page.locator('[data-notification-demo]');
-    assert.equal(await card.evaluate(el => getComputedStyle(el).backgroundColor), theme === 'Dark' ? 'rgb(12, 10, 9)' : 'rgb(238, 238, 226)');
+    assert.equal(await card.evaluate(el => getComputedStyle(el).backgroundColor), theme === 'Dark' ? 'rgb(32, 34, 29)' : 'rgb(247, 247, 239)');
     const toggle = card.getByRole('switch', { name: 'Push notifications' });
     await toggle.focus();
     await page.keyboard.press('Space');

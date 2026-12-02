@@ -1,7 +1,7 @@
 .switch {
   --yads-switch-on: #121212;
-  --yads-switch-off: #cbcba4;
-  --yads-switch-thumb: #eeeee2;
+  --yads-switch-off: #727a60;
+  --yads-switch-thumb: #f7f7ef;
   --yads-switch-ring: #0a0a0a;
   display: inline-flex;
   align-items: center;
@@ -18,9 +18,9 @@
 }
 :global(.dark) .switch {
   --yads-switch-on: #ffe97a;
-  --yads-switch-off: #292625;
-  --yads-switch-thumb: #0c0a09;
-  --yads-switch-ring: #fdba74;
+  --yads-switch-off: #727a60;
+  --yads-switch-thumb: #181916;
+  --yads-switch-ring: #ffe97a;
 }
 .switch[data-state="checked"] { background: var(--yads-switch-on); }
 .switch:focus-visible { outline: 2px solid var(--yads-switch-ring); outline-offset: 2px; }

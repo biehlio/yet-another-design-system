@@ -6,22 +6,22 @@
   :root {
     --background: 60 25% 91%;
     --foreground: 0 0% 7%;
-    --card: 60 25% 91%;
-    --card-foreground: 0 0% 3.9%;
-    --popover: 0 0% 100%;
-    --popover-foreground: 0 0% 3.9%;
+    --card: 60 33.333% 95.294%;
+    --card-foreground: 0 0% 7%;
+    --popover: 60 100% 99.02%;
+    --popover-foreground: 0 0% 7%;
     --primary: 0 0% 7%;
     --primary-foreground: 0 0% 98%;
     --secondary: 50 100% 74%;
     --secondary-foreground: 0 0% 9%;
-    --muted: 60 31% 94%;
-    --muted-foreground: 0 0% 45.1%;
-    --accent: 60 27% 72%;
+    --muted: 64.286 21.875% 87.451%;
+    --muted-foreground: 81.176 10.18% 32.745%;
+    --accent: 69 22.222% 82.353%;
     --accent-foreground: 0 0% 7%;
-    --destructive: 1 100 63%;
+    --destructive: 1.778 57.447% 46.078%;
     --destructive-foreground: 0 0% 98%;
-    --border: 0 0% 7%;
-    --input: 0 0% 7%;
+    --border: 78 10.87% 63.922%;
+    --input: 78.462 11.927% 42.745%;
     --ring: 0 0% 3.9%;
     --radius: 0rem;
     --chart-1: 12 76% 61%;
@@ -32,30 +32,32 @@
   }
 
   .dark {
-    --background: 20 14.3% 4.1%;
-    --foreground: 60 9.1% 97.8%;
-    --card: 20 14.3% 4.1%;
-    --card-foreground: 60 9.1% 97.8%;
-    --popover: 20 14.3% 4.1%;
-    --popover-foreground: 60 9.1% 97.8%;
+    /* Warm graphite, lifted olive surfaces, ivory type and the signature yellow.
+       Keep standalone component palettes in sync; see docs/dark-theme.md. */
+    --background: 80 6.383% 9.216%;
+    --foreground: 60 26.087% 90.98%;
+    --card: 84 7.937% 12.353%;
+    --card-foreground: 60 26.087% 90.98%;
+    --popover: 82.5 10.256% 15.294%;
+    --popover-foreground: 60 26.087% 90.98%;
     --primary: 50 100% 74%;
-    --primary-foreground: 26 83.3% 7%;
-    --secondary: 12 6.5% 15.1%;
-    --secondary-foreground: 60 9.1% 97.8%;
-    --muted: 12 6.5% 15.1%;
-    --muted-foreground: 24 5.4% 63.9%;
-    --accent: 12 6.5% 15.1%;
-    --accent-foreground: 60 9.1% 97.8%;
-    --destructive: 0 62.8% 30.6%;
-    --destructive-foreground: 60 9.1% 97.8%;
-    --border: 12 6.5% 15.1%;
-    --input: 12 6.5% 15.1%;
-    --ring: 35.5 91.7% 32.9%;
-    --chart-1: 220 70% 50%;
-    --chart-2: 160 60% 45%;
-    --chart-3: 30 80% 55%;
-    --chart-4: 280 65% 60%;
-    --chart-5: 340 75% 55%;
+    --primary-foreground: 80 6.383% 9.216%;
+    --secondary: 78 10.87% 18.039%;
+    --secondary-foreground: 60 26.087% 90.98%;
+    --muted: 75 11.429% 13.725%;
+    --muted-foreground: 70.588 10.303% 67.647%;
+    --accent: 74.118 15.315% 21.765%;
+    --accent-foreground: 60 26.087% 90.98%;
+    --destructive: 0 54.128% 42.745%;
+    --destructive-foreground: 60 26.087% 90.98%;
+    --border: 78.947 11.656% 31.961%;
+    --input: 78.462 11.927% 42.745%;
+    --ring: 50 100% 74%;
+    --chart-1: 50 100% 74%;
+    --chart-2: 155 35% 65%;
+    --chart-3: 200 45% 68%;
+    --chart-4: 28 80% 68%;
+    --chart-5: 5 65% 70%;
   }
 }
 

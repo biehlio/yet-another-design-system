@@ -37,7 +37,7 @@ try {
     assert.equal(await page.evaluate(() => window.__STORYBOOK_PREVIEW__.currentRender.phase), 'finished');
     const effective = id.endsWith('--dark') ? 'dark' : theme;
     assert.equal(await page.locator('[data-story-theme]').getAttribute('data-story-theme'), effective);
-    assert.equal(await page.locator('[data-story-theme]').evaluate(el => getComputedStyle(el).color), effective === 'dark' ? 'rgb(250, 250, 249)' : 'rgb(18, 18, 18)', 'Preview labels must remain readable in each theme');
+    assert.equal(await page.locator('[data-story-theme]').evaluate(el => getComputedStyle(el).color), effective === 'dark' ? 'rgb(238, 238, 226)' : 'rgb(18, 18, 18)', 'Preview labels must remain readable in each theme');
     return effective;
   }
   for (const theme of ['light', 'dark']) {
@@ -56,7 +56,7 @@ try {
       }
       if (id.startsWith('components-card--')) {
         const card = page.locator('[data-story-theme] > div > div');
-        assert.equal(await card.evaluate(el => getComputedStyle(el).backgroundColor), effective === 'dark' ? 'rgb(12, 10, 9)' : 'rgb(238, 238, 226)');
+        assert.equal(await card.evaluate(el => getComputedStyle(el).backgroundColor), effective === 'dark' ? 'rgb(32, 34, 29)' : 'rgb(247, 247, 239)');
         assert.equal(await page.getByRole('button').count(), 0, 'Card has no invented interactive states');
       }
       if (id === 'components-switch--off') {
@@ -74,7 +74,7 @@ try {
       if (id.startsWith('examples-notification-card--')) {
         await page.getByText('You have 3 unread messages.', { exact: true }).waitFor();
         assert.equal(await page.getByRole('switch').getAttribute('aria-checked'), 'false');
-        assert.equal(await page.locator('[data-notification-demo]').evaluate(el => getComputedStyle(el).backgroundColor), effective === 'dark' ? 'rgb(12, 10, 9)' : 'rgb(238, 238, 226)');
+        assert.equal(await page.locator('[data-notification-demo]').evaluate(el => getComputedStyle(el).backgroundColor), effective === 'dark' ? 'rgb(32, 34, 29)' : 'rgb(247, 247, 239)');
       }
     }
     // Args are what the Controls panel sends to the preview. Verify real props,
@@ -82,7 +82,7 @@ try {
     await open('components-button--primary', theme, 'variant:outline;size:lg');
     const button = page.getByRole('button', { name: 'Primary button' });
     assert.equal(await button.evaluate(el => el.getBoundingClientRect().height), 44);
-    assert.equal(await button.evaluate(el => getComputedStyle(el).borderTopColor), theme === 'dark' ? 'rgb(41, 38, 37)' : 'rgb(18, 18, 18)');
+    assert.equal(await button.evaluate(el => getComputedStyle(el).borderTopColor), 'rgb(114, 122, 96)');
     await open('components-switch--off', theme, 'checked:true;disabled:true');
     assert.equal(await page.getByRole('switch').getAttribute('aria-checked'), 'true');
     assert.ok(await page.getByRole('switch').isDisabled());

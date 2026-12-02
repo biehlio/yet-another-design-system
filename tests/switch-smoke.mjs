@@ -57,8 +57,8 @@ try {
         transform: getComputedStyle(el.firstElementChild).transform,
         width: el.getBoundingClientRect().width, height: el.getBoundingClientRect().height,
       }));
-      assert.equal(style.background, checked ? (theme === 'Dark' ? 'rgb(255, 233, 122)' : 'rgb(18, 18, 18)') : (theme === 'Dark' ? 'rgb(41, 38, 37)' : 'rgb(203, 203, 164)'));
-      assert.equal(style.thumb, theme === 'Dark' ? 'rgb(12, 10, 9)' : 'rgb(238, 238, 226)');
+      assert.equal(style.background, checked ? (theme === 'Dark' ? 'rgb(255, 233, 122)' : 'rgb(18, 18, 18)') : 'rgb(114, 122, 96)');
+      assert.equal(style.thumb, theme === 'Dark' ? 'rgb(24, 25, 22)' : 'rgb(247, 247, 239)');
       assert.equal(style.transform, `matrix(1, 0, 0, 1, ${checked ? 20 : 0}, 0)`);
       assert.equal(style.width, 44);
       assert.equal(style.height, 24);
@@ -86,7 +86,7 @@ try {
     assert.equal(await toggle.getAttribute('aria-checked'), 'false');
     // Host theme variables must not change this independently installed style.
     await toggle.evaluate(el => el.style.setProperty('--primary', '300 100% 50%'));
-    assert.equal(await toggle.evaluate(el => getComputedStyle(el).backgroundColor), theme === 'Dark' ? 'rgb(41, 38, 37)' : 'rgb(203, 203, 164)');
+    assert.equal(await toggle.evaluate(el => getComputedStyle(el).backgroundColor), 'rgb(114, 122, 96)');
     for (const width of [1440, 390]) {
       await page.setViewportSize({ width, height: 900 });
       assert.ok(await section.evaluate(el => el.getBoundingClientRect().right <= innerWidth));

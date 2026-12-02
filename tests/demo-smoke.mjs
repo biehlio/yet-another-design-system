@@ -52,7 +52,7 @@ try {
     await page.locator(`html.${theme.toLowerCase()}`).waitFor();
     if (cardPublished) {
       const surface = cardSection.locator('[data-card-preview]');
-      assert.equal(await surface.evaluate(el => getComputedStyle(el).backgroundColor), theme === 'Dark' ? 'rgb(12, 10, 9)' : 'rgb(238, 238, 226)');
+      assert.equal(await surface.evaluate(el => getComputedStyle(el).backgroundColor), theme === 'Dark' ? 'rgb(32, 34, 29)' : 'rgb(247, 247, 239)');
     }
   }
   await page.goto(new URL('/iframe.html?id=components-button--primary&viewMode=story', stories).href);

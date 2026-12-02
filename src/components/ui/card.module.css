@@ -1,16 +1,16 @@
 .card {
-  --yads-card-muted: #727272;
-  border: 1px solid #121212;
+  --yads-card-muted: #565c4b;
+  border: 1px solid #a7ad99;
   border-radius: 0;
-  background-color: #eeeee2;
-  color: #0a0a0a;
+  background-color: #f7f7ef;
+  color: #121212;
   font: 400 1rem/1.5 'JetBrains Mono Variable', monospace;
 }
 :global(.dark) .card {
-  --yads-card-muted: #a8a29e;
-  background-color: #0c0a09;
-  color: #fafaf7;
-  border-color: #292625;
+  --yads-card-muted: #b2b5a4;
+  background-color: #20221d;
+  color: #eeeee2;
+  border-color: #555b48;
 }
 .header { display: flex; flex-direction: column; gap: .375rem; padding: 1.5rem; }
 .title { margin: 0; font-size: 1.5rem; font-weight: 600; line-height: 1; letter-spacing: -.025em; }
