@@ -44,7 +44,7 @@ pnpm seed
 pnpm dev
 ```
 
-Open <http://127.0.0.1:3001/admin> and create your first local user. Seed imports missing slugs from the checked-in snapshot; it does not overwrite existing entries. The starter catalog contains Colors, Button, Card and Switch. These are navigation entries for the current demo, not a list of released registry packages.
+Open <http://127.0.0.1:3001/admin> and create your first local user. Seed imports missing slugs from the checked-in snapshot; it does not overwrite existing entries. The starter catalog comes from the checked-in catalog snapshot. These are navigation entries for the current showcase, not a list of released registry packages.
 
 Edit **Catalog** entries (name, unique slug, group and position) and check **Published** on those to include. To update the showcase, run from the repo root:
 
