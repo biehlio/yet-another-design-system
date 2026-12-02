@@ -6,7 +6,7 @@ import {
   assertGalleryPreviews,
   gallerySections,
 } from './button-gallery-assertions.mjs';
-import { withFreshButtonRegistry } from './helpers/fresh-button-registry.mjs';
+import { withFreshRegistry } from './helpers/fresh-registry.mjs';
 
 const demo = process.argv[2];
 if (!demo)
@@ -21,7 +21,7 @@ try {
   });
   const docs = await context.newPage();
   await docs.goto(new URL('/button/', demo).href);
-  await withFreshButtonRegistry(
+  await withFreshRegistry(
     async (consumer) => {
       const imports = [];
       const examples = [];

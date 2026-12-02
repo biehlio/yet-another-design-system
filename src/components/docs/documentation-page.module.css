@@ -14,6 +14,10 @@
 .content > * + * {
   margin-top: 3.5rem;
 }
+/* A short final section must still reach the reading edge on fragment loads. */
+.content > :last-child {
+  min-height: calc(100svh - var(--section-clearance));
+}
 .content [id] {
   scroll-margin-top: var(--section-clearance);
 }
