@@ -1,4 +1,4 @@
-import styles from './button-page.module.css';
+import styles from './documentation-page.module.css';
 
 const props = [
   ['type', 'HTMLInputTypeAttribute', 'Browser default: text', 'Native input type. Examples use email; this primitive adds no type-specific widgets.'],

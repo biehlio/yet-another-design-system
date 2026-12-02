@@ -1,12 +1,13 @@
 # Input documentation
 
-Input (#27) is an independent, installable native primitive. The page follows
-Button's existing reader layout: introduction/resources → meaningful live email
-playground → installation → helper/errors → native form → customization →
-accessibility → API/native attributes. It reuses `ExampleFrame` and
-`button-page.module.css`; Button behavior and its navigation are unchanged.
-Input owns its responsive section navigation, including active reading tracking,
-fragment alignment, mobile disclosure, destination focus and Escape handling.
+Input (#27) is an independent, installable native primitive. The page uses the
+shared `DocumentationPage` shell and `documentation-page.module.css`, like Button
+and Switch: introduction/resources → meaningful live email playground →
+installation → helper/errors → native form → customization → accessibility →
+API/native attributes. It reuses `ExampleFrame` for complete source copying.
+`input-sections.ts` supplies Input's existing anchors and order to the shared
+`PageNavigation`, which owns active reading tracking, fragment alignment, mobile
+disclosure, destination focus and Escape handling.
 
 ## Component and examples
 
