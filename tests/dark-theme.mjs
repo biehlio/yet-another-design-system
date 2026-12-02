@@ -42,9 +42,10 @@ try {
   assert.ok(contrast(tokens.input, tokens.card) >= 3, 'Control edge contrast');
 
   await page.goto(new URL('/button/', base).href);
-  const button = page.getByRole('button', { name: 'Add item' });
+  const playground = page.getByRole('region', { name: 'Usage playground' });
+  const button = playground.getByRole('region', { name: 'Live preview' }).getByRole('button', { name: 'Add item', exact: true });
   for (const [variant, token] of [['default', 'primary'], ['secondary', 'secondary'], ['outline', 'card'], ['destructive', 'destructive']]) {
-    await page.getByLabel('Variant').selectOption(variant);
+    await playground.getByRole('combobox', { name: 'Variant', exact: true }).selectOption(variant);
     const colors = await button.evaluate(el => ({ background: getComputedStyle(el).backgroundColor, text: getComputedStyle(el).color, edge: getComputedStyle(el).borderTopColor }));
     assert.equal(colors.background, tokens[token], `${variant} matches global palette`);
     assert.ok(contrast(colors.text, colors.background) >= 4.5, `${variant} text contrast`);

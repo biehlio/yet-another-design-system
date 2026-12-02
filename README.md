@@ -57,7 +57,32 @@ The export contains only published names, groups and slugs, sorted by position t
 
 ## Landing page and component pages
 
-The homepage combines the real Button, Card and Switch in an interactive notification demo. Mark messages as read, toggle push notifications, or reset the demo. Its catalog links open `/button/`, `/card/` and `/switch/`, where each primitive has its own preview, applicable controls, revision-pinned install command and React snippet. Legacy homepage anchors (`/#button`, `/#card`, `/#switch`) still land on the corresponding component link. The notification demo is not a fourth registry item.
+The homepage combines the real Button, Card and Switch in an interactive notification demo. Mark messages as read, toggle push notifications, or reset the demo. Its catalog links open `/button/`, `/card/` and `/switch/`, where each primitive has its own preview, applicable controls, revision-pinned install command and copyable React source. Legacy homepage anchors (`/#button`, `/#card`, `/#switch`) still land on the corresponding component link. The notification demo is not a fourth registry item.
+
+## Button documentation
+
+`/button/` provides a configurable opening playground, comparison gallery, loading
+and direct-anchor link examples, verified CSS customization, accessibility and
+API/default/native-attribute references. Desktop section navigation tracks the
+reading position; narrow screens use a keyboard-accessible section disclosure.
+Heading fragments remain shareable. Examples pair highlighted excerpts with
+independent expansion and **complete** source copying, including inline SVG/CSS.
+The playground resets to secondary/default, “Add item”, enabled, not loading,
+intrinsic width and no icon; the component itself defaults to variant `default`.
+
+Disabled/loading `asChild` guarantees require **one direct `<a>` child**, not
+nested Slot or custom children. Native loading retains focus/name/dimensions and
+suppresses activation; pending links temporarily omit href and retain focus,
+while disabled links leave the tab order. Public `buttonVariants()` remains
+server-callable. Card and Switch keep their existing pages.
+
+See [Button verification and reproduction](docs/button-documentation.md) and the
+[parity acceptance record](docs/button-parity-verification.md). Run
+`pnpm test:button:page <built-showcase-url>` for the integrated reader journey;
+the existing Button/gallery/link/Storybook/installed-registry checks remain
+separate. Local registry consumer tests exercise the current candidate, **not**
+an unpublished GitHub-pinned revision. Recheck public install/source links after
+publishing that revision.
 
 ## Storybook reference
 
@@ -65,7 +90,7 @@ Figma work is deferred for the current release (issues #9, #15, #16 and #17). St
 
 Run `pnpm dev:local` and open its printed Storybook URL, or run Storybook separately. The catalog contains:
 
-- **Components / Button**: six variants, four sizes, accessible icon button, disabled and keyboard-focus checks, and a variant/size matrix. Controls change the actual component props.
+- **Components / Button**: six variants, four sizes, accessible icon button, disabled and keyboard-focus checks, variant/size matrix, playground and loading lifecycle. Controls change the actual component props. **Button Gallery** and **Button Links** provide focused comparison/customization and direct-anchor/pending/Slot interaction stories.
 - **Components / Card**: composed, header/content and content-only surfaces, without artificial interactive states.
 - **Components / Switch**: labeled on/off, both disabled states, uncontrolled usage and a keyboard-focus check. Controls and checked state stay in sync.
 - **Examples / Notification Card**: the actual landing demo, with pointer and keyboard interaction stories covering read/reset and focus handoff. It is not an installable registry item.
@@ -81,7 +106,7 @@ python3 -m http.server 0 --bind 127.0.0.1 --directory storybook-static
 pnpm test:storybook <storybook-url>
 ```
 
-With Google Chrome installed, this checks all 28 stories in both themes, waits for play functions to finish, exercises the manager theme toolbar and prop controls, verifies autodocs isolation, and captures desktop/mobile screenshots in the system temporary directory. The build needs no CMS credentials or Figma access. To host it later, deploy `storybook-static/` as a separate static site built from the same source revision as the showcase; the showcase itself still deploys only `out/`.
+With Google Chrome installed, this checks 32 core stories in both themes, waits for play functions to finish, exercises the manager theme toolbar and prop controls, verifies autodocs isolation, and captures desktop/mobile screenshots in the system temporary directory. Also run `node tests/button-gallery-storybook.mjs <storybook-url>` and `node tests/button-links-storybook.mjs <storybook-url>` for the focused gallery/link stories. The build needs no CMS credentials or Figma access. No hosted Storybook is configured: the Button page links to these setup instructions. To host it later, deploy `storybook-static/` as a separate static site built from the same source revision as the showcase; the showcase itself still deploys only `out/`.
 
 ## Verify a release
 

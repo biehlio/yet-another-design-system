@@ -58,13 +58,14 @@ try {
   contrast(cardColors.muted, cardColors.background, 4.5, 'Card supporting text');
 
   await page.goto(new URL('/button/', base).href);
+  const playground = page.getByRole('region', { name: 'Usage playground' });
   for (const name of ['Variant', 'Size']) {
-    const sample = await page.getByLabel(name).evaluate(el => ({ edge: getComputedStyle(el).borderTopColor, background: getComputedStyle(el).backgroundColor }));
+    const sample = await playground.getByRole('combobox', { name, exact: true }).evaluate(el => ({ edge: getComputedStyle(el).borderTopColor, background: getComputedStyle(el).backgroundColor }));
     contrast(sample.edge, sample.background, 3, `${name} select boundary`);
   }
-  const button = page.getByRole('button', { name: 'Add item' });
+  const button = playground.getByRole('region', { name: 'Live preview' }).getByRole('button', { name: 'Add item', exact: true });
   for (const [variant, token] of [['default', 'primary'], ['secondary', 'secondary'], ['outline', 'card'], ['ghost', null], ['link', null], ['destructive', 'destructive']]) {
-    await page.getByLabel('Variant').selectOption(variant);
+    await playground.getByRole('combobox', { name: 'Variant', exact: true }).selectOption(variant);
     for (const hover of [false, true]) {
       if (hover) await button.hover();
       else await page.mouse.move(0, 0);

@@ -1,0 +1,174 @@
+.page {
+  --section-clearance: 5.5rem;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: start;
+  gap: 1.5rem;
+  min-width: 0;
+  max-width: 59rem;
+  margin-inline: auto;
+}
+.content {
+  min-width: 0;
+}
+.content > * + * {
+  margin-top: 3.5rem;
+}
+.content [id] {
+  scroll-margin-top: var(--section-clearance);
+}
+.content p,
+.content ul {
+  max-width: 68ch;
+}
+.content h2 {
+  line-height: 1.4;
+}
+.content section:focus,
+.content header:focus {
+  outline: none;
+}
+.content section:focus-visible > h2,
+.content header:focus-visible > h1 {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+}
+.resources a:focus-visible,
+.content h2 > a:focus-visible,
+.desktopNavigation a:focus-visible,
+.mobileNavigation a:focus-visible,
+.mobileNavigation summary:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+.resources {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.5rem;
+  font-size: 0.875rem;
+}
+.resources a,
+.reference a {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.desktopNavigation {
+  display: none;
+}
+.mobileNavigation {
+  position: sticky;
+  top: 0;
+  z-index: 9;
+  min-width: 0;
+  border: 1px solid hsl(var(--border));
+  background: hsl(var(--background));
+}
+.mobileNavigation summary {
+  cursor: pointer;
+  padding: 0.75rem;
+  font-size: 0.75rem;
+}
+.mobileNavigation summary span {
+  margin-left: 0.75rem;
+  font-weight: 600;
+}
+.mobileNavigation ol {
+  position: absolute;
+  inset-inline: -1px;
+  max-height: min(65svh, 32rem);
+  overflow-y: auto;
+  border: 1px solid hsl(var(--border));
+  background: hsl(var(--background));
+  padding: 0.5rem;
+}
+.mobileNavigation a,
+.desktopNavigation a {
+  display: block;
+  padding: 0.5rem;
+  font-size: 0.75rem;
+  line-height: 1.5;
+}
+.mobileNavigation a[aria-current],
+.desktopNavigation a[aria-current] {
+  background: hsl(var(--accent));
+  color: hsl(var(--accent-foreground));
+  font-weight: 600;
+}
+.mobileNavigation a:hover,
+.desktopNavigation a:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.reference {
+  min-width: 0;
+  font-size: 0.875rem;
+  line-height: 1.8;
+}
+.reference p code {
+  overflow-wrap: anywhere;
+}
+.reference ul {
+  padding-left: 1.25rem;
+  list-style: square;
+}
+.reference li + li {
+  margin-top: 1rem;
+}
+.tableScroll {
+  overflow-x: auto;
+  border: 1px solid hsl(var(--border));
+}
+.tableScroll:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+.tableScroll table {
+  width: 100%;
+  min-width: 38rem;
+  border-collapse: collapse;
+  font-size: 0.75rem;
+  line-height: 1.75;
+}
+.tableScroll th,
+.tableScroll td {
+  padding: 0.75rem;
+  border-bottom: 1px solid hsl(var(--border));
+  text-align: left;
+  vertical-align: top;
+}
+.tableScroll thead {
+  background: hsl(var(--muted));
+}
+.tableScroll tbody tr:last-child > * {
+  border-bottom: 0;
+}
+@media (min-width: 768px) {
+  .page { --section-clearance: 9.5rem; }
+  .mobileNavigation { top: 4rem; }
+}
+@media (min-width: 1280px) {
+  .page {
+    --section-clearance: 6rem;
+    grid-template-columns: minmax(0, 1fr) 11rem;
+    column-gap: 2rem;
+  }
+  .content { grid-column: 1; grid-row: 1; }
+  .mobileNavigation { display: none; }
+  .desktopNavigation {
+    display: block;
+    grid-column: 2;
+    grid-row: 1;
+    position: sticky;
+    top: 6rem;
+    max-height: calc(100svh - 7rem);
+    overflow-y: auto;
+    padding: 0.25rem;
+    border-left: 1px solid hsl(var(--border));
+  }
+  .desktopNavigation p {
+    padding: 0.5rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+  }
+  .desktopNavigation a { padding-block: 0.35rem; }
+}
