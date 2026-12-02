@@ -1,4 +1,4 @@
-import styles from './button-page.module.css';
+import styles from './documentation-page.module.css';
 
 const props = [
   ['variant', '"default" | "secondary" | "outline" | "ghost" | "link" | "destructive" | null', '"default"', 'Visual hierarchy. The playground starts with secondary; the component defaults to default.'],

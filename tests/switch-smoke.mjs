@@ -7,7 +7,7 @@ import { chromium } from 'playwright-core';
 const manifest = registrySchema.parse(JSON.parse(readFileSync(new URL('../registry.json', import.meta.url))));
 const item = manifest.items.find(item => item.name === 'switch');
 assert.ok(item);
-assert.deepEqual(item.dependencies, ['@radix-ui/react-switch', 'clsx']);
+assert.deepEqual(item.dependencies, ['@radix-ui/react-switch@^1.3.3', 'clsx']);
 assert.deepEqual(item.files.map(file => file.target), ['@ui/yads-switch.tsx', '@ui/switch.module.css']);
 for (const file of item.files) {
   // Include new sources awaiting commit, but never ignored/generated files.
@@ -29,9 +29,12 @@ try {
   await page.waitForURL(new URL('/switch/', demo).href);
   await page.reload();
   const section = page.getByRole('region', { name: 'Switch', exact: true });
-  const toggle = section.getByRole('switch', { name: 'Push notifications' });
-  const disabled = section.getByRole('checkbox', { name: 'Disabled' });
-  const snippet = section.locator('pre');
+  const playground = section.getByRole('region', { name: 'Usage playground', exact: true });
+  const preview = playground.getByRole('region', { name: 'Live preview', exact: true });
+  const toggle = preview.getByRole('switch', { name: 'Push notifications' });
+  const disabled = playground.getByRole('checkbox', { name: 'Disabled', exact: true });
+  const snippet = playground.getByRole('region', { name: 'React source', exact: true }).locator('pre');
+  await playground.getByRole('button', { name: 'Expand source' }).click();
   assert.match(await section.locator('[data-install-command]').innerText(), /add biehlio\/yet-another-design-system\/switch#[a-f0-9]{40}$/);
   await section.getByRole('button', { name: 'Copy command' }).click();
   assert.equal(await page.evaluate(() => navigator.clipboard.readText()), await section.locator('[data-install-command]').innerText());
@@ -44,16 +47,16 @@ try {
     // Wait for that contract before deliberately moving focus to the form.
     await page.waitForFunction(() => document.activeElement?.textContent?.trim() === 'Toggle theme');
     assert.equal(await toggle.getAttribute('aria-checked'), 'false');
-    await section.getByText('Off', { exact: true }).waitFor();
-    await disabled.focus();
+    await preview.getByText('Off', { exact: true }).waitFor();
+    await playground.getByLabel('Label', { exact: true }).focus();
     await page.keyboard.press('Shift+Tab');
     const focus = await toggle.evaluate(el => ({ visible: el.matches(':focus-visible'), outline: getComputedStyle(el).outlineWidth }));
     assert.deepEqual(focus, { visible: true, outline: '2px' });
     for (const checked of [true, false]) {
       await page.keyboard.press('Space');
       assert.equal(await toggle.getAttribute('aria-checked'), String(checked));
-      await section.getByText(checked ? 'On' : 'Off', { exact: true }).waitFor();
-      assert.match(await snippet.innerText(), new RegExp(`defaultChecked=\\{${checked}\\}`));
+      await preview.getByText(checked ? 'On' : 'Off', { exact: true }).waitFor();
+      assert.match(await snippet.innerText(), new RegExp(`useState\\(${checked}\\)`));
       const style = await toggle.evaluate(el => ({
         background: getComputedStyle(el).backgroundColor,
         thumb: getComputedStyle(el.firstElementChild).backgroundColor,
@@ -67,16 +70,16 @@ try {
       assert.equal(style.height, 24);
     }
     // A visible label operates the control, and both disabled states stay fixed.
-    await section.locator('label[for="switch-notifications"]').click();
+    await preview.locator('label').click();
     assert.equal(await toggle.getAttribute('aria-checked'), 'true');
     for (const checked of [true, false]) {
       await disabled.check();
       assert.ok(await toggle.isDisabled());
       assert.match(await snippet.innerText(), / disabled/);
-      await section.locator('label[for="switch-notifications"]').click({ force: true });
+      await preview.locator('label').click({ force: true });
       await toggle.dispatchEvent('click');
       assert.equal(await toggle.getAttribute('aria-checked'), String(checked));
-      await disabled.focus();
+      await playground.getByLabel('Label', { exact: true }).focus();
       await page.keyboard.press('Shift+Tab');
       assert.equal(await toggle.evaluate(el => el === document.activeElement), false);
       await disabled.uncheck();

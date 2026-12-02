@@ -8,6 +8,7 @@ const required = {
   'components-button': ['primary', 'secondary', 'outline', 'ghost', 'link', 'destructive', 'small', 'large', 'icon', 'disabled', 'keyboard-focus', 'variants-and-sizes', 'dark', 'playground', 'loading', 'disabled-loading', 'loading-action'],
   'components-card': ['composed', 'header-and-content', 'content-only', 'dark'],
   'components-switch': ['off', 'on', 'disabled-off', 'disabled-on', 'keyboard-focus', 'uncontrolled', 'dark'],
+  'documentation-switch-playground': ['default', 'dark'],
   'examples-notification-card': ['default', 'dark', 'interaction', 'keyboard'],
 };
 const ids = Object.entries(required).flatMap(([group, stories]) => stories.map(story => `${group}--${story}`));
@@ -86,7 +87,7 @@ try {
     await open('components-switch--off', theme, 'checked:true;disabled:true');
     assert.equal(await page.getByRole('switch').getAttribute('aria-checked'), 'true');
     assert.ok(await page.getByRole('switch').isDisabled());
-    for (const id of ['components-button--variants-and-sizes', 'components-card--composed', 'components-switch--on', 'examples-notification-card--default']) {
+    for (const id of ['components-button--variants-and-sizes', 'components-card--composed', 'components-switch--on', 'documentation-switch-playground--default', 'examples-notification-card--default']) {
       await open(id, theme);
       for (const width of [1280, 390]) {
         await page.setViewportSize({ width, height: 900 });

@@ -62,9 +62,9 @@ try {
       assert.match(await section.locator('[data-install-command]').innerText(), new RegExp(`/${slug}#[a-f0-9]{40}$`));
       await section.getByRole('button', { name: 'Copy command' }).click();
       assert.equal(await page.evaluate(() => navigator.clipboard.readText()), await section.locator('[data-install-command]').innerText());
-      await section.getByRole('heading', { name: slug === 'button' ? 'Usage playground' : 'Use in React' }).waitFor();
-      const example = slug === 'button' ? section.getByRole('region', { name: 'Usage playground' }) : section;
-      const source = slug === 'button' ? example.getByRole('region', { name: 'React source' }).locator('pre') : example.locator('pre');
+      await section.getByRole('heading', { name: slug !== 'card' ? 'Usage playground' : 'Use in React' }).waitFor();
+      const example = slug !== 'card' ? section.getByRole('region', { name: 'Usage playground' }) : section;
+      const source = slug !== 'card' ? example.getByRole('region', { name: 'React source' }).locator('pre') : example.locator('pre');
       assert.match(await source.innerText(), new RegExp(`@/components/ui/yads-${slug}`));
       if (slug === 'button') {
         await example.getByRole('combobox', { name: 'Variant', exact: true }).selectOption('outline');
