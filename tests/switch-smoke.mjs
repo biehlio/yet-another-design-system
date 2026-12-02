@@ -24,9 +24,9 @@ try {
   const page = await context.newPage();
   const errors = [];
   page.on('pageerror', error => errors.push(error.message));
-  await page.goto(new URL('/switch/', demo).href);
-  await page.getByRole('link', { name: 'Try and install Switch' }).click();
-  await page.waitForURL(new URL('/#switch', demo).href);
+  await page.goto(new URL('/#switch', demo).href);
+  await page.getByRole('navigation', { name: 'Demo components' }).getByRole('link', { name: /Switch/ }).click();
+  await page.waitForURL(new URL('/switch/', demo).href);
   await page.reload();
   const section = page.getByRole('region', { name: 'Switch', exact: true });
   const toggle = section.getByRole('switch', { name: 'Push notifications' });

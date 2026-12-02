@@ -1,0 +1,31 @@
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: start;
+  gap: 3rem 2rem;
+  max-width: 64rem;
+  margin: 0 auto;
+}
+.intro { animation: enter .45s ease-out both; }
+.demo { display: flex; justify-content: flex-end; animation: enter .55s ease-out both; }
+.components { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); grid-column: 1 / -1; gap: 1.5rem; }
+.componentLink {
+  border-top: 1px solid hsl(var(--border));
+  padding: 1.5rem 0;
+  transition: transform .15s ease-out;
+}
+.componentLink:hover { transform: translateY(-2px); }
+.componentLink:focus-visible { outline: 2px solid hsl(var(--ring)); outline-offset: 4px; }
+@keyframes enter { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+@media (max-width: 1199px) {
+  .hero { grid-template-columns: minmax(0, 1fr); }
+  .demo { justify-content: flex-start; }
+}
+@media (max-width: 639px) {
+  .hero { gap: 2rem; }
+  .components { grid-template-columns: minmax(0, 1fr); gap: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .intro, .demo { animation: none; }
+  .componentLink { transition: none; }
+}

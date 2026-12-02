@@ -5,6 +5,7 @@ import React, { useState, createContext, useContext } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { IconMenu2, IconX } from "@tabler/icons-react";
 import { usePathname } from "next/navigation";
+import { ModeToggle } from "@/components/mode-toggle";
 
 interface Links {
   label: string;
@@ -96,8 +97,8 @@ export const DesktopSidebar = ({
         animate={{
           width: animate ? (open ? "240px" : "60px") : "240px",
         }}
-        onMouseEnter={() => setOpen(true)}
-        onMouseLeave={() => setOpen(false)}
+        onMouseEnter={() => { if (animate) setOpen(true); }}
+        onMouseLeave={() => { if (animate) setOpen(false); }}
         {...props}
       >
         {children}
@@ -130,7 +131,10 @@ export const MobileSidebar = ({
               </span>
             </p>
           </Link>
-          <IconMenu2 onClick={() => setOpen(!open)} />
+          <div className="flex items-center gap-2">
+            <ModeToggle />
+            <button type="button" className="grid h-11 w-11 place-items-center" aria-label="Open navigation" aria-expanded={open} onClick={() => setOpen(!open)}><IconMenu2 aria-hidden="true" /></button>
+          </div>
         </div>
         <AnimatePresence>
           {open && (
@@ -143,16 +147,16 @@ export const MobileSidebar = ({
                 ease: "easeInOut",
               }}
               className={cn(
-                "fixed inset-0 z-[100] flex h-full w-full flex-col justify-between bg-white p-10",
+                "fixed inset-0 z-[100] flex h-full w-full flex-col justify-between bg-background p-10",
                 className,
               )}
             >
-              <div
-                className="absolute right-10 top-10 z-50"
-                onClick={() => setOpen(!open)}
+              <button type="button" aria-label="Close navigation"
+                className="absolute right-6 top-6 z-50 grid h-11 w-11 place-items-center"
+                onClick={() => setOpen(false)}
               >
-                <IconX />
-              </div>
+                <IconX aria-hidden="true" />
+              </button>
               {children}
             </motion.div>
           )}
@@ -172,10 +176,12 @@ export const SidebarLink = ({
   props?: LinkProps;
 }) => {
   const pathname = usePathname();
-  const { open, animate } = useSidebar();
+  const { open, animate, setOpen } = useSidebar();
   return (
     <Link
       href={link.href}
+      onClick={() => setOpen(false)}
+      aria-current={pathname.replace(/\/$/, '') === link.href ? 'page' : undefined}
       className={cn(
         "group/sidebar flex items-center justify-start gap-2 rounded-md px-4 py-2",
         className,

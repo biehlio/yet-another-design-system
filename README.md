@@ -2,9 +2,27 @@
 
 The showcase reads `src/lib/catalog.json` from Git. Payload is an optional local editor: SQLite, CMS credentials and even the CMS dependencies are **not** needed to build or serve the showcase.
 
-## Run the showcase
+## Run all local services
 
-Use Node 24 LTS (24.22.3 or newer for Payload) and pnpm 10.30.3. From the repo root:
+Use Node 24 LTS (24.22.3 or newer for Payload), pnpm 10.30.3, and macOS or Linux. From the repo root:
+
+```sh
+pnpm install --frozen-lockfile
+pnpm --dir cms install --frozen-lockfile
+pnpm dev:local
+```
+
+The launcher prepares the ignored `cms/.env.local`, seeds missing catalog entries, and creates a local admin **only when the CMS has no users**. The initial login is `admin@yads.example` with a randomly generated password printed once on creation and saved in `cms/.env.local`. Set `LOCAL_CMS_ADMIN_EMAIL` and `LOCAL_CMS_ADMIN_PASSWORD` (at least 16 characters) in that file or your environment before the first run to customize them. Existing users/passwords, catalog edits, and secrets are not overwritten. If users already exist, sign in with your existing account; this command does not reset it or add a backdoor account. Do not use these local credentials or this launcher in production.
+
+Showcase, CMS, and Storybook prefer ports 3000, 3001, and 6006. Occupied IPv4/IPv6 loopback ports are skipped automatically; the launcher reserves each available preferred port before selecting fallbacks, so a showcase fallback cannot take CMS’s free port 3001. It prints the actual URLs. All services bind to `127.0.0.1`. It never kills or reuses an existing listener. A late bind conflict stops the group instead of silently changing the printed URLs. Ctrl-C, SIGTERM, or any service exit shuts down the entire launched group, including child workers. A seed failure prevents service startup.
+
+Stop any Next.js dev server already running **from this checkout** before using the launcher: Next.js also locks its build directory, independently of the TCP port. Other projects on the preferred ports can keep running. CMS edits still require an explicit export to update the showcase.
+
+With Chrome installed, run `pnpm test:theme <showcase-url>` against the printed **development** showcase URL to check hydration with saved light/dark and system themes, plus theme switching. Use the dev server rather than a production export, since React reports hydration attribute warnings in development.
+
+## Run services separately
+
+The showcase does not require the CMS. With root dependencies installed:
 
 ```sh
 pnpm install --frozen-lockfile
@@ -37,16 +55,47 @@ git diff -- src/lib/catalog.json
 
 The export contains only published names, groups and slugs, sorted by position then slug. Unpublishing the last entry exports an empty list: the homepage remains available, but there are no catalog links or item pages. The slugs `404` and `index` are reserved. Review the snapshot and commit it with the release. An admin edit alone cannot change the public site. SQLite data and the secret stay in `cms` and are ignored by Git. No data is imported from or written to a Notion workspace.
 
+## Landing page and component pages
+
+The homepage combines the real Button, Card and Switch in an interactive notification demo. Mark messages as read, toggle push notifications, or reset the demo. Its catalog links open `/button/`, `/card/` and `/switch/`, where each primitive has its own preview, applicable controls, revision-pinned install command and React snippet. Legacy homepage anchors (`/#button`, `/#card`, `/#switch`) still land on the corresponding component link. The notification demo is not a fourth registry item.
+
+## Storybook reference
+
+Figma work is deferred for the current release (issues #9, #15, #16 and #17). Storybook documents code-side appearance and behavior; it is not a claim of Figma parity and has no placeholder design links.
+
+Run `pnpm dev:local` and open its printed Storybook URL, or run Storybook separately. The catalog contains:
+
+- **Components / Button**: six variants, four sizes, accessible icon button, disabled and keyboard-focus checks, and a variant/size matrix. Controls change the actual component props.
+- **Components / Card**: composed, header/content and content-only surfaces, without artificial interactive states.
+- **Components / Switch**: labeled on/off, both disabled states, uncontrolled usage and a keyboard-focus check. Controls and checked state stay in sync.
+- **Examples / Notification Card**: the actual landing demo, with pointer and keyboard interaction stories covering read/reset and focus handoff. It is not an installable registry item.
+
+Use the **Theme** toolbar for light/dark. Each component also has a fixed **Dark** reference story. Themes are scoped per canvas so a Dark story does not recolor its neighbors in autodocs. Preview typography is loaded from the checked-in dependency rather than Google Fonts. Open the interaction stories in Canvas to run their `play` assertions.
+
+To check the built artifact without occupying an existing port:
+
+```sh
+pnpm build-storybook
+python3 -m http.server 0 --bind 127.0.0.1 --directory storybook-static
+# In another terminal, use the URL Python prints:
+pnpm test:storybook <storybook-url>
+```
+
+With Google Chrome installed, this checks all 28 stories in both themes, waits for play functions to finish, exercises the manager theme toolbar and prop controls, verifies autodocs isolation, and captures desktop/mobile screenshots in the system temporary directory. The build needs no CMS credentials or Figma access. To host it later, deploy `storybook-static/` as a separate static site built from the same source revision as the showcase; the showcase itself still deploys only `out/`.
+
 ## Verify a release
 
 ```sh
-pnpm --dir cms test    # round-trip and validation checks with disposable SQLite databases
+pnpm test:local       # port selection, env preparation and shared shutdown
+pnpm --dir cms test    # catalog round-trip and admin seed checks with disposable SQLite databases
 pnpm lint && pnpm typecheck
 pnpm build             # emits the static site in out/; fetches JetBrains Mono at build time
 pnpm build-storybook
 pnpm start             # local preview of out/ using Python 3
 ```
 
-For Switch, run `pnpm test:switch http://localhost:3000` against the static preview with Google Chrome installed. This validates the local registry manifest and sources, the `/#switch` handoff, copied revision-pinned command, usage snippet, labels, keyboard focus, on/off and disabled states, and light/dark styles at desktop and mobile widths. Screenshots are written to the system temporary directory. Switch installs its Radix dependency and scoped CSS automatically; no separate theme install is needed. Commit and push the candidate before verifying its GitHub address: a working-tree build pins commands to HEAD, not uncommitted changes. Figma parity remains gated by issue #17.
+Run `pnpm test:landing <showcase-url>` with Google Chrome installed to exercise the combined demo, keyboard and pointer actions, reset, dedicated component pages, copied commands, snippets, mobile navigation and both themes. It works against the development server or static preview, and saves screenshots to the system temporary directory.
 
-In a separate terminal, serve the built stories with `python3 -m http.server 6006 --bind 127.0.0.1 --directory storybook-static`. With Google Chrome installed, run `pnpm test:smoke http://localhost:3000 http://localhost:6006` to exercise the sidebar, demo Switch, light/dark menu and primary Button story. Only `out/` is needed on the static host; do not deploy the CMS, SQLite database, or local preview server.
+For Switch, run `pnpm test:switch http://localhost:3000` against the static preview with Google Chrome installed. This validates the local registry manifest and sources, the homepage link to `/switch/`, copied revision-pinned command, usage snippet, labels, keyboard focus, on/off and disabled states, and light/dark styles at desktop and mobile widths. Screenshots are written to the system temporary directory. Switch installs its Radix dependency and scoped CSS automatically; no separate theme install is needed. Commit and push the candidate before verifying its GitHub address: a working-tree build pins commands to HEAD, not uncommitted changes. Figma parity is deferred; Storybook covers the current code-side reference, not editable design verification.
+
+Serve the built stories on a free port as described above. With Google Chrome installed, run `pnpm test:smoke <showcase-url> <storybook-url>` to exercise the sidebar, demo Switch, light/dark menu and primary Button story. Only `out/` is needed on the static host; do not deploy the CMS, SQLite database, or local preview server.

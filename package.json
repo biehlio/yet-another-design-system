@@ -8,12 +8,17 @@
   "packageManager": "pnpm@10.30.3",
   "scripts": {
     "dev": "next dev",
+    "dev:local": "node scripts/dev-local.mjs",
+    "test:local": "node --test tests/dev-local.test.mjs",
     "build": "next build",
     "start": "python3 -m http.server 3000 --bind 127.0.0.1 --directory out",
     "lint": "eslint .",
     "typecheck": "next typegen && tsc --noEmit",
     "test:smoke": "node tests/demo-smoke.mjs",
     "test:switch": "node tests/switch-smoke.mjs",
+    "test:theme": "node tests/theme-hydration.mjs",
+    "test:landing": "node tests/landing-smoke.mjs",
+    "test:storybook": "node tests/storybook-smoke.mjs",
     "storybook": "storybook dev -p 6006",
     "build-storybook": "storybook build"
   },

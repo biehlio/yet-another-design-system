@@ -17,10 +17,10 @@ try {
     assert.deepEqual(links, catalog.filter(entry => entry.group === group)
       .map(entry => ({ name: entry.name, path: `/${entry.slug}` })));
   }
-  for (const { slug } of catalog) {
+  for (const { name, slug } of catalog) {
     const response = await page.goto(new URL(`/${slug}/`, demo).href);
     assert.equal(response.status(), 200, `Direct navigation to /${slug}/`);
-    await page.getByText(`page for ${slug}`, { exact: true }).waitFor();
+    await page.getByRole('heading', { level: 1, name, exact: true }).waitFor();
   }
   if (catalog.length) {
     const first = catalog[0];
@@ -28,16 +28,19 @@ try {
     await page.getByRole('navigation', { name: first.group, exact: true })
       .locator(`a[href="/${first.slug}/"], a[href="/${first.slug}"]`).click();
     await page.waitForURL(new URL(`/${first.slug}/`, demo).href);
-    await page.getByRole('button', { name: 'Mark all as read' }).waitFor();
-    const toggle = page.getByRole('switch');
-    assert.equal(await toggle.getAttribute('aria-checked'), 'false');
-    await toggle.click();
-    assert.equal(await toggle.getAttribute('aria-checked'), 'true');
+    await page.getByRole('heading', { name: first.name, level: 1, exact: true }).waitFor();
   }
-  await page.goto(new URL('/#card', demo).href);
+  await page.goto(new URL('/', demo).href);
+  const toggle = page.getByRole('switch', { name: 'Push notifications' });
+  assert.equal(await toggle.getAttribute('aria-checked'), 'false');
+  await toggle.click();
+  assert.equal(await toggle.getAttribute('aria-checked'), 'true');
+  await page.getByRole('button', { name: 'Mark all as read' }).click();
+  assert.ok(await page.getByRole('button', { name: 'All messages read' }).isDisabled());
   const cardPublished = catalog.some(entry => entry.group === 'Components' && entry.slug === 'card');
   const cardSection = page.getByRole('region', { name: 'Card', exact: true });
   if (cardPublished) {
+    await page.goto(new URL('/card/', demo).href);
     await cardSection.waitFor({ timeout: 3000 });
     assert.match(await cardSection.locator('[data-install-command]').innerText(), /\/card#[a-f0-9]{40}$/);
     await cardSection.getByRole('heading', { name: 'Type specimen' }).waitFor();
