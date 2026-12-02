@@ -1,0 +1,100 @@
+.frame {
+  min-width: 0;
+  border: 1px solid hsl(var(--border));
+}
+.preview {
+  display: flex;
+  align-items: center;
+  justify-content: safe center;
+  min-height: 12rem;
+  padding: 2rem;
+  overflow-x: auto;
+  background: hsl(var(--muted) / 0.45);
+}
+.preview > * {
+  flex-shrink: 0;
+}
+.controls {
+  padding: 1.5rem;
+  border-top: 1px solid hsl(var(--border));
+}
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.75rem 1rem;
+  border-top: 1px solid hsl(var(--border));
+  border-bottom: 1px solid hsl(var(--border));
+  background: hsl(var(--muted));
+  font-size: 0.75rem;
+}
+.toolbar button {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.frame button:focus-visible,
+.source:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+.source {
+  overflow-x: auto;
+  padding: 1rem;
+  font-size: 0.8125rem;
+  line-height: 1.75;
+  background: hsl(var(--background));
+}
+.source pre {
+  margin: 0;
+  tab-size: 2;
+}
+.source :global(.token.keyword),
+.source :global(.token.tag) {
+  color: #7140a0;
+}
+.source :global(.token.string),
+.source :global(.token.attr-value) {
+  color: #246333;
+}
+.source :global(.token.function),
+.source :global(.token.attr-name) {
+  color: #914311;
+}
+.source :global(.token.comment) {
+  color: #626262;
+}
+:global(.dark) .source :global(.token.keyword),
+:global(.dark) .source :global(.token.tag) {
+  color: #d3aeff;
+}
+:global(.dark) .source :global(.token.string),
+:global(.dark) .source :global(.token.attr-value) {
+  color: #a5d6a7;
+}
+:global(.dark) .source :global(.token.function),
+:global(.dark) .source :global(.token.attr-name) {
+  color: #ffd38a;
+}
+:global(.dark) .source :global(.token.comment) {
+  color: #b0aaa6;
+}
+.excerpt {
+  border-top: 1px dashed hsl(var(--border));
+  padding: 0.75rem 1rem;
+  font-size: 0.75rem;
+}
+.feedback {
+  min-height: 2.5rem;
+  padding: 0.5rem 1rem;
+  font-size: 0.75rem;
+}
+@media (max-width: 480px) {
+  .preview {
+    padding: 1rem;
+  }
+  .controls {
+    padding: 1rem;
+  }
+}

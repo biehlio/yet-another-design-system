@@ -1,6 +1,7 @@
 import type { Meta, StoryObj } from '@storybook/nextjs-vite';
 import { expect, fn, userEvent, within } from 'storybook/test';
 import { Button } from '@/components/ui/button';
+import { ButtonPlayground } from '@/components/button-playground';
 
 const meta = {
   title: 'Components/Button',
@@ -66,3 +67,24 @@ export const VariantsAndSizes: Story = {
 };
 
 export const Dark: Story = { ...VariantsAndSizes, globals: { theme: 'dark' } };
+
+export const Playground: Story = {
+  render: () => <div className="w-full max-w-3xl"><ButtonPlayground /></div>,
+  parameters: { controls: { disable: true } },
+  play: async ({ canvasElement }) => {
+    const canvas = within(canvasElement);
+    const preview = within(canvas.getByRole('region', { name: 'Live preview' }));
+    await userEvent.clear(canvas.getByRole('textbox', { name: 'Label' }));
+    await userEvent.type(canvas.getByRole('textbox', { name: 'Label' }), 'Save draft');
+    await userEvent.selectOptions(canvas.getByRole('combobox', { name: 'Icon placement' }), 'only');
+    await expect(preview.getByRole('button', { name: 'Save draft' })).toHaveAccessibleName('Save draft');
+    await expect(preview.getByRole('button').textContent).toBe('');
+    await userEvent.click(canvas.getByRole('checkbox', { name: 'Disabled' }));
+    await expect(preview.getByRole('button')).toBeDisabled();
+    await userEvent.click(canvas.getByRole('button', { name: 'Expand source' }));
+    await expect(canvas.getByRole('region', { name: 'React source' })).toHaveTextContent('aria-label={"Save draft"}');
+    await userEvent.click(canvas.getByRole('button', { name: 'Reset playground' }));
+    await expect(preview.getByRole('button', { name: 'Add item' })).toBeEnabled();
+    await expect(canvas.getByRole('combobox', { name: 'Icon placement' })).toHaveValue('none');
+  },
+};

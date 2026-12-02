@@ -5,7 +5,7 @@ const base = process.argv[2];
 if (!base) throw new Error('Pass the built Storybook base URL');
 const index = await (await fetch(new URL('/index.json', base))).json();
 const required = {
-  'components-button': ['primary', 'secondary', 'outline', 'ghost', 'link', 'destructive', 'small', 'large', 'icon', 'disabled', 'keyboard-focus', 'variants-and-sizes', 'dark'],
+  'components-button': ['primary', 'secondary', 'outline', 'ghost', 'link', 'destructive', 'small', 'large', 'icon', 'disabled', 'keyboard-focus', 'variants-and-sizes', 'dark', 'playground'],
   'components-card': ['composed', 'header-and-content', 'content-only', 'dark'],
   'components-switch': ['off', 'on', 'disabled-off', 'disabled-on', 'keyboard-focus', 'uncontrolled', 'dark'],
   'examples-notification-card': ['default', 'dark', 'interaction', 'keyboard'],

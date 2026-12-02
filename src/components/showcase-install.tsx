@@ -2,7 +2,7 @@
 
 import { useState } from 'react';
 
-export function ShowcaseInstall({ item, snippet }: { item: 'button' | 'card' | 'switch'; snippet: string }) {
+export function ShowcaseInstall({ item, snippet }: { item: 'button' | 'card' | 'switch'; snippet?: string }) {
   const [notice, setNotice] = useState('');
   const command = `pnpm dlx shadcn@4.23.1 add biehlio/yet-another-design-system/${item}#${process.env.YADS_REGISTRY_REVISION}`;
   async function copy() {
@@ -19,7 +19,7 @@ export function ShowcaseInstall({ item, snippet }: { item: 'button' | 'card' | '
       <button className="underline underline-offset-4" onClick={copy}>Copy command</button>
       <span className="ml-2 text-sm" role="status">{notice}</span>
     </div>
-    <h2 className="text-lg font-semibold">Use in React</h2>
-    <pre className="overflow-auto border p-3 text-sm"><code>{snippet}</code></pre>
+    {snippet !== undefined && <><h2 className="text-lg font-semibold">Use in React</h2>
+      <pre className="overflow-auto border p-3 text-sm"><code>{snippet}</code></pre></>}
   </>;
 }

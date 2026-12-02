@@ -1,0 +1,9 @@
+import { createRoot } from 'react-dom/client';
+import Example from './copied-example';
+import IconExample from './copied-icon-example';
+import './styles.css';
+
+createRoot(document.getElementById('root')!).render(<main>
+  <section aria-label="Copied text example"><Example /></section>
+  <section aria-label="Copied icon example"><IconExample /></section>
+</main>);
