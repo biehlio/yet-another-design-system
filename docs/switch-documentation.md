@@ -1,5 +1,10 @@
 # Switch documentation integration (#32)
 
+Historical slice record. The complete integrated reader journey and final commands/
+evidence are in [Switch parity verification](switch-parity-verification.md) (#36).
+The shared interfaces below remain applicable; gallery/forms/references are now
+implemented, not outstanding scope.
+
 This slice of #26 adds the controlled opening playground, installation/resources
 and initial section navigation. Gallery, forms, customization and full references
 remain separate tickets. The Switch wrapper, public API and audited scoped CSS
