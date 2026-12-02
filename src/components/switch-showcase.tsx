@@ -1,11 +1,20 @@
 import { DocumentationPage } from '@/components/docs/documentation-page';
 import { SwitchPlayground } from '@/components/switch-playground';
+import { SwitchGallery } from '@/components/switch-gallery';
 import { ShowcaseInstall } from '@/components/showcase-install';
 import styles from '@/components/docs/documentation-page.module.css';
 
 const sections = [
   ['switch-introduction', 'Introduction'],
   ['switch-playground', 'Usage playground'],
+  ['switch-states', 'State comparison'],
+  ['switch-label-description', 'Label and description'],
+  ['switch-accessible-name', 'Visually unlabeled'],
+  ['switch-label-position', 'Label placement'],
+  ['switch-controlled', 'Controlled state'],
+  ['switch-uncontrolled', 'Uncontrolled initialization'],
+  ['switch-groups', 'Settings groups'],
+  ['switch-customization', 'Customization'],
   ['switch-installation', 'Installation'],
 ] as const;
 const revision = `https://github.com/biehlio/yet-another-design-system/blob/${process.env.YADS_REGISTRY_REVISION}`;
@@ -38,6 +47,7 @@ export function SwitchShowcase() {
         </p>
       </header>
       <SwitchPlayground />
+      <SwitchGallery />
       <section
         id="switch-installation"
         tabIndex={-1}
