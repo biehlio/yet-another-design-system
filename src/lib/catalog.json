@@ -28,5 +28,10 @@
     "group": "Components",
     "name": "Dropdown Menu",
     "slug": "dropdown-menu"
+  },
+  {
+    "group": "Components",
+    "name": "Input",
+    "slug": "input"
   }
 ]
