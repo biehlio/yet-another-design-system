@@ -44,7 +44,7 @@ pnpm seed
 pnpm dev
 ```
 
-Open <http://127.0.0.1:3001/admin> and create your first local user. Seed imports missing slugs from the checked-in snapshot; it does not overwrite existing entries. The starter catalog contains Colors, Button, Card and Switch. These are navigation entries for the current demo, not a list of released registry packages.
+Open <http://127.0.0.1:3001/admin> and create your first local user. Seed imports missing slugs from the checked-in snapshot; it does not overwrite existing entries. The starter catalog comes from the checked-in catalog snapshot. These are navigation entries for the current showcase, not a list of released registry packages.
 
 Edit **Catalog** entries (name, unique slug, group and position) and check **Published** on those to include. To update the showcase, run from the repo root:
 
@@ -95,6 +95,34 @@ Installation includes scoped typography and fonts with no theme step or Radix
 dependency. See [Label verification](docs/label-documentation.md) for the native
 primitive choice and the self-hosting browser/installed-registry checks.
 
+## Checkbox documentation
+
+`/checkbox/` uses the shared `DocumentationPage` shell with Button and Switch:
+a live controlled playground,
+revision-pinned installation, indeterminate select-all, native form/disabled
+examples, customization, accessibility and API reference, with responsive section
+navigation. Copy source includes complete installed-path React modules. Checkbox
+ships scoped light/dark CSS and individual Radix Checkbox + clsx dependencies;
+no global theme, Label or icon package is required. See
+[Checkbox verification](docs/checkbox-documentation.md) for exact browser,
+Storybook and fresh-registry consumer commands and the upstream external-form
+reset limitation. Nested-form reset is supported and verified.
+
+## Input documentation
+
+`/input/` includes a labeled live email playground, native disabled/readOnly and
+invalid states, helper/error associations, uncontrolled form submission/reset,
+scoped CSS customization, accessible API tables and responsive section navigation.
+Input is an independent registry item: its native props/ref, stylesheet and font
+install without another primitive, Tailwind or global theme CSS. Copy source
+contains complete installed-path modules. **Components / Input** in Storybook
+covers controlled edits, keyboard/ref focus, disabled/readOnly, errors and forms.
+
+See [Input verification](docs/input-documentation.md) for reproduction and delivery
+caveats. After building, run `pnpm test:input`, `pnpm test:input:registry` and
+`pnpm test:input:storybook`; these tests allocate their own ephemeral loopback
+servers and close only their own listeners.
+
 ## Storybook reference
 
 Figma work is deferred for the current release (issues #9, #15, #16 and #17). Storybook documents code-side appearance and behavior; it is not a claim of Figma parity and has no placeholder design links.
@@ -105,6 +133,7 @@ Run `pnpm dev:local` and open its printed Storybook URL, or run Storybook separa
 - **Components / Card**: composed, header/content and content-only surfaces, without artificial interactive states.
 - **Components / Switch**: labeled on/off, both disabled states, uncontrolled usage and a keyboard-focus check. Controls and checked state stay in sync.
 - **Components / Label**: native input association, click/keyboard focus, required/helper text, customization, native props/ref and fixed dark reference.
+- **Components / Checkbox**: checked/unchecked/indeterminate, all disabled states, uncontrolled and keyboard usage, select-all, native forms, customization and a scoped Dark reference. Controls update the real state; native labels need no other registry item.
 - **Examples / Notification Card**: the actual landing demo, with pointer and keyboard interaction stories covering read/reset and focus handoff. It is not an installable registry item.
 
 Use the **Theme** toolbar for light/dark. Each component also has a fixed **Dark** reference story. Themes are scoped per canvas so a Dark story does not recolor its neighbors in autodocs. Preview typography is loaded from the checked-in dependency rather than Google Fonts. Open the interaction stories in Canvas to run their `play` assertions.

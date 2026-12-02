@@ -21,6 +21,16 @@
   },
   {
     "group": "Components",
+    "name": "Checkbox",
+    "slug": "checkbox"
+  },
+  {
+    "group": "Components",
+    "name": "Input",
+    "slug": "input"
+  },
+  {
+    "group": "Components",
     "name": "Label",
     "slug": "label"
   }
