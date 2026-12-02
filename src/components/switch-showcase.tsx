@@ -1,5 +1,6 @@
 import { DocumentationPage } from '@/components/docs/documentation-page';
 import { SwitchPlayground } from '@/components/switch-playground';
+import { SwitchFormExamples } from '@/components/switch-form-examples';
 import { ShowcaseInstall } from '@/components/showcase-install';
 import styles from '@/components/docs/documentation-page.module.css';
 
@@ -7,6 +8,8 @@ const sections = [
   ['switch-introduction', 'Introduction'],
   ['switch-playground', 'Usage playground'],
   ['switch-installation', 'Installation'],
+  ['switch-submission', 'Native form submission'],
+  ['switch-required', 'Required validation'],
 ] as const;
 const revision = `https://github.com/biehlio/yet-another-design-system/blob/${process.env.YADS_REGISTRY_REVISION}`;
 const source = `${revision}/src/components/ui`;
@@ -71,6 +74,7 @@ export function SwitchShowcase() {
           <code>defaultChecked</code> only initializes an uncontrolled switch.
         </p>
       </section>
+      <SwitchFormExamples />
     </DocumentationPage>
   );
 }
