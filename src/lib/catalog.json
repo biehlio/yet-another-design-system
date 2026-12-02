@@ -23,5 +23,10 @@
     "group": "Components",
     "name": "Dialog",
     "slug": "dialog"
+  },
+  {
+    "group": "Components",
+    "name": "Dropdown Menu",
+    "slug": "dropdown-menu"
   }
 ]
