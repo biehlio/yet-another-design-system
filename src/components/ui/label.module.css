@@ -1,0 +1,9 @@
+.label {
+  --yads-label-color: #121212;
+  color: var(--yads-label-color);
+  font: 500 .875rem/1.5 'JetBrains Mono Variable', monospace;
+  border-radius: 0;
+}
+:global(.dark) .label {
+  --yads-label-color: #eeeee2;
+}

@@ -113,6 +113,16 @@ caveats. After building, run `pnpm test:input`, `pnpm test:input:registry` and
 `pnpm test:input:storybook`; these tests allocate their own ephemeral loopback
 servers and close only their own listeners.
 
+## Label documentation
+
+`/label/` follows the Button reader layout with a live native-input example,
+revision-pinned resources/install command, required/helper-text and customization
+examples, accessibility/API reference and responsive section navigation. Label
+forwards native label props and refs; it has no input-state or variant API.
+Installation includes scoped typography and fonts with no theme step or Radix
+dependency. See [Label verification](docs/label-documentation.md) for the native
+primitive choice and the self-hosting browser/installed-registry checks.
+
 ## Storybook reference
 
 Figma work is deferred for the current release (issues #9, #15, #16 and #17). Storybook documents code-side appearance and behavior; it is not a claim of Figma parity and has no placeholder design links.
@@ -123,6 +133,7 @@ Run `pnpm dev:local` and open its printed Storybook URL, or run Storybook separa
 - **Components / Card**: composed, header/content and content-only surfaces, without artificial interactive states.
 - **Components / Switch**: labeled on/off, both disabled states, uncontrolled usage and a keyboard-focus check. Controls and checked state stay in sync.
 - **Components / Dialog**: information, keyboard focus trap/return, controlled local confirmation, scoped Dark, long content and initially-open references. See [Dialog documentation and verification](docs/dialog-documentation.md) for installation and focused browser/registry checks.
+- **Components / Label**: native input association, click/keyboard focus, required/helper text, customization, native props/ref and fixed dark reference.
 - **Examples / Notification Card**: the actual landing demo, with pointer and keyboard interaction stories covering read/reset and focus handoff. It is not an installable registry item.
 
 Use the **Theme** toolbar for light/dark. Each component also has a fixed **Dark** reference story. Themes are scoped per canvas so a Dark story does not recolor its neighbors in autodocs. Preview typography is loaded from the checked-in dependency rather than Google Fonts. Open the interaction stories in Canvas to run their `play` assertions.
