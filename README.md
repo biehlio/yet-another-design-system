@@ -93,6 +93,7 @@ Run `pnpm dev:local` and open its printed Storybook URL, or run Storybook separa
 - **Components / Button**: six variants, four sizes, accessible icon button, disabled and keyboard-focus checks, variant/size matrix, playground and loading lifecycle. Controls change the actual component props. **Button Gallery** and **Button Links** provide focused comparison/customization and direct-anchor/pending/Slot interaction stories.
 - **Components / Card**: composed, header/content and content-only surfaces, without artificial interactive states.
 - **Components / Switch**: labeled on/off, both disabled states, uncontrolled usage and a keyboard-focus check. Controls and checked state stay in sync.
+- **Components / Dialog**: information, keyboard focus trap/return, controlled local confirmation, scoped Dark, long content and initially-open references. See [Dialog documentation and verification](docs/dialog-documentation.md) for installation and focused browser/registry checks.
 - **Examples / Notification Card**: the actual landing demo, with pointer and keyboard interaction stories covering read/reset and focus handoff. It is not an installable registry item.
 
 Use the **Theme** toolbar for light/dark. Each component also has a fixed **Dark** reference story. Themes are scoped per canvas so a Dark story does not recolor its neighbors in autodocs. Preview typography is loaded from the checked-in dependency rather than Google Fonts. Open the interaction stories in Canvas to run their `play` assertions.
