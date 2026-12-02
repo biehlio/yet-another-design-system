@@ -1,8 +1,19 @@
 import Link from 'next/link';
 import { DialogPlayground, DialogConfirmationExample } from '@/components/dialog-examples';
-import { DialogPageNavigation } from '@/components/docs/dialog-page-navigation';
+import { DocumentationPage } from '@/components/docs/documentation-page';
 import { ShowcaseInstall } from '@/components/showcase-install';
-import styles from '@/components/docs/button-page.module.css';
+import styles from '@/components/docs/documentation-page.module.css';
+
+const sections = [
+  ['dialog-introduction', 'Introduction'],
+  ['dialog-playground', 'Usage playground'],
+  ['dialog-installation', 'Installation'],
+  ['dialog-confirmation', 'Controlled confirmation'],
+  ['dialog-customization', 'Customization'],
+  ['dialog-accessibility', 'Accessibility'],
+  ['dialog-api', 'API reference'],
+  ['dialog-responsive', 'Responsive behavior'],
+] as const;
 
 const revision = `https://github.com/biehlio/yet-another-design-system/blob/${process.env.YADS_REGISTRY_REVISION}`;
 const source = `${revision}/src/components/ui`;
@@ -19,9 +30,8 @@ const props = [
 ] as const;
 
 export function DialogShowcase() {
-  return <section id="dialog" aria-labelledby="dialog-title" className={styles.page}>
-    <DialogPageNavigation />
-    <div className={styles.content}>
+  return (
+    <DocumentationPage id="dialog" sections={sections}>
       <header id="dialog-introduction" tabIndex={-1} className="space-y-4">
         <p className="text-xs uppercase tracking-widest">Components / Dialog</p>
         <h1 id="dialog-title" className="text-5xl font-bold tracking-tight"><a href="#dialog-introduction">Dialog</a></h1>
@@ -69,6 +79,6 @@ export function DialogShowcase() {
         <h2 id="dialog-responsive-title" className="text-xl font-semibold"><a href="#dialog-responsive">Responsive behavior</a></h2>
         <p>The panel keeps a one-rem viewport gutter, caps height to the dynamic viewport and scrolls internally. Footer actions stack below 480px; long content wraps. Close has a 44px target. Reduced motion removes opening fades. No swipe-to-dismiss gesture is required. On narrow screens the section rail becomes a keyboard-accessible disclosure; Escape closes it and returns focus.</p>
       </section>
-    </div>
-  </section>;
+    </DocumentationPage>
+  );
 }

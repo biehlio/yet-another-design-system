@@ -4,6 +4,16 @@ import { assertDialog } from './dialog-assertions.mjs';
 
 const base = process.argv[2];
 if (!base) throw new Error('Pass a current built showcase URL');
+const sections = [
+  ['dialog-introduction', 'Introduction'],
+  ['dialog-playground', 'Usage playground'],
+  ['dialog-installation', 'Installation'],
+  ['dialog-confirmation', 'Controlled confirmation'],
+  ['dialog-customization', 'Customization'],
+  ['dialog-accessibility', 'Accessibility'],
+  ['dialog-api', 'API reference'],
+  ['dialog-responsive', 'Responsive behavior'],
+];
 const browser = await chromium.launch({ channel: 'chrome' });
 try {
   const context = await browser.newContext({ permissions: ['clipboard-read', 'clipboard-write'], reducedMotion: 'reduce' });
@@ -30,6 +40,10 @@ try {
   await page.keyboard.press('Escape');
   await page.setViewportSize({ width: 1440, height: 900 });
   const rail = page.getByRole('navigation', { name: 'On this page', exact: true });
+  assert.equal(await page.locator('#dialog').getAttribute('aria-labelledby'), 'dialog-title');
+  assert.equal(await page.locator('#dialog-title a').getAttribute('href'), '#dialog-introduction');
+  assert.deepEqual(await rail.getByRole('link').allTextContents(), sections.map(([, label]) => label));
+  assert.deepEqual(await rail.getByRole('link').evaluateAll(links => links.map(link => link.getAttribute('href'))), sections.map(([id]) => `#${id}`));
   for (const link of await rail.getByRole('link').all()) {
     const href = await link.getAttribute('href');
     assert.equal(await page.locator(href).count(), 1, `Section target ${href}`);
@@ -40,6 +54,8 @@ try {
   const menu = page.getByRole('navigation', { name: 'Page sections' });
   const summary = menu.locator('summary');
   await summary.click();
+  assert.deepEqual(await menu.getByRole('link').allTextContents(), sections.map(([, label]) => label));
+  assert.deepEqual(await menu.getByRole('link').evaluateAll(links => links.map(link => link.getAttribute('href'))), sections.map(([id]) => `#${id}`));
   await menu.getByRole('link', { name: 'Accessibility', exact: true }).click();
   assert.equal(await page.locator('#dialog-accessibility').evaluate(el => el === document.activeElement), true);
   assert.equal(await menu.locator('details').getAttribute('open'), null);

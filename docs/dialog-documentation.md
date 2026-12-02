@@ -1,11 +1,13 @@
 # Dialog (#30)
 
-`/dialog/` follows Button's reader layout without changing Button: header and
-revision-pinned resources, editable information playground, installation,
-controlled reversible confirmation, customization, accessibility, API/defaults
-and responsive behavior. It reuses `ExampleFrame` and Button's page CSS; its
-section navigation retains the desktop tracking/mobile disclosure behavior.
-There are two complete, independently copyable examples, not a variant gallery.
+`/dialog/` uses the shared `DocumentationPage` reader shell alongside Button
+and Switch: header and revision-pinned resources, editable information playground,
+installation, controlled reversible confirmation, customization, accessibility,
+API/defaults and responsive behavior. It reuses `ExampleFrame` and
+`documentation-page.module.css`; static Dialog section data feeds the shell's
+shared `PageNavigation` with desktop tracking/mobile disclosure behavior.
+Section IDs, title anchors and order are unchanged. There are two complete,
+independently copyable examples, not a variant gallery.
 
 ## Installed contract
 
