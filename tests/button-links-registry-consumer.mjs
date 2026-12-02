@@ -3,7 +3,7 @@ import { writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { chromium } from 'playwright-core';
 import { assertButtonLinks, linkSections } from './button-links-assertions.mjs';
-import { withFreshButtonRegistry } from './helpers/fresh-button-registry.mjs';
+import { withFreshRegistry } from './helpers/fresh-registry.mjs';
 
 const base = process.argv[2];
 if (!base) throw new Error('Pass the current built documentation URL; verifies LOCAL candidate registry, not unpublished GitHub delivery');
@@ -12,7 +12,7 @@ try {
   const context = await browser.newContext({ permissions: ['clipboard-read', 'clipboard-write'], reducedMotion: 'reduce' });
   const docs = await context.newPage();
   await docs.goto(new URL('/button/', base).href);
-  await withFreshButtonRegistry(async (consumer) => {
+  await withFreshRegistry(async (consumer) => {
     const imports = [];
     const examples = [];
     for (const [id, name] of linkSections) {
