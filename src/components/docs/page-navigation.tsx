@@ -1,30 +1,12 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
-import styles from './button-page.module.css';
+import styles from './documentation-page.module.css';
 
-const sections = [
-  ['button-introduction', 'Introduction'],
-  ['button-playground', 'Usage playground'],
-  ['button-installation', 'Installation'],
-  ['button-variants', 'Variants'],
-  ['button-sizes', 'Sizes'],
-  ['button-icons', 'Leading and trailing icons'],
-  ['button-icon-only', 'Icon only'],
-  ['button-full-width', 'Full width'],
-  ['button-disabled', 'Disabled'],
-  ['loading', 'Static loading'],
-  ['loading-action', 'Interactive loading'],
-  ['button-links', 'Link composition'],
-  ['button-loading-links', 'Pending links'],
-  ['button-customization', 'className customization'],
-  ['button-composition', 'buttonVariants composition'],
-  ['button-accessibility', 'Accessibility'],
-  ['button-api', 'API reference'],
-] as const;
+export type PageSection = readonly [id: string, label: string];
 
 /** Tracks the section at the reading edge, including fragment loads and passive scrolling. */
-export function ButtonPageNavigation() {
+export function PageNavigation({ sections }: { sections: readonly [PageSection, ...PageSection[]] }) {
   const [active, setActive] = useState<string>(sections[0][0]);
   const menu = useRef<HTMLDetailsElement>(null);
   const summary = useRef<HTMLElement>(null);
@@ -77,7 +59,7 @@ export function ButtonPageNavigation() {
       window.removeEventListener('resize', schedule);
       window.removeEventListener('hashchange', schedule);
     };
-  }, []);
+  }, [sections]);
 
   const links = (mobile: boolean) => (
     <ol>
