@@ -85,6 +85,7 @@ function GalleryExample({
   return (
     <section
       id={id}
+      tabIndex={-1}
       aria-labelledby={`${id}-title`}
       className="min-w-0 scroll-mt-24 space-y-4"
     >
@@ -99,7 +100,7 @@ function GalleryExample({
   );
 }
 
-export function ButtonGallery() {
+export function ButtonComparisons() {
   return (
     <div className="min-w-0 space-y-10">
       <GalleryExample
@@ -235,6 +236,18 @@ ${variants.map((variant) => `      <Button variant="${variant}">${variant[0].toU
         why an action is unavailable in nearby text rather than only in a
         tooltip.
       </GalleryExample>
+    </div>
+  );
+}
+
+// Keep the complete gallery available to its existing Storybook reference.
+export function ButtonGallery() {
+  return <div className="min-w-0 space-y-10"><ButtonComparisons /><ButtonCustomization /></div>;
+}
+
+export function ButtonCustomization() {
+  return (
+    <div className="min-w-0 space-y-10">
       <GalleryExample
         id="button-customization"
         title="className customization"

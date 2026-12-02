@@ -16,6 +16,7 @@
     "typecheck": "next typegen && tsc --noEmit",
     "test:smoke": "node tests/demo-smoke.mjs",
     "test:button": "node tests/button-docs-smoke.mjs",
+    "test:button:page": "node tests/button-page-smoke.mjs",
     "test:button:registry": "node tests/button-registry-consumer.mjs",
     "test:switch": "node tests/switch-smoke.mjs",
     "test:theme": "node tests/theme-hydration.mjs",

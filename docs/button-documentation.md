@@ -1,37 +1,73 @@
-# Button documentation development
+# Button documentation
 
-Issue #20 supplies the opening playground and preview/source frame for the
-Button documentation-parity work in #19. Issue #22 adds native-button loading,
-its playground control, static and interactive examples, and installed-consumer
-verification. It also fixes #20's blank-label accessible-name review finding.
-Issue #23 adds safe direct-anchor composition and pending anchors, plus complete
-copyable link examples. See `button-links.md` for its contract and verification.
+The Button page completes the agreed documentation-parity coverage in #19,
+through the playground/frame (#20), comparisons/customization (#21), loading
+(#22), direct-anchor composition (#23), and integrated navigation/reference (#24).
+Card, Switch and the landing visuals are not migrated. This is coverage/usability
+parity, not HeroUI API compatibility or a measured percentage.
+
+The reader journey is introduction/resources → expanded usage playground →
+installation → comparisons → loading → links → customization → accessibility →
+API/defaults/native attributes. Every section has a direct heading link. A sticky
+desktop rail tracks the reading edge; below 1280px, a compact native disclosure
+provides the same links, keyboard selection, Escape and destination focus.
+Responsive scroll clearance accounts for the navbar and mobile section menu.
+Fresh fragments realign once after hydration/fonts settle without undoing reader
+interaction. Page-specific CSS keeps the desktop demo 736px wide at the maximum
+site width; code/API tables scroll locally and examples wrap on narrow screens.
+
+Resources and installation use the build's Git revision. There is **no configured
+hosted Storybook**: the explicitly labelled Storybook setup link leads to the
+revision's README instructions, not an invented deployment. Source links lead to
+the actual Button implementation and stylesheet. Public resource availability for
+an unpublished candidate must be rechecked after publication.
+
+See `button-gallery.md` and `button-links.md` for the installed-example contracts,
+and `button-parity-verification.md` for the durable acceptance record.
 
 ## Reproduce verification
 
-Requires Node 24, pnpm 10.30.3, installed repository dependencies, local Chrome
+Requires Node 24, pnpm 10.30.3, `pnpm install --frozen-lockfile`, local Chrome
 (the existing smoke-test convention), and npm registry access for the fresh
 consumer's dependencies. Build and serve the **current candidate**, not an old
-running development server:
+running development server. The ports below are examples: choose free owned
+loopback ports (Python port `0` prints an allocated port) and stop your servers
+afterward:
 
 ```sh
 pnpm build
 python3 -m http.server 3100 --bind 127.0.0.1 --directory out
 # In another terminal:
+pnpm test:button:page http://127.0.0.1:3100
 pnpm test:button http://127.0.0.1:3100
+node tests/button-gallery-smoke.mjs http://127.0.0.1:3100
+node tests/button-links-smoke.mjs http://127.0.0.1:3100
 pnpm test:button:registry http://127.0.0.1:3100
+node tests/button-gallery-registry-consumer.mjs http://127.0.0.1:3100
+node tests/button-links-registry-consumer.mjs http://127.0.0.1:3100
 pnpm typecheck
 pnpm lint
 pnpm build-storybook
 python3 -m http.server 6106 --bind 127.0.0.1 --directory storybook-static
 # In another terminal:
 pnpm test:storybook http://127.0.0.1:6106
+node tests/button-gallery-storybook.mjs http://127.0.0.1:6106
+node tests/button-links-storybook.mjs http://127.0.0.1:6106
 pnpm test:smoke http://127.0.0.1:3100 http://127.0.0.1:6106
 pnpm test:switch http://127.0.0.1:3100
 pnpm test:landing http://127.0.0.1:3100
 pnpm test:theme http://127.0.0.1:3100
 pnpm test:local
 ```
+
+`test:button:page` checks the complete keyboard reader journey, all heading/TOC
+links, active scroll/history tracking, fresh fragment reloads after hydration,
+mobile disclosure/focus/Escape, API/default/native-attribute and resource targets,
+completed-status wrapping, keyboard-scrollable API tables and light/dark layouts
+at 1440/1024/768/390/320px. Screenshots are
+`/tmp/yads-button-page-{Light,Dark}-{width}.png` (full page),
+`/tmp/yads-button-page-{opening,api}-{Light,Dark}-{width}.png`, and
+`/tmp/yads-button-page-menu-{Light,Dark}-390.png`.
 
 `test:button:registry` creates a disposable Vite consumer from
 `tests/fixtures/button-registry`, copies **actual clipboard snippets** from
@@ -114,7 +150,13 @@ retain a passing consumer as well. Browser screenshots go to
   that breaks server-side `buttonVariants()` calls. Both internal files are
   registered with matching collision-safe names. Slot behavior lives only in
   the client implementation, preserving this boundary and loading tests.
-- `ButtonShowcase` remains a server component and composes the client playground
-  with installation. `ShowcaseInstall` accepts an optional snippet: Button omits
-  it because its source lives in the frame; Card and Switch still pass theirs
-  and retain their existing rendering and copy behavior.
+- `ButtonShowcase` remains a server component. `ButtonComparisons` and
+  `ButtonCustomization` let the integrated page place customization after links;
+  `ButtonGallery` still combines all eight examples for its existing Storybook
+  reference. Their IDs and section names are unchanged. `ButtonReference` is
+  server-rendered; only navigation tracking/disclosure and existing demos need
+  client state. No documentation platform or route migration is introduced.
+- `ShowcaseInstall` accepts an optional snippet and heading: Button omits the
+  snippet because its source lives in the frame and supplies its linked
+  Installation heading. Card and Switch retain their defaults, existing rendering
+  and copy behavior.

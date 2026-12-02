@@ -8,7 +8,7 @@ const linksSource = `import { Button } from "@/components/ui/yads-button";
 
 export default function Example() {
   return (
-    <div style={{ display: "flex", flexWrap: "wrap", gap: 16 }}>
+    <div style={{ display: "flex", flexWrap: "wrap", gap: 16, width: "100%" }}>
       <Button asChild><a href="#button-link-destination">Visit destination</a></Button>
       <Button asChild disabled><a href="#button-link-destination">Unavailable destination</a></Button>
       <p id="button-link-destination">Link destination</p>
@@ -61,7 +61,7 @@ export function ButtonPendingLink() {
 
 export function ButtonLinkExamples() {
   return <>
-    <section id="button-links" aria-labelledby="button-links-title" className="min-w-0 scroll-mt-24 space-y-4">
+    <section id="button-links" tabIndex={-1} aria-labelledby="button-links-title" className="min-w-0 scroll-mt-24 space-y-4">
       <h2 id="button-links-title" className="text-xl font-semibold">
         <a href="#button-links" className="underline-offset-4 hover:underline">Link composition</a>
       </h2>
@@ -78,14 +78,14 @@ export function ButtonLinkExamples() {
         nested Slot or custom component that could override the blocking props.
       </p>
       <ExampleFrame source={linksSource} preview={
-        <div style={{ display: 'flex', flexWrap: 'wrap', gap: 16 }}>
+        <div style={{ display: 'flex', flexWrap: 'wrap', gap: 16, width: '100%' }}>
           <Button asChild><a href="#button-link-destination">Visit destination</a></Button>
           <Button asChild disabled><a href="#button-link-destination">Unavailable destination</a></Button>
           <p id="button-link-destination">Link destination</p>
         </div>
       } />
     </section>
-    <section id="button-loading-links" aria-labelledby="button-loading-links-title" className="min-w-0 scroll-mt-24 space-y-4">
+    <section id="button-loading-links" tabIndex={-1} aria-labelledby="button-loading-links-title" className="min-w-0 scroll-mt-24 space-y-4">
       <h2 id="button-loading-links-title" className="text-xl font-semibold">
         <a href="#button-loading-links" className="underline-offset-4 hover:underline">Pending links</a>
       </h2>

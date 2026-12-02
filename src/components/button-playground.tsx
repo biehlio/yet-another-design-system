@@ -74,10 +74,10 @@ export default function Example() {
   const fieldClass =
     'mt-2 block w-full min-w-0 border bg-background p-2 text-sm';
   return (
-    <section aria-labelledby={titleId} className="min-w-0 space-y-4">
+    <section id="button-playground" tabIndex={-1} aria-labelledby={titleId} className="min-w-0 space-y-4">
       <div className="flex flex-wrap items-baseline justify-between gap-2">
         <h2 id={titleId} className="text-xl font-semibold">
-          Usage playground
+          <a href="#button-playground" className="underline-offset-4 hover:underline">Usage playground</a>
         </h2>
         <span className="text-xs">Configure. Preview. Copy.</span>
       </div>

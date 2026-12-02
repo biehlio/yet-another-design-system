@@ -30,7 +30,7 @@ export default function Example() {
   }
 
   return (
-    <div>
+    <div style={{ width: "100%" }}>
       <Button type="button" loading={loading} onClick={save}>
         Save changes
       </Button>
@@ -57,7 +57,7 @@ export function ButtonLoadingAction() {
   }
 
   return (
-    <div>
+    <div style={{ width: "100%" }}>
       <Button type="button" loading={loading} onClick={save}>
         Save changes
       </Button>
@@ -73,7 +73,7 @@ export function ButtonLoadingAction() {
 export function ButtonLoadingExamples() {
   return (
     <>
-      <section id="loading" aria-labelledby="loading-title" className="min-w-0 scroll-mt-24 space-y-4">
+      <section id="loading" tabIndex={-1} aria-labelledby="loading-title" className="min-w-0 scroll-mt-24 space-y-4">
         <h2 id="loading-title" className="text-xl font-semibold">
           <a href="#loading" className="underline-offset-4 hover:underline">Static loading</a>
         </h2>
@@ -94,7 +94,7 @@ export function ButtonLoadingExamples() {
         </p>
         <ExampleFrame source={staticSource} preview={<Button loading>Save changes</Button>} />
       </section>
-      <section id="loading-action" aria-labelledby="loading-action-title" className="min-w-0 scroll-mt-24 space-y-4">
+      <section id="loading-action" tabIndex={-1} aria-labelledby="loading-action-title" className="min-w-0 scroll-mt-24 space-y-4">
         <h2 id="loading-action-title" className="text-xl font-semibold">
           <a href="#loading-action" className="underline-offset-4 hover:underline">Interactive loading</a>
         </h2>

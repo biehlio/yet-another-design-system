@@ -1,11 +1,13 @@
 # Button comparison gallery (#21)
 
-`ButtonGallery` is a separate server-renderable module composed after installation
-by `ButtonShowcase`. It uses the existing `ExampleFrame`; only source expansion
-and clipboard feedback require client state. Loading and link composition belong
-to other slices. No Button core, stylesheet, playground, Card or Switch changes
-are required by this gallery. Integrated loading and link sections follow it;
-see `button-documentation.md` and `button-links.md` for their contracts/checks.
+`ButtonGallery` is a server-renderable module using the existing `ExampleFrame`;
+only source expansion and clipboard feedback require client state. It retains
+all eight examples for its Storybook reference. The integrated `ButtonShowcase`
+places `ButtonComparisons` after installation and `ButtonCustomization` after
+loading/links, without changing the example IDs, names or source. No Button core,
+stylesheet, playground, Card or Switch changes are required by this gallery.
+See `button-documentation.md` for the integrated navigation/reference journey
+and full verification commands, and `button-links.md` for the link contract.
 
 ## Section integration
 

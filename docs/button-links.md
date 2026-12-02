@@ -93,5 +93,8 @@ publication. Scratch files are retained on failure or with `YADS_KEEP_CONSUMER=1
 Screenshots: `/tmp/yads-button-links-{Light,Dark}-{1440,390,320}.png`,
 `/tmp/yads-button-links-storybook-{light,dark}-{1280,390,320}.png`, and
 `/tmp/yads-button-links-consumer-{light,dark}-{1280,390,320}.png`.
-See `button-documentation.md` and `button-gallery.md` for integrated regression
-and unaffected-page commands. Card and Switch are not migrated.
+See `button-documentation.md` for the integrated TOC/mobile/fragment/reference
+browser journey, all regression commands and `button-parity-verification.md`
+for the acceptance record. Link groups now fill their preview container so they
+wrap rather than scroll at narrow widths; copied source uses the same layout.
+Card and Switch are not migrated.
