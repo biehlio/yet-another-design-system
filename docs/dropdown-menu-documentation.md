@@ -152,8 +152,26 @@ single target. The correction uses Slottable to identify the caller element and
 retains the sibling decoration, child/wrapper props, and composed refs. Radix Slot
 is now an explicit registry dependency and fresh-install manifest assertion.
 The installed-consumer fixture and focused assertions exercise all three forms
-in each theme. The original candidate record above predates this fix; the new
-browser regression remains unverified until the queued exclusive validation slot.
+in each theme. The original candidate record above predates this fix.
+
+Correction commit `ce2e394` passed independent source re-review (P1 cleared, no
+new findings). Focused validation ran serially under an exclusive slot:
+
+- `pnpm lint` and `pnpm typecheck` — passed before committing the correction.
+- Installed Slot `1.5.0` SSR probe — passed Slottable recognition, leading/trailing
+  decoration and caller prop/class composition. The consumer template also passed
+  a semantic typecheck against the public local API with only its import alias
+  substituted in memory.
+- `pnpm build` — passed from the committed correction.
+- `pnpm test:dropdown-menu:registry http://127.0.0.1:55291` — passed fresh real
+  registry install, TypeScript/Vite builds, all copied examples, and all three
+  `asChild` DOM/ref/props/keyboard/state/submenu regressions in both themes.
+- `pnpm test:dropdown-menu http://127.0.0.1:55291` — passed page coverage and the
+  existing ordinary theme-menu pointer/keyboard regression.
+
+No runtime source changes were needed after these checks. All owned browsers,
+consumer Vite and static-server processes were stopped; the slot was released.
+Broad previously passing suites were not needlessly rerun for this focused fix.
 
 These checks validate the **local candidate**, not an unpublished GitHub-pinned
 revision. Install/source/setup links use the build’s Git SHA; rebuild from the
