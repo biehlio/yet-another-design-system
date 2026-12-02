@@ -62,16 +62,17 @@ try {
       assert.match(await section.locator('[data-install-command]').innerText(), new RegExp(`/${slug}#[a-f0-9]{40}$`));
       await section.getByRole('button', { name: 'Copy command' }).click();
       assert.equal(await page.evaluate(() => navigator.clipboard.readText()), await section.locator('[data-install-command]').innerText());
-      await section.getByRole('heading', { name: 'Use in React' }).waitFor();
-      assert.match(await section.locator('pre').innerText(), new RegExp(`@/components/ui/yads-${slug}`));
+      await section.getByRole('heading', { name: slug === 'button' ? 'Usage playground' : 'Use in React' }).waitFor();
+      const example = slug === 'button' ? section.getByRole('region', { name: 'Usage playground' }) : section;
+      const source = slug === 'button' ? example.getByRole('region', { name: 'React source' }).locator('pre') : example.locator('pre');
+      assert.match(await source.innerText(), new RegExp(`@/components/ui/yads-${slug}`));
       if (slug === 'button') {
-        await section.getByLabel('Variant').selectOption('outline');
-        await section.getByLabel('Size').selectOption('icon');
-        assert.match(await section.locator('pre').innerText(), /variant="outline" size="icon"/);
-        await section.getByRole('button', { name: 'Add item' }).click();
-        await section.getByText('Item added.', { exact: true }).waitFor();
-        await section.getByRole('checkbox', { name: 'Disabled' }).check();
-        assert.ok(await section.getByRole('button', { name: 'Add item' }).isDisabled());
+        await example.getByRole('combobox', { name: 'Variant', exact: true }).selectOption('outline');
+        await example.getByRole('combobox', { name: 'Size', exact: true }).selectOption('icon');
+        await example.getByRole('button', { name: 'Expand source' }).click();
+        assert.match(await source.innerText(), /variant="outline"[\s\S]*size="icon"/);
+        await example.getByRole('checkbox', { name: 'Disabled' }).check();
+        assert.ok(await example.getByRole('button', { name: 'Add item' }).isDisabled());
       }
       await page.setViewportSize({ width: 390, height: 844 });
       assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));

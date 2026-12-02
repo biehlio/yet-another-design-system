@@ -1,0 +1,36 @@
+import { useState } from 'react';
+import { createRoot } from 'react-dom/client';
+import { Button } from '@/components/ui/yads-button';
+import Example from './copied-example';
+import IconExample from './copied-icon-example';
+import LoadingExample from './copied-loading-example';
+import LoadingAction from './copied-loading-action';
+import FallbackExamples from './copied-fallbacks';
+import './styles.css';
+
+function NativeLoadingContract() {
+  const [busy, setBusy] = useState(false);
+  const [unavailable, setUnavailable] = useState(false);
+  const [clicks, setClicks] = useState(0);
+  const [submissions, setSubmissions] = useState(0);
+  return <section aria-label="Native loading contract">
+    <form onSubmit={(event) => { event.preventDefault(); setSubmissions((count) => count + 1); }}>
+      <label><input type="checkbox" checked={busy} onChange={(event) => setBusy(event.target.checked)} />Busy</label>
+      <label><input type="checkbox" checked={unavailable} onChange={(event) => setUnavailable(event.target.checked)} />Unavailable</label>
+      <Button type="submit" loading={busy} disabled={unavailable} onClick={() => setClicks((count) => count + 1)}>Submit request</Button>
+    </form>
+    <p role="status">Clicks: {clicks}; submissions: {submissions}</p>
+    <Button type="button" loading={busy} dangerouslySetInnerHTML={{ __html: 'HTML action' }} />
+    <Button asChild loading={busy}><a href="#destination">Destination</a></Button>
+    <p id="destination">Link destination</p>
+  </section>;
+}
+
+createRoot(document.getElementById('root')!).render(<main>
+  <section aria-label="Copied text example"><Example /></section>
+  <section aria-label="Copied icon example"><IconExample /></section>
+  <section aria-label="Copied loading example"><LoadingExample /></section>
+  <section aria-label="Copied loading action"><LoadingAction /></section>
+  <section aria-label="Copied fallback examples"><FallbackExamples /></section>
+  <NativeLoadingContract />
+</main>);

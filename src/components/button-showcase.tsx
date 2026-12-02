@@ -1,34 +1,65 @@
-"use client";
+import { ButtonComparisons, ButtonCustomization } from '@/components/button-gallery';
+import { ButtonLinkExamples } from '@/components/button-link-examples';
+import { ButtonPlayground } from '@/components/button-playground';
+import { ButtonLoadingExamples } from '@/components/button-loading-examples';
+import { ButtonReference } from '@/components/docs/button-reference';
+import { ButtonPageNavigation } from '@/components/docs/button-page-navigation';
+import { ShowcaseInstall } from '@/components/showcase-install';
+import styles from '@/components/docs/button-page.module.css';
 
-import { useState } from "react";
-import { Button } from "@/components/ui/button";
-
-import { ShowcaseInstall } from './showcase-install';
-
-const variants = ["default", "secondary", "outline", "ghost", "link", "destructive"] as const;
-const sizes = ["default", "sm", "lg", "icon"] as const;
+const revision = `https://github.com/biehlio/yet-another-design-system/blob/${process.env.YADS_REGISTRY_REVISION}`;
+const source = `${revision}/src/components/ui`;
 
 export function ButtonShowcase() {
-  const [variant, setVariant] = useState<(typeof variants)[number]>("secondary");
-  const [size, setSize] = useState<(typeof sizes)[number]>("default");
-  const [disabled, setDisabled] = useState(false);
-  const [notice, setNotice] = useState("");
-  const icon = size === "icon";
-  const snippet = `import { Button } from "@/components/ui/yads-button";\n\nexport default function Example() {\n  return <Button variant="${variant}" size="${size}"${disabled ? " disabled" : ""}${icon ? ' aria-label="Add item"' : ''}>${icon ? '+' : 'Add item'}</Button>;\n}`;
   return (
-      <section id="button" aria-labelledby="button-title" className="mx-auto max-w-3xl space-y-6">
-        <h1 id="button-title" className="text-5xl font-bold tracking-tight">Button</h1>
-        <p>One action, six variants. Choose a size and style to get the matching React example.</p>
-        <div className="grid min-h-32 place-items-center border border-border p-8">
-          <Button variant={variant} size={size} disabled={disabled} aria-label={icon ? 'Add item' : undefined} onClick={() => setNotice('Item added.')}>{icon ? '+' : 'Add item'}</Button>
-        </div>
-        <div className="flex flex-wrap items-center gap-4 text-sm">
-          <label>Variant <select className="border bg-background p-1" value={variant} onChange={e => setVariant(variants.find(v => v === e.target.value) ?? 'default')}>{variants.map(v => <option key={v}>{v}</option>)}</select></label>
-          <label>Size <select className="border bg-background p-1" value={size} onChange={e => setSize(sizes.find(v => v === e.target.value) ?? 'default')}>{sizes.map(v => <option key={v}>{v}</option>)}</select></label>
-          <label><input type="checkbox" checked={disabled} onChange={e => setDisabled(e.target.checked)} /> Disabled</label>
-        </div>
-        <ShowcaseInstall item="button" snippet={snippet} />
-        <p className="min-h-5 text-sm" role="status">{notice}</p>
-      </section>
+    <section id="button" aria-labelledby="button-title" className={styles.page}>
+      <ButtonPageNavigation />
+      <div className={styles.content}>
+        <header id="button-introduction" tabIndex={-1} className="space-y-4">
+          <p className="text-xs uppercase tracking-widest">Components / Button</p>
+          <h1 id="button-title" className="text-5xl font-bold tracking-tight">
+            <a href="#button-introduction">Button</a>
+          </h1>
+          <p className="leading-relaxed">
+            One action, six variants. A square, monospaced button for the things
+            you want people to do next. Use a button for actions and a link for
+            navigation.
+          </p>
+          <nav aria-label="Button resources" className={styles.resources}>
+            <a href={`${revision}/README.md#storybook-reference`}>Storybook setup</a>
+            <a href={`${source}/yads-button-client.tsx`}>Component source</a>
+            <a href={`${source}/button.module.css`}>Style source</a>
+          </nav>
+          <p className="text-xs leading-relaxed">
+            Storybook runs locally or as a separately hosted build; no hosted
+            Storybook is configured. Source and setup links match the install revision.
+          </p>
+        </header>
+        <ButtonPlayground />
+        <section id="button-installation" tabIndex={-1} aria-label="Installation" className="space-y-4">
+          <ShowcaseInstall item="button" heading={<a href="#button-installation" className="underline-offset-4 hover:underline">Installation</a>} />
+          <p className="text-sm leading-relaxed">
+            Run this revision-pinned GitHub command in a project configured for
+            shadcn. It installs <code>yads-button</code>, its internal modules and
+            scoped stylesheet, Radix Slot, class-variance-authority and JetBrains
+            Mono. Import <code>{'{ Button, buttonVariants }'}</code> from{' '}
+            <code>@/components/ui/yads-button</code> (adjust the alias to your
+            project). No separate theme install is needed.
+          </p>
+          <p className="text-sm leading-relaxed">
+            Each example’s Copy source includes the complete React module,
+            even when collapsed. Inline SVG icons and recipe CSS are included:
+            no icon package or Tailwind utilities required. Use a client boundary
+            for interactive examples in React Server Component apps;
+            <code> buttonVariants()</code> also works on the server.
+          </p>
+        </section>
+        <ButtonComparisons />
+        <ButtonLoadingExamples />
+        <ButtonLinkExamples />
+        <ButtonCustomization />
+        <ButtonReference />
+      </div>
+    </section>
   );
 }
