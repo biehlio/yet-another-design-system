@@ -4,11 +4,95 @@ import * as React from "react";
 import * as DropdownMenuPrimitive from "@radix-ui/react-dropdown-menu";
 import { Check, ChevronRight, Circle } from "lucide-react";
 
-import { cn } from "@/lib/utils";
+import "@fontsource-variable/jetbrains-mono";
+import styles from "./dropdown-menu.module.css";
 
-const DropdownMenu = DropdownMenuPrimitive.Root;
+function cn(...classes: (string | false | undefined)[]) {
+  return classes.filter(Boolean).join(" ");
+}
 
-const DropdownMenuTrigger = DropdownMenuPrimitive.Trigger;
+const ThemeAnchor = React.createContext<{
+  element: HTMLElement | null;
+  setElement: React.Dispatch<React.SetStateAction<HTMLElement | null>>;
+} | null>(null);
+
+// Portals escape scoped canvases. Resolve the nearest explicit theme at the
+// trigger, not at document.body, and carry it through every submenu portal.
+function usePortalTheme() {
+  const anchor = React.useContext(ThemeAnchor)?.element;
+  const [theme, setTheme] = React.useState<"light" | "dark">();
+  React.useLayoutEffect(() => {
+    const media = window.matchMedia("(prefers-color-scheme: dark)");
+    const ancestors: HTMLElement[] = [];
+    for (let node = anchor; node; node = node.parentElement)
+      ancestors.push(node);
+    function update() {
+      for (const node of ancestors) {
+        const explicit = node.getAttribute("data-theme");
+        if (explicit === "light" || explicit === "dark") {
+          setTheme(explicit);
+          return;
+        }
+        if (node.classList.contains("dark")) {
+          setTheme("dark");
+          return;
+        }
+        if (node.classList.contains("light")) {
+          setTheme("light");
+          return;
+        }
+      }
+      setTheme(media.matches ? "dark" : "light");
+    }
+    update();
+    const observer = new MutationObserver(update);
+    ancestors.forEach((node) =>
+      observer.observe(node, {
+        attributes: true,
+        attributeFilter: ["class", "data-theme"],
+      }),
+    );
+    media.addEventListener("change", update);
+    return () => {
+      observer.disconnect();
+      media.removeEventListener("change", update);
+    };
+  }, [anchor]);
+  return theme;
+}
+
+function DropdownMenu(
+  props: React.ComponentProps<typeof DropdownMenuPrimitive.Root>,
+) {
+  const [element, setElement] = React.useState<HTMLElement | null>(null);
+  const anchor = React.useMemo(() => ({ element, setElement }), [element]);
+  return (
+    <ThemeAnchor.Provider value={anchor}>
+      <DropdownMenuPrimitive.Root {...props} />
+    </ThemeAnchor.Provider>
+  );
+}
+
+const DropdownMenuTrigger = React.forwardRef<
+  React.ElementRef<typeof DropdownMenuPrimitive.Trigger>,
+  React.ComponentPropsWithoutRef<typeof DropdownMenuPrimitive.Trigger>
+>((props, ref) => {
+  const setElement = React.useContext(ThemeAnchor)?.setElement;
+  return (
+    <DropdownMenuPrimitive.Trigger
+      {...props}
+      ref={React.useCallback(
+        (node: HTMLButtonElement | null) => {
+          setElement?.(node);
+          if (typeof ref === "function") return ref(node);
+          if (ref) ref.current = node;
+        },
+        [setElement, ref],
+      )}
+    />
+  );
+});
+DropdownMenuTrigger.displayName = DropdownMenuPrimitive.Trigger.displayName;
 
 const DropdownMenuGroup = DropdownMenuPrimitive.Group;
 
@@ -26,15 +110,11 @@ const DropdownMenuSubTrigger = React.forwardRef<
 >(({ className, inset, children, ...props }, ref) => (
   <DropdownMenuPrimitive.SubTrigger
     ref={ref}
-    className={cn(
-      "flex cursor-default select-none items-center rounded-sm px-2 py-1.5 text-sm outline-none focus:bg-accent data-[state=open]:bg-accent",
-      inset && "pl-8",
-      className,
-    )}
+    className={cn(styles.item, inset && styles.inset, className)}
     {...props}
   >
     {children}
-    <ChevronRight className="ml-auto h-4 w-4" />
+    <ChevronRight className={styles.chevron} aria-hidden="true" />
   </DropdownMenuPrimitive.SubTrigger>
 ));
 DropdownMenuSubTrigger.displayName =
@@ -43,35 +123,37 @@ DropdownMenuSubTrigger.displayName =
 const DropdownMenuSubContent = React.forwardRef<
   React.ElementRef<typeof DropdownMenuPrimitive.SubContent>,
   React.ComponentPropsWithoutRef<typeof DropdownMenuPrimitive.SubContent>
->(({ className, ...props }, ref) => (
-  <DropdownMenuPrimitive.SubContent
-    ref={ref}
-    className={cn(
-      "z-50 min-w-[8rem] overflow-hidden rounded-md border bg-popover p-1 text-popover-foreground shadow-lg data-[state=open]:animate-in data-[state=closed]:animate-out data-[state=closed]:fade-out-0 data-[state=open]:fade-in-0 data-[state=closed]:zoom-out-95 data-[state=open]:zoom-in-95 data-[side=bottom]:slide-in-from-top-2 data-[side=left]:slide-in-from-right-2 data-[side=right]:slide-in-from-left-2 data-[side=top]:slide-in-from-bottom-2",
-      className,
-    )}
-    {...props}
-  />
-));
+>(({ className, ...props }, ref) => {
+  const theme = usePortalTheme();
+  return (
+    <DropdownMenuPrimitive.SubContent
+      data-yads-theme={theme}
+      ref={ref}
+      className={cn(styles.content, className)}
+      {...props}
+    />
+  );
+});
 DropdownMenuSubContent.displayName =
   DropdownMenuPrimitive.SubContent.displayName;
 
 const DropdownMenuContent = React.forwardRef<
   React.ElementRef<typeof DropdownMenuPrimitive.Content>,
   React.ComponentPropsWithoutRef<typeof DropdownMenuPrimitive.Content>
->(({ className, sideOffset = 4, ...props }, ref) => (
-  <DropdownMenuPrimitive.Portal>
-    <DropdownMenuPrimitive.Content
-      ref={ref}
-      sideOffset={sideOffset}
-      className={cn(
-        "z-50 min-w-[8rem] overflow-hidden rounded-md border bg-popover p-1 text-popover-foreground data-[state=open]:animate-in data-[state=closed]:animate-out data-[state=closed]:fade-out-0 data-[state=open]:fade-in-0 data-[state=closed]:zoom-out-95 data-[state=open]:zoom-in-95 data-[side=bottom]:slide-in-from-top-2 data-[side=left]:slide-in-from-right-2 data-[side=right]:slide-in-from-left-2 data-[side=top]:slide-in-from-bottom-2",
-        className,
-      )}
-      {...props}
-    />
-  </DropdownMenuPrimitive.Portal>
-));
+>(({ className, sideOffset = 4, ...props }, ref) => {
+  const theme = usePortalTheme();
+  return (
+    <DropdownMenuPrimitive.Portal>
+      <DropdownMenuPrimitive.Content
+        data-yads-theme={theme}
+        ref={ref}
+        sideOffset={sideOffset}
+        className={cn(styles.content, className)}
+        {...props}
+      />
+    </DropdownMenuPrimitive.Portal>
+  );
+});
 DropdownMenuContent.displayName = DropdownMenuPrimitive.Content.displayName;
 
 const DropdownMenuItem = React.forwardRef<
@@ -82,11 +164,7 @@ const DropdownMenuItem = React.forwardRef<
 >(({ className, inset, ...props }, ref) => (
   <DropdownMenuPrimitive.Item
     ref={ref}
-    className={cn(
-      "relative flex cursor-default select-none items-center rounded-sm px-2 py-1.5 text-sm outline-none transition-colors focus:bg-accent focus:text-accent-foreground data-[disabled]:pointer-events-none data-[disabled]:opacity-50",
-      inset && "pl-8",
-      className,
-    )}
+    className={cn(styles.item, inset && styles.inset, className)}
     {...props}
   />
 ));
@@ -98,16 +176,13 @@ const DropdownMenuCheckboxItem = React.forwardRef<
 >(({ className, children, checked, ...props }, ref) => (
   <DropdownMenuPrimitive.CheckboxItem
     ref={ref}
-    className={cn(
-      "relative flex cursor-default select-none items-center rounded-sm py-1.5 pl-8 pr-2 text-sm outline-none transition-colors focus:bg-accent focus:text-accent-foreground data-[disabled]:pointer-events-none data-[disabled]:opacity-50",
-      className,
-    )}
+    className={cn(styles.item, styles.inset, className)}
     checked={checked}
     {...props}
   >
-    <span className="absolute left-2 flex h-3.5 w-3.5 items-center justify-center">
+    <span className={styles.indicator} aria-hidden="true">
       <DropdownMenuPrimitive.ItemIndicator>
-        <Check className="h-4 w-4" />
+        <Check className={styles.check} />
       </DropdownMenuPrimitive.ItemIndicator>
     </span>
     {children}
@@ -122,15 +197,12 @@ const DropdownMenuRadioItem = React.forwardRef<
 >(({ className, children, ...props }, ref) => (
   <DropdownMenuPrimitive.RadioItem
     ref={ref}
-    className={cn(
-      "relative flex cursor-default select-none items-center rounded-sm py-1.5 pl-8 pr-2 text-sm outline-none transition-colors focus:bg-accent focus:text-accent-foreground data-[disabled]:pointer-events-none data-[disabled]:opacity-50",
-      className,
-    )}
+    className={cn(styles.item, styles.inset, className)}
     {...props}
   >
-    <span className="absolute left-2 flex h-3.5 w-3.5 items-center justify-center">
+    <span className={styles.indicator} aria-hidden="true">
       <DropdownMenuPrimitive.ItemIndicator>
-        <Circle className="h-2 w-2 fill-current" />
+        <Circle className={styles.radio} />
       </DropdownMenuPrimitive.ItemIndicator>
     </span>
     {children}
@@ -146,11 +218,7 @@ const DropdownMenuLabel = React.forwardRef<
 >(({ className, inset, ...props }, ref) => (
   <DropdownMenuPrimitive.Label
     ref={ref}
-    className={cn(
-      "px-2 py-1.5 text-sm font-semibold",
-      inset && "pl-8",
-      className,
-    )}
+    className={cn(styles.label, inset && styles.inset, className)}
     {...props}
   />
 ));
@@ -162,7 +230,7 @@ const DropdownMenuSeparator = React.forwardRef<
 >(({ className, ...props }, ref) => (
   <DropdownMenuPrimitive.Separator
     ref={ref}
-    className={cn("-mx-1 my-1 h-px bg-muted", className)}
+    className={cn(styles.separator, className)}
     {...props}
   />
 ));
@@ -172,12 +240,7 @@ const DropdownMenuShortcut = ({
   className,
   ...props
 }: React.HTMLAttributes<HTMLSpanElement>) => {
-  return (
-    <span
-      className={cn("ml-auto text-xs tracking-widest opacity-60", className)}
-      {...props}
-    />
-  );
+  return <span className={cn(styles.shortcut, className)} {...props} />;
 };
 DropdownMenuShortcut.displayName = "DropdownMenuShortcut";
 

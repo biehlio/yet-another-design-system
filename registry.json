@@ -34,5 +34,15 @@
       {"path": "src/components/ui/switch.tsx", "type": "registry:ui", "target": "@ui/yads-switch.tsx"},
       {"path": "src/components/ui/switch.module.css", "type": "registry:file", "target": "@ui/switch.module.css"}
     ]
+  }, {
+    "name": "dropdown-menu",
+    "type": "registry:ui",
+    "title": "Dropdown Menu",
+    "description": "A square, monospaced action menu with scoped portal themes, checkbox/radio items and submenus.",
+    "dependencies": ["@radix-ui/react-dropdown-menu", "lucide-react@0.577.0", "@fontsource-variable/jetbrains-mono@5.3.0"],
+    "files": [
+      {"path": "src/components/ui/dropdown-menu.tsx", "type": "registry:ui", "target": "@ui/yads-dropdown-menu.tsx"},
+      {"path": "src/components/ui/dropdown-menu.module.css", "type": "registry:file", "target": "@ui/dropdown-menu.module.css"}
+    ]
   }]
 }

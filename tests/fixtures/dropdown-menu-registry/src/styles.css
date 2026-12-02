@@ -1,0 +1,4 @@
+/* No Tailwind or site styles: installed menus must style their own portals. */
+body { margin: 1rem; background: #eeeede; color: #121212; }
+.dark body { background: #0c0a09; color: #fafaf7; }
+main { max-width: 36rem; display: grid; gap: 2rem; }
