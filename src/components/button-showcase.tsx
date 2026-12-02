@@ -1,3 +1,4 @@
+import { ButtonGallery } from '@/components/button-gallery';
 import { ButtonPlayground } from '@/components/button-playground';
 import { ShowcaseInstall } from '@/components/showcase-install';
 
@@ -28,6 +29,7 @@ export function ButtonShowcase() {
           required.
         </p>
       </section>
+      <ButtonGallery />
     </section>
   );
 }
