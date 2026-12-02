@@ -35,6 +35,16 @@
       {"path": "src/components/ui/switch.module.css", "type": "registry:file", "target": "@ui/switch.module.css"}
     ]
   }, {
+    "name": "dialog",
+    "type": "registry:ui",
+    "title": "Dialog",
+    "description": "An accessible modal with a body portal, focus management and scoped light/dark styles.",
+    "dependencies": ["@radix-ui/react-dialog", "@fontsource-variable/jetbrains-mono@5.3.0"],
+    "files": [
+      {"path": "src/components/ui/yads-dialog.tsx", "type": "registry:ui", "target": "@ui/yads-dialog.tsx"},
+      {"path": "src/components/ui/dialog.module.css", "type": "registry:file", "target": "@ui/dialog.module.css"}
+    ]
+  }, {
     "name": "checkbox",
     "type": "registry:ui",
     "title": "Checkbox",
