@@ -1,4 +1,4 @@
-import styles from './button-page.module.css';
+import styles from './documentation-page.module.css';
 
 const props = [
   ['checked', "boolean | 'indeterminate'", 'Not set', 'Controlled state. Pair with onCheckedChange; derive mixed state from child selections.'],

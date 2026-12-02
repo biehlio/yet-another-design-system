@@ -13,9 +13,9 @@ owned root or indicator.
 
 ## Documentation contract
 
-The `/checkbox/` route uses Button's actual documentation layout and shared
-`button-page.module.css`, without changing Button. Its header has revision-matched
-Storybook setup, implementation and stylesheet resources. No hosted Storybook
+The `/checkbox/` route uses the shared `DocumentationPage` shell and
+`documentation-page.module.css`, as do Button and Switch. Its header has
+revision-matched Storybook setup, implementation and stylesheet resources. No hosted Storybook
 is implied. The opening controlled playground supports all three states,
 disabled and reset. Every ExampleFrame copies a **complete** installed-path
 consumer module, including imports, state, native labels and recipe CSS, even
@@ -26,8 +26,11 @@ required/defaultChecked and both disabled states, and className customization.
 Accessibility/API sections explain native labels, Space versus Enter, mixed
 semantics, ref types, defaults, native attributes and form behavior. Desktop
 reading-position tracking and the mobile section disclosure share the same
-heading fragments and keyboard/focus behavior as Button's navigation. Checkbox
-owns its navigation; no Button behavior or shared styling was modified.
+heading fragments and keyboard/focus behavior as Button's navigation. Static
+`checkbox-sections.ts` data supplies the shared `PageNavigation` through
+`DocumentationPage`; Checkbox has no duplicate navigation implementation. Its
+page/title/section anchors and section order are preserved; this migration does
+not change the shared shell, Button or Switch.
 
 The parent inspected Checkbox and examples through shadcn MCP. The current
 first-party `https://ui.shadcn.com/r/styles/new-york-v4/checkbox.json` was also

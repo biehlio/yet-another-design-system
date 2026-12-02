@@ -86,7 +86,8 @@ publishing that revision.
 
 ## Checkbox documentation
 
-`/checkbox/` follows the Button documentation layout: a live controlled playground,
+`/checkbox/` uses the shared `DocumentationPage` shell with Button and Switch:
+a live controlled playground,
 revision-pinned installation, indeterminate select-all, native form/disabled
 examples, customization, accessibility and API reference, with responsive section
 navigation. Copy source includes complete installed-path React modules. Checkbox
