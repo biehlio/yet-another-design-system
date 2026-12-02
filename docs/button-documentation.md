@@ -4,6 +4,8 @@ Issue #20 supplies the opening playground and preview/source frame for the
 Button documentation-parity work in #19. Issue #22 adds native-button loading,
 its playground control, static and interactive examples, and installed-consumer
 verification. It also fixes #20's blank-label accessible-name review finding.
+Issue #23 adds safe direct-anchor composition and pending anchors, plus complete
+copyable link examples. See `button-links.md` for its contract and verification.
 
 ## Reproduce verification
 
@@ -65,7 +67,9 @@ retain a passing consumer as well. Browser screenshots go to
   live-region copy feedback. No Button-specific behavior lives in the frame.
 - Gallery and link examples can put one frame in each labelled section. Repeated
   frame region/button names are intentional: scope queries to that section.
-  Source IDs use `useId`, so multiple frames do not collide.
+  Source IDs use `useId`, so multiple frames do not collide. Frame focus rules
+  apply only to toolbar/controls, leaving preview components' own focus rings
+  intact even while loading text is transparent.
 - `src/components/button-playground.tsx` exports `ButtonPlayground`. Its defaults,
   option state, preview and generated source are colocated. Extend all four
   together with rendered-page, Storybook play and fresh-consumer assertions.
@@ -95,14 +99,21 @@ retain a passing consumer as well. Browser screenshots go to
   React `dangerouslySetInnerHTML` keeps its existing caller-trusted opt-in
   semantics through native prop forwarding; this does not sanitize HTML or make
   untrusted markup safe. The consumer checks this compatibility path with a
-  fixed trusted literal. Reduced motion stops the spinner. `loading` is consumed but ignored with `asChild`;
-  safe disabled-link semantics belong to #23 and are not implemented here.
+  fixed trusted literal. Reduced motion stops the spinner. With `asChild`,
+  disabled/loading link behavior requires one direct semantic `<a>` child.
+  Disabled anchors omit href, expose `aria-disabled` and use `tabIndex=-1`.
+  Pending anchors additionally expose `aria-busy`, retain focus and default to
+  `tabIndex=0` (respecting an explicit author tabIndex); their href is temporarily
+  omitted. Both suppress child and parent click/activation-key handlers.
+  Explicit disabled takes precedence for tab order. Arbitrary custom children
+  and nested Slot children are not guaranteed safe; use the documented direct
+  anchor. Enabled Slot composition remains unchanged.
 - Public `src/components/ui/button.tsx` is a server-neutral re-export. Pure CVA
   definitions live in `yads-button-variants.ts`; interactive Button and its props
   live in `yads-button-client.tsx`. Do not mark the public module `use client`:
   that breaks server-side `buttonVariants()` calls. Both internal files are
-  registered with matching collision-safe names. #23 should edit the client
-  implementation for Slot behavior, preserving this boundary and loading tests.
+  registered with matching collision-safe names. Slot behavior lives only in
+  the client implementation, preserving this boundary and loading tests.
 - `ButtonShowcase` remains a server component and composes the client playground
   with installation. `ShowcaseInstall` accepts an optional snippet: Button omits
   it because its source lives in the frame; Card and Switch still pass theirs

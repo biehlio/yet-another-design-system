@@ -14,6 +14,7 @@
 }
 .button:focus-visible { outline: 2px solid var(--ring); outline-offset: 2px; }
 .button:disabled { pointer-events: none; opacity: .5; }
+.button[aria-disabled="true"]:not([aria-busy="true"]) { cursor: not-allowed; opacity: .5; }
 .default { background: var(--ink); --button-text: var(--paper); color: var(--button-text); }
 .secondary { background: var(--yellow); --button-text: #171717; color: var(--button-text); }
 :global(.dark) .secondary { --button-text: #fafaf7; }

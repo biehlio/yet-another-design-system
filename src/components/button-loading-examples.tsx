@@ -88,8 +88,9 @@ export function ButtonLoadingExamples() {
         <p className="text-sm leading-relaxed">
           Native <code>disabled</code> still takes precedence, including when
           combined with loading: it removes the button from the tab order.
-          Loading is supported only on native buttons; with <code>asChild</code>
-          it is ignored. Use an ordinary button for async actions, not an anchor.
+          Composed anchors also support loading: they keep focus and link
+          semantics while navigation is blocked. See <a href="#button-loading-links" className="underline">Pending links</a>.
+          Use an ordinary button for async actions, not an anchor.
         </p>
         <ExampleFrame source={staticSource} preview={<Button loading>Save changes</Button>} />
       </section>

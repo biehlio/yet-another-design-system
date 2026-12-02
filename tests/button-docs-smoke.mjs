@@ -38,6 +38,10 @@ try {
   assert.equal(await configuredButton.getAttribute('aria-disabled'), 'true');
   assert.equal(await configuredButton.evaluate((el) => el.disabled), false, 'Loading must not natively disable the button');
   assert.equal((await configuredButton.boundingBox()).width, configuredWidth);
+  await configuredButton.focus();
+  await page.keyboard.press('ArrowRight');
+  assert.equal(await configuredButton.evaluate((el) => getComputedStyle(el).outlineWidth), '2px');
+  assert.notEqual(await configuredButton.evaluate((el) => getComputedStyle(el).outlineColor), 'rgba(0, 0, 0, 0)', 'Pending focus ring must remain visible inside an example frame');
   assert.match(await source.innerText(), /\n\s+loading\n/);
   await playground.getByRole('button', { name: 'Copy source' }).click();
   assert.match(await page.evaluate(() => navigator.clipboard.readText()), /\n\s+loading\n/);

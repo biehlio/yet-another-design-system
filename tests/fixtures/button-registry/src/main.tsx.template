@@ -21,7 +21,7 @@ function NativeLoadingContract() {
     </form>
     <p role="status">Clicks: {clicks}; submissions: {submissions}</p>
     <Button type="button" loading={busy} dangerouslySetInnerHTML={{ __html: 'HTML action' }} />
-    <Button asChild loading><a href="#destination">Destination</a></Button>
+    <Button asChild loading={busy}><a href="#destination">Destination</a></Button>
     <p id="destination">Link destination</p>
   </section>;
 }

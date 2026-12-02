@@ -4,7 +4,8 @@
 by `ButtonShowcase`. It uses the existing `ExampleFrame`; only source expansion
 and clipboard feedback require client state. Loading and link composition belong
 to other slices. No Button core, stylesheet, playground, Card or Switch changes
-are required by this gallery.
+are required by this gallery. Integrated loading and link sections follow it;
+see `button-documentation.md` and `button-links.md` for their contracts/checks.
 
 ## Section integration
 

@@ -13,7 +13,7 @@ const meta = {
     variant: { control: 'select', options: ['default', 'secondary', 'outline', 'ghost', 'link', 'destructive'] },
     size: { control: 'select', options: ['default', 'sm', 'lg', 'icon'] },
     disabled: { control: 'boolean' },
-    loading: { control: 'boolean', description: 'Native buttons only; defaults to false. Retains focus, accessible name and width while suppressing activation. Ignored with asChild.' },
+    loading: { control: 'boolean', description: 'Defaults to false. Retains focus, accessible name and width while suppressing activation. Composed anchors retain link semantics but temporarily omit href while pending.' },
     children: { control: 'text' },
     asChild: { control: false },
     onClick: { control: false },

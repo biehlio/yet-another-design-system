@@ -281,7 +281,7 @@ export default function Page() {
   await page.keyboard.press('Space');
   assert.equal(await contract.getByRole('status').innerText(), 'Clicks: 2; submissions: 2');
   const link = contract.getByRole('link', { name: 'Destination' });
-  assert.equal(await link.getAttribute('aria-busy'), null, 'asChild does not promise native loading behavior');
+  assert.equal(await link.getAttribute('aria-busy'), null, 'Clearing loading restores the composed anchor');
   assert.equal(await link.getAttribute('loading'), null);
   await link.click();
   assert.equal(new URL(page.url()).hash, '#destination', 'Enabled asChild navigation is preserved');
