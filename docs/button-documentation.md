@@ -3,7 +3,8 @@
 The Button page completes the agreed documentation-parity coverage in #19,
 through the playground/frame (#20), comparisons/customization (#21), loading
 (#22), direct-anchor composition (#23), and integrated navigation/reference (#24).
-Card, Switch and the landing visuals are not migrated. This is coverage/usability
+Card and the landing visuals are not migrated. Switch now shares the shell and
+opening playground pattern (#32); see `switch-documentation.md`. This is coverage/usability
 parity, not HeroUI API compatibility or a measured percentage.
 
 The reader journey is introduction/resources → expanded usage playground →
@@ -156,7 +157,9 @@ retain a passing consumer as well. Browser screenshots go to
   reference. Their IDs and section names are unchanged. `ButtonReference` is
   server-rendered; only navigation tracking/disclosure and existing demos need
   client state. No documentation platform or route migration is introduced.
-- `ShowcaseInstall` accepts an optional snippet and heading: Button omits the
-  snippet because its source lives in the frame and supplies its linked
-  Installation heading. Card and Switch retain their defaults, existing rendering
-  and copy behavior.
+- `ShowcaseInstall` accepts an optional snippet and heading: Button and Switch
+  omit the snippet because their source lives in the frame and supply linked
+  Installation headings. Card retains its defaults, rendering and copy behavior.
+- `DocumentationPage` and `PageNavigation` now provide the minimally shared
+  Button/Switch shell. Their integration contract and the parameterized fresh
+  registry helper are documented in `switch-documentation.md`.

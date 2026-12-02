@@ -9,18 +9,41 @@ import { promisify } from 'node:util';
 const run = promisify(execFile);
 
 /** Real registry installation; prepare writes copied consumer modules, verify inspects the built app. */
-export async function withFreshButtonRegistry(prepare, verify) {
-  const scratch = await mkdtemp(
-    join(tmpdir(), 'yads-button-gallery-consumer-'),
-  );
+export async function withFreshRegistry(
+  prepare,
+  verify,
+  { item = 'button', nextBuild = false, githubSelector } = {},
+) {
+  const contract = {
+    button: {
+      dependencies: [
+        '@radix-ui/react-slot',
+        'class-variance-authority',
+        '@fontsource-variable/jetbrains-mono',
+      ],
+      files: ['yads-button.tsx', 'button.module.css'],
+    },
+    switch: {
+      dependencies: ['@radix-ui/react-switch', 'clsx'],
+      files: ['yads-switch.tsx', 'switch.module.css'],
+    },
+  }[item];
+  assert.ok(contract, `Supported registry item: ${item}`);
+  if (githubSelector)
+    assert.match(
+      githubSelector,
+      new RegExp(`^biehlio/yet-another-design-system/${item}#[a-f0-9]{40}$`),
+      'Use a published full revision selector',
+    );
+  const scratch = await mkdtemp(join(tmpdir(), `yads-${item}-consumer-`));
   const consumer = join(scratch, 'consumer');
   const payload = join(scratch, 'registry');
   let vite;
   let passed = false;
   const registry = createServer(async (request, response) => {
-    if (request.url !== '/button.json') return response.writeHead(404).end();
+    if (request.url !== `/${item}.json`) return response.writeHead(404).end();
     response.setHeader('Content-Type', 'application/json');
-    response.end(await readFile(join(payload, 'button.json')));
+    response.end(await readFile(join(payload, `${item}.json`)));
   });
   async function command(args, cwd) {
     console.log(`> pnpm ${args.join(' ')} (cwd: ${cwd})`);
@@ -39,12 +62,15 @@ export async function withFreshButtonRegistry(prepare, verify) {
     );
     await rm(join(consumer, 'src/main.tsx.template'));
     await prepare(consumer);
-    await command(
-      ['exec', 'shadcn', 'build', '--output', payload],
-      process.cwd(),
-    );
-    await new Promise((resolve) => registry.listen(0, '127.0.0.1', resolve));
-    const registryUrl = `http://127.0.0.1:${registry.address().port}/button.json`;
+    let registryUrl = githubSelector;
+    if (!registryUrl) {
+      await command(
+        ['exec', 'shadcn', 'build', '--output', payload],
+        process.cwd(),
+      );
+      await new Promise((resolve) => registry.listen(0, '127.0.0.1', resolve));
+      registryUrl = `http://127.0.0.1:${registry.address().port}/${item}.json`;
+    }
     await command(['install', '--ignore-scripts'], consumer);
     const installed = await run(
       join(process.cwd(), 'node_modules/.bin/shadcn'),
@@ -57,18 +83,15 @@ export async function withFreshButtonRegistry(prepare, verify) {
     const pkg = JSON.parse(
       await readFile(join(consumer, 'package.json'), 'utf8'),
     );
-    for (const dependency of [
-      '@radix-ui/react-slot',
-      'class-variance-authority',
-      '@fontsource-variable/jetbrains-mono',
-    ])
+    for (const dependency of contract.dependencies)
       assert.ok(pkg.dependencies[dependency], `Installed ${dependency}`);
-    for (const filename of ['yads-button.tsx', 'button.module.css'])
+    for (const filename of contract.files)
       assert.ok(
         (await readFile(join(consumer, 'src/components/ui', filename))).length,
       );
     await command(['exec', 'tsc', '--noEmit'], consumer);
     await command(['exec', 'vite', 'build'], consumer);
+    if (nextBuild) await command(['exec', 'next', 'build'], consumer);
     const reservation = createServer();
     await new Promise((resolve) => reservation.listen(0, '127.0.0.1', resolve));
     const port = reservation.address().port;
@@ -109,7 +132,7 @@ export async function withFreshButtonRegistry(prepare, verify) {
       await new Promise((resolve) => setTimeout(resolve, 100));
     }
     assert.ok(ready, `Consumer preview started: ${output}`);
-    await verify(url);
+    await verify(url, consumer);
     passed = true;
   } finally {
     if (vite?.pid) {
