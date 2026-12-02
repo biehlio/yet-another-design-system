@@ -26,7 +26,7 @@ export function CheckboxReference() {
     </section>
     <section id="checkbox-api" tabIndex={-1} aria-labelledby="checkbox-api-title" className={`${styles.reference} space-y-4`}>
       <h2 id="checkbox-api-title" className="text-xl font-semibold"><a href="#checkbox-api">API reference</a></h2>
-      <p>Import <code>{'{ Checkbox, type CheckboxProps }'}</code> from <code>@/components/ui/yads-checkbox</code>. Props use Radix Checkbox Root except asChild and children, which are intentionally unsupported: Checkbox owns its semantic button root and decorative indicator. The ref targets that button. Place labels and descriptions alongside or around Checkbox, not inside it.</p>
+      <p>Import <code>{'{ Checkbox, type CheckboxProps }'}</code> from <code>@/components/ui/yads-checkbox</code>. Props use Radix Checkbox Root except asChild, children and dangerouslySetInnerHTML, which are intentionally unsupported: Checkbox owns its semantic button root and decorative indicator. The ref targets that button. Place labels and descriptions alongside or around Checkbox, not inside it.</p>
       <div className={styles.tableScroll} role="region" aria-label="Checkbox props" tabIndex={0}>
         <table>
           <caption className="sr-only">Checkbox props, types, defaults and behavior</caption>
