@@ -86,10 +86,11 @@ publishing that revision.
 
 ## Label documentation
 
-`/label/` follows the Button reader layout with a live native-input example,
-revision-pinned resources/install command, required/helper-text and customization
-examples, accessibility/API reference and responsive section navigation. Label
-forwards native label props and refs; it has no input-state or variant API.
+`/label/` uses the shared `DocumentationPage` / `PageNavigation` reader shell
+with a live native-input example, revision-pinned resources/install command,
+required/helper-text and customization examples, accessibility/API reference
+and responsive section navigation. Label forwards native label props and refs;
+it has no input-state or variant API.
 Installation includes scoped typography and fonts with no theme step or Radix
 dependency. See [Label verification](docs/label-documentation.md) for the native
 primitive choice and the self-hosting browser/installed-registry checks.

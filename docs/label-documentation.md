@@ -1,8 +1,10 @@
 # Label documentation
 
-Implements Label independently on `feat/label` (base `538f431`), tracked in
-[#29](https://github.com/biehlio/yet-another-design-system/issues/29).
-No dependency on another new component branch; Button is unchanged.
+Label was implemented independently on `feat/label` (original base `538f431`),
+tracked in [#29](https://github.com/biehlio/yet-another-design-system/issues/29).
+The branch now merges `origin/master` at `9a63935` (Switch #37), retaining its
+shared documentation shell, Switch dependency floor, scripts and tests. The
+Label migration changes no Button or Switch implementation.
 
 ## Primitive and scope
 
@@ -30,8 +32,9 @@ A label should not contain links or buttons. Use a fieldset/legend for a group.
 
 ## Reader layout
 
-The page reuses Button's actual `ExampleFrame` and page CSS without editing
-Button: introduction/resources → opening live usage → installation → required
+The page uses the shared `DocumentationPage` shell and
+`documentation-page.module.css`, alongside the existing `ExampleFrame`:
+introduction/resources → opening live usage → installation → required
 and helper text → className customization → accessibility → API. A pretend
 playground is unnecessary for this primitive. All three frames copy complete
 installed-path React modules including native input/recipe CSS, even when their
@@ -39,9 +42,11 @@ source is collapsed. `useId` keeps repeated examples collision-free. Inputs set
 `box-sizing: border-box` explicitly, so the copied modules fit narrow screens
 without the site's Tailwind reset.
 
-Label-only section navigation follows Button's existing disclosure/scroll
-tracking implementation and reuses its CSS. Desktop links track the reading
-position; mobile links support keyboard selection, destination focus and Escape.
+The static `label-sections.ts` module supplies the existing seven destinations
+in order to `DocumentationPage`, which renders the shared `PageNavigation`.
+There is no Label-specific navigation implementation. Desktop links track the
+reading position; mobile links support keyboard selection, destination focus
+and Escape.
 Source, stylesheet, Storybook setup and install URLs use the build revision.
 There is no hosted Storybook. Resource links explain the local setup honestly.
 
@@ -94,9 +99,11 @@ consumer's neutral shadcn/Vite/TypeScript configuration without modifying it.
   Passing scratch files are removed; failure evidence is retained. Set
   `YADS_KEEP_CONSUMER=1` to keep a passing consumer.
 
-## Verification result and delivery caveats
+## Historical verification result and delivery caveats
 
-All commands above passed on the implementation candidate. Editor tool feedback
+The following receipts describe the original pre-migration implementation
+candidate (`005191c`), not a rerun against the merged shared-shell candidate.
+All commands above passed on that original candidate. Editor tool feedback
 reported clean changed-source TypeScript/JavaScript diagnostics; no separate
 LSP command is exposed to this worker. `pnpm typecheck` and ESLint provide
 reproducible static validation. Runtime used Node 24.10.0 and pnpm 10.30.3;
@@ -106,5 +113,15 @@ reports ignored esbuild install scripts, but both production builds succeed.
 
 Local registry delivery is tested, **not** GitHub-pinned delivery for an
 unpublished feature commit. Rebuild after committing so commands pin that commit;
-recheck public source/install links after publication. No push, PR or merge is
-performed here. No Figma or hosted Storybook claim is made.
+recheck public source/install links after publication. The original implementation
+did not push, open a PR or merge. The current migration merges `origin/master`
+locally only; no push, PR merge or deployment is performed. No Figma or hosted
+Storybook claim is made.
+
+## Shared-shell migration validation
+
+This migration preserves the native Label API/CSS, all three examples, complete
+clipboard modules and existing browser/consumer assertions. Only cheap source,
+git and Node syntax checks are run during migration. Builds, installs,
+TypeScript, lint and browser/consumer reruns are deferred to the parent's serial
+validation; the historical receipts above do not validate this new candidate.
