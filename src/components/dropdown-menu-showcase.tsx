@@ -84,7 +84,7 @@ export function DropdownMenuShowcase() {
           <p className="text-sm leading-relaxed">
             Run in a project configured for shadcn. This installs{" "}
             <code>yads-dropdown-menu.tsx</code>, its scoped CSS, Radix Dropdown
-            Menu, lucide-react and JetBrains Mono. Import from{" "}
+            Menu, Radix Slot, lucide-react and JetBrains Mono. Import from{" "}
             <code>@/components/ui/yads-dropdown-menu</code> (adjust your alias).
             No Tailwind, global theme stylesheet, Button or other YADS primitive
             is required.

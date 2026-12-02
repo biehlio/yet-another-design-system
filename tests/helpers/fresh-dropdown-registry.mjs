@@ -57,6 +57,7 @@ export async function withFreshDropdownRegistry(prepare, verify) {
     );
     for (const dependency of [
       "@radix-ui/react-dropdown-menu",
+      "@radix-ui/react-slot",
       "lucide-react",
       "@fontsource-variable/jetbrains-mono",
     ])

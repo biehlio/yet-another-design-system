@@ -22,11 +22,16 @@ update visible results; checkbox and radio choices change a real editor preview.
 The customization example is explicitly a style recipe, not an action simulation.
 
 The registry installs only `yads-dropdown-menu.tsx` and
-`dropdown-menu.module.css`, declaring Radix Dropdown Menu, lucide-react and the
-JetBrains Mono font dependency. The implementation has no site `cn`, theme
+`dropdown-menu.module.css`, declaring Radix Dropdown Menu, Radix Slot,
+lucide-react and the JetBrains Mono font dependency. The implementation has no site `cn`, theme
 provider or global theme-variable imports. All 15 existing exports are retained,
 including native/Radix prop and ref forwarding and automatic Content portals.
 Trigger is deliberately unstyled and supports existing `asChild` composition.
+SubTrigger, CheckboxItem and RadioItem mark the caller element with Radix
+Slottable so their sibling chevron/indicator is placed inside that element rather
+than becoming a second Slot target. Direct inspection confirmed installed
+`@radix-ui/react-slot@1.5.0` recognizes the Slottable marker and composes the
+caller element's props and ref.
 
 A local React context carries the trigger element to content surfaces. Each
 surface resolves the nearest explicit `data-theme="light|dark"`, `.light` or
@@ -92,8 +97,12 @@ using the already installed transitive Prettier executable, without lock changes
   builds, and compiles all three actual clipboard modules. Runs the same keyboard
   and meaningful-selection assertions with **no Tailwind/site CSS**. Opposite
   document/canvas themes verify nearest-scope isolation, nested portals, live
-  data-theme changes, system fallback, custom palette and Tab behavior. Consumer
-  scratch space is retained on failure; set `YADS_KEEP_CONSUMER=1` to retain a pass.
+  data-theme changes, system fallback, custom palette and Tab behavior. Additional
+  installed-consumer cases cover SubTrigger/CheckboxItem/RadioItem `asChild`:
+  caller DOM element and props, wrapper/child ref identity, keyboard checkbox and
+  radio state, indicators, submenu entry/return/selection and focus restoration.
+  Consumer scratch space is retained on failure; set `YADS_KEEP_CONSUMER=1` to
+  retain a pass.
 - `test:dropdown-menu:storybook`: all six stories in light/dark, waits for play
   completion (not just visible markup), then checks portaled menu/submenu styles
   at desktop/mobile widths. Keyboard/Selection/ScopedPortal stories have their
@@ -134,6 +143,17 @@ were rerun successfully. Browsers ran sequentially under the supervisor’s slot
 all owned static/dev servers and browser instances were stopped afterward.
 `next dev`’s generated AGENTS block was removed from the diff; root CONTEXT.md and
 the lockfile were not changed.
+
+## Independent review correction
+
+Review of `7586dbf` identified an inherited `asChild` crash in SubTrigger,
+CheckboxItem and RadioItem: each supplied siblings to a Radix Slot expecting a
+single target. The correction uses Slottable to identify the caller element and
+retains the sibling decoration, child/wrapper props, and composed refs. Radix Slot
+is now an explicit registry dependency and fresh-install manifest assertion.
+The installed-consumer fixture and focused assertions exercise all three forms
+in each theme. The original candidate record above predates this fix; the new
+browser regression remains unverified until the queued exclusive validation slot.
 
 These checks validate the **local candidate**, not an unpublished GitHub-pinned
 revision. Install/source/setup links use the build’s Git SHA; rebuild from the

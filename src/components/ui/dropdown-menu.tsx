@@ -2,6 +2,7 @@
 
 import * as React from "react";
 import * as DropdownMenuPrimitive from "@radix-ui/react-dropdown-menu";
+import { Slottable } from "@radix-ui/react-slot";
 import { Check, ChevronRight, Circle } from "lucide-react";
 
 import "@fontsource-variable/jetbrains-mono";
@@ -113,7 +114,7 @@ const DropdownMenuSubTrigger = React.forwardRef<
     className={cn(styles.item, inset && styles.inset, className)}
     {...props}
   >
-    {children}
+    <Slottable>{children}</Slottable>
     <ChevronRight className={styles.chevron} aria-hidden="true" />
   </DropdownMenuPrimitive.SubTrigger>
 ));
@@ -185,7 +186,7 @@ const DropdownMenuCheckboxItem = React.forwardRef<
         <Check className={styles.check} />
       </DropdownMenuPrimitive.ItemIndicator>
     </span>
-    {children}
+    <Slottable>{children}</Slottable>
   </DropdownMenuPrimitive.CheckboxItem>
 ));
 DropdownMenuCheckboxItem.displayName =
@@ -205,7 +206,7 @@ const DropdownMenuRadioItem = React.forwardRef<
         <Circle className={styles.radio} />
       </DropdownMenuPrimitive.ItemIndicator>
     </span>
-    {children}
+    <Slottable>{children}</Slottable>
   </DropdownMenuPrimitive.RadioItem>
 ));
 DropdownMenuRadioItem.displayName = DropdownMenuPrimitive.RadioItem.displayName;

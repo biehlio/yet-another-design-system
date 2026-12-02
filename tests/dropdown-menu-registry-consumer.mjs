@@ -1,8 +1,9 @@
 import assert from "node:assert/strict";
-import { readFile, writeFile, readdir } from "node:fs/promises";
+import { readFile, writeFile, readdir, rename } from "node:fs/promises";
 import { join } from "node:path";
 import { chromium } from "playwright-core";
 import { withFreshDropdownRegistry } from "./helpers/fresh-dropdown-registry.mjs";
+import { assertDropdownAsChild } from "./dropdown-menu-as-child-assertions.mjs";
 import {
   assertDropdownActions,
   assertDropdownPreferences,
@@ -22,6 +23,7 @@ assert.deepEqual(
 );
 assert.deepEqual(item.dependencies, [
   "@radix-ui/react-dropdown-menu",
+  "@radix-ui/react-slot",
   "lucide-react@0.577.0",
   "@fontsource-variable/jetbrains-mono@5.3.0",
 ]);
@@ -90,12 +92,17 @@ try {
           `<section aria-label=${JSON.stringify(name)}><${component} /></section>`,
         );
       }
+      await rename(
+        join(consumer, "src/as-child.tsx.template"),
+        join(consumer, "src/as-child.tsx"),
+      );
       await writeFile(
         join(consumer, "src/main.tsx"),
         `import { createRoot } from 'react-dom/client';
+import AsChildRegression from './as-child';
 ${imports.join("\n")}
 import './styles.css';
-createRoot(document.getElementById('root')!).render(<main><div id="theme-scope">${examples.join("\n")}</div><button>After examples</button></main>);
+createRoot(document.getElementById('root')!).render(<main><div id="theme-scope">${examples.join("\n")}</div><button>After examples</button><AsChildRegression /></main>);
 `,
       );
     },
@@ -118,6 +125,7 @@ createRoot(document.getElementById('root')!).render(<main><div id="theme-scope">
         }, theme);
         await assertDropdownActions(page);
         await assertDropdownPreferences(page);
+        await assertDropdownAsChild(page);
         for (const width of [1280, 390, 320]) {
           await page.setViewportSize({ width, height: 900 });
           await assertDropdownSurface(page, theme);
@@ -219,7 +227,7 @@ createRoot(document.getElementById('root')!).render(<main><div id="theme-scope">
     },
   );
   console.log(
-    "Passed: all actual collapsed clipboard modules, real shadcn LOCAL registry add, dependency/target checks, fresh TypeScript/Vite consumer, keyboard/selections, isolated scoped light/dark/mobile/submenu portals, live themes, system fallback and custom palette without Tailwind/site CSS",
+    "Passed: all actual collapsed clipboard modules, real shadcn LOCAL registry add, dependency/target checks, fresh TypeScript/Vite consumer, asChild DOM/props/refs/keyboard/selections/submenus, isolated scoped light/dark/mobile/submenu portals, live themes, system fallback and custom palette without Tailwind/site CSS",
   );
 } finally {
   await browser.close();

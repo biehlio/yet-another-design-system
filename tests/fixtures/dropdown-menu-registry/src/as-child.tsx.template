@@ -1,0 +1,51 @@
+import { useState } from 'react';
+import {
+  DropdownMenu, DropdownMenuTrigger, DropdownMenuContent, DropdownMenuItem,
+  DropdownMenuCheckboxItem, DropdownMenuRadioGroup, DropdownMenuRadioItem,
+  DropdownMenuSub, DropdownMenuSubTrigger, DropdownMenuSubContent, DropdownMenuPortal,
+} from '@/components/ui/yads-dropdown-menu';
+
+// Each ref marks its actual DOM target so the browser can compare wrapper and
+// consumer-child ref identity without introducing an extra render wrapper.
+function markRef(kind: 'wrapper' | 'child', name: string) {
+  return (node: HTMLElement | null) => { if (node) node.setAttribute(`data-${kind}-ref`, name); };
+}
+
+export default function AsChildRegression() {
+  const [checked, setChecked] = useState(false);
+  const [density, setDensity] = useState('comfortable');
+  const [exported, setExported] = useState('none');
+  const [childClicks, setChildClicks] = useState(0);
+  return <section aria-label="asChild regression">
+    <DropdownMenu>
+      <DropdownMenuTrigger>Composed menu</DropdownMenuTrigger>
+      <DropdownMenuContent aria-label="Composed menu">
+        <DropdownMenuCheckboxItem asChild checked={checked} onCheckedChange={setChecked}
+          onSelect={event => event.preventDefault()} ref={markRef('wrapper', 'checkbox')} data-wrapper-prop="checkbox">
+          <button id="composed-checkbox" type="button" ref={markRef('child', 'checkbox')} data-child-prop="checkbox"
+            className="consumer-checkbox" style={{ letterSpacing: '1px' }} onClick={() => setChildClicks(count => count + 1)}>Composed checkbox</button>
+        </DropdownMenuCheckboxItem>
+        <DropdownMenuRadioGroup value={density} onValueChange={setDensity} aria-label="Composed density">
+          <DropdownMenuRadioItem value="comfortable">Comfortable density</DropdownMenuRadioItem>
+          <DropdownMenuRadioItem asChild value="compact" onSelect={event => event.preventDefault()}
+            ref={markRef('wrapper', 'radio')} data-wrapper-prop="radio">
+            <button id="composed-radio" type="button" ref={markRef('child', 'radio')} data-child-prop="radio"
+              className="consumer-radio" style={{ letterSpacing: '1px' }} onClick={() => setChildClicks(count => count + 1)}>Composed compact</button>
+          </DropdownMenuRadioItem>
+        </DropdownMenuRadioGroup>
+        <DropdownMenuSub>
+          <DropdownMenuSubTrigger asChild ref={markRef('wrapper', 'subtrigger')} data-wrapper-prop="subtrigger">
+            <div id="composed-subtrigger" ref={markRef('child', 'subtrigger')} data-child-prop="subtrigger"
+              className="consumer-subtrigger" style={{ letterSpacing: '1px' }} onKeyDown={() => setChildClicks(count => count + 1)}>Composed export</div>
+          </DropdownMenuSubTrigger>
+          <DropdownMenuPortal>
+            <DropdownMenuSubContent>
+              <DropdownMenuItem onSelect={() => setExported('markdown')}>Composed Markdown</DropdownMenuItem>
+            </DropdownMenuSubContent>
+          </DropdownMenuPortal>
+        </DropdownMenuSub>
+      </DropdownMenuContent>
+    </DropdownMenu>
+    <p role="status">Checkbox {checked ? 'on' : 'off'}; density {density}; export {exported}; child events {childClicks}.</p>
+  </section>;
+}
