@@ -29,7 +29,21 @@ try {
   assert.match(await source.innerText(), /variant="outline"/);
   assert.match(await source.innerText(), /size="lg"/);
   assert.match(await source.innerText(), /\{"Ship it"\}/);
+  const loadingControl = playground.getByRole('checkbox', { name: 'Loading', exact: true });
+  assert.equal(await loadingControl.isChecked(), false);
+  const configuredButton = preview.getByRole('button', { name: 'Ship it', exact: true });
+  const configuredWidth = (await configuredButton.boundingBox()).width;
+  await loadingControl.check();
+  assert.equal(await configuredButton.getAttribute('aria-busy'), 'true');
+  assert.equal(await configuredButton.getAttribute('aria-disabled'), 'true');
+  assert.equal(await configuredButton.evaluate((el) => el.disabled), false, 'Loading must not natively disable the button');
+  assert.equal((await configuredButton.boundingBox()).width, configuredWidth);
+  assert.match(await source.innerText(), /\n\s+loading\n/);
+  await playground.getByRole('button', { name: 'Copy source' }).click();
+  assert.match(await page.evaluate(() => navigator.clipboard.readText()), /\n\s+loading\n/);
   await playground.getByRole('button', { name: 'Reset playground' }).click();
+  assert.equal(await loadingControl.isChecked(), false);
+  assert.equal(await preview.getByRole('button').getAttribute('aria-busy'), null);
   assert.equal(
     await playground.getByLabel('Label', { exact: true }).inputValue(),
     'Add item',
@@ -86,7 +100,10 @@ try {
   await playground
     .getByRole('checkbox', { name: 'Full width', exact: true })
     .check();
-  assert.ok(await action.isDisabled());
+  await loadingControl.check();
+  assert.equal(await action.evaluate((el) => el.disabled), true);
+  assert.equal(await action.getAttribute('aria-busy'), 'true');
+  assert.equal(await action.getAttribute('aria-label'), label);
   assert.equal(await action.evaluate((el) => el.style.width), '100%');
   const availableWidth = await preview.evaluate(
     (el) =>
@@ -107,6 +124,7 @@ try {
   );
   assert.ok(iconSource.includes('style={{ width: "100%" }}'));
   assert.ok(iconSource.includes('\n      disabled\n'));
+  assert.ok(iconSource.includes('\n      loading\n'));
   assert.ok(iconSource.includes('<svg aria-hidden="true"'));
   await playground.getByLabel('Label', { exact: true }).fill('   ');
   await preview
@@ -126,6 +144,7 @@ try {
       .isChecked(),
     false,
   );
+  assert.equal(await loadingControl.isChecked(), false);
   assert.equal(
     await playground
       .getByRole('combobox', { name: 'Icon placement', exact: true })
@@ -182,6 +201,55 @@ try {
     if (placement === 'end')
       assert.ok(text.indexOf('<svg') > text.indexOf('{"Add item"}'));
   }
+  // #20 review: leading/trailing icons with blank text are effectively icon-only.
+  for (const placement of ['start', 'end', 'none']) {
+    await playground.getByRole('combobox', { name: 'Icon placement', exact: true }).selectOption(placement);
+    for (const blankLabel of ['', '   ']) {
+      await playground.getByLabel('Label', { exact: true }).fill(blankLabel);
+      await preview.getByRole('button', { name: 'Add item', exact: true }).waitFor();
+      assert.match(await source.innerText(), /aria-label=\{"Add item"\}/);
+      await playground.getByRole('button', { name: 'Copy source' }).click();
+      assert.match(await page.evaluate(() => navigator.clipboard.readText()), /aria-label=\{"Add item"\}/);
+    }
+  }
+  await playground.getByRole('button', { name: 'Reset playground' }).click();
+  const staticLoading = page.getByRole('region', { name: 'Static loading', exact: true });
+  const staticAction = staticLoading.getByRole('button', { name: 'Save changes', exact: true });
+  assert.equal(await staticAction.getAttribute('aria-busy'), 'true');
+  await staticLoading.getByRole('link', { name: 'Static loading', exact: true }).click();
+  assert.equal(new URL(page.url()).hash, '#loading');
+  const lifecycle = page.getByRole('region', { name: 'Interactive loading', exact: true });
+  await lifecycle.getByRole('link', { name: 'Interactive loading', exact: true }).click();
+  assert.equal(new URL(page.url()).hash, '#loading-action');
+  const save = lifecycle.getByRole('button', { name: 'Save changes', exact: true });
+  const idleBox = await save.boundingBox();
+  await save.focus();
+  await page.keyboard.press('Enter');
+  assert.equal(await save.getAttribute('aria-busy'), 'true');
+  assert.equal(await save.getAttribute('aria-disabled'), 'true');
+  assert.equal(await save.evaluate((el) => el === document.activeElement), true);
+  assert.equal(await save.evaluate((el) => el.disabled), false);
+  assert.equal((await save.boundingBox()).width, idleBox.width, 'Pending must not change width');
+  assert.equal((await save.boundingBox()).height, idleBox.height);
+  await lifecycle.getByRole('status').filter({ hasText: 'Saving changes…' }).waitFor();
+  await page.mouse.click(idleBox.x + idleBox.width / 2, idleBox.y + idleBox.height / 2);
+  await page.keyboard.press('Enter');
+  await page.keyboard.press('Space');
+  assert.equal(await save.evaluate((el) => el === document.activeElement), true);
+  const motion = await save.evaluate((el) => el.getAnimations({ subtree: true }).length);
+  assert.equal(motion, 0, 'Loading motion respects reduced motion');
+  await lifecycle.screenshot({ path: '/tmp/yads-button-loading-pending.png' });
+  await lifecycle.getByRole('status').filter({ hasText: 'Changes saved. Completed saves: 1.' }).waitFor();
+  assert.equal(await save.getAttribute('aria-busy'), null);
+  await lifecycle.screenshot({ path: '/tmp/yads-button-loading-completed.png' });
+  assert.equal(await save.evaluate((el) => el === document.activeElement), true);
+  assert.equal((await save.boundingBox()).width, idleBox.width);
+  assert.equal((await save.boundingBox()).height, idleBox.height);
+  await page.waitForTimeout(200);
+  assert.equal(await lifecycle.getByRole('region', { name: 'Live preview' }).getByRole('status').innerText(), 'Changes saved. Completed saves: 1.');
+  await save.click();
+  assert.equal(await save.getAttribute('aria-busy'), 'true', 'Completed action can run again');
+  await lifecycle.getByRole('status').filter({ hasText: 'Changes saved. Completed saves: 2.' }).waitFor();
   const installation = page.getByRole('region', {
     name: 'Installation',
     exact: true,
@@ -234,6 +302,8 @@ try {
     );
     for (const width of [1440, 390, 320]) {
       await page.setViewportSize({ width, height: 900 });
+      await playground.getByRole('button', { name: 'Reset playground' }).click();
+      await page.screenshot({ path: `/tmp/yads-button-loading-${theme}-${width}.png`, fullPage: true });
       await playground
         .getByLabel('Label', { exact: true })
         .fill('A very long arbitrary label '.repeat(20));
@@ -257,9 +327,14 @@ try {
     await page.setViewportSize({ width: 1440, height: 900 });
     await playground.getByRole('button', { name: 'Reset playground' }).click();
   }
+  const animated = await browser.newPage({ reducedMotion: 'no-preference' });
+  await animated.goto(new URL('/button/', base).href);
+  const animatedLoading = animated.getByRole('region', { name: 'Static loading', exact: true }).getByRole('button', { name: 'Save changes' });
+  assert.equal(await animatedLoading.evaluate((el) => el.getAnimations({ subtree: true }).length), 1, 'Spinner animates when motion is allowed');
+  await animated.close();
   assert.deepEqual(errors, []);
   console.log(
-    'Passed: Button controls/source/reset, full clipboard copy, expand/collapse keyboard, escaping, icons, failure feedback, installation, light/dark and narrow layouts',
+    'Passed: Button controls/source/reset, loading focus/busy/name/repeat suppression/completion/dimensions/reduced motion, full clipboard copy, expand/collapse keyboard, escaping, blank-label fallback names (#20), icons, failure feedback, installation, light/dark and narrow layouts',
   );
 } finally {
   await browser.close();

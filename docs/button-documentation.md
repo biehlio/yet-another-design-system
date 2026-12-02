@@ -1,8 +1,9 @@
 # Button documentation development
 
 Issue #20 supplies the opening playground and preview/source frame for the
-Button documentation-parity work in #19. Loading belongs to #22; no loading
-control or Button API changes are included here.
+Button documentation-parity work in #19. Issue #22 adds native-button loading,
+its playground control, static and interactive examples, and installed-consumer
+verification. It also fixes #20's blank-label accessible-name review finding.
 
 ## Reproduce verification
 
@@ -31,13 +32,18 @@ pnpm test:local
 ```
 
 `test:button:registry` creates a disposable Vite consumer from
-`tests/fixtures/button-registry`, copies two **actual clipboard snippets** from
+`tests/fixtures/button-registry`, copies **actual clipboard snippets** from
 the collapsed documentation source, builds the current local `registry.json`
 with the pinned shadcn CLI, serves that payload over loopback, and runs the real
 `shadcn add` command in the fresh consumer. It verifies dependency installation,
-`yads-button` and CSS targets, TypeScript, a production build, escaped text and
-accessible icon-only names, disabled/full-width/size output, scoped styling and
-font in both themes. It deliberately uses neither Tailwind nor site styles.
+`yads-button` and its internal module/CSS targets, TypeScript, Vite and Next/RSC
+production builds, escaped text and accessible names (including blank/whitespace
+labels with leading/trailing/no icons), loading lifecycle and repeat suppression,
+native disabled/form behavior, enabled asChild navigation, full-width/size output,
+scoped styling and font in both themes. The Next server page calls
+`buttonVariants()` and renders a loading Button through the public installed
+module; the shadcn fixture enables `rsc` so the CLI retains client directives.
+The Vite consumer deliberately uses neither Tailwind nor site styles.
 
 This is evidence for the **local candidate registry payload**, not proof of a
 GitHub-pinned installation of unpublished code. The page retains the existing
@@ -61,16 +67,42 @@ retain a passing consumer as well. Browser screenshots go to
   frame region/button names are intentional: scope queries to that section.
   Source IDs use `useId`, so multiple frames do not collide.
 - `src/components/button-playground.tsx` exports `ButtonPlayground`. Its defaults,
-  option state, preview and generated source are colocated. A loading worker
-  should extend all four together, then extend rendered-page, Storybook play and
-  fresh-consumer assertions. Reset uses the defaults object. Existing defaults
-  are secondary/default, “Add item”, no icon, enabled and intrinsic width.
+  option state, preview and generated source are colocated. Extend all four
+  together with rendered-page, Storybook play and fresh-consumer assertions.
+  Reset uses the defaults object. Existing defaults
+  are secondary/default, “Add item”, no icon, enabled, not loading and intrinsic
+  width.
 - Icon size forces icon-only output; otherwise placement is none/start/end/only.
-  Icon-only names use the entered label, falling back to “Add item” for blank
-  labels. `jsxString` generates safe JSX string expressions; do not interpolate
+  Icon-only names use the entered label. Blank or whitespace-only labels always
+  receive the fallback accessible name “Add item”, including leading/trailing
+  icons and no icon. `jsxString` generates safe JSX string expressions; do not interpolate
   raw user labels into markup or attributes. Icons are dependency-free inline
   SVG with `aria-hidden`. Full width uses inline style so copied code needs no
   utility CSS.
+- `src/components/button-loading-examples.tsx` exports `ButtonLoadingExamples`
+  (static `#loading` and interactive `#loading-action` sections) and
+  `ButtonLoadingAction` (the same demo used in Storybook). Each frame contains
+  a complete consumer module. The simulated request takes 1.5 seconds; a separate
+  status region announces pending/completed results without changing the button
+  label. Keep these IDs when integrating gallery/navigation work.
+- `loading?: boolean` defaults to `false`. Native loading buttons remain
+  focusable, expose `aria-busy` and `aria-disabled`, suppress click and Enter/Space
+  activation including default form submission, and keep original content in
+  layout and the accessibility tree under a decorative CSS pseudo-element
+  spinner. Keep content/labels unchanged during pending to retain dimensions/name.
+  No content wrapper or additional HTML-forwarding sink is introduced. Explicit
+  native `disabled` remains native even when combined with loading. Native
+  React `dangerouslySetInnerHTML` keeps its existing caller-trusted opt-in
+  semantics through native prop forwarding; this does not sanitize HTML or make
+  untrusted markup safe. The consumer checks this compatibility path with a
+  fixed trusted literal. Reduced motion stops the spinner. `loading` is consumed but ignored with `asChild`;
+  safe disabled-link semantics belong to #23 and are not implemented here.
+- Public `src/components/ui/button.tsx` is a server-neutral re-export. Pure CVA
+  definitions live in `yads-button-variants.ts`; interactive Button and its props
+  live in `yads-button-client.tsx`. Do not mark the public module `use client`:
+  that breaks server-side `buttonVariants()` calls. Both internal files are
+  registered with matching collision-safe names. #23 should edit the client
+  implementation for Slot behavior, preserving this boundary and loading tests.
 - `ButtonShowcase` remains a server component and composes the client playground
   with installation. `ShowcaseInstall` accepts an optional snippet: Button omits
   it because its source lives in the frame; Card and Switch still pass theirs

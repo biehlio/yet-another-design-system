@@ -1,5 +1,6 @@
 import { ButtonGallery } from '@/components/button-gallery';
 import { ButtonPlayground } from '@/components/button-playground';
+import { ButtonLoadingExamples } from '@/components/button-loading-examples';
 import { ShowcaseInstall } from '@/components/showcase-install';
 
 export function ButtonShowcase() {
@@ -30,6 +31,7 @@ export function ButtonShowcase() {
         </p>
       </section>
       <ButtonGallery />
+      <ButtonLoadingExamples />
     </section>
   );
 }

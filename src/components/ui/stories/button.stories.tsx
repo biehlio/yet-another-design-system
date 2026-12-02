@@ -1,17 +1,19 @@
 import type { Meta, StoryObj } from '@storybook/nextjs-vite';
-import { expect, fn, userEvent, within } from 'storybook/test';
+import { expect, fn, userEvent, waitFor, within } from 'storybook/test';
 import { Button } from '@/components/ui/button';
 import { ButtonPlayground } from '@/components/button-playground';
+import { ButtonLoadingAction } from '@/components/button-loading-examples';
 
 const meta = {
   title: 'Components/Button',
   tags: ['autodocs'],
   component: Button,
-  args: { children: 'Primary button', variant: 'default', size: 'default', disabled: false, onClick: fn() },
+  args: { children: 'Primary button', variant: 'default', size: 'default', disabled: false, loading: false, onClick: fn() },
   argTypes: {
     variant: { control: 'select', options: ['default', 'secondary', 'outline', 'ghost', 'link', 'destructive'] },
     size: { control: 'select', options: ['default', 'sm', 'lg', 'icon'] },
     disabled: { control: 'boolean' },
+    loading: { control: 'boolean', description: 'Native buttons only; defaults to false. Retains focus, accessible name and width while suppressing activation. Ignored with asChild.' },
     children: { control: 'text' },
     asChild: { control: false },
     onClick: { control: false },
@@ -43,6 +45,57 @@ export const Disabled: Story = {
     await expect(button).not.toHaveFocus();
     await userEvent.keyboard('{Enter}');
     await expect(args.onClick).not.toHaveBeenCalled();
+  },
+};
+
+export const Loading: Story = {
+  args: { children: 'Save changes', loading: true, onClick: fn(), onClickCapture: fn(), onKeyDown: fn(), onKeyUp: fn() },
+  play: async ({ canvasElement, args }) => {
+    const button = within(canvasElement).getByRole('button', { name: 'Save changes' });
+    await expect(button).not.toBeDisabled();
+    await expect(button).toHaveAttribute('aria-busy', 'true');
+    await expect(button).toHaveAttribute('aria-disabled', 'true');
+    button.focus();
+    await userEvent.click(button);
+    await userEvent.keyboard('{Enter} ');
+    await expect(button).toHaveFocus();
+    await expect(button).toHaveAccessibleName('Save changes');
+    await expect(args.onClick).not.toHaveBeenCalled();
+    await expect(args.onClickCapture).not.toHaveBeenCalled();
+    await expect(args.onKeyDown).not.toHaveBeenCalled();
+    await expect(args.onKeyUp).not.toHaveBeenCalled();
+  },
+};
+
+export const DisabledLoading: Story = {
+  ...Disabled,
+  args: { ...Disabled.args, loading: true },
+};
+
+export const LoadingAction: Story = {
+  render: () => <ButtonLoadingAction />,
+  parameters: { controls: { disable: true } },
+  play: async ({ canvasElement }) => {
+    const canvas = within(canvasElement);
+    const button = canvas.getByRole('button', { name: 'Save changes' });
+    await canvasElement.ownerDocument.fonts.ready;
+    const { width, height } = button.getBoundingClientRect();
+    button.focus();
+    await userEvent.keyboard('{Enter}');
+    await expect(button).toHaveFocus();
+    await expect(button).toHaveAttribute('aria-busy', 'true');
+    await expect(button).toHaveAccessibleName('Save changes');
+    await expect(button).not.toBeDisabled();
+    await expect(Math.abs(button.getBoundingClientRect().width - width)).toBeLessThan(1);
+    await expect(button.getBoundingClientRect().height).toBe(height);
+    await expect(canvas.getByRole('status')).toHaveTextContent('Saving changes…');
+    await userEvent.click(button);
+    await userEvent.keyboard('{Enter} ');
+    await waitFor(() => expect(canvas.getByRole('status')).toHaveTextContent('Changes saved. Completed saves: 1.'), { timeout: 5000 });
+    await expect(button).not.toHaveAttribute('aria-busy');
+    await expect(button).toHaveFocus();
+    await expect(Math.abs(button.getBoundingClientRect().width - width)).toBeLessThan(1);
+    await expect(button.getBoundingClientRect().height).toBe(height);
   },
 };
 
@@ -79,12 +132,18 @@ export const Playground: Story = {
     await userEvent.selectOptions(canvas.getByRole('combobox', { name: 'Icon placement' }), 'only');
     await expect(preview.getByRole('button', { name: 'Save draft' })).toHaveAccessibleName('Save draft');
     await expect(preview.getByRole('button').textContent).toBe('');
+    await userEvent.click(canvas.getByRole('checkbox', { name: 'Loading' }));
+    await expect(preview.getByRole('button')).toHaveAttribute('aria-busy', 'true');
+    await expect(preview.getByRole('button')).toHaveAccessibleName('Save draft');
     await userEvent.click(canvas.getByRole('checkbox', { name: 'Disabled' }));
     await expect(preview.getByRole('button')).toBeDisabled();
     await userEvent.click(canvas.getByRole('button', { name: 'Expand source' }));
     await expect(canvas.getByRole('region', { name: 'React source' })).toHaveTextContent('aria-label={"Save draft"}');
+    await expect(canvas.getByRole('region', { name: 'React source' })).toHaveTextContent('loading');
     await userEvent.click(canvas.getByRole('button', { name: 'Reset playground' }));
     await expect(preview.getByRole('button', { name: 'Add item' })).toBeEnabled();
+    await expect(preview.getByRole('button')).not.toHaveAttribute('aria-busy');
+    await expect(canvas.getByRole('checkbox', { name: 'Loading' })).not.toBeChecked();
     await expect(canvas.getByRole('combobox', { name: 'Icon placement' })).toHaveValue('none');
   },
 };
