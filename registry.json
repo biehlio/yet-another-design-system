@@ -84,5 +84,15 @@
       {"path": "src/components/ui/dropdown-menu.tsx", "type": "registry:ui", "target": "@ui/yads-dropdown-menu.tsx"},
       {"path": "src/components/ui/dropdown-menu.module.css", "type": "registry:file", "target": "@ui/dropdown-menu.module.css"}
     ]
+  }, {
+    "name": "slider",
+    "type": "registry:ui",
+    "title": "Slider",
+    "description": "A square Radix slider with single and range thumbs, accessible names and scoped light/dark styles.",
+    "dependencies": ["@radix-ui/react-slider@^1.6.1", "@fontsource-variable/jetbrains-mono@5.3.0"],
+    "files": [
+      {"path": "src/components/ui/slider.tsx", "type": "registry:ui", "target": "@ui/yads-slider.tsx"},
+      {"path": "src/components/ui/slider.module.css", "type": "registry:file", "target": "@ui/slider.module.css"}
+    ]
   }]
 }
