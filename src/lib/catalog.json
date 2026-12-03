@@ -36,6 +36,11 @@
   },
   {
     "group": "Components",
+    "name": "Radio Group",
+    "slug": "radio-group"
+  },
+  {
+    "group": "Components",
     "name": "Textarea",
     "slug": "textarea"
   },
@@ -48,6 +53,11 @@
     "group": "Components",
     "name": "Dropdown Menu",
     "slug": "dropdown-menu"
+  },
+  {
+    "group": "Components",
+    "name": "Native Select",
+    "slug": "native-select"
   },
   {
     "group": "Components",
