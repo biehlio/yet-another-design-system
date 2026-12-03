@@ -15,6 +15,7 @@ import { SliderShowcase } from '@/components/slider-showcase';
 import { RadioGroupShowcase } from '@/components/radio-group-showcase';
 import { SelectShowcase } from '@/components/select-showcase';
 import { NativeSelectShowcase } from '@/components/native-select-showcase';
+import { TabsShowcase } from '@/components/tabs-showcase';
 import { TextareaShowcase } from '@/components/textarea-showcase';
 
 const showcases = new Map([
@@ -33,6 +34,7 @@ const showcases = new Map([
   ['select', <SelectShowcase key="select" />],
   ['native-select', <NativeSelectShowcase key="native-select" />],
   ['textarea', <TextareaShowcase key="textarea" />],
+  ['tabs', <TabsShowcase key="tabs" />],
 ]);
 
 type PageProps = { params: Promise<{ slug?: string[] }> };
