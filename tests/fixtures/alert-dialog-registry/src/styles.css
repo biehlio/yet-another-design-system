@@ -1,0 +1,4 @@
+/* Test layout only: no reset, Tailwind, theme variables or site styles. */
+main { padding: 1rem; display: grid; gap: 2rem; }
+section { min-width: 0; }
+[data-events] { overflow-wrap: anywhere; }

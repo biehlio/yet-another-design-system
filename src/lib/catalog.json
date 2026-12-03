@@ -11,6 +11,11 @@
   },
   {
     "group": "Components",
+    "name": "Alert Dialog",
+    "slug": "alert-dialog"
+  },
+  {
+    "group": "Components",
     "name": "Button",
     "slug": "button"
   },

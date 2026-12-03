@@ -3,6 +3,16 @@
   "name": "yet-another-design-system",
   "homepage": "https://github.com/biehlio/yet-another-design-system",
   "items": [{
+    "name": "alert-dialog",
+    "type": "registry:ui",
+    "title": "Alert Dialog",
+    "description": "An explicit destructive-action confirmation with safe cancel focus, modal semantics and scoped live portal themes.",
+    "dependencies": ["@radix-ui/react-alert-dialog@1.2.1", "@fontsource-variable/jetbrains-mono@5.3.0"],
+    "files": [
+      {"path": "src/components/ui/alert-dialog.tsx", "type": "registry:ui", "target": "@ui/yads-alert-dialog.tsx"},
+      {"path": "src/components/ui/alert-dialog.module.css", "type": "registry:file", "target": "@ui/alert-dialog.module.css"}
+    ]
+  }, {
     "name": "tooltip",
     "type": "registry:ui",
     "title": "Tooltip",
