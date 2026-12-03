@@ -169,6 +169,21 @@ See [Textarea verification](docs/textarea-documentation.md). After building, run
 `pnpm test:textarea`, `pnpm test:textarea:docs`, `pnpm test:textarea:registry` and
 `pnpm test:textarea:storybook`; each manages its own test servers.
 
+## Accordion documentation
+
+`/accordion/` uses the shared Input-standard documentation shell with a live
+single/multiple playground, collapsibility and disabled controls, pinned install,
+complete standalone clipboard modules, uncontrolled/controlled examples, ref
+focus, customization, accessibility and accurate four-part APIs. Its independent
+two-file registry item installs Radix and JetBrains Mono automatically, without
+consumer Tailwind, global reset or a theme provider.
+
+See [Accordion verification](docs/accordion-documentation.md). After building,
+run `pnpm test:accordion`, `pnpm test:accordion:registry` and
+`pnpm test:accordion:storybook` for keyboard/semantics, actual clipboard modules
+installed via real fresh shadcn add, type/Vite builds and eight interactive
+stories in both themes. Tests own ephemeral loopback ports and clean them up.
+
 ## Storybook reference
 
 Figma work is deferred for the current release (issues #9, #15, #16 and #17). Storybook documents code-side appearance and behavior; it is not a claim of Figma parity and has no placeholder design links.
@@ -176,6 +191,7 @@ Figma work is deferred for the current release (issues #9, #15, #16 and #17). St
 Run `pnpm dev:local` and open its printed Storybook URL, or run Storybook separately. The catalog contains:
 
 - **Components / Button**: six variants, four sizes, accessible icon button, disabled and keyboard-focus checks, variant/size matrix, playground and loading lifecycle. Controls change the actual component props. **Button Gallery** and **Button Links** provide focused comparison/customization and direct-anchor/pending/Slot interaction stories.
+- **Components / Accordion**: single/multiple, non-collapsible, disabled, controlled/ref focus, horizontal RTL, playground and scoped Dark; keyboard and semantic association play assertions.
 - **Components / Card**: composed, header/content and content-only surfaces, without artificial interactive states.
 - **Components / Switch**: labeled on/off, both disabled states, uncontrolled usage and a keyboard-focus check. Controls and checked state stay in sync.
 - **Components / Dialog**: information, keyboard focus trap/return, controlled local confirmation, scoped Dark, long content and initially-open references. See [Dialog documentation and verification](docs/dialog-documentation.md) for installation and focused browser/registry checks.

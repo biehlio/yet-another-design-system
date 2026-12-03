@@ -1,0 +1,65 @@
+'use client';
+import { useRef, useState } from 'react';
+import { Accordion, AccordionItem, AccordionTrigger, AccordionContent, type AccordionProps, type AccordionItemProps, type AccordionTriggerProps, type AccordionContentProps } from '@/components/ui/yads-accordion';
+
+function markRef(node: HTMLElement | null) { if (node) node.dataset.refTarget = node.tagName; }
+export default function NativeContract() {
+  const trigger = useRef<HTMLButtonElement>(null);
+  const [value, setValue] = useState(['first', 'second']);
+  const [events, setEvents] = useState('');
+  const [submitted, setSubmitted] = useState('');
+  return <section aria-label="Native contract" style={{ display: 'grid', gap: '1rem', maxWidth: '36rem' }}>
+    <button type="button" onClick={() => trigger.current?.focus()}>Focus forwarded ref</button>
+    <button type="button" onClick={() => setValue([])}>Close all controlled</button>
+    <form onSubmit={event => { event.preventDefault(); setSubmitted(JSON.stringify(Object.fromEntries(new FormData(event.currentTarget)))); }}>
+      <Accordion ref={markRef} data-contract="root" title="Forwarded root" type="multiple" value={value} onValueChange={setValue}>
+        <AccordionItem ref={markRef} data-contract="item" title="Forwarded item" value="first">
+          <AccordionTrigger ref={node => { trigger.current = node; markRef(node); }} data-contract="trigger" title="Forwarded trigger" headingLevel={2}
+            onFocus={() => setEvents(events => `${events} focused`)} onBlur={() => setEvents(events => `${events} blurred`)} onClick={() => setEvents(events => `${events} clicked`)}>
+            Native first
+          </AccordionTrigger>
+          <AccordionContent ref={markRef} data-contract="content" title="Forwarded content" forceMount>
+            <label>Retained draft<input name="draft" defaultValue="original" /></label>
+          </AccordionContent>
+        </AccordionItem>
+        <AccordionItem value="second"><AccordionTrigger>Native second</AccordionTrigger><AccordionContent>Second panel</AccordionContent></AccordionItem>
+        <AccordionItem value="disabled" disabled><AccordionTrigger>Native disabled</AccordionTrigger><AccordionContent>Unavailable</AccordionContent></AccordionItem>
+      </Accordion>
+      <button type="submit">Submit contract</button>
+    </form>
+    <output data-events="">{events}</output><output data-value="">{JSON.stringify(value)}</output><output data-submitted="">{submitted}</output>
+    <Accordion type="single" data-empty="">
+      <AccordionItem value="empty"><AccordionTrigger>Initially closed</AccordionTrigger><AccordionContent>Now open</AccordionContent></AccordionItem>
+    </Accordion>
+    {(['ltr', 'rtl'] as const).map(dir => <Accordion key={dir} type="single" collapsible orientation="horizontal" dir={dir}>
+      <AccordionItem value="one"><AccordionTrigger>{dir} first</AccordionTrigger><AccordionContent>First panel</AccordionContent></AccordionItem>
+      <AccordionItem value="two"><AccordionTrigger>{dir} second</AccordionTrigger><AccordionContent>Second panel</AccordionContent></AccordionItem>
+    </Accordion>)}
+    <Accordion type="single" collapsible defaultValue="composed" asChild ref={markRef} data-contract="composed-root"><article>
+      <AccordionItem value="composed" asChild ref={markRef} data-contract="composed-item"><section>
+        <AccordionTrigger headingLevel={4}>Composed heading</AccordionTrigger>
+        <AccordionContent asChild ref={markRef} data-contract="composed-content"><section>Composed content</section></AccordionContent>
+      </section></AccordionItem>
+    </article></Accordion>
+  </section>;
+}
+
+// Compile the public discriminated unions and ref/native attribute contracts.
+const single: AccordionProps = { type: 'single', value: 'one', onValueChange: (value: string) => void value, collapsible: true };
+const multiple: AccordionProps = { type: 'multiple', defaultValue: ['one'], onValueChange: (value: string[]) => void value };
+const item: AccordionItemProps = { value: 'one', title: 'Item', disabled: true };
+const triggerProps: AccordionTriggerProps = { headingLevel: 2, onClick: event => event.currentTarget.focus() };
+const contentProps: AccordionContentProps = { forceMount: true, title: 'Content' };
+// @ts-expect-error Single values are strings, not arrays.
+const invalidSingle: AccordionProps = { type: 'single', value: ['one'] };
+// @ts-expect-error Multiple values are arrays, not strings.
+const invalidMultiple: AccordionProps = { type: 'multiple', value: 'one' };
+// @ts-expect-error Collapsibility is single-only.
+const invalidCollapse: AccordionProps = { type: 'multiple', collapsible: true };
+// @ts-expect-error Trigger owns its button/heading structure.
+const invalidTrigger: AccordionTriggerProps = { asChild: true };
+// @ts-expect-error Every item must have a value.
+const invalidItem: AccordionItemProps = {};
+// @ts-expect-error Heading levels are constrained to section headings.
+const invalidHeading: AccordionTriggerProps = { headingLevel: 1 };
+void [single, multiple, item, triggerProps, contentProps, invalidSingle, invalidMultiple, invalidCollapse, invalidTrigger, invalidItem, invalidHeading];
