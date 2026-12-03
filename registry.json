@@ -84,5 +84,15 @@
       {"path": "src/components/ui/dropdown-menu.tsx", "type": "registry:ui", "target": "@ui/yads-dropdown-menu.tsx"},
       {"path": "src/components/ui/dropdown-menu.module.css", "type": "registry:file", "target": "@ui/dropdown-menu.module.css"}
     ]
+  }, {
+    "name": "native-select",
+    "type": "registry:ui",
+    "title": "Native Select",
+    "description": "A square native select with numeric size/multiple, native option groups and scoped light/dark CSS.",
+    "dependencies": ["@fontsource-variable/jetbrains-mono@5.3.0"],
+    "files": [
+      {"path": "src/components/ui/native-select.tsx", "type": "registry:ui", "target": "@ui/yads-native-select.tsx"},
+      {"path": "src/components/ui/native-select.module.css", "type": "registry:file", "target": "@ui/native-select.module.css"}
+    ]
   }]
 }
