@@ -4,6 +4,28 @@
   "homepage": "https://github.com/biehlio/yet-another-design-system",
   "items": [
 {
+  "name": "progress",
+  "type": "registry:ui",
+  "title": "Progress",
+  "description": "Noninteractive Radix progress with determinate and indeterminate states and scoped light/dark styles.",
+  "dependencies": [
+    "@radix-ui/react-progress@1.2.1",
+    "@fontsource-variable/jetbrains-mono@5.3.0"
+  ],
+  "files": [
+    {
+      "path": "src/components/ui/progress.tsx",
+      "type": "registry:ui",
+      "target": "@ui/yads-progress.tsx"
+    },
+    {
+      "path": "src/components/ui/progress.module.css",
+      "type": "registry:file",
+      "target": "@ui/progress.module.css"
+    }
+  ]
+},
+{
   "name": "alert-dialog",
   "type": "registry:ui",
   "title": "Alert Dialog",

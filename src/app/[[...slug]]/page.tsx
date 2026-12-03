@@ -1,4 +1,5 @@
 import { AlertDialogShowcase } from '@/components/alert-dialog-showcase';
+import { ProgressShowcase } from '@/components/progress-showcase';
 import { AccordionShowcase } from '@/components/accordion-showcase';
 import type { Metadata } from 'next';
 import catalog from '@/lib/catalog.json';
@@ -24,6 +25,7 @@ import { TooltipShowcase } from '@/components/tooltip-showcase';
 
 const showcases = new Map([
   ['alert-dialog', <AlertDialogShowcase key="alert-dialog" />],
+  ['progress', <ProgressShowcase key="progress" />],
   ['accordion', <AccordionShowcase key="accordion" />],
   ['button', <ButtonShowcase key="button" />],
   ['card', <CardShowcase key="card" />],
