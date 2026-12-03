@@ -36,6 +36,11 @@
   },
   {
     "group": "Components",
+    "name": "Input Group",
+    "slug": "input-group"
+  },
+  {
+    "group": "Components",
     "name": "Input",
     "slug": "input"
   },

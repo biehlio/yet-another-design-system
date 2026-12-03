@@ -1,0 +1,46 @@
+'use client';
+
+import { useRef, useState } from 'react';
+import { InputGroup, InputGroupAddon, InputGroupButton, InputGroupInput, InputGroupText, InputGroupTextarea } from '@/components/ui/yads-input-group';
+
+export default function NativeContract() {
+  const input = useRef<HTMLInputElement>(null);
+  const textarea = useRef<HTMLTextAreaElement>(null);
+  const [events, setEvents] = useState('');
+  const [submitted, setSubmitted] = useState('');
+  const [actions, setActions] = useState(0);
+  return <section aria-label="Native contract" style={{ display: 'grid', gap: '1rem', maxWidth: '32rem' }}>
+    <button type="button" onClick={() => input.current?.focus()}>Focus input ref</button>
+    <button type="button" onClick={() => textarea.current?.focus()}>Focus textarea ref</button>
+    <form id="native-form" onSubmit={event => {
+      event.preventDefault();
+      setSubmitted(JSON.stringify(Object.fromEntries(new FormData(event.currentTarget))));
+    }} onReset={() => setSubmitted('')}>
+      <label htmlFor="editable-native">Editable native</label>
+      <InputGroup data-group="native">
+        <InputGroupAddon><InputGroupText aria-hidden="true">$</InputGroupText></InputGroupAddon>
+        <InputGroupInput ref={input} id="editable-native" name="editable" defaultValue="original" placeholder="Your value" data-contract="forwarded" autoComplete="off" maxLength={40} required onChange={() => setEvents('changed')} onBlur={() => setEvents('blurred')} onFocus={() => setEvents('focused')} />
+        <InputGroupAddon align="inline-end"><InputGroupButton aria-label="Run local action" onClick={() => setActions(value => value + 1)}>↵</InputGroupButton></InputGroupAddon>
+      </InputGroup>
+      <label htmlFor="readonly-native">Read only native</label>
+      <InputGroup><InputGroupInput id="readonly-native" name="readonly" readOnly defaultValue="retained" /></InputGroup>
+      <label htmlFor="disabled-native">Disabled native</label>
+      <InputGroup><InputGroupInput id="disabled-native" name="disabled" disabled defaultValue="omitted" /></InputGroup>
+      <label htmlFor="multiline-native">Multiline native</label>
+      <InputGroup><InputGroupTextarea id="multiline-native" ref={textarea} name="multiline" defaultValue="line one" data-contract="textarea" rows={4} maxLength={80} onChange={() => setEvents('textarea changed')} /></InputGroup>
+      <label htmlFor="readonly-multiline">Read only multiline</label>
+      <InputGroup><InputGroupTextarea id="readonly-multiline" name="readonlyMultiline" readOnly defaultValue="retained multiline" /></InputGroup>
+      <label htmlFor="disabled-multiline">Disabled multiline</label>
+      <InputGroup><InputGroupTextarea id="disabled-multiline" name="disabledMultiline" disabled defaultValue="omitted multiline" /></InputGroup>
+      <label htmlFor="invalid-multiline">Invalid multiline</label>
+      <InputGroup><InputGroupTextarea id="invalid-multiline" aria-invalid="true" aria-describedby="multiline-error" defaultValue="invalid preview" /></InputGroup>
+      <p id="multiline-error">Explain the error in text.</p>
+      <button type="submit">Submit native contract</button>
+      <button type="reset">Reset native contract</button>
+    </form>
+    <label htmlFor="external-native">External native</label>
+    <InputGroup><InputGroupInput id="external-native" name="external" form="native-form" defaultValue="associated" /></InputGroup>
+    <fieldset disabled><legend>Unavailable</legend><InputGroup><InputGroupInput aria-label="Fieldset input" name="fieldset" defaultValue="omitted" /><InputGroupAddon align="inline-end"><InputGroupButton>Fieldset action</InputGroupButton></InputGroupAddon></InputGroup></fieldset>
+    <p data-events>{events}</p><p data-actions>{actions}</p><p data-submitted style={{ overflowWrap: 'anywhere' }}>{submitted}</p>
+  </section>;
+}

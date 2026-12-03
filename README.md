@@ -137,6 +137,20 @@ caveats. After building, run `pnpm test:input`, `pnpm test:input:registry` and
 `pnpm test:input:storybook`; these tests allocate their own ephemeral loopback
 servers and close only their own listeners.
 
+## Input Group documentation
+
+`/input-group/` uses the shared documentation shell with an editable icon/action
+playground, pinned installation, prefix/suffix text, multiline native form,
+complete copyable modules, customization, accessibility and all six parts' APIs.
+It reuses native Input/Textarea without extending their APIs. The six-file registry
+closure includes their original implementations, scoped CSS and automatic font
+setup; neither the component nor copied examples need Tailwind or site styles.
+
+See [Input Group verification](docs/input-group-documentation.md). After building,
+run `pnpm test:input-group`, `pnpm test:input-group:registry` and
+`pnpm test:input-group:storybook` for browser, real fresh shadcn consumer and
+Storybook interaction checks on test-owned ephemeral loopback ports.
+
 ## Textarea documentation
 
 `/textarea/` provides a controlled multiline playground, labels/help/errors,

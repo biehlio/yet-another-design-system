@@ -75,6 +75,20 @@
       {"path": "src/components/ui/field.module.css", "type": "registry:file", "target": "@ui/field.module.css"}
     ]
   }, {
+    "name": "input-group",
+    "type": "registry:ui",
+    "title": "Input Group",
+    "description": "Native Input/Textarea with text, icon and action addons, scoped composite light/dark styles and native forms.",
+    "dependencies": ["@fontsource-variable/jetbrains-mono@5.3.0"],
+    "files": [
+      {"path": "src/components/ui/input-group.tsx", "type": "registry:ui", "target": "@ui/yads-input-group.tsx"},
+      {"path": "src/components/ui/input-group.module.css", "type": "registry:file", "target": "@ui/input-group.module.css"},
+      {"path": "src/components/ui/input.tsx", "type": "registry:ui", "target": "@ui/yads-input.tsx"},
+      {"path": "src/components/ui/input.module.css", "type": "registry:file", "target": "@ui/input.module.css"},
+      {"path": "src/components/ui/textarea.tsx", "type": "registry:ui", "target": "@ui/yads-textarea.tsx"},
+      {"path": "src/components/ui/textarea.module.css", "type": "registry:file", "target": "@ui/textarea.module.css"}
+    ]
+  }, {
     "name": "input",
     "type": "registry:ui",
     "title": "Input",
