@@ -66,6 +66,11 @@
   },
   {
     "group": "Components",
+    "name": "Select",
+    "slug": "select"
+  },
+  {
+    "group": "Components",
     "name": "Native Select",
     "slug": "native-select"
   },

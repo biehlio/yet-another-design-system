@@ -1,0 +1,186 @@
+import assert from 'node:assert/strict';
+import { execFile } from 'node:child_process';
+import { cp, mkdtemp, readFile, rm, writeFile, readdir } from 'node:fs/promises';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { promisify } from 'node:util';
+import { chromium } from 'playwright-core';
+import { serveInputArtifact } from './helpers/input-static-server.mjs';
+import { choosePlaygroundOption } from './helpers/playground-choice.mjs';
+import { verifySelectKeyboard, verifySelectForm } from './helpers/select-contract.mjs';
+
+const run = promisify(execFile);
+const scratch = await mkdtemp(join(tmpdir(), 'yads-select-consumer-'));
+const consumer = join(scratch, 'consumer');
+let passed = false;
+let registry, preview;
+const docs = await serveInputArtifact('out');
+let browser;
+async function command(executable, args, cwd) {
+  console.log(`> ${executable} ${args.join(' ')} (cwd: ${cwd})`);
+  const result = await run(executable, args, { cwd, timeout: 180_000, maxBuffer: 5_000_000 });
+  console.log(result.stdout, result.stderr);
+}
+try {
+  browser = await chromium.launch({ channel: 'chrome' });
+  await cp(new URL('./fixtures/select-registry/', import.meta.url), consumer, { recursive: true });
+  const context = await browser.newContext({ permissions: ['clipboard-read', 'clipboard-write'], reducedMotion: 'reduce', colorScheme: 'dark' });
+  const page = await context.newPage();
+  await page.goto(`${docs.url}/select/`);
+  const imports = [];
+  const examples = [];
+  async function copySection(id, filename) {
+    await page.locator(`#${id}`).getByRole('button', { name: 'Copy sample' }).click();
+    const source = await page.evaluate(() => navigator.clipboard.readText());
+    assert.match(source, /from "@\/components\/ui\/yads-select"/);
+    assert.doesNotMatch(source, /className="(?:grid|flex|gap-|w-)|@tailwind/);
+    await writeFile(join(consumer, 'src', `${filename}.tsx`), source);
+    const name = `Example${imports.length}`;
+    imports.push(`import ${name} from './${filename}';`);
+    examples.push(`<section aria-label="${filename}"><${name} /></section>`);
+  }
+  for (const id of ['select-playground', 'select-form', 'select-focus', 'select-customization']) await copySection(id, id);
+  const playground = page.locator('#select-playground');
+  await playground.locator('button[role=combobox]').focus();
+  await playground.locator('button[role=combobox]').press('ArrowDown');
+  await page.getByRole('option', { name: 'Banana', exact: true }).click();
+  await copySection('select-playground', 'selected-value');
+  for (const state of ['disabled', 'invalid']) {
+    await choosePlaygroundOption(playground, 'Select state', state);
+    await copySection('select-playground', `state-${state}`);
+  }
+  await cp(join(consumer, 'src/native-contract.tsx.template'), join(consumer, 'src/native-contract.tsx'));
+  await rm(join(consumer, 'src/native-contract.tsx.template'));
+  await writeFile(join(consumer, 'src/main.tsx'), `import { createRoot } from 'react-dom/client';
+import NativeContract from './native-contract';
+${imports.join('\n')}
+import './styles.css';
+createRoot(document.getElementById('root')!).render(<main>${examples.join('\n')}<NativeContract /></main>);
+`);
+  const payload = join(scratch, 'registry');
+  await command('pnpm', ['exec', 'shadcn', 'build', '--output', payload], process.cwd());
+  const item = JSON.parse(await readFile(join(payload, 'select.json'), 'utf8'));
+  assert.deepEqual(item.files.map(file => file.target), ['@ui/yads-select.tsx', '@ui/select.module.css']);
+  assert.deepEqual(item.dependencies, ['@radix-ui/react-select@2.4.1', '@fontsource-variable/jetbrains-mono@5.3.0']);
+  registry = await serveInputArtifact(payload);
+  await command('pnpm', ['install', '--ignore-scripts'], consumer);
+  await command(join(process.cwd(), 'node_modules/.bin/shadcn'), ['add', `${registry.url}/select.json`, '--yes', '--cwd', consumer], consumer);
+  assert.deepEqual((await readdir(join(consumer, 'src/components/ui'))).sort(), ['select.module.css', 'yads-select.tsx']);
+  const pkg = JSON.parse(await readFile(join(consumer, 'package.json'), 'utf8'));
+  assert.equal(pkg.dependencies['@radix-ui/react-select'], '2.4.1');
+  assert.equal(pkg.dependencies['@fontsource-variable/jetbrains-mono'], '5.3.0');
+  assert.deepEqual(Object.keys(pkg.dependencies).sort(), ['@fontsource-variable/jetbrains-mono', '@radix-ui/react-select', 'react', 'react-dom']);
+  assert.doesNotMatch(await readFile(join(consumer, 'src/styles.css'), 'utf8'), /@import|@tailwind/);
+  await command('pnpm', ['audit', '--prod'], consumer);
+  await command('pnpm', ['exec', 'tsc', '--noEmit'], consumer);
+  await command('pnpm', ['exec', 'vite', 'build'], consumer);
+  preview = await serveInputArtifact(join(consumer, 'dist'));
+  console.log(`Select installed consumer: ${preview.url}`);
+  const app = await context.newPage();
+  const errors = [];
+  app.on('pageerror', error => errors.push(error.message));
+  await app.goto(preview.url);
+  const first = app.locator('section[aria-label="select-playground"]');
+  const trigger = first.locator('button[role=combobox]');
+  assert.equal(await trigger.evaluate(el => getComputedStyle(el).backgroundColor), 'rgb(247, 247, 239)', 'Standalone defaults light even on a dark OS');
+  await verifySelectKeyboard(app, trigger);
+  await first.getByRole('button', { name: 'Clear selection' }).click();
+  assert.equal(await trigger.innerText(), 'Choose produce');
+  assert.equal(await app.locator('section[aria-label="selected-value"]').locator('button[role=combobox]').innerText(), 'Banana');
+  assert.ok(await app.locator('section[aria-label="state-disabled"]').locator('button[role=combobox]').isDisabled());
+  assert.equal(await app.locator('section[aria-label="state-invalid"]').locator('button[role=combobox]').getAttribute('aria-invalid'), 'true');
+  await verifySelectForm(app, app.locator('section[aria-label="select-form"]'));
+  const focus = app.locator('section[aria-label="select-focus"]');
+  await focus.getByRole('button', { name: 'Focus select' }).click();
+  assert.ok(await focus.locator('button[role=combobox]').evaluate(el => el === document.activeElement));
+  const native = app.locator('section[aria-label="Native contract"]');
+  const uncontrolled = native.getByRole('combobox', { includeHidden: true, name: 'Uncontrolled native', exact: true });
+  const controlled = native.getByRole('combobox', { includeHidden: true, name: 'Controlled native', exact: true });
+  const external = native.getByRole('combobox', { includeHidden: true, name: 'External native', exact: true });
+  await native.getByRole('button', { name: 'Focus forwarded ref' }).click();
+  assert.ok(await uncontrolled.evaluate(el => el === document.activeElement && el.tagName === 'BUTTON'));
+  assert.equal(await uncontrolled.getAttribute('data-contract'), 'trigger');
+  assert.equal(await uncontrolled.locator('[data-contract=value]').getAttribute('data-ref-target'), 'SPAN');
+  await uncontrolled.press('ArrowDown');
+  for (const part of ['content', 'group', 'label', 'item', 'separator']) assert.equal(await app.locator(`[data-contract=${part}]:visible`).getAttribute('data-ref-target'), 'DIV', `${part} ref target`);
+  await app.keyboard.press('End');
+  await app.waitForFunction(el => el === document.activeElement, await app.getByRole('option', { name: 'Banana', exact: true }).elementHandle());
+  await app.keyboard.press('Enter');
+  assert.equal(await uncontrolled.innerText(), 'Banana');
+  await native.getByRole('button', { name: 'Clear controlled' }).click();
+  await external.press('ArrowDown');
+  await app.keyboard.press('End');
+  await app.waitForFunction(el => el === document.activeElement, await app.getByRole('option', { name: 'Banana', exact: true }).elementHandle());
+  await app.keyboard.press('Enter');
+  assert.ok(await native.getByRole('combobox', { name: 'Disabled native', exact: true }).isDisabled());
+  await native.getByRole('button', { name: 'Submit contract', exact: true }).click();
+  assert.deepEqual(JSON.parse(await native.locator('[data-submitted]').innerText()), { native: 'banana', controlled: '', external: 'banana' });
+  await native.getByRole('button', { name: 'Reset contract', exact: true }).click();
+  await app.waitForFunction(el => el.textContent === 'Apple', await uncontrolled.elementHandle());
+  assert.equal(await controlled.innerText(), 'Banana', 'Controlled reset accepts Radix onValueChange request');
+  assert.equal(await external.innerText(), 'Apple', 'External association resets');
+  await controlled.focus();
+  await controlled.press('Tab');
+  assert.ok(await native.getByRole('button', { name: 'Submit contract', exact: true }).evaluate(el => el === document.activeElement), 'Disabled trigger skipped');
+  await native.getByRole('button', { name: 'Submit required', exact: true }).click();
+  assert.equal(await native.locator('[data-validity]').innerText(), 'invalid');
+  const required = native.getByRole('combobox', { includeHidden: true, name: 'Required native', exact: true });
+  await required.press('ArrowDown');
+  await app.keyboard.press('Home');
+  await app.waitForFunction(el => el === document.activeElement, await app.getByRole('option', { name: 'Apple', exact: true }).elementHandle());
+  await app.keyboard.press('Enter');
+  await native.getByRole('button', { name: 'Submit required', exact: true }).click();
+  assert.equal(await native.locator('[data-validity]').innerText(), 'submitted');
+  await native.getByRole('button', { name: 'Reset required', exact: true }).click();
+  await app.waitForFunction(el => el.textContent === 'Required choice', await required.elementHandle());
+  for (const theme of ['light', 'dark']) {
+    await app.evaluate(value => document.documentElement.className = value, theme);
+    const background = theme === 'dark' ? 'rgb(32, 34, 29)' : 'rgb(247, 247, 239)';
+    await trigger.focus();
+    await trigger.press('Tab');
+    await app.keyboard.press('Shift+Tab');
+    assert.equal(await trigger.evaluate(el => getComputedStyle(el).outlineWidth), '2px');
+    assert.equal(await trigger.evaluate(el => getComputedStyle(el).backgroundColor), background);
+    assert.match(await trigger.evaluate(el => getComputedStyle(el).fontFamily), /JetBrains Mono/);
+    const custom = app.locator('section[aria-label="select-customization"]').locator('button[role=combobox]');
+    assert.equal(await custom.evaluate(el => getComputedStyle(el).borderTopStyle), 'dashed');
+    await custom.click();
+    assert.equal(await app.getByRole('listbox').evaluate(el => getComputedStyle(el).borderTopWidth), '2px');
+    await app.keyboard.press('Escape');
+    for (const [name, expected] of [['Scoped dark', 'dark'], ['Scoped light', 'light'], ['Data theme', 'dark']]) {
+      const scoped = native.getByRole('combobox', { includeHidden: true, name, exact: true });
+      await scoped.click();
+      assert.equal(await app.getByRole('listbox').getAttribute('data-yads-theme'), expected);
+      assert.equal(await app.getByRole('listbox').evaluate(el => getComputedStyle(el).backgroundColor), expected === 'dark' ? 'rgb(32, 34, 29)' : 'rgb(247, 247, 239)');
+      await app.keyboard.press('Escape');
+    }
+    const scoped = native.getByRole('combobox', { includeHidden: true, name: 'Scoped dark', exact: true });
+    await scoped.click();
+    await native.locator('[data-scoped]').evaluate(el => el.className = 'light');
+    await app.getByRole('listbox').and(app.locator('[data-yads-theme=light]')).waitFor();
+    await native.locator('[data-scoped]').evaluate(el => el.className = 'dark');
+    await app.getByRole('listbox').and(app.locator('[data-yads-theme=dark]')).waitFor();
+    await app.keyboard.press('Escape');
+    for (const width of [1440, 390, 320]) {
+      await app.setViewportSize({ width, height: 900 });
+      assert.ok(await app.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `Consumer ${theme}/${width} fits`);
+      await trigger.click();
+      const list = app.getByRole('listbox');
+      assert.equal(await list.evaluate(el => getComputedStyle(el).backgroundColor), background);
+      const rect = await list.boundingBox();
+      assert.ok(rect.x >= 0 && rect.x + rect.width <= width);
+      await app.screenshot({ path: `/tmp/yads-select-consumer-${theme}-${width}.png`, fullPage: false });
+      await app.keyboard.press('Escape');
+    }
+  }
+  assert.deepEqual(errors, []);
+  passed = true;
+  console.log('Passed actual clipboard modules/states → real shadcn@4.23.1 add → no-Tailwind/no-site-CSS fresh consumer audit/tsc/Vite; keyboard/typeahead/focus, all ref targets, FormData/required/disabled/controlled/uncontrolled/external reset, scoped live portal themes and light/dark 1440/390/320 layouts. GitHub-pinned unpublished delivery is not verified.');
+} finally {
+  await browser?.close();
+  await docs.close();
+  await registry?.close();
+  await preview?.close();
+  if (passed && !process.env.YADS_KEEP_CONSUMER) await rm(scratch, { recursive: true, force: true });
+  else console.log(`Select consumer retained: ${scratch}`);
+}

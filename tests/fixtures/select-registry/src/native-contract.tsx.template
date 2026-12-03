@@ -1,0 +1,41 @@
+'use client';
+import { useId, useRef, useState } from 'react';
+import { Select, SelectTrigger, SelectValue, SelectContent, SelectGroup, SelectLabel, SelectItem, SelectSeparator } from '@/components/ui/yads-select';
+
+function markRef(node: HTMLElement | null) { if (node) node.dataset.refTarget = node.tagName; }
+function Options() {
+  return <SelectContent ref={markRef} data-contract="content"><SelectGroup ref={markRef} data-contract="group"><SelectLabel ref={markRef} data-contract="label">Choices</SelectLabel><SelectItem ref={markRef} data-contract="item" value="apple">Apple</SelectItem><SelectSeparator ref={markRef} data-contract="separator" /><SelectItem value="banana">Banana</SelectItem></SelectGroup></SelectContent>;
+}
+export default function NativeContract() {
+  const id = useId();
+  const trigger = useRef<HTMLButtonElement>(null);
+  const [controlled, setControlled] = useState('banana');
+  const [result, setResult] = useState('');
+  const [validity, setValidity] = useState('');
+  return <section aria-label="Native contract" style={{ display: 'grid', gap: '1rem', maxWidth: '24rem' }}>
+    <form id={`${id}-form`} onSubmit={event => { event.preventDefault(); setResult(JSON.stringify(Object.fromEntries(new FormData(event.currentTarget)))); }}>
+      <label htmlFor={`${id}-native`}>Uncontrolled native</label>
+      <Select name="native" defaultValue="apple"><SelectTrigger ref={trigger} id={`${id}-native`} data-contract="trigger"><SelectValue ref={markRef} data-contract="value" /></SelectTrigger><Options /></Select>
+      <label htmlFor={`${id}-controlled`}>Controlled native</label>
+      <Select name="controlled" value={controlled} onValueChange={setControlled}><SelectTrigger id={`${id}-controlled`}><SelectValue placeholder="Choose" /></SelectTrigger><Options /></Select>
+      <label htmlFor={`${id}-disabled`}>Disabled native</label>
+      <Select name="disabled" defaultValue="apple" disabled><SelectTrigger id={`${id}-disabled`}><SelectValue /></SelectTrigger><Options /></Select>
+      <button type="submit">Submit contract</button><button type="reset">Reset contract</button>
+    </form>
+    <label htmlFor={`${id}-external`}>External native</label>
+    <Select name="external" defaultValue="apple" form={`${id}-form`}><SelectTrigger id={`${id}-external`}><SelectValue /></SelectTrigger><Options /></Select>
+    <button type="button" onClick={() => trigger.current?.focus()}>Focus forwarded ref</button>
+    <button type="button" onClick={() => setControlled('')}>Clear controlled</button>
+    <output data-submitted="">{result}</output>
+    <form onSubmit={event => { event.preventDefault(); setValidity('submitted'); }} onInvalid={() => setValidity('invalid')}>
+      <label htmlFor={`${id}-required`}>Required native</label>
+      <Select name="required" required><SelectTrigger id={`${id}-required`}><SelectValue placeholder="Required choice" /></SelectTrigger><Options /></Select>
+      <button type="submit">Submit required</button><button type="reset">Reset required</button>
+    </form>
+    <output data-validity="">{validity}</output>
+    <div className="dark" data-scoped="dark"><label htmlFor={`${id}-dark`}>Scoped dark</label><Select><SelectTrigger id={`${id}-dark`}><SelectValue placeholder="Choose" /></SelectTrigger><Options /></Select>
+      <div className="light"><label htmlFor={`${id}-light`}>Scoped light</label><Select><SelectTrigger id={`${id}-light`}><SelectValue placeholder="Choose" /></SelectTrigger><Options /></Select></div>
+    </div>
+    <div data-theme="dark" className="light"><label htmlFor={`${id}-data`}>Data theme</label><Select><SelectTrigger id={`${id}-data`}><SelectValue placeholder="Choose" /></SelectTrigger><Options /></Select></div>
+  </section>;
+}
