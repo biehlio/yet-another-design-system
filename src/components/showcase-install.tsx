@@ -3,7 +3,7 @@
 import { useState, type ReactNode } from 'react';
 import { Button } from '@/components/ui/button';
 
-export function ShowcaseInstall({ item, snippet, heading = 'Install from GitHub' }: { item: 'accordion' | 'field' | 'input-group' | 'button' | 'card' | 'switch' | 'dialog' | 'checkbox' | 'input' | 'radio-group' | 'textarea' | 'label' | 'dropdown-menu' | 'select' | 'native-select' | 'slider'; snippet?: string; heading?: ReactNode }) {
+export function ShowcaseInstall({ item, snippet, heading = 'Install from GitHub' }: { item: 'accordion' | 'field' | 'input-group' | 'button' | 'card' | 'switch' | 'dialog' | 'checkbox' | 'input' | 'radio-group' | 'textarea' | 'label' | 'dropdown-menu' | 'select' | 'native-select' | 'slider' | 'tabs'; snippet?: string; heading?: ReactNode }) {
   const [notice, setNotice] = useState('');
   const command = `pnpm dlx shadcn@4.23.1 add biehlio/yet-another-design-system/${item}#${process.env.YADS_REGISTRY_REVISION}`;
   async function copy() {
@@ -20,7 +20,7 @@ export function ShowcaseInstall({ item, snippet, heading = 'Install from GitHub'
       <Button type="button" variant="ghost" onClick={copy}>Copy command</Button>
       <span className="ml-2 text-sm" role="status">{notice}</span>
     </div>
-    {item !== 'field' && <p className="text-sm">{item === 'input-group' ? 'Input Group samples include their layout styles and need only this registry item.' : 'Documentation samples use basic Tailwind utilities for layout. Install each YADS component imported by the sample.'}</p>}
+    {item !== 'field' && item !== 'tabs' && <p className="text-sm">{item === 'input-group' ? 'Input Group samples include their layout styles and need only this registry item.' : 'Documentation samples use basic Tailwind utilities for layout. Install each YADS component imported by the sample.'}</p>}
     {snippet !== undefined && <><h2 className="text-lg font-semibold">Use in React</h2>
       <pre className="overflow-auto border p-3 text-sm"><code>{snippet}</code></pre></>}
   </>;

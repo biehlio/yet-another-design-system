@@ -168,5 +168,15 @@
       {"path": "src/components/ui/slider.tsx", "type": "registry:ui", "target": "@ui/yads-slider.tsx"},
       {"path": "src/components/ui/slider.module.css", "type": "registry:file", "target": "@ui/slider.module.css"}
     ]
+  }, {
+    "name": "tabs",
+    "type": "registry:ui",
+    "title": "Tabs",
+    "description": "Square, monospaced Radix tabs with controlled/uncontrolled selection, orientation, activation modes and scoped light/dark CSS.",
+    "dependencies": ["@radix-ui/react-tabs@1.1.21", "@fontsource-variable/jetbrains-mono@5.3.0"],
+    "files": [
+      {"path": "src/components/ui/tabs.tsx", "type": "registry:ui", "target": "@ui/yads-tabs.tsx"},
+      {"path": "src/components/ui/tabs.module.css", "type": "registry:file", "target": "@ui/tabs.module.css"}
+    ]
   }]
 }

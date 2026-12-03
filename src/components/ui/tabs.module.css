@@ -1,0 +1,78 @@
+.root {
+  --yads-tabs-background: #f7f7ef;
+  --yads-tabs-foreground: #121212;
+  --yads-tabs-muted: #e9eadf;
+  --yads-tabs-border: #727a60;
+  --yads-tabs-active: #ffe97a;
+  --yads-tabs-ring: #121212;
+  display: flex;
+  flex-direction: column;
+  gap: .75rem;
+  min-width: 0;
+  width: 100%;
+  color: var(--yads-tabs-foreground);
+  font: 400 1rem/1.5 'JetBrains Mono Variable', monospace;
+  overflow-wrap: anywhere;
+}
+:global(.dark) .root {
+  --yads-tabs-background: #20221d;
+  --yads-tabs-foreground: #eeeee2;
+  --yads-tabs-muted: #30332b;
+  --yads-tabs-border: #969c87;
+  --yads-tabs-ring: #ffe97a;
+  color-scheme: dark;
+}
+.list {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+  gap: .25rem;
+  box-sizing: border-box;
+  width: fit-content;
+  max-width: 100%;
+  padding: .25rem;
+  border: 1px solid var(--yads-tabs-border);
+  background: var(--yads-tabs-muted);
+}
+.trigger {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  min-width: 0;
+  min-height: 2.5rem;
+  padding: .5rem .75rem;
+  border: 1px solid transparent;
+  border-radius: 0;
+  background: transparent;
+  color: var(--yads-tabs-foreground);
+  font: inherit;
+  text-align: center;
+  overflow-wrap: anywhere;
+  cursor: pointer;
+}
+.trigger:hover:not(:disabled) { border-color: var(--yads-tabs-border); }
+.trigger[data-state="active"] {
+  border-color: var(--yads-tabs-border);
+  background: var(--yads-tabs-active);
+  color: #121212;
+  font-weight: 600;
+}
+.trigger:disabled { opacity: .5; cursor: not-allowed; }
+.trigger:focus-visible, .content:focus-visible {
+  outline: 2px solid var(--yads-tabs-ring);
+  outline-offset: 2px;
+}
+.content {
+  box-sizing: border-box;
+  min-width: 0;
+  padding: 1rem;
+  border: 1px solid var(--yads-tabs-border);
+  background: var(--yads-tabs-background);
+  color: var(--yads-tabs-foreground);
+}
+/* Radix forceMount retains children; inactive panels must still be inaccessible. */
+.content[data-state="inactive"] { display: none; }
+.root[data-orientation="vertical"] { flex-direction: row; align-items: flex-start; }
+.root[data-orientation="vertical"] > .list { flex-direction: column; flex-wrap: nowrap; flex: 0 1 auto; max-width: 45%; }
+.root[data-orientation="vertical"] > .content { flex: 1; }

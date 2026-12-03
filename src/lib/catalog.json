@@ -83,5 +83,10 @@
     "group": "Components",
     "name": "Slider",
     "slug": "slider"
+  },
+  {
+    "group": "Components",
+    "name": "Tabs",
+    "slug": "tabs"
   }
 ]

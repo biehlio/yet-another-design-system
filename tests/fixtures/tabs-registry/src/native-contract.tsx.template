@@ -1,0 +1,53 @@
+'use client';
+
+import { useRef, useState } from 'react';
+import {
+  Tabs, TabsList, TabsTrigger, TabsContent,
+  type TabsProps, type TabsListProps, type TabsTriggerProps, type TabsContentProps,
+} from '@/components/ui/yads-tabs';
+
+const rootProps: TabsProps = { activationMode: 'manual', orientation: 'horizontal' };
+const listProps: TabsListProps = { loop: false, 'aria-label': 'Contract views' };
+const triggerProps: TabsTriggerProps = { value: 'two', title: 'Forwarded title' };
+const contentProps: TabsContentProps = { value: 'one', forceMount: true };
+
+export default function NativeContract() {
+  const root = useRef<HTMLDivElement>(null);
+  const list = useRef<HTMLDivElement>(null);
+  const trigger = useRef<HTMLButtonElement>(null);
+  const content = useRef<HTMLDivElement>(null);
+  const [value, setValue] = useState('one');
+  const [refs, setRefs] = useState('');
+  const [event, setEvent] = useState('');
+  const [submits, setSubmits] = useState(0);
+  return <section aria-label="Native contract" style={{ display: 'grid', gap: '1rem' }}>
+    <button type="button" onClick={() => {
+      setRefs([root.current, list.current, trigger.current, content.current].map(el => el?.tagName).join(','));
+      trigger.current?.focus();
+    }}>Check forwarded refs</button>
+    <button type="button" onClick={() => setValue('one')}>Select one externally</button>
+    <form onSubmit={event => { event.preventDefault(); setSubmits(count => count + 1); }}>
+      <Tabs {...rootProps} ref={root} value={value} onValueChange={setValue}
+        className="contractTabs" style={{ gap: '13px' }} data-contract="root">
+        <TabsList {...listProps} ref={list} data-contract="list">
+          <TabsTrigger value="one">One</TabsTrigger>
+          <TabsTrigger {...triggerProps} asChild ref={trigger} data-contract="trigger" onFocus={() => setEvent('focused')}
+            onKeyDown={event => { if (event.key === 'Enter') setEvent(current => `${current},keydown`); }}>
+            <button type="button" onClick={() => setEvent(current => `${current},child-click`)}>Two</button>
+          </TabsTrigger>
+          <TabsTrigger value="three" disabled>Three</TabsTrigger>
+        </TabsList>
+        <TabsContent {...contentProps} ref={content} data-contract="content">First panel</TabsContent>
+        <TabsContent value="two">Second panel</TabsContent>
+        <TabsContent value="three">Disabled panel</TabsContent>
+      </Tabs>
+    </form>
+    <output data-refs>{refs}</output><output data-event>{event}</output>
+    <output data-selected>{value}</output><output data-submits>{submits}</output>
+    <Tabs dir="rtl" defaultValue="first">
+      <TabsList aria-label="RTL views"><TabsTrigger value="first">First RTL</TabsTrigger><TabsTrigger value="last">Last RTL</TabsTrigger></TabsList>
+      <TabsContent value="first">First RTL panel</TabsContent><TabsContent value="last">Last RTL panel</TabsContent>
+    </Tabs>
+    <Tabs><TabsList aria-label="Unselected views"><TabsTrigger value="empty">Unselected</TabsTrigger></TabsList><TabsContent value="empty">Chosen later</TabsContent></Tabs>
+  </section>;
+}
