@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import { execFileSync } from "node:child_process";
 import { readFile, writeFile, rm } from "node:fs/promises";
 import { resolve } from "node:path";
+import { releaseItems, releaseInstallCommand } from "./release-contract.mjs";
 
 const [action, directory = "out"] = process.argv.slice(2);
 assert.ok(
@@ -34,7 +35,7 @@ function run(args) {
 async function check() {
   await readFile(resolve(root, "index.html"));
   await readFile(resolve(root, "404.html")); // Prevent Pages' implicit SPA fallback.
-  for (const item of ["button", "card", "switch"]) {
+  for (const item of releaseItems) {
     const html = await readFile(resolve(root, item, "index.html"), "utf8");
     const commands = [
       ...html.matchAll(
@@ -43,9 +44,7 @@ async function check() {
     ].map((match) => match[1]);
     assert.deepEqual(
       commands,
-      [
-        `pnpm dlx shadcn@4.23.1 add biehlio/yet-another-design-system/${item}#${revision}`,
-      ],
+      [releaseInstallCommand(item, revision)],
       `${item} install command must pin the release revision`,
     );
   }

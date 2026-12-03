@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import { execFileSync, spawn } from "node:child_process";
 import { mkdir, rm, writeFile } from "node:fs/promises";
 import { chromium } from "playwright-core";
+import { releaseItems, releaseInstallCommand } from "./release-contract.mjs";
 import { serveInputArtifact } from "../tests/helpers/input-static-server.mjs";
 
 const report = ".next/release-verification.json";
@@ -53,13 +54,13 @@ try {
     if (request.failure()?.errorText !== "net::ERR_ABORTED")
       failedAssets.push(request.url());
   });
-  for (const item of ["button", "card", "switch"]) {
+  for (const item of releaseItems) {
     const response = await page.goto(new URL(`/${item}/`, showcase).href);
     assert.equal(response.status(), 200);
     await page.reload({ waitUntil: "networkidle" });
     assert.equal(
       await page.locator("[data-install-command]").innerText(),
-      `pnpm dlx shadcn@4.23.1 add biehlio/yet-another-design-system/${item}#${revision}`,
+      releaseInstallCommand(item, revision),
     );
     for (const href of await page
       .locator('nav[aria-label$="resources"] a')
