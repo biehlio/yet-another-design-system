@@ -1,0 +1,3 @@
+/* Deliberately no Tailwind, reset, theme variables or site CSS. */
+body { margin: 1rem; }
+main { display: grid; gap: 2rem; }

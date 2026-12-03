@@ -1,0 +1,50 @@
+'use client';
+
+import { useRef, useState } from 'react';
+import { Field, FieldGroup, FieldContent, FieldSet, FieldLegend, FieldLabel, FieldDescription, FieldError, FieldSeparator } from '@/components/ui/yads-field';
+import { Input } from '@/components/ui/yads-input';
+
+export default function NativeContract() {
+  const field = useRef<HTMLDivElement>(null);
+  const group = useRef<HTMLDivElement>(null);
+  const content = useRef<HTMLDivElement>(null);
+  const set = useRef<HTMLFieldSetElement>(null);
+  const legend = useRef<HTMLLegendElement>(null);
+  const label = useRef<HTMLLabelElement>(null);
+  const help = useRef<HTMLParagraphElement>(null);
+  const error = useRef<HTMLParagraphElement>(null);
+  const separator = useRef<HTMLHRElement>(null);
+  const [refs, setRefs] = useState('');
+  const [events, setEvents] = useState('');
+  const [result, setResult] = useState('');
+  return <section aria-label="Native contract">
+    <button type="button" onClick={() => {
+      setRefs([field, group, content, set, legend, label, help, error, separator].map(ref => ref.current?.tagName).join(','));
+      label.current?.click();
+    }}>Check forwarded refs</button>
+    <form id="native-form" onSubmit={event => {
+      event.preventDefault();
+      setResult(JSON.stringify(Object.fromEntries(new FormData(event.currentTarget))));
+    }} onReset={() => setResult('')}>
+      <FieldGroup ref={group}>
+        <Field ref={field} data-contract="forwarded" className="contractField" style={{ gap: '13px' }} onFocus={() => setEvents('focused')} onBlur={() => setEvents('blurred')}>
+          <FieldLabel ref={label} htmlFor="contract-editable">Editable native</FieldLabel>
+          <FieldContent ref={content}>
+            <Input id="contract-editable" name="editable" defaultValue="original" aria-describedby="contract-help" />
+            <FieldDescription ref={help} id="contract-help">Native help.</FieldDescription>
+            <FieldError ref={error} data-empty-error />
+          </FieldContent>
+        </Field>
+        <Field><FieldLabel htmlFor="contract-readonly">Read only native</FieldLabel><Input id="contract-readonly" name="readonly" defaultValue="retained" readOnly /></Field>
+        <FieldSet ref={set} disabled name="unavailable">
+          <FieldLegend ref={legend}>Unavailable settings</FieldLegend>
+          <Field><FieldLabel htmlFor="contract-disabled">Disabled native</FieldLabel><Input id="contract-disabled" name="disabled" defaultValue="omitted" /></Field>
+        </FieldSet>
+        <FieldSeparator ref={separator} />
+        <button type="submit">Submit native contract</button><button type="reset">Reset native contract</button>
+      </FieldGroup>
+    </form>
+    <Field><FieldLabel htmlFor="contract-external">External native</FieldLabel><Input id="contract-external" form="native-form" name="external" defaultValue="associated" /></Field>
+    <p data-refs style={{ overflowWrap: 'anywhere' }}>{refs}</p><p data-events>{events}</p><p data-submitted style={{ overflowWrap: 'anywhere' }}>{result}</p>
+  </section>;
+}
