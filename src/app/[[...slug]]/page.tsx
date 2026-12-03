@@ -18,6 +18,7 @@ import { SelectShowcase } from '@/components/select-showcase';
 import { NativeSelectShowcase } from '@/components/native-select-showcase';
 import { TabsShowcase } from '@/components/tabs-showcase';
 import { TextareaShowcase } from '@/components/textarea-showcase';
+import { PopoverShowcase } from '@/components/popover-showcase';
 import { TooltipShowcase } from '@/components/tooltip-showcase';
 
 const showcases = new Map([
@@ -38,6 +39,7 @@ const showcases = new Map([
   ['native-select', <NativeSelectShowcase key="native-select" />],
   ['textarea', <TextareaShowcase key="textarea" />],
   ['tabs', <TabsShowcase key="tabs" />],
+  ['popover', <PopoverShowcase key="popover" />],
   ['tooltip', <TooltipShowcase key="tooltip" />],
 ]);
 

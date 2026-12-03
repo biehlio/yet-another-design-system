@@ -137,6 +137,20 @@ caveats. After building, run `pnpm test:input`, `pnpm test:input:registry` and
 `pnpm test:input:storybook`; these tests allocate their own ephemeral loopback
 servers and close only their own listeners.
 
+## Popover documentation
+
+`/popover/` uses the shared Input-standard docs shell with an interactive
+side/modal dimensions playground, controlled local editing, complete clipboard
+modules, pinned resources/install command, customization, accessibility and API.
+Popover installs independently with Radix, scoped CSS and automatic font setup;
+composed Button/Input/Field samples install those components separately.
+
+See [Popover verification](docs/popover-documentation.md), including the narrow
+Input/Field/Button nearest-theme CSS integration fix and browser support limits.
+After both builds, run `pnpm test:popover`, `pnpm test:popover:registry` and
+`pnpm test:popover:storybook` for docs behavior, a real fresh shadcn consumer and
+nine stories in both themes. No global CSS, reset or Tailwind is required.
+
 ## Tooltip documentation
 
 `/tooltip/` uses the shared documentation shell with a side/delay playground,
