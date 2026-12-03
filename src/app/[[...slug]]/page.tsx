@@ -8,6 +8,7 @@ import { LabelShowcase } from '@/components/label-showcase';
 import { CheckboxShowcase } from '@/components/checkbox-showcase';
 import { LandingPage } from '@/components/landing-page';
 import { DropdownMenuShowcase } from '@/components/dropdown-menu-showcase';
+import { InputGroupShowcase } from '@/components/input-group-showcase';
 import { InputShowcase } from '@/components/input-showcase';
 import { SliderShowcase } from '@/components/slider-showcase';
 import { RadioGroupShowcase } from '@/components/radio-group-showcase';
@@ -22,6 +23,7 @@ const showcases = new Map([
   ['dialog', <DialogShowcase key="dialog" />],
   ['label', <LabelShowcase key="label" />],
   ['checkbox', <CheckboxShowcase key="checkbox" />],
+  ['input-group', <InputGroupShowcase key="input-group" />],
   ['input', <InputShowcase key="input" />],
   ['slider', <SliderShowcase key="slider" />],
   ['radio-group', <RadioGroupShowcase key="radio-group" />],
