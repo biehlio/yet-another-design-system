@@ -51,6 +51,11 @@
   },
   {
     "group": "Components",
+    "name": "Progress",
+    "slug": "progress"
+  },
+  {
+    "group": "Components",
     "name": "Radio Group",
     "slug": "radio-group"
   },

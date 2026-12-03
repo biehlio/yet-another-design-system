@@ -243,3 +243,14 @@ Run `pnpm test:landing <showcase-url>` with Google Chrome installed to exercise 
 For Switch, run `pnpm test:switch http://localhost:3000` against the static preview with Google Chrome installed. This validates the local registry manifest and sources, the homepage link to `/switch/`, copied revision-pinned command, usage snippet, labels, keyboard focus, on/off and disabled states, and light/dark styles at desktop and mobile widths. Screenshots are written to the system temporary directory. Switch installs its Radix dependency and scoped CSS automatically; no separate theme install is needed. Commit and push the candidate before verifying its GitHub address: a working-tree build pins commands to HEAD, not uncommitted changes. Figma parity is deferred; Storybook covers the current code-side reference, not editable design verification.
 
 Serve the built stories on a free port as described above. With Google Chrome installed, run `pnpm test:smoke <showcase-url> <storybook-url>` to exercise the sidebar, demo Switch, light/dark menu and primary Button story. Only `out/` is needed on the static host; do not deploy the CMS, SQLite database, or local preview server.
+
+## Progress
+
+`/progress/` uses the Input-standard documentation shell with a local value/max
+playground, complete clipboard modules, custom units, indeterminate work,
+customization, accessibility and API reference. Progress is a noninteractive
+Radix display, not Slider or a task runner. Its independent registry item needs
+no Tailwind, reset, site styles or theme provider and respects reduced motion.
+See [Progress verification](docs/progress-documentation.md). After building, run
+`pnpm test:progress`, `pnpm test:progress:registry` and
+`pnpm test:progress:storybook`.

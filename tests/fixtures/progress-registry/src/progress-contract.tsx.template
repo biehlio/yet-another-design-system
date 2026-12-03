@@ -1,0 +1,44 @@
+import { useCallback, useRef, useState } from 'react';
+import { Progress, type ProgressProps } from '@/components/ui/yads-progress';
+
+const native: ProgressProps = { value: 3, max: 8, title: 'Native attributes', 'aria-label': 'Native progress', style: { height: '12px' } };
+// @ts-expect-error Progress is not a form input.
+const disabled: ProgressProps = { disabled: true };
+// @ts-expect-error Progress has no readOnly state.
+const readOnly: ProgressProps = { readOnly: true };
+// @ts-expect-error Progress owns the indicator, not consumer children.
+const children: ProgressProps = { children: 'incorrect' };
+// @ts-expect-error This wrapper always renders a div.
+const asChild: ProgressProps = { asChild: true };
+// @ts-expect-error Progress has no editable value callback.
+const onValueChange: ProgressProps = { onValueChange: () => {} };
+void [disabled, readOnly, children, asChild, onValueChange];
+
+export default function ProgressContract() {
+  const ref = useRef<HTMLDivElement>(null);
+  const [events, setEvents] = useState('');
+  const [attached, setAttached] = useState(true);
+  const callbackRef = useCallback((node: HTMLDivElement | null) => {
+    if (node) node.dataset.callbackRef = node.tagName;
+    return () => setEvents('callback-cleanup');
+  }, []);
+  const cases: [string, number | null | undefined, number | undefined][] = [
+    ['zero', 0, undefined], ['complete', 100, undefined], ['fraction', 2.5, 8],
+    ['null', null, 8], ['omitted', undefined, undefined], ['negative', -1, undefined],
+    ['above-max', 9, 8], ['nan', NaN, undefined], ['infinite-value', Infinity, 100],
+    ['zero-max', 50, 0], ['negative-max', 50, -1], ['nan-max', 50, NaN],
+    ['invalid-both', 101, 0], ['infinite-max', 3, Infinity], ['infinite-complete', Infinity, Infinity],
+  ];
+  return <section aria-label="Progress contract">
+    <button type="button" onClick={() => setEvents(`ref:${ref.current?.tagName}:${ref.current?.getAttribute('data-contract')}`)}>Inspect forwarded ref</button>
+    <Progress {...native} ref={ref} className="nativeProgress" data-contract="root" onClick={() => setEvents('clicked')} onPointerDown={() => setEvents('pointer')} />
+    <button type="button" onClick={() => setAttached(current => !current)}>Toggle callback ref</button>
+    {attached && <Progress aria-label="Callback progress" value={20} ref={callbackRef} />}
+    <p data-events>{events}</p>
+    <form><Progress aria-label="Form display" value={30} /><button>Submit locally</button></form>
+    <div className="dark"><Progress value={30} aria-label="Scoped dark" /></div>
+    {cases.map(([name, value, max]) => <div key={name} style={{ marginBlock: '1rem' }}>
+      <p>{name}</p><Progress aria-label={name} value={value} max={max} />
+    </div>)}
+  </section>;
+}
