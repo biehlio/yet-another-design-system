@@ -34,6 +34,7 @@ export async function verifySelectKeyboard(page, trigger) {
   await trigger.press('Space');
   await list.waitFor();
   await page.keyboard.press('End');
+  await focused('Pepper');
   await page.keyboard.press('Escape');
   await list.waitFor({ state: 'hidden' });
   await page.waitForFunction(el => el === document.activeElement, await trigger.elementHandle());
