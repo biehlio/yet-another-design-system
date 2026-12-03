@@ -1,3 +1,4 @@
+import { AccordionShowcase } from '@/components/accordion-showcase';
 import type { Metadata } from 'next';
 import catalog from '@/lib/catalog.json';
 import { CardShowcase } from '@/components/card-showcase';
@@ -18,6 +19,7 @@ import { NativeSelectShowcase } from '@/components/native-select-showcase';
 import { TextareaShowcase } from '@/components/textarea-showcase';
 
 const showcases = new Map([
+  ['accordion', <AccordionShowcase key="accordion" />],
   ['button', <ButtonShowcase key="button" />],
   ['card', <CardShowcase key="card" />],
   ['switch', <SwitchShowcase key="switch" />],

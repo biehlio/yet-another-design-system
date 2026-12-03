@@ -6,6 +6,11 @@
   },
   {
     "group": "Components",
+    "name": "Accordion",
+    "slug": "accordion"
+  },
+  {
+    "group": "Components",
     "name": "Button",
     "slug": "button"
   },

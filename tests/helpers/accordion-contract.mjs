@@ -1,0 +1,72 @@
+import assert from 'node:assert/strict';
+
+export async function verifyAccordionSingle(scope) {
+  const first = scope.getByRole('button', { name: 'What is included?', exact: true });
+  const shipping = scope.getByRole('button', { name: 'When will my order ship?', exact: true });
+  const last = scope.getByRole('button', { name: 'Can I return my order?', exact: true });
+  assert.equal(await first.getAttribute('aria-expanded'), 'true');
+  await first.focus();
+  await first.press('ArrowDown');
+  assert.ok(await shipping.evaluate(el => el === document.activeElement));
+  await shipping.press('Space');
+  assert.equal(await first.getAttribute('aria-expanded'), 'false');
+  assert.equal(await shipping.getAttribute('aria-expanded'), 'true');
+  assert.equal(await shipping.evaluate(el => el.parentElement.tagName), 'H3');
+  const panel = scope.getByRole('region', { name: 'When will my order ship?', exact: true });
+  assert.equal(await panel.getAttribute('id'), await shipping.getAttribute('aria-controls'));
+  assert.equal(await panel.getAttribute('aria-labelledby'), await shipping.getAttribute('id'));
+  await shipping.press('End');
+  assert.ok(await last.evaluate(el => el === document.activeElement));
+  await last.press('ArrowDown');
+  assert.ok(await first.evaluate(el => el === document.activeElement));
+  await first.press('ArrowUp');
+  assert.ok(await last.evaluate(el => el === document.activeElement));
+  await last.press('Home');
+  assert.ok(await first.evaluate(el => el === document.activeElement));
+  assert.ok(await first.evaluate(el => el.matches(':focus-visible')));
+  assert.equal(await first.evaluate(el => getComputedStyle(el).outlineWidth), '2px');
+  await first.press('Enter');
+  assert.equal(await shipping.getAttribute('aria-expanded'), 'false');
+  assert.equal(await first.getAttribute('aria-expanded'), 'true');
+  await first.press('Enter');
+  assert.equal(await first.getAttribute('aria-expanded'), 'false');
+  await first.press('Enter');
+  assert.equal(await first.getAttribute('aria-expanded'), 'true');
+}
+
+export async function verifyAccordionExamples(page, multiple, required, focus) {
+  const first = multiple.getByRole('button', { name: 'What is included?', exact: true });
+  const disabled = multiple.getByRole('button', { name: 'When will my order ship?', exact: true });
+  const last = multiple.getByRole('button', { name: 'Can I return my order?', exact: true });
+  assert.equal(await first.getAttribute('aria-expanded'), 'true');
+  assert.equal(await last.getAttribute('aria-expanded'), 'true');
+  assert.ok(await disabled.isDisabled());
+  await first.focus();
+  await first.press('ArrowDown');
+  assert.ok(await last.evaluate(el => el === document.activeElement));
+  await last.press('Enter');
+  assert.equal(await last.getAttribute('aria-expanded'), 'false');
+  assert.equal(await first.getAttribute('aria-expanded'), 'true');
+  await last.press('Home');
+  await first.press('Tab');
+  assert.ok(await last.evaluate(el => el === document.activeElement), 'Tab skips disabled trigger');
+  await last.press('Enter');
+  const requiredFirst = required.getByRole('button', { name: 'What is included?', exact: true });
+  assert.equal(await requiredFirst.getAttribute('aria-disabled'), 'true');
+  await requiredFirst.press('Enter');
+  assert.equal(await requiredFirst.getAttribute('aria-expanded'), 'true');
+  await required.getByRole('button', { name: 'When will my order ship?', exact: true }).click();
+  assert.equal(await requiredFirst.getAttribute('aria-expanded'), 'false');
+  await requiredFirst.press('Enter');
+  assert.equal(await focus.getByRole('link', { name: 'Contact the workshop', exact: true }).count(), 0, 'Closed panel link is absent');
+  await focus.getByRole('button', { name: 'Open and focus shipping' }).click();
+  const trigger = focus.getByRole('button', { name: 'Shipping details' });
+  assert.ok(await trigger.evaluate(el => el === document.activeElement));
+  assert.equal(await trigger.getAttribute('aria-expanded'), 'true');
+  await trigger.press('Tab');
+  assert.ok(await focus.getByRole('link', { name: 'Contact the workshop', exact: true }).evaluate(el => el === document.activeElement));
+  await page.keyboard.press('Shift+Tab');
+  await trigger.press('Enter');
+  assert.equal(await focus.getByRole('status').filter({ hasText: 'Open:' }).innerText(), 'Open: none');
+  assert.equal(await focus.getByRole('link', { name: 'Contact the workshop', exact: true }).count(), 0);
+}

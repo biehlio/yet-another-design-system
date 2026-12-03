@@ -3,6 +3,16 @@
   "name": "yet-another-design-system",
   "homepage": "https://github.com/biehlio/yet-another-design-system",
   "items": [{
+    "name": "accordion",
+    "type": "registry:ui",
+    "title": "Accordion",
+    "description": "Radix single/multiple disclosures with semantic headings, keyboard navigation and scoped light/dark CSS.",
+    "dependencies": ["@radix-ui/react-accordion@1.3.1", "@fontsource-variable/jetbrains-mono@5.3.0"],
+    "files": [
+      {"path": "src/components/ui/accordion.tsx", "type": "registry:ui", "target": "@ui/yads-accordion.tsx"},
+      {"path": "src/components/ui/accordion.module.css", "type": "registry:file", "target": "@ui/accordion.module.css"}
+    ]
+  }, {
     "name": "button",
     "type": "registry:ui",
     "title": "Button",
