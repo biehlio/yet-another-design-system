@@ -65,6 +65,16 @@
       {"path": "src/components/ui/radio-group.module.css", "type": "registry:file", "target": "@ui/radio-group.module.css"}
     ]
   }, {
+    "name": "field",
+    "type": "registry:ui",
+    "title": "Field",
+    "description": "Compositional native labels, descriptions, errors and fieldsets with scoped responsive layouts.",
+    "dependencies": ["@fontsource-variable/jetbrains-mono@5.3.0"],
+    "files": [
+      {"path": "src/components/ui/field.tsx", "type": "registry:ui", "target": "@ui/yads-field.tsx"},
+      {"path": "src/components/ui/field.module.css", "type": "registry:file", "target": "@ui/field.module.css"}
+    ]
+  }, {
     "name": "input",
     "type": "registry:ui",
     "title": "Input",
