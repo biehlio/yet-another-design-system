@@ -1,0 +1,46 @@
+.select {
+  --yads-native-select-background: #f7f7ef;
+  --yads-native-select-foreground: #121212;
+  --yads-native-select-border: #727a60;
+  --yads-native-select-ring: #121212;
+  --yads-native-select-error: #aa2222;
+  color-scheme: light;
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  min-height: 2.75rem;
+  padding: .625rem .75rem;
+  border: 1px solid var(--yads-native-select-border);
+  border-radius: 0;
+  background: var(--yads-native-select-background);
+  color: var(--yads-native-select-foreground);
+  font: 400 1rem/1.5 'JetBrains Mono Variable', monospace;
+}
+:global(.dark) .select {
+  --yads-native-select-background: #20221d;
+  --yads-native-select-foreground: #eeeee2;
+  --yads-native-select-border: #969c87;
+  --yads-native-select-ring: #ffe97a;
+  --yads-native-select-error: #ffaaa3;
+  color-scheme: dark;
+}
+.select:focus-visible { outline: 2px solid var(--yads-native-select-ring); outline-offset: 2px; }
+.select:disabled { cursor: not-allowed; opacity: .5; }
+.select[aria-invalid="true"] { border-color: var(--yads-native-select-error); }
+.select[aria-invalid="true"]:focus-visible { outline-color: var(--yads-native-select-error); }
+/* A background is decorative, absent from the accessibility tree and cannot intercept clicks. */
+.dropdown {
+  appearance: none;
+  padding-right: 2.5rem;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16' fill='none' stroke='%23121212' stroke-width='1.5'%3E%3Cpath d='m4 6 4 4 4-4'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right .75rem center;
+  background-size: 1rem;
+}
+:global(.dark) .dropdown {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16' fill='none' stroke='%23eeeee2' stroke-width='1.5'%3E%3Cpath d='m4 6 4 4 4-4'/%3E%3C/svg%3E");
+}
+@media (forced-colors: active) {
+  .dropdown, :global(.dark) .dropdown { appearance: auto; background-image: none; }
+}

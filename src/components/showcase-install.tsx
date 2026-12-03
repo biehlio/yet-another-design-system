@@ -3,7 +3,7 @@
 import { useState, type ReactNode } from 'react';
 import { Button } from '@/components/ui/button';
 
-export function ShowcaseInstall({ item, snippet, heading = 'Install from GitHub' }: { item: 'button' | 'card' | 'switch' | 'dialog' | 'checkbox' | 'input' | 'radio-group' | 'textarea' | 'label' | 'dropdown-menu'; snippet?: string; heading?: ReactNode }) {
+export function ShowcaseInstall({ item, snippet, heading = 'Install from GitHub' }: { item: 'button' | 'card' | 'switch' | 'dialog' | 'checkbox' | 'input' | 'radio-group' | 'textarea' | 'label' | 'dropdown-menu' | 'native-select'; snippet?: string; heading?: ReactNode }) {
   const [notice, setNotice] = useState('');
   const command = `pnpm dlx shadcn@4.23.1 add biehlio/yet-another-design-system/${item}#${process.env.YADS_REGISTRY_REVISION}`;
   async function copy() {
