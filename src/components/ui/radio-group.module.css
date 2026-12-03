@@ -1,0 +1,42 @@
+.group {
+  display: grid;
+  gap: .75rem;
+  min-width: 0;
+  font: 400 1rem/1.5 'JetBrains Mono Variable', monospace;
+}
+.group[aria-orientation="horizontal"] { display: flex; flex-wrap: wrap; }
+.item {
+  --yads-radio-background: #f7f7ef;
+  --yads-radio-foreground: #121212;
+  --yads-radio-border: #727a60;
+  --yads-radio-ring: #121212;
+  --yads-radio-error: #aa2222;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  box-sizing: border-box;
+  width: 1.25rem;
+  height: 1.25rem;
+  padding: 0;
+  border: 1px solid var(--yads-radio-border);
+  /* A circular dot distinguishes single choice from a checkbox checkmark. */
+  border-radius: 50%;
+  background: var(--yads-radio-background);
+  color: var(--yads-radio-foreground);
+  font: inherit;
+  cursor: pointer;
+}
+:global(.dark) .item {
+  --yads-radio-background: #20221d;
+  --yads-radio-foreground: #eeeee2;
+  --yads-radio-border: #969c87;
+  --yads-radio-ring: #ffe97a;
+  --yads-radio-error: #ffaaa3;
+  color-scheme: dark;
+}
+.item:focus-visible { outline: 2px solid var(--yads-radio-ring); outline-offset: 3px; }
+.item:disabled { cursor: not-allowed; opacity: .5; }
+.item[aria-invalid="true"], .group[aria-invalid="true"] .item { border-color: var(--yads-radio-error); }
+.item[aria-invalid="true"]:focus-visible, .group[aria-invalid="true"] .item:focus-visible { outline-color: var(--yads-radio-error); }
+.indicator { width: .625rem; height: .625rem; border-radius: 50%; background: currentColor; }

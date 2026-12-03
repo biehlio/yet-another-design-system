@@ -1,0 +1,38 @@
+'use client';
+
+import { useRef, useState } from 'react';
+import { RadioGroup, RadioGroupItem } from '@/components/ui/yads-radio-group';
+
+export default function NativeContract() {
+  const root = useRef<HTMLDivElement>(null);
+  const item = useRef<HTMLButtonElement>(null);
+  const [event, setEvent] = useState('');
+  const [value, setValue] = useState<string | null>('a');
+  const [submitted, setSubmitted] = useState('');
+  return <section aria-label="Native contract">
+    <button onClick={() => { item.current?.focus(); setEvent(root.current?.getAttribute('data-contract') ?? ''); }}>Focus forwarded ref</button>
+    <form id="contract-form" onSubmit={event => {
+      event.preventDefault();
+      setSubmitted(JSON.stringify(Object.fromEntries(new FormData(event.currentTarget))));
+    }}>
+      <button type="button">Before group</button>
+      <RadioGroup ref={root} aria-label="Native selection" name="selection" defaultValue="a" required data-contract="forwarded" className="consumer-root" style={{ padding: 3 }} onFocus={() => setEvent('focused')}>
+        <div><RadioGroupItem ref={item} id="native-a" value="a" className="consumer-item" style={{ borderWidth: 2 }} onClick={() => setEvent('clicked')} /><label htmlFor="native-a">Alpha</label></div>
+        <div><RadioGroupItem id="native-b" value="b" disabled /><label htmlFor="native-b">Beta unavailable</label></div>
+        <div><RadioGroupItem id="native-c" value="c" /><label htmlFor="native-c">Charlie</label></div>
+      </RadioGroup>
+      <button type="button">After group</button>
+      <RadioGroup aria-label="Controlled selection" name="controlled" value={value} onValueChange={setValue}>
+        <RadioGroupItem value="a" aria-label="Controlled Alpha" /><RadioGroupItem value="c" aria-label="Controlled Charlie" />
+      </RadioGroup>
+      <RadioGroup aria-label="Disabled selection" name="disabled" defaultValue="a" disabled><RadioGroupItem value="a" aria-label="Unavailable" /></RadioGroup>
+      <RadioGroup aria-label="Required selection" name="required" required><RadioGroupItem value="yes" aria-label="Required yes" /></RadioGroup>
+      <button type="submit">Submit contract</button><button type="reset">Reset contract</button>
+    </form>
+    <RadioGroup aria-label="External selection" form="contract-form" name="external" defaultValue="a"><RadioGroupItem value="a" aria-label="External Alpha" /><RadioGroupItem value="c" aria-label="External Charlie" /></RadioGroup>
+    <RadioGroup aria-label="Horizontal selection" orientation="horizontal" defaultValue="a"><RadioGroupItem value="a" aria-label="Horizontal Alpha" /><RadioGroupItem value="c" aria-label="Horizontal Charlie" /></RadioGroup>
+    <RadioGroup aria-label="Vertical selection" orientation="vertical" defaultValue="a"><RadioGroupItem value="a" aria-label="Vertical Alpha" /><RadioGroupItem value="c" aria-label="Vertical Charlie" /></RadioGroup>
+    <RadioGroup asChild aria-label="Composed selection" defaultValue="composed"><section><RadioGroupItem asChild value="composed"><button type="button" data-child="preserved" aria-label="Composed option" /></RadioGroupItem></section></RadioGroup>
+    <p data-events>{event}</p><p data-submitted style={{ overflowWrap: 'anywhere' }}>{submitted}</p>
+  </section>;
+}

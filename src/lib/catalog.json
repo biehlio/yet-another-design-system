@@ -36,6 +36,11 @@
   },
   {
     "group": "Components",
+    "name": "Radio Group",
+    "slug": "radio-group"
+  },
+  {
+    "group": "Components",
     "name": "Textarea",
     "slug": "textarea"
   },
