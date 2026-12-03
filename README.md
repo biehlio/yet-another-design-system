@@ -137,6 +137,21 @@ caveats. After building, run `pnpm test:input`, `pnpm test:input:registry` and
 `pnpm test:input:storybook`; these tests allocate their own ephemeral loopback
 servers and close only their own listeners.
 
+## Tooltip documentation
+
+`/tooltip/` uses the shared documentation shell with a side/delay playground,
+controlled state, local shared timing, complete copyable modules, customization,
+accessibility and API. Tooltip installs independently with Radix, scoped live
+portal themes and automatic fonts; neither the primitive nor samples need
+Tailwind, a reset or a global theme provider. Descriptions are supplemental and
+noninteractive: keep essential instructions and trigger names outside tooltips,
+and account for touch and disabled-trigger limitations.
+
+See [Tooltip verification](docs/tooltip-documentation.md). After building, run
+`pnpm test:tooltip`, `pnpm test:tooltip:registry` and
+`pnpm test:tooltip:storybook` for browser, real fresh shadcn consumer and nine-story
+interaction checks on test-owned ephemeral loopback ports.
+
 ## Input Group documentation
 
 `/input-group/` uses the shared documentation shell with an editable icon/action

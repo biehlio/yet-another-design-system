@@ -18,6 +18,7 @@ import { SelectShowcase } from '@/components/select-showcase';
 import { NativeSelectShowcase } from '@/components/native-select-showcase';
 import { TabsShowcase } from '@/components/tabs-showcase';
 import { TextareaShowcase } from '@/components/textarea-showcase';
+import { TooltipShowcase } from '@/components/tooltip-showcase';
 
 const showcases = new Map([
   ['accordion', <AccordionShowcase key="accordion" />],
@@ -37,6 +38,7 @@ const showcases = new Map([
   ['native-select', <NativeSelectShowcase key="native-select" />],
   ['textarea', <TextareaShowcase key="textarea" />],
   ['tabs', <TabsShowcase key="tabs" />],
+  ['tooltip', <TooltipShowcase key="tooltip" />],
 ]);
 
 type PageProps = { params: Promise<{ slug?: string[] }> };

@@ -88,5 +88,10 @@
     "group": "Components",
     "name": "Tabs",
     "slug": "tabs"
+  },
+  {
+    "group": "Components",
+    "name": "Tooltip",
+    "slug": "tooltip"
   }
 ]
