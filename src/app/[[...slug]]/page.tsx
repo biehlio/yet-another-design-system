@@ -16,6 +16,7 @@ import { RadioGroupShowcase } from '@/components/radio-group-showcase';
 import { SelectShowcase } from '@/components/select-showcase';
 import { NativeSelectShowcase } from '@/components/native-select-showcase';
 import { TextareaShowcase } from '@/components/textarea-showcase';
+import { TooltipShowcase } from '@/components/tooltip-showcase';
 
 const showcases = new Map([
   ['button', <ButtonShowcase key="button" />],
@@ -33,6 +34,7 @@ const showcases = new Map([
   ['select', <SelectShowcase key="select" />],
   ['native-select', <NativeSelectShowcase key="native-select" />],
   ['textarea', <TextareaShowcase key="textarea" />],
+  ['tooltip', <TooltipShowcase key="tooltip" />],
 ]);
 
 type PageProps = { params: Promise<{ slug?: string[] }> };

@@ -1,0 +1,35 @@
+import { useCallback, useRef, useState } from 'react';
+import { Button } from '@/components/ui/yads-button';
+import { Tooltip, TooltipTrigger, TooltipContent } from '@/components/ui/yads-tooltip';
+
+export default function TooltipContract() {
+  const ref = useRef<HTMLButtonElement>(null);
+  const contentRef = useRef<HTMLDivElement>(null);
+  const [events, setEvents] = useState<string[]>([]);
+  const [mounted, setMounted] = useState(true);
+  const callbackRef = useCallback((node: HTMLButtonElement | null) => {
+    if (!node) return;
+    node.dataset.callbackRef = 'attached';
+    return () => setEvents(events => [...events, 'callback-cleanup']);
+  }, []);
+  return <section aria-label="Tooltip contract" style={{ display: 'grid', gap: '1rem', justifyItems: 'start' }}>
+    <Button type="button" onClick={() => ref.current?.focus()}>Focus forwarded ref</Button>
+    <Tooltip delayDuration={400}>
+      <TooltipTrigger asChild ref={ref} data-contract="trigger" onFocus={() => setEvents(events => [...events, 'focused'])} onBlur={() => setEvents(events => [...events, 'blurred'])} onClick={() => setEvents(events => [...events, 'clicked'])}>
+        <Button type="button" variant="outline" ref={node => { if (node) node.dataset.childRef = node.tagName; }}>Native action</Button>
+      </TooltipTrigger>
+      <TooltipContent ref={contentRef} data-contract="content" onPointerEnter={() => setEvents(events => [...events, `content-ref:${contentRef.current?.tagName}`])} onEscapeKeyDown={() => setEvents(events => [...events, 'escaped'])} onPointerDownOutside={() => setEvents(events => [...events, 'outside'])}>Supplemental native description.</TooltipContent>
+    </Tooltip>
+    <p data-events>{events.join(', ')}</p>
+    <div className="dark" data-scoped><Tooltip><TooltipTrigger>Scoped dark</TooltipTrigger><TooltipContent>Dark scope description.</TooltipContent></Tooltip></div>
+    <div className="dark"><div className="light"><Tooltip><TooltipTrigger>Scoped light</TooltipTrigger><TooltipContent>Light island description.</TooltipContent></Tooltip></div></div>
+    <div className="light"><div data-theme="dark"><Tooltip><TooltipTrigger>Data theme</TooltipTrigger><TooltipContent>Data theme description.</TooltipContent></Tooltip></div></div>
+    <Tooltip><TooltipTrigger>Alternative description</TooltipTrigger><TooltipContent asChild aria-label="Short alternative description." ref={node => { if (node) node.dataset.contentChildRef = node.tagName; }}><div data-content-child>Visual supplemental description.</div></TooltipContent></Tooltip>
+    <Tooltip defaultOpen><TooltipTrigger>Initially open</TooltipTrigger><TooltipContent data-initial>Initial uncontrolled description.</TooltipContent></Tooltip>
+    <Tooltip><TooltipTrigger disabled>Disabled action</TooltipTrigger><TooltipContent>Not an available explanation.</TooltipContent></Tooltip>
+    <p>Disabled action is unavailable because this report is locked.</p>
+    <Button type="button" onClick={() => setMounted(value => !value)}>Toggle callback trigger</Button>
+    {mounted && <Tooltip><TooltipTrigger ref={callbackRef}>Callback action</TooltipTrigger><TooltipContent>Callback ref description.</TooltipContent></Tooltip>}
+    <Tooltip delayDuration={0}><TooltipTrigger data-collision style={{ position: 'fixed', right: 8, top: 8 }}>Edge</TooltipTrigger><TooltipContent side="top" align="end">A supplemental description near the viewport edge with an unbroken token: abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz.</TooltipContent></Tooltip>
+  </section>;
+}
