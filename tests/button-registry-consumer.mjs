@@ -9,6 +9,9 @@ import { promisify } from 'node:util';
 import { chromium } from 'playwright-core';
 
 const demo = process.argv[2];
+// An explicit revision exercises the published GitHub address, not local payloads.
+const publishedRevision = process.argv[3];
+if (publishedRevision) assert.match(publishedRevision, /^[a-f0-9]{40}$/);
 if (!demo)
   throw new Error(
     'Pass the built documentation base URL. This verifies LOCAL candidate payloads, not a published GitHub revision.',
@@ -52,6 +55,10 @@ try {
   });
   const docs = await context.newPage();
   await docs.goto(new URL('/button/', demo).href);
+  if (publishedRevision) {
+    assert.equal(await docs.locator('[data-install-command]').innerText(),
+      `pnpm dlx shadcn@4.23.1 add biehlio/yet-another-design-system/button#${publishedRevision}`);
+  }
   const playground = docs.getByRole('region', { name: 'Usage playground' });
   const label = 'Ship "quoted" <tag> {value} & \\ path ` ${safe} \u2028';
   await playground.getByLabel('Label', { exact: true }).fill(label);
@@ -99,12 +106,14 @@ try {
     '\nexport default function FallbackExamples() { return <>' +
     fallbackModules.map((_, index) => `<Example${index} />`).join('') + '</>; }\n');
 
-  await command(
-    ['exec', 'shadcn', 'build', '--output', payload],
-    process.cwd(),
-  );
-  await new Promise((resolve) => registry.listen(0, '127.0.0.1', resolve));
-  const registryUrl = `http://127.0.0.1:${registry.address().port}/button.json`;
+  let registryUrl;
+  if (publishedRevision) {
+    registryUrl = `biehlio/yet-another-design-system/button#${publishedRevision}`;
+  } else {
+    await command(['exec', 'shadcn', 'build', '--output', payload], process.cwd());
+    await new Promise((resolve) => registry.listen(0, '127.0.0.1', resolve));
+    registryUrl = `http://127.0.0.1:${registry.address().port}/button.json`;
+  }
   await command(['install', '--ignore-scripts'], consumer);
   // The real pinned CLI resolves targets and installs dependencies in an empty consumer.
   const cli = join(process.cwd(), 'node_modules/.bin/shadcn');
@@ -301,7 +310,7 @@ export default function Page() {
   assert.deepEqual(errors, []);
   passed = true;
   console.log(
-    'Passed: LOCAL registry payload → real shadcn@4.23.1 add → fresh consumer dependencies, TypeScript, Vite + Next/RSC production builds (server-safe buttonVariants) and rendered copied text/icon/static-loading/interactive-loading examples, native loading/disabled/form behavior and enabled asChild in both themes (with consumer Tailwind utilities (no site stylesheet)). Not a GitHub-pinned unpublished-code install.',
+    `Passed: ${publishedRevision ? `GitHub-pinned revision ${publishedRevision}` : 'LOCAL registry payload (not a published GitHub install)'} → real shadcn@4.23.1 add → fresh consumer dependencies, TypeScript, Vite + Next/RSC production builds (server-safe buttonVariants) and rendered copied text/icon/static-loading/interactive-loading examples, native loading/disabled/form behavior and enabled asChild in both themes (consumer Tailwind utilities; no site stylesheet).`,
   );
 } finally {
   vite?.kill('SIGTERM');

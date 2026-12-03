@@ -227,6 +227,26 @@ pnpm test:storybook <storybook-url>
 
 With Google Chrome installed, this checks 32 core stories in both themes, waits for play functions to finish, exercises the manager theme toolbar and prop controls, verifies autodocs isolation, and captures desktop/mobile screenshots in the system temporary directory. Also run `node tests/button-gallery-storybook.mjs <storybook-url>` and `node tests/button-links-storybook.mjs <storybook-url>` for the focused gallery/link stories. The build needs no CMS credentials or Figma access. No hosted Storybook is configured: the Button page links to these setup instructions. To host it later, deploy `storybook-static/` as a separate static site built from the same source revision as the showcase; the showcase itself still deploys only `out/`.
 
+## Deploy to Cloudflare Pages
+
+Use Cloudflare’s native Git integration: non-production pushes build previews;
+only an owner-authorized, verified revision may advance the protected
+`production` branch. No GitHub Actions or runtime registry server is needed.
+Set the Pages build command to `pnpm release:build` and output to `out`.
+The build gate checks types, lint, tests, registry sources and revision pins.
+
+Follow [Cloudflare setup, preview verification and rollback](docs/cloudflare-release.md)
+before connecting the repo. Do not attach domains or use `master` as the
+production branch during preview setup. Once the candidate is published:
+
+```sh
+pnpm release:verify https://<deployment-id>.<project>.pages.dev <full-git-sha>
+```
+
+This runs browser checks and a real GitHub-pinned fresh-consumer install. It
+requires Google Chrome and a checkout of that exact revision; it never promotes
+production. Initial live deployment remains pending the dashboard Git connection.
+
 ## Verify a release
 
 ```sh
