@@ -137,6 +137,24 @@ caveats. After building, run `pnpm test:input`, `pnpm test:input:registry` and
 `pnpm test:input:storybook`; these tests allocate their own ephemeral loopback
 servers and close only their own listeners.
 
+## Textarea documentation
+
+`/textarea/` provides a controlled multiline playground, labels/help/errors,
+native forms and reset (including an externally associated field), sizing and
+CSS customization, accessibility and API/default references. Textarea forwards
+native props and its `HTMLTextAreaElement` ref. It defaults to three rows,
+vertical manual resizing and internal scrolling, without autosizing or built-in
+labels, validation messages or counters. The Switch playground uses this same
+primitive for its Description control.
+
+The `textarea` registry item installs independently with scoped CSS and JetBrains
+Mono; the primitive needs no Tailwind or site theme. Copied samples compose
+separately installed YADS Label/Button and basic consumer Tailwind utilities.
+**Components / Textarea** has eleven Storybook references and interaction stories.
+See [Textarea verification](docs/textarea-documentation.md). After building, run
+`pnpm test:textarea`, `pnpm test:textarea:docs`, `pnpm test:textarea:registry` and
+`pnpm test:textarea:storybook`; each manages its own test servers.
+
 ## Storybook reference
 
 Figma work is deferred for the current release (issues #9, #15, #16 and #17). Storybook documents code-side appearance and behavior; it is not a claim of Figma parity and has no placeholder design links.

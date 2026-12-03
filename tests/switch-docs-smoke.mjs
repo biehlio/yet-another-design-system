@@ -56,6 +56,7 @@ try {
   const description =
     'Details\nwith "quotes", <markup>, {braces}, \\ and \u2029';
   await playground.getByLabel('Label', { exact: true }).fill(label);
+  assert.equal(await playground.getByLabel('Description', { exact: true }).getAttribute('rows'), '3', 'Description uses the YADS Textarea default');
   await playground.getByLabel('Description', { exact: true }).fill(description);
   await choosePlaygroundOption(playground, 'Label position', 'start');
   assert.equal(
