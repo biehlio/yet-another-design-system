@@ -1,0 +1,40 @@
+import { useRef, useState } from 'react';
+import { Textarea, type TextareaProps } from '@/components/ui/yads-textarea';
+
+/** Native companions prove that the installed primitive needs no site CSS. */
+export default function NativeContract() {
+  const field = useRef<HTMLTextAreaElement>(null);
+  const [controlled, setControlled] = useState('Controlled\nmessage');
+  const [result, setResult] = useState('');
+  const [event, setEvent] = useState('');
+  const shortProps: TextareaProps = { rows: 1, title: 'Forwarded title', 'aria-label': 'Short message' };
+  return <main>
+    <form id="messages" onSubmit={event => {
+      event.preventDefault();
+      setResult(JSON.stringify(Object.fromEntries(new FormData(event.currentTarget))));
+    }} onReset={() => { setControlled('Controlled\nmessage'); setResult(''); }}>
+      <label htmlFor="message">Message</label>
+      <Textarea id="message" name="message" ref={field} placeholder="Write a message" defaultValue={'Original\nmessage'}
+        onFocus={() => setEvent('focused')} onBlur={() => setEvent('blurred')} onChange={() => setEvent('changed')} />
+      <button type="button" onClick={() => field.current?.focus()}>Focus message</button>
+      <Textarea {...shortProps} className="short-field" data-contract="forwarded" style={{ resize: 'none' }} />
+      <label htmlFor="controlled">Controlled message</label>
+      <Textarea id="controlled" name="controlled" value={controlled} onChange={event => setControlled(event.target.value)} />
+      <label htmlFor="required">Required message</label>
+      <Textarea id="required" name="required" required minLength={5} maxLength={120} />
+      <label htmlFor="readonly">Read only message</label>
+      <Textarea id="readonly" name="readonly" readOnly defaultValue="Retained" />
+      <label htmlFor="disabled">Disabled message</label>
+      <Textarea id="disabled" name="disabled" disabled defaultValue="Omitted" />
+      <label htmlFor="invalid">Invalid message</label>
+      <Textarea id="invalid" aria-invalid="true" aria-describedby="message-error" />
+      <p id="message-error">Explain what happened.</p>
+      <button type="submit">Submit messages</button>
+      <button type="reset">Reset messages</button>
+    </form>
+    <label htmlFor="external">External message</label>
+    <Textarea id="external" name="external" form="messages" defaultValue={'Outside\nform'} />
+    <p role="status" aria-label="Form result">{result}</p>
+    <p role="status" aria-label="Field event">{event}</p>
+  </main>;
+}

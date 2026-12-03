@@ -41,6 +41,11 @@
   },
   {
     "group": "Components",
+    "name": "Textarea",
+    "slug": "textarea"
+  },
+  {
+    "group": "Components",
     "name": "Label",
     "slug": "label"
   },
