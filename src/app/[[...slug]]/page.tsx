@@ -9,6 +9,7 @@ import { CheckboxShowcase } from '@/components/checkbox-showcase';
 import { LandingPage } from '@/components/landing-page';
 import { DropdownMenuShowcase } from '@/components/dropdown-menu-showcase';
 import { InputShowcase } from '@/components/input-showcase';
+import { RadioGroupShowcase } from '@/components/radio-group-showcase';
 
 const showcases = new Map([
   ['button', <ButtonShowcase key="button" />],
@@ -19,6 +20,7 @@ const showcases = new Map([
   ['label', <LabelShowcase key="label" />],
   ['checkbox', <CheckboxShowcase key="checkbox" />],
   ['input', <InputShowcase key="input" />],
+  ['radio-group', <RadioGroupShowcase key="radio-group" />],
 ]);
 
 type PageProps = { params: Promise<{ slug?: string[] }> };

@@ -55,6 +55,16 @@
       {"path": "src/components/ui/checkbox.module.css", "type": "registry:file", "target": "@ui/checkbox.module.css"}
     ]
   }, {
+    "name": "radio-group",
+    "type": "registry:ui",
+    "title": "Radio Group",
+    "description": "A monospaced Radix single-choice group with circular indicators, native forms and scoped light/dark styles.",
+    "dependencies": ["@radix-ui/react-radio-group@^1.5.1", "@fontsource-variable/jetbrains-mono@5.3.0"],
+    "files": [
+      {"path": "src/components/ui/radio-group.tsx", "type": "registry:ui", "target": "@ui/yads-radio-group.tsx"},
+      {"path": "src/components/ui/radio-group.module.css", "type": "registry:file", "target": "@ui/radio-group.module.css"}
+    ]
+  }, {
     "name": "input",
     "type": "registry:ui",
     "title": "Input",
