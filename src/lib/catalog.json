@@ -91,6 +91,11 @@
   },
   {
     "group": "Components",
+    "name": "Popover",
+    "slug": "popover"
+  },
+  {
+    "group": "Components",
     "name": "Tooltip",
     "slug": "tooltip"
   }

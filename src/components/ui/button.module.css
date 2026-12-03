@@ -8,21 +8,28 @@
   text-decoration: none; cursor: pointer;
   transition: background-color .15s, color .15s;
 }
-:global(.dark) .button {
-  --ink: #ffe97a; --paper: #181916; --yellow: #303329; --line: #727a60;
-  --surface: #20221d; --accent: #3c402f; --danger: #a83232; --ring: #ffe97a;
+/* Theme scopes stop at nested explicit themes; standalone remains light. */
+@scope (:global(.dark:not([data-theme="light"])), :global([data-theme="dark"])) to (:global(.light:not(.dark):not([data-theme="dark"])), :global([data-theme="light"])) {
+  .button {
+    --ink: #ffe97a; --paper: #181916; --yellow: #303329; --line: #727a60;
+    --surface: #20221d; --accent: #3c402f; --danger: #a83232; --ring: #ffe97a;
+  }
 }
 .button:focus-visible { outline: 2px solid var(--ring); outline-offset: 2px; }
 .button:disabled { pointer-events: none; opacity: .5; }
 .button[aria-disabled="true"]:not([aria-busy="true"]) { cursor: not-allowed; opacity: .5; }
 .default { background: var(--ink); --button-text: var(--paper); color: var(--button-text); }
 .secondary { background: var(--yellow); --button-text: #171717; color: var(--button-text); }
-:global(.dark) .secondary { --button-text: #eeeee2; }
+@scope (:global(.dark:not([data-theme="light"])), :global([data-theme="dark"])) to (:global(.light:not(.dark):not([data-theme="dark"])), :global([data-theme="light"])) {
+  .secondary { --button-text: #eeeee2; }
+}
 .destructive { background: var(--danger); --button-text: #fafafa; color: var(--button-text); }
 .outline { border-color: var(--line); background: var(--surface); }
 .ghost, .link { background: transparent; }
 .outline, .ghost { --button-text: #121212; color: var(--button-text); }
-:global(.dark) :is(.outline, .ghost) { --button-text: #eeeee2; }
+@scope (:global(.dark:not([data-theme="light"])), :global([data-theme="dark"])) to (:global(.light:not(.dark):not([data-theme="dark"])), :global([data-theme="light"])) {
+  :is(.outline, .ghost) { --button-text: #eeeee2; }
+}
 .link { color: var(--ink); text-underline-offset: 4px; }
 .link:hover { text-decoration: underline; }
 .default:hover { background: color-mix(in srgb, var(--ink) 90%, transparent); }
