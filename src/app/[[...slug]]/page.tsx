@@ -11,6 +11,7 @@ import { DropdownMenuShowcase } from '@/components/dropdown-menu-showcase';
 import { InputShowcase } from '@/components/input-showcase';
 import { SliderShowcase } from '@/components/slider-showcase';
 import { RadioGroupShowcase } from '@/components/radio-group-showcase';
+import { SelectShowcase } from '@/components/select-showcase';
 import { NativeSelectShowcase } from '@/components/native-select-showcase';
 import { TextareaShowcase } from '@/components/textarea-showcase';
 
@@ -25,6 +26,7 @@ const showcases = new Map([
   ['input', <InputShowcase key="input" />],
   ['slider', <SliderShowcase key="slider" />],
   ['radio-group', <RadioGroupShowcase key="radio-group" />],
+  ['select', <SelectShowcase key="select" />],
   ['native-select', <NativeSelectShowcase key="native-select" />],
   ['textarea', <TextareaShowcase key="textarea" />],
 ]);

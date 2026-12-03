@@ -1,0 +1,6 @@
+/* Deliberately no Tailwind, reset, theme variables or site CSS. */
+body { margin: 1rem; }
+main { display: grid; gap: 2rem; }
+
+/* Contract diagnostics are unbroken JSON, not component content. */
+output { overflow-wrap: anywhere; }
