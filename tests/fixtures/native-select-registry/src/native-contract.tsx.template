@@ -1,0 +1,38 @@
+'use client';
+
+import { useRef, useState } from 'react';
+import { NativeSelect } from '@/components/ui/yads-native-select';
+
+export default function NativeContract() {
+  const ref = useRef<HTMLSelectElement>(null);
+  const [events, setEvents] = useState('');
+  const [submitted, setSubmitted] = useState('');
+  return <section aria-label="Native contract">
+    <button type="button" onClick={() => ref.current?.focus()}>Focus forwarded ref</button>
+    <form id="native-form" onSubmit={event => {
+      event.preventDefault();
+      const data = new FormData(event.currentTarget);
+      setSubmitted(JSON.stringify({ entries: Object.fromEntries(data), topics: data.getAll('topics') }));
+    }} onReset={() => setSubmitted('')}>
+      <label htmlFor="editable-native">Editable native</label>
+      <NativeSelect ref={ref} id="editable-native" name="editable" defaultValue="original" required autoComplete="off"
+        data-contract="forwarded" className="consumer-class" style={{ borderWidth: 3 }}
+        onChange={() => setEvents('changed')} onBlur={() => setEvents('blurred')} onFocus={() => setEvents('focused')} onInvalid={() => setEvents('invalid')}>
+        <option value="">Choose a value</option><option value="original">Original</option><option value="changed">Changed</option>
+      </NativeSelect>
+      <label htmlFor="disabled-native">Disabled native</label>
+      <NativeSelect id="disabled-native" name="disabled" disabled defaultValue="omitted"><option value="omitted">Omitted</option></NativeSelect>
+      <label htmlFor="sized-native">Sized native</label>
+      <NativeSelect id="sized-native" name="sized" size={3} defaultValue="one"><option value="one">One</option><option value="two">Two</option><option value="three">Three</option></NativeSelect>
+      <label htmlFor="multiple-native">Multiple native</label>
+      <NativeSelect id="multiple-native" name="topics" multiple size={4} defaultValue={['design']}>
+        <optgroup label="Available"><option value="design">Design</option><option value="engineering">Engineering</option><option value="security" disabled>Security (unavailable)</option></optgroup>
+        <optgroup label="Unavailable" disabled><option value="finance">Finance</option></optgroup>
+      </NativeSelect>
+      <button type="submit">Submit native contract</button><button type="reset">Reset native contract</button>
+    </form>
+    <label htmlFor="external-native">External native</label>
+    <NativeSelect id="external-native" name="external" form="native-form" defaultValue="associated"><option value="associated">Associated</option><option value="outside">Outside</option></NativeSelect>
+    <p data-events>{events}</p><p data-submitted style={{ overflowWrap: 'anywhere' }}>{submitted}</p>
+  </section>;
+}
