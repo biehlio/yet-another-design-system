@@ -48,17 +48,17 @@ try {
       await section.evaluate((el) => el.getBoundingClientRect().top >= 64),
     );
     const expand = section.getByRole("button", {
-      name: "Expand source",
+      name: "Expand sample",
       exact: true,
     });
     assert.equal(await expand.getAttribute("aria-expanded"), "false");
-    await section.getByRole("button", { name: "Copy source" }).focus();
+    await section.getByRole("button", { name: "Copy sample" }).focus();
     await page.keyboard.press("Enter");
     const source = await page.evaluate(() => navigator.clipboard.readText());
     assert.match(source, /^"use client";/);
     assert.match(source, /from "@\/components\/ui\/yads-switch"/);
     assert.match(source, /useId\(\)/);
-    const code = section.getByRole("region", { name: "React source" });
+    const code = section.getByRole("region", { name: "React sample" });
     assert.notEqual((await code.innerText()).trim(), source.trim());
     await expand.focus();
     await page.keyboard.press("Space");
@@ -82,11 +82,11 @@ try {
     });
     assert.equal(
       await neighbor
-        .getByRole("button", { name: "Expand source" })
+        .getByRole("button", { name: "Expand sample" })
         .getAttribute("aria-expanded"),
       "false",
     );
-    await section.getByRole("button", { name: "Collapse source" }).click();
+    await section.getByRole("button", { name: "Collapse sample" }).click();
     await page.goto(new URL(`/switch/#${id}`, base).href);
     await page.reload();
     await page.waitForFunction((id) => {
@@ -132,7 +132,7 @@ try {
           `${theme}/${width}/${name} preview contains content`,
         );
         const section = page.getByRole("region", { name, exact: true });
-        await section.getByRole("button", { name: "Expand source" }).click();
+        await section.getByRole("button", { name: "Expand sample" }).click();
       }
       assert.ok(
         await page.evaluate(
@@ -148,7 +148,7 @@ try {
       for (const [, name] of gallerySections) {
         await page
           .getByRole("region", { name, exact: true })
-          .getByRole("button", { name: "Collapse source" })
+          .getByRole("button", { name: "Collapse sample" })
           .click();
       }
     }

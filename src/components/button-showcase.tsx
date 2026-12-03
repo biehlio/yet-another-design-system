@@ -65,7 +65,7 @@ export function ButtonShowcase() {
           project). No separate theme install is needed.
         </p>
         <p className="text-sm leading-relaxed">
-          Each example’s Copy source includes the complete React module,
+          Each example’s Copy sample includes the complete React module,
           even when collapsed. Inline SVG icons and recipe CSS are included:
           no icon package or Tailwind utilities required. Use a client boundary
           for interactive examples in React Server Component apps;

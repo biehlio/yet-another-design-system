@@ -1,3 +1,4 @@
+import { choosePlaygroundOption } from './helpers/playground-choice.mjs';
 import assert from 'node:assert/strict';
 import { readFile, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
@@ -44,11 +45,11 @@ try {
       async function copy(name) {
         assert.equal(
           await playground
-            .getByRole('button', { name: 'Expand source' })
+            .getByRole('button', { name: 'Expand sample' })
             .getAttribute('aria-expanded'),
           'false',
         );
-        await playground.getByRole('button', { name: 'Copy source' }).click();
+        await playground.getByRole('button', { name: 'Copy sample' }).click();
         const source = await docs.evaluate(() =>
           navigator.clipboard.readText(),
         );
@@ -60,9 +61,7 @@ try {
       await playground
         .getByLabel('Description', { exact: true })
         .fill(description);
-      await playground
-        .getByRole('combobox', { name: 'Label position' })
-        .selectOption('start');
+      await choosePlaygroundOption(playground, 'Label position', 'start');
       await playground
         .getByRole('checkbox', { name: 'Checked', exact: true })
         .check();
@@ -89,8 +88,8 @@ try {
       const examples = [];
       for (const [id, name] of integratedSections) {
         const section = docs.getByRole('region', { name, exact: true });
-        assert.equal(await section.getByRole('button', { name: 'Expand source' }).getAttribute('aria-expanded'), 'false');
-        await section.getByRole('button', { name: 'Copy source' }).click();
+        assert.equal(await section.getByRole('button', { name: 'Expand sample' }).getAttribute('aria-expanded'), 'false');
+        await section.getByRole('button', { name: 'Copy sample' }).click();
         const source = await docs.evaluate(() => navigator.clipboard.readText());
         assert.match(source, /^"use client";/);
         assert.match(source, /from "@\/components\/ui\/yads-switch"/);

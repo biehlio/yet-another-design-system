@@ -2,6 +2,8 @@
 
 import { useRef, useState } from 'react';
 import { Button } from '@/components/ui/button';
+import { Label } from '@/components/ui/label';
+import { Input } from '@/components/ui/input';
 import { Dialog, DialogTrigger, DialogContent, DialogHeader, DialogTitle, DialogDescription, DialogFooter, DialogClose } from '@/components/ui/yads-dialog';
 import { ExampleFrame } from '@/components/docs/example-frame';
 import { basicSource, confirmationSource } from '@/components/dialog-sources';
@@ -11,7 +13,7 @@ export function BasicDialog({ title = 'About this workspace', description = 'A s
     <DialogTrigger asChild><Button type="button" variant="outline">About workspace</Button></DialogTrigger>
     <DialogContent>
       <DialogHeader><DialogTitle>{title}</DialogTitle><DialogDescription>{description}</DialogDescription></DialogHeader>
-      <p style={{ margin: 0 }}>Members can read notes, discuss ideas and keep a record of decisions.</p>
+      <p className="m-0">Members can read notes, discuss ideas and keep a record of decisions.</p>
       <DialogFooter><DialogClose asChild><Button type="button">Got it</Button></DialogClose></DialogFooter>
     </DialogContent>
   </Dialog>;
@@ -49,9 +51,9 @@ export function DialogPlayground() {
     <h2 id="dialog-playground-title" className="text-xl font-semibold"><a href="#dialog-playground">Usage playground</a></h2>
     <p>Open a focused information panel. Change the accessible title and description, then copy the complete example.</p>
     <ExampleFrame source={basicSource(safeTitle, safeDescription)} preview={<BasicDialog title={safeTitle} description={safeDescription} />} controls={<div className="grid gap-4">
-      <label className="grid gap-2">Title<input className="border bg-background p-2" value={title} onChange={event => setTitle(event.target.value)} /></label>
-      <label className="grid gap-2">Description<input className="border bg-background p-2" value={description} onChange={event => setDescription(event.target.value)} /></label>
-      <button type="button" className="justify-self-start underline" onClick={() => { setTitle('About this workspace'); setDescription('A shared home for project notes and decisions.'); }}>Reset playground</button>
+      <Label className="grid gap-2">Title<Input value={title} onChange={event => setTitle(event.target.value)} /></Label>
+      <Label className="grid gap-2">Description<Input value={description} onChange={event => setDescription(event.target.value)} /></Label>
+      <Button type="button" variant="ghost" className="justify-self-start" onClick={() => { setTitle('About this workspace'); setDescription('A shared home for project notes and decisions.'); }}>Reset playground</Button>
     </div>} />
   </section>;
 }

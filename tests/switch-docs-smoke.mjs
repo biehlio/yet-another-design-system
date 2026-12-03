@@ -1,3 +1,4 @@
+import { choosePlaygroundOption } from './helpers/playground-choice.mjs';
 import assert from 'node:assert/strict';
 import { chromium } from 'playwright-core';
 
@@ -56,9 +57,7 @@ try {
     'Details\nwith "quotes", <markup>, {braces}, \\ and \u2029';
   await playground.getByLabel('Label', { exact: true }).fill(label);
   await playground.getByLabel('Description', { exact: true }).fill(description);
-  await playground
-    .getByRole('combobox', { name: 'Label position', exact: true })
-    .selectOption('start');
+  await choosePlaygroundOption(playground, 'Label position', 'start');
   assert.equal(
     await toggle.getAttribute('aria-describedby'),
     await preview.locator('p').getAttribute('id'),
@@ -69,7 +68,7 @@ try {
       (await toggle.boundingBox()).x,
   );
   await playground
-    .getByRole('button', { name: 'Copy source', exact: true })
+    .getByRole('button', { name: 'Copy sample', exact: true })
     .click();
   const source = await page.evaluate(() => navigator.clipboard.readText());
   assert.match(source, /^"use client";/);
@@ -84,18 +83,18 @@ try {
     (await playground.locator('pre').innerText()).length < source.length,
     'Collapsed display still copies the complete module',
   );
-  const expand = playground.getByRole('button', { name: 'Expand source' });
+  const expand = playground.getByRole('button', { name: 'Expand sample' });
   await expand.focus();
   await page.keyboard.press('Enter');
   assert.equal(
     (await playground.locator('pre').innerText()).trim(),
     source.trim(),
   );
-  await playground.getByRole('button', { name: 'Collapse source' }).click();
+  await playground.getByRole('button', { name: 'Collapse sample' }).click();
   for (const blank of ['', '   ']) {
     await playground.getByLabel('Label', { exact: true }).fill(blank);
     assert.equal(await toggle.getAttribute('aria-label'), 'Push notifications');
-    await playground.getByRole('button', { name: 'Copy source' }).click();
+    await playground.getByRole('button', { name: 'Copy sample' }).click();
     assert.match(
       await page.evaluate(() => navigator.clipboard.readText()),
       /aria-label=\{"Push notifications"\}/,
@@ -114,23 +113,23 @@ try {
   );
   assert.equal(
     await playground
-      .getByRole('combobox', { name: 'Label position' })
-      .inputValue(),
+      .getByRole('button', { name: 'Label position' }).getAttribute('data-value'),
     'end',
   );
   assert.equal(await toggle.getAttribute('aria-checked'), 'false');
   assert.equal(await toggle.isEnabled(), true);
-  await playground.getByRole('button', { name: 'Copy source' }).click();
+  await playground.getByRole('button', { name: 'Copy sample' }).click();
   const resetSource = await page.evaluate(() => navigator.clipboard.readText());
   assert.match(resetSource, /useState\(false\)/);
   assert.match(resetSource, /\{"Push notifications"\}/);
   assert.match(resetSource, /\{"Receive updates about your account\."\}/);
-  assert.match(resetSource, /flexDirection: "row"/);
+  assert.match(resetSource, /className="flex flex-row items-center/);
+  assert.doesNotMatch(resetSource, /style=/);
   assert.ok(!resetSource.includes('disabled'));
   for (const blank of ['', '   ']) {
     await playground.getByLabel('Description', { exact: true }).fill(blank);
     assert.equal(await toggle.getAttribute('aria-describedby'), null);
-    await playground.getByRole('button', { name: 'Copy source' }).click();
+    await playground.getByRole('button', { name: 'Copy sample' }).click();
     assert.ok(
       !(await page.evaluate(() => navigator.clipboard.readText())).includes(
         'aria-describedby',
@@ -145,12 +144,12 @@ try {
       },
     });
   });
-  await playground.getByRole('button', { name: 'Copy source' }).click();
+  await playground.getByRole('button', { name: 'Copy sample' }).click();
   await playground
     .getByRole('status')
     .filter({
       hasText:
-        'Could not copy. Expand the source, then select and copy it manually.',
+        'Could not copy. Expand the sample, then select and copy it manually.',
     })
     .waitFor();
   assert.deepEqual(errors, []);

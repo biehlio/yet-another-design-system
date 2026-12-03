@@ -83,7 +83,7 @@ try {
           id,
         );
         await section
-          .getByRole('button', { name: 'Expand source', exact: true })
+          .getByRole('button', { name: 'Expand sample', exact: true })
           .click();
         assert.ok(
           await page.evaluate(
@@ -99,7 +99,7 @@ try {
           await live.evaluate((node) => node.scrollWidth <= node.clientWidth),
         );
         await section
-          .getByRole('button', { name: 'Collapse source', exact: true })
+          .getByRole('button', { name: 'Collapse sample', exact: true })
           .click();
         await section.screenshot({
           path: `/tmp/yads-switch-reset-docs-${id}-${theme.toLowerCase()}-${width}.png`,

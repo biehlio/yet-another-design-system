@@ -2,15 +2,9 @@ import type { ReactNode } from 'react';
 import { Button, buttonVariants } from '@/components/ui/button';
 import { ExampleFrame } from '@/components/docs/example-frame';
 
-const groupStyle = {
-  display: 'flex',
-  flexWrap: 'wrap',
-  alignItems: 'center',
-  gap: '1rem',
-  width: '100%',
-} as const;
+const groupClass = 'flex flex-wrap items-center gap-4 w-full';
 const groupSource =
-  '<div style={{ display: "flex", flexWrap: "wrap", alignItems: "center", gap: "1rem", width: "100%" }}>';
+  '<div className="flex flex-wrap items-center gap-4 w-full">';
 const variants = [
   'default',
   'secondary',
@@ -110,7 +104,7 @@ export function ButtonComparisons() {
 ${variants.map((variant) => `      <Button variant="${variant}">${variant[0].toUpperCase() + variant.slice(1)}</Button>`).join('\n')}
     </div>`)}
         preview={
-          <div style={groupStyle}>
+          <div className={groupClass}>
             {variants.map((variant) => (
               <Button key={variant} variant={variant}>
                 {variant[0].toUpperCase() + variant.slice(1)}
@@ -136,7 +130,7 @@ ${variants.map((variant) => `      <Button variant="${variant}">${variant[0].toU
           iconSource,
         )}
         preview={
-          <div style={groupStyle}>
+          <div className={groupClass}>
             <Button size="sm">Small</Button>
             <Button size="default">Default</Button>
             <Button size="lg">Large</Button>
@@ -160,7 +154,7 @@ ${variants.map((variant) => `      <Button variant="${variant}">${variant[0].toU
           iconSource,
         )}
         preview={
-          <div style={groupStyle}>
+          <div className={groupClass}>
             <Button variant="secondary">
               <AddIcon />
               Add item
@@ -196,17 +190,16 @@ ${variants.map((variant) => `      <Button variant="${variant}">${variant[0].toU
       <GalleryExample
         id="button-full-width"
         title="Full width"
-        source={exampleSource(`    <Button variant="secondary" style={{ width: "100%" }}>
+        source={exampleSource(`    <Button variant="secondary" className="w-full">
       Create account
     </Button>`)}
         preview={
-          <Button variant="secondary" style={{ width: '100%' }}>
+          <Button variant="secondary" className="w-full">
             Create account
           </Button>
         }
       >
-        Fill the available container with an inline width. This recipe works
-        without Tailwind or any site utility classes.
+        Fill the available container with Tailwind’s w-full utility.
       </GalleryExample>
       <GalleryExample
         id="button-disabled"
@@ -219,7 +212,7 @@ ${variants.map((variant) => `      <Button variant="${variant}">${variant[0].toU
           iconSource,
         )}
         preview={
-          <div style={groupStyle}>
+          <div className={groupClass}>
             <Button disabled>Unavailable</Button>
             <Button
               variant="outline"

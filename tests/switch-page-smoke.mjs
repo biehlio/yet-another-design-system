@@ -204,7 +204,7 @@ try {
       await playground
         .getByLabel('Description', { exact: true })
         .fill('LongDescription'.repeat(30));
-      await playground.getByRole('button', { name: 'Expand source' }).click();
+      await playground.getByRole('button', { name: 'Expand sample' }).click();
       assert.ok(
         await page.evaluate(
           () => document.documentElement.scrollWidth <= innerWidth,
@@ -226,7 +226,7 @@ try {
       await playground
         .getByRole('button', { name: 'Reset playground' })
         .click();
-      await playground.getByRole('button', { name: 'Collapse source' }).click();
+      await playground.getByRole('button', { name: 'Collapse sample' }).click();
       await page.evaluate(() => scrollTo(0, 0));
       await page.waitForFunction(
         () =>

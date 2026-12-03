@@ -40,16 +40,16 @@ export const Gallery: Story = {
     await expect(getComputedStyle(button).borderTopStyle).toBe('dashed');
     await expect(button.getBoundingClientRect().height).toBe(48);
     await userEvent.click(
-      customization.getByRole('button', { name: 'Expand source' }),
+      customization.getByRole('button', { name: 'Expand sample' }),
     );
     await expect(
-      customization.getByRole('region', { name: 'React source' }),
+      customization.getByRole('region', { name: 'React sample' }),
     ).toHaveTextContent('className="yads-custom-action"');
     await expect(
-      variants.getByRole('button', { name: 'Expand source' }),
+      variants.getByRole('button', { name: 'Expand sample' }),
     ).toHaveAttribute('aria-expanded', 'false');
     await userEvent.click(
-      customization.getByRole('button', { name: 'Collapse source' }),
+      customization.getByRole('button', { name: 'Collapse sample' }),
     );
   },
 };

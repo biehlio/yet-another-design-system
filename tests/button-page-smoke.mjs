@@ -1,3 +1,4 @@
+import { choosePlaygroundOption } from './helpers/playground-choice.mjs';
 import assert from 'node:assert/strict';
 import { chromium } from 'playwright-core';
 
@@ -71,14 +72,14 @@ try {
   const playground = page.getByRole('region', { name: 'Usage playground' });
   await toc.getByRole('link', { name: 'Usage playground', exact: true }).click();
   await playground.getByLabel('Label', { exact: true }).fill('Publish changes');
-  await playground.getByRole('combobox', { name: 'Variant', exact: true }).selectOption('outline');
-  await playground.getByRole('button', { name: 'Expand source' }).focus();
+  await choosePlaygroundOption(playground, 'Variant', 'outline');
+  await playground.getByRole('button', { name: 'Expand sample' }).focus();
   await page.keyboard.press('Space');
-  await playground.getByRole('button', { name: 'Copy source' }).click();
+  await playground.getByRole('button', { name: 'Copy sample' }).click();
   const source = await page.evaluate(() => navigator.clipboard.readText());
   assert.match(source, /variant="outline"/);
   assert.match(source, /\{"Publish changes"\}/);
-  assert.equal((await playground.getByRole('region', { name: 'React source' }).innerText()).trim(), source.trim());
+  assert.equal((await playground.getByRole('region', { name: 'React sample' }).innerText()).trim(), source.trim());
   await playground.getByRole('region', { name: 'Live preview' }).getByRole('button', { name: 'Publish changes' }).waitFor();
   await playground.getByRole('button', { name: 'Reset playground' }).click();
   assert.equal(await playground.getByLabel('Label', { exact: true }).inputValue(), 'Add item');

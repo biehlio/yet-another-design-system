@@ -7,6 +7,8 @@ import { promisify } from 'node:util';
 import { chromium } from 'playwright-core';
 import { withLabelStaticSite } from './helpers/label-static-server.mjs';
 
+import { prepareDocumentationConsumer } from './helpers/documentation-consumer.mjs';
+
 const run = promisify(execFile);
 const scratch = await mkdtemp(join(tmpdir(), 'yads-label-consumer-'));
 const consumer = join(scratch, 'consumer');
@@ -30,8 +32,8 @@ try {
     const components = [];
     for (const [index, name] of ['Usage', 'Required and helper text', 'Customization'].entries()) {
       const section = page.getByRole('region', { name, exact: true });
-      assert.equal(await section.getByRole('button', { name: 'Expand source' }).getAttribute('aria-expanded'), 'false');
-      await section.getByRole('button', { name: 'Copy source' }).click();
+      assert.equal(await section.getByRole('button', { name: 'Expand sample' }).getAttribute('aria-expanded'), 'false');
+      await section.getByRole('button', { name: 'Copy sample' }).click();
       const source = await page.evaluate(() => navigator.clipboard.readText());
       assert.match(source, /from '@\/components\/ui\/yads-label'/);
       await writeFile(join(consumer, `src/example-${index}.tsx`), source);
@@ -61,6 +63,7 @@ createRoot(document.getElementById('root')!).render(<main><Example0 /><Example0 
   assert.equal(pkg.dependencies['@radix-ui/react-label'], undefined);
   for (const file of ['yads-label.tsx', 'label.module.css']) assert.ok((await readFile(join(consumer, 'src/components/ui', file))).length);
   assert.match(await readFile(join(consumer, 'src/components/ui/yads-label.tsx'), 'utf8'), /use client/);
+  await prepareDocumentationConsumer(consumer, payload);
   await command('pnpm', ['exec', 'tsc', '--noEmit'], consumer);
   await command('pnpm', ['exec', 'vite', 'build'], consumer);
   await withLabelStaticSite(join(consumer, 'dist'), async url => {
@@ -120,7 +123,7 @@ export default function Page() { return <main><Label htmlFor="server">Server imp
   await command('pnpm', ['exec', 'next', 'build'], consumer);
   assert.match(await readFile(join(consumer, 'out/index.html'), 'utf8'), /Server import/);
   passed = true;
-  console.log('Passed: actual collapsed clipboard modules → real local shadcn install, fonts/CSS/dependencies, TypeScript, Vite and Next/RSC builds, native props/ref, repeated IDs, keyboard and light/dark/mobile without Tailwind/site styles. GitHub-pinned unpublished delivery not verified.');
+  console.log('Passed: actual collapsed clipboard modules → real local shadcn install, fonts/CSS/dependencies, TypeScript, Vite and Next/RSC builds, native props/ref, repeated IDs, keyboard and light/dark/mobile with consumer Tailwind utilities (no site stylesheet). GitHub-pinned unpublished delivery not verified.');
 } finally {
   await browser.close();
   if (passed && !process.env.YADS_KEEP_CONSUMER) await rm(scratch, { recursive: true, force: true });

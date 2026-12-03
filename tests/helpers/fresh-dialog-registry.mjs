@@ -6,6 +6,8 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { promisify } from 'node:util';
 
+import { prepareDocumentationConsumer } from './documentation-consumer.mjs';
+
 const run = promisify(execFile);
 
 /** Real registry installation; prepare writes copied consumer modules, verify inspects the built app. */
@@ -73,6 +75,7 @@ export async function withFreshDialogRegistry(prepare, verify) {
     console.log(button.stdout, button.stderr);
     const typeChecks = await readFile(new URL('../dialog-types.tsx', import.meta.url), 'utf8');
     await writeFile(join(consumer, 'src/dialog-types.tsx'), typeChecks.replace('../src/components/ui/yads-dialog', '@/components/ui/yads-dialog'));
+    await prepareDocumentationConsumer(consumer, payload);
     await command(['exec', 'tsc', '--noEmit'], consumer);
     await command(['exec', 'vite', 'build'], consumer);
     // Verify the installed client module can be imported directly by an RSC page.

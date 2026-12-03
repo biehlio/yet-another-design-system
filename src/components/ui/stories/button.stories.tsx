@@ -129,7 +129,8 @@ export const Playground: Story = {
     const preview = within(canvas.getByRole('region', { name: 'Live preview' }));
     await userEvent.clear(canvas.getByRole('textbox', { name: 'Label' }));
     await userEvent.type(canvas.getByRole('textbox', { name: 'Label' }), 'Save draft');
-    await userEvent.selectOptions(canvas.getByRole('combobox', { name: 'Icon placement' }), 'only');
+    await userEvent.click(canvas.getByRole('button', { name: 'Icon placement' }));
+    await userEvent.click(within(canvasElement.ownerDocument.body).getByRole('menuitemradio', { name: 'Icon only' }));
     await expect(preview.getByRole('button', { name: 'Save draft' })).toHaveAccessibleName('Save draft');
     await expect(preview.getByRole('button').textContent).toBe('');
     await userEvent.click(canvas.getByRole('checkbox', { name: 'Loading' }));
@@ -137,13 +138,13 @@ export const Playground: Story = {
     await expect(preview.getByRole('button')).toHaveAccessibleName('Save draft');
     await userEvent.click(canvas.getByRole('checkbox', { name: 'Disabled' }));
     await expect(preview.getByRole('button')).toBeDisabled();
-    await userEvent.click(canvas.getByRole('button', { name: 'Expand source' }));
-    await expect(canvas.getByRole('region', { name: 'React source' })).toHaveTextContent('aria-label={"Save draft"}');
-    await expect(canvas.getByRole('region', { name: 'React source' })).toHaveTextContent('loading');
+    await userEvent.click(canvas.getByRole('button', { name: 'Expand sample' }));
+    await expect(canvas.getByRole('region', { name: 'React sample' })).toHaveTextContent('aria-label={"Save draft"}');
+    await expect(canvas.getByRole('region', { name: 'React sample' })).toHaveTextContent('loading');
     await userEvent.click(canvas.getByRole('button', { name: 'Reset playground' }));
     await expect(preview.getByRole('button', { name: 'Add item' })).toBeEnabled();
     await expect(preview.getByRole('button')).not.toHaveAttribute('aria-busy');
     await expect(canvas.getByRole('checkbox', { name: 'Loading' })).not.toBeChecked();
-    await expect(canvas.getByRole('combobox', { name: 'Icon placement' })).toHaveValue('none');
+    await expect(canvas.getByRole('button', { name: 'Icon placement' })).toHaveAttribute('data-value', 'none');
   },
 };

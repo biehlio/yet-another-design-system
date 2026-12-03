@@ -6,6 +6,8 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { promisify } from 'node:util';
 
+import { prepareDocumentationConsumer } from './documentation-consumer.mjs';
+
 const run = promisify(execFile);
 
 /** Real registry installation; prepare writes copied consumer modules, verify inspects the built app. */
@@ -67,6 +69,7 @@ export async function withFreshCheckboxRegistry(prepare, verify) {
       assert.ok(
         (await readFile(join(consumer, 'src/components/ui', filename))).length,
       );
+    await prepareDocumentationConsumer(consumer, payload);
     await command(['exec', 'tsc', '--noEmit'], consumer);
     await command(['exec', 'vite', 'build'], consumer);
     const reservation = createServer();

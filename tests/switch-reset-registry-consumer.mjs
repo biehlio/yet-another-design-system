@@ -36,12 +36,12 @@ try {
         const example = docs.getByRole('region', { name: title, exact: true });
         assert.equal(
           await example
-            .getByRole('button', { name: 'Expand source', exact: true })
+            .getByRole('button', { name: 'Expand sample', exact: true })
             .getAttribute('aria-expanded'),
           'false',
         );
         await example
-          .getByRole('button', { name: 'Copy source', exact: true })
+          .getByRole('button', { name: 'Copy sample', exact: true })
           .click();
         const source = await docs.evaluate(() =>
           navigator.clipboard.readText(),

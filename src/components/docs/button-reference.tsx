@@ -1,7 +1,7 @@
 import styles from './documentation-page.module.css';
 
 const props = [
-  ['variant', '"default" | "secondary" | "outline" | "ghost" | "link" | "destructive" | null', '"default"', 'Visual hierarchy. The playground starts with secondary; the component defaults to default.'],
+  ['variant', '"default" | "secondary" | "outline" | "ghost" | "link" | "destructive" | null', '"default"', 'Visual hierarchy. Both the playground and component start with default.'],
   ['size', '"default" | "sm" | "lg" | "icon" | null', '"default"', 'Height and padding; icon is square and needs an accessible name.'],
   ['loading', 'boolean', 'false', 'Shows a decorative spinner; sets aria-busy and aria-disabled, retains focus, name and layout, and suppresses activation. Keep children stable.'],
   ['asChild', 'boolean', 'false', 'Uses Radix Slot to merge onto one child rather than render a button. Disabled/loading composition requires one direct <a> child; nested Slot and custom children are unsupported for blocking.'],
@@ -46,7 +46,7 @@ export function ButtonReference() {
       <h3 className="text-base font-semibold">buttonVariants(options)</h3>
       <p>Returns a class string for <code>variant</code>, <code>size</code> and optional <code>className</code>, with the same default variant/size as Button. It supplies styling only: no loading, disabled, keyboard or link behavior. The public module is server-neutral, so server components can call <code>buttonVariants()</code>; interactive Button behavior stays in its client module. See <a href="#button-composition">buttonVariants composition</a>.</p>
       <h3 className="text-base font-semibold">Playground defaults</h3>
-      <p>Reset restores secondary / default, “Add item”, no icon, enabled, not loading and intrinsic width. Full width is an inline <code>style</code> recipe, not a Button prop. Icon placement and label are also playground controls, not public props.</p>
+      <p>Reset restores default / default, “Add item”, no icon, enabled, not loading and intrinsic width. Full width uses Tailwind’s <code>w-full</code> utility, not a Button prop. Icon placement and label are also playground controls, not public props.</p>
     </section>
   </>;
 }

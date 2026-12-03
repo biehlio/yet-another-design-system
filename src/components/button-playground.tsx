@@ -2,7 +2,11 @@
 
 import { useId, useState } from 'react';
 import { Button } from '@/components/ui/button';
+import { Label } from '@/components/ui/label';
 import { ExampleFrame } from '@/components/docs/example-frame';
+import { PlaygroundChoice } from '@/components/docs/playground-choice';
+import { Input } from '@/components/ui/input';
+import { Checkbox } from '@/components/ui/checkbox';
 
 const variants = [
   'default',
@@ -13,15 +17,15 @@ const variants = [
   'destructive',
 ] as const;
 const sizes = ['default', 'sm', 'lg', 'icon'] as const;
-const iconPlacements = ['none', 'start', 'end', 'only'] as const;
+type IconPlacement = 'none' | 'start' | 'end' | 'only';
 const defaults = {
-  variant: 'secondary' as (typeof variants)[number],
+  variant: 'default' as (typeof variants)[number],
   size: 'default' as (typeof sizes)[number],
   label: 'Add item',
   disabled: false,
   loading: false,
   fullWidth: false,
-  iconPlacement: 'none' as (typeof iconPlacements)[number],
+  iconPlacement: 'none' as IconPlacement,
 };
 
 // JSON string expressions keep quotes, braces, newlines and markup literal in JSX.
@@ -65,14 +69,12 @@ export default function Example() {
   return (
     <Button
       variant="${variant}"
-      size="${size}"${disabled ? '\n      disabled' : ''}${loading ? '\n      loading' : ''}${fullWidth ? '\n      style={{ width: "100%" }}' : ''}${needsAccessibleLabel ? `\n      aria-label={${jsxString(accessibleLabel)}}` : ''}
+      size="${size}"${disabled ? '\n      disabled' : ''}${loading ? '\n      loading' : ''}${fullWidth ? '\n      className="w-full"' : ''}${needsAccessibleLabel ? `\n      aria-label={${jsxString(accessibleLabel)}}` : ''}
     >${leadingIcon ? `\n      ${iconSource}` : ''}${!iconOnly ? `\n      {${jsxString(label)}}` : ''}${trailingIcon ? `\n      ${iconSource}` : ''}
     </Button>
   );
 }
 `;
-  const fieldClass =
-    'mt-2 block w-full min-w-0 border border-input bg-background p-2 text-sm';
   return (
     <section id="button-playground" tabIndex={-1} aria-labelledby={titleId} className="min-w-0 space-y-4">
       <div className="flex flex-wrap items-baseline justify-between gap-2">
@@ -89,7 +91,7 @@ export default function Example() {
             size={size}
             disabled={disabled}
             loading={loading}
-            style={fullWidth ? { width: '100%' } : undefined}
+            className={fullWidth ? 'w-full' : undefined}
             aria-label={needsAccessibleLabel ? accessibleLabel : undefined}
           >
             {leadingIcon && <AddIcon />}
@@ -100,77 +102,35 @@ export default function Example() {
         controls={
           <div className="space-y-5 text-sm">
             <div className="grid gap-4 sm:grid-cols-2">
-              <label>
+              <Label>
                 Variant
-                <select
-                  className={fieldClass}
-                  value={variant}
-                  onChange={(event) =>
-                    setOptions({
-                      ...options,
-                      variant:
-                        variants.find(
-                          (value) => value === event.target.value,
-                        ) ?? defaults.variant,
-                    })
-                  }
-                >
-                  {variants.map((value) => (
-                    <option key={value}>{value}</option>
-                  ))}
-                </select>
-              </label>
-              <label>
+                <PlaygroundChoice label="Variant" value={variant} options={variants}
+                  onValueChange={variant => setOptions({ ...options, variant })} />
+              </Label>
+              <Label>
                 Size
-                <select
-                  className={fieldClass}
-                  value={size}
-                  onChange={(event) =>
-                    setOptions({
-                      ...options,
-                      size:
-                        sizes.find((value) => value === event.target.value) ??
-                        defaults.size,
-                    })
-                  }
-                >
-                  {sizes.map((value) => (
-                    <option key={value}>{value}</option>
-                  ))}
-                </select>
-              </label>
-              <label>
+                <PlaygroundChoice label="Size" value={size} options={sizes}
+                  onValueChange={size => setOptions({ ...options, size })} />
+              </Label>
+              <Label>
                 Label
-                <input
-                  className={fieldClass}
+                <Input
+                  className="mt-2 w-full"
                   value={label}
                   onChange={(event) =>
                     setOptions({ ...options, label: event.target.value })
                   }
                 />
-              </label>
-              <label>
+              </Label>
+              <Label>
                 Icon placement
-                <select
-                  className={fieldClass}
+                <PlaygroundChoice label="Icon placement"
                   value={size === 'icon' ? 'only' : iconPlacement}
                   disabled={size === 'icon'}
-                  onChange={(event) =>
-                    setOptions({
-                      ...options,
-                      iconPlacement:
-                        iconPlacements.find(
-                          (value) => value === event.target.value,
-                        ) ?? defaults.iconPlacement,
-                    })
-                  }
-                >
-                  <option value="none">None</option>
-                  <option value="start">Leading</option>
-                  <option value="end">Trailing</option>
-                  <option value="only">Icon only</option>
-                </select>
-              </label>
+                  options={[{ value: 'none', label: 'None' }, { value: 'start', label: 'Leading' },
+                    { value: 'end', label: 'Trailing' }, { value: 'only', label: 'Icon only' }]}
+                  onValueChange={iconPlacement => setOptions({ ...options, iconPlacement })} />
+              </Label>
             </div>
             <p className="text-xs">
               Icon-only buttons use the label as their accessible name (or “Add
@@ -179,43 +139,25 @@ export default function Example() {
               The icon size always displays only an icon.
             </p>
             <div className="flex flex-wrap items-center gap-x-6 gap-y-4">
-              <label className="flex items-center gap-2">
-                <input
-                  type="checkbox"
-                  checked={disabled}
-                  onChange={(event) =>
-                    setOptions({ ...options, disabled: event.target.checked })
-                  }
-                />
+              <Label className="flex items-center gap-2">
+                <Checkbox checked={disabled}
+                  onCheckedChange={value => setOptions({ ...options, disabled: value === true })} />
                 Disabled
-              </label>
-              <label className="flex items-center gap-2">
-                <input
-                  type="checkbox"
-                  checked={loading}
-                  onChange={(event) =>
-                    setOptions({ ...options, loading: event.target.checked })
-                  }
-                />
+              </Label>
+              <Label className="flex items-center gap-2">
+                <Checkbox checked={loading}
+                  onCheckedChange={value => setOptions({ ...options, loading: value === true })} />
                 Loading
-              </label>
-              <label className="flex items-center gap-2">
-                <input
-                  type="checkbox"
-                  checked={fullWidth}
-                  onChange={(event) =>
-                    setOptions({ ...options, fullWidth: event.target.checked })
-                  }
-                />
+              </Label>
+              <Label className="flex items-center gap-2">
+                <Checkbox checked={fullWidth}
+                  onCheckedChange={value => setOptions({ ...options, fullWidth: value === true })} />
                 Full width
-              </label>
-              <button
-                type="button"
-                className="ml-auto underline underline-offset-4"
-                onClick={() => setOptions(defaults)}
-              >
+              </Label>
+              <Button type="button" variant="ghost" className="ml-auto"
+                onClick={() => setOptions(defaults)}>
                 Reset playground
-              </button>
+              </Button>
             </div>
           </div>
         }

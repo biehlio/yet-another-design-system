@@ -13,14 +13,14 @@ try {
   await page.goto(new URL('/button/', base).href);
   for (const [id, name] of linkSections) {
     const section = page.getByRole('region', { name, exact: true });
-    await section.getByRole('button', { name: 'Copy source' }).click();
+    await section.getByRole('button', { name: 'Copy sample' }).click();
     const copied = await page.evaluate(() => navigator.clipboard.readText());
     assert.match(copied, /from "@\/components\/ui\/yads-button"/);
-    await section.getByRole('button', { name: 'Expand source' }).focus();
+    await section.getByRole('button', { name: 'Expand sample' }).focus();
     await page.keyboard.press('Enter');
-    assert.equal((await section.getByRole('region', { name: 'React source' }).innerText()).trim(), copied.trim());
+    assert.equal((await section.getByRole('region', { name: 'React sample' }).innerText()).trim(), copied.trim());
     assert.ok(await section.locator('[class*="token"]').count());
-    await section.getByRole('button', { name: 'Collapse source' }).click();
+    await section.getByRole('button', { name: 'Collapse sample' }).click();
     await section.getByRole('heading').getByRole('link').click();
     assert.equal(new URL(page.url()).hash, `#${id}`);
   }

@@ -1,3 +1,4 @@
+import { choosePlaygroundOption } from './helpers/playground-choice.mjs';
 import assert from 'node:assert/strict';
 import { chromium } from 'playwright-core';
 
@@ -45,7 +46,7 @@ try {
   const playground = page.getByRole('region', { name: 'Usage playground' });
   const button = playground.getByRole('region', { name: 'Live preview' }).getByRole('button', { name: 'Add item', exact: true });
   for (const [variant, token] of [['default', 'primary'], ['secondary', 'secondary'], ['outline', 'card'], ['destructive', 'destructive']]) {
-    await playground.getByRole('combobox', { name: 'Variant', exact: true }).selectOption(variant);
+    await choosePlaygroundOption(playground, 'Variant', variant);
     const colors = await button.evaluate(el => ({ background: getComputedStyle(el).backgroundColor, text: getComputedStyle(el).color, edge: getComputedStyle(el).borderTopColor }));
     assert.equal(colors.background, tokens[token], `${variant} matches global palette`);
     assert.ok(contrast(colors.text, colors.background) >= 4.5, `${variant} text contrast`);

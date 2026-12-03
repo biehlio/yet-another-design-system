@@ -1,3 +1,4 @@
+import { choosePlaygroundOption } from './helpers/playground-choice.mjs';
 import assert from 'node:assert/strict';
 import catalog from '../src/lib/catalog.json' with { type: 'json' };
 import { chromium } from 'playwright-core';
@@ -64,12 +65,12 @@ try {
       assert.equal(await page.evaluate(() => navigator.clipboard.readText()), await section.locator('[data-install-command]').innerText());
       await section.getByRole('heading', { name: slug !== 'card' ? 'Usage playground' : 'Use in React' }).waitFor();
       const example = slug !== 'card' ? section.getByRole('region', { name: 'Usage playground' }) : section;
-      const source = slug !== 'card' ? example.getByRole('region', { name: 'React source' }).locator('pre') : example.locator('pre');
+      const source = slug !== 'card' ? example.getByRole('region', { name: 'React sample' }).locator('pre') : example.locator('pre');
       assert.match(await source.innerText(), new RegExp(`@/components/ui/yads-${slug}`));
       if (slug === 'button') {
-        await example.getByRole('combobox', { name: 'Variant', exact: true }).selectOption('outline');
-        await example.getByRole('combobox', { name: 'Size', exact: true }).selectOption('icon');
-        await example.getByRole('button', { name: 'Expand source' }).click();
+        await choosePlaygroundOption(example, 'Variant', 'outline');
+        await choosePlaygroundOption(example, 'Size', 'icon');
+        await example.getByRole('button', { name: 'Expand sample' }).click();
         assert.match(await source.innerText(), /variant="outline"[\s\S]*size="icon"/);
         await example.getByRole('checkbox', { name: 'Disabled' }).check();
         assert.ok(await example.getByRole('button', { name: 'Add item' }).isDisabled());

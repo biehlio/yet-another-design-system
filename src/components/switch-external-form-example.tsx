@@ -1,22 +1,16 @@
 'use client';
 
 import { useId, useRef, useState } from 'react';
+import { Button } from '@/components/ui/button';
 import { Switch } from '@/components/ui/switch';
-
-const buttonStyle = {
-  padding: '0.5rem 0.75rem',
-  border: '1px solid currentColor',
-  background: 'transparent',
-  color: 'inherit',
-  font: 'inherit',
-};
+import { Label } from '@/components/ui/label';
 
 export const switchExternalFormSource = `"use client";
 
 import { useId, useRef, useState } from "react";
+import { Button } from "@/components/ui/yads-button";
 import { Switch } from "@/components/ui/yads-switch";
-
-const buttonStyle = { padding: "0.5rem 0.75rem", border: "1px solid currentColor", background: "transparent", color: "inherit", font: "inherit" };
+import { Label } from "@/components/ui/yads-label";
 
 export default function Example() {
   const id = useId();
@@ -24,7 +18,7 @@ export default function Example() {
   const [error, setError] = useState("");
   const [result, setResult] = useState("Submit to try the external required setting.");
   return (
-    <div style={{ display: "grid", gap: "1rem", width: "100%", minWidth: 0 }}
+    <div className="grid gap-4 w-full min-w-0"
         onInvalid={(event) => {
           // External invalid events follow the DOM, not form ownership.
           event.preventDefault();
@@ -32,7 +26,7 @@ export default function Example() {
           setResult("Submission blocked.");
           control.current?.focus();
         }}>
-      <form id={id + "-form"} style={{ display: "flex", flexWrap: "wrap", gap: "0.75rem" }}
+      <form id={id + "-form"} className="flex flex-wrap gap-3"
         onReset={() => {
           setError("");
           setResult("Reset requested. Submit to inspect FormData.");
@@ -42,22 +36,22 @@ export default function Example() {
           setError("");
           setResult("Submitted FormData: " + JSON.stringify(Array.from(new FormData(event.currentTarget).entries())));
         }}>
-        <button type="submit" style={buttonStyle}>Submit external setting</button>
-        <button type="reset" style={buttonStyle}>Reset external setting</button>
+        <Button type="submit">Submit external setting</Button>
+        <Button type="reset">Reset external setting</Button>
       </form>
-      <div style={{ display: "flex", alignItems: "center", gap: "0.75rem" }}>
+      <div className="flex items-center gap-3">
         <Switch ref={control} id={id + "-switch"} form={id + "-form"}
           name="externalSafety" value="enabled" required defaultChecked={false}
           aria-invalid={error ? true : undefined}
           aria-describedby={id + "-description" + (error ? " " + id + "-error" : "")}
           onCheckedChange={() => setError("")} />
-        <div style={{ minWidth: 0, overflowWrap: "anywhere" }}>
-          <label htmlFor={id + "-switch"}>External safety alerts</label>
-          <p id={id + "-description"} style={{ margin: "0.25rem 0 0", fontSize: "0.875rem" }}>Outside the form, but required by its generated form ID. Reset restores off.</p>
+        <div className="min-w-0 break-words">
+          <Label htmlFor={id + "-switch"}>External safety alerts</Label>
+          <p id={id + "-description"} className="mt-1 mb-0 text-sm">Outside the form, but required by its generated form ID. Reset restores off.</p>
         </div>
       </div>
-      {error && <p id={id + "-error"} role="alert" style={{ margin: 0, overflowWrap: "anywhere" }}>{error}</p>}
-      <p id={id + "-result"} role="status" aria-label="Form result" style={{ margin: 0, overflowWrap: "anywhere" }}>{result}</p>
+      {error && <p id={id + "-error"} role="alert" className="m-0 break-words">{error}</p>}
+      <p id={id + "-result"} role="status" aria-label="Form result" className="m-0 break-words">{result}</p>
     </div>
   );
 }
@@ -72,7 +66,7 @@ export function SwitchExternalFormExample() {
   );
   return (
     <div
-      style={{ display: 'grid', gap: '1rem', width: '100%', minWidth: 0 }}
+      className="grid gap-4 w-full min-w-0"
       onInvalid={(event) => {
         // External invalid events follow the DOM, not form ownership.
         event.preventDefault();
@@ -83,7 +77,7 @@ export function SwitchExternalFormExample() {
     >
       <form
         id={id + '-form'}
-        style={{ display: 'flex', flexWrap: 'wrap', gap: '0.75rem' }}
+        className="flex flex-wrap gap-3"
         onReset={() => {
           setError('');
           setResult('Reset requested. Submit to inspect FormData.');
@@ -99,14 +93,14 @@ export function SwitchExternalFormExample() {
           );
         }}
       >
-        <button type="submit" style={buttonStyle}>
+        <Button type="submit">
           Submit external setting
-        </button>
-        <button type="reset" style={buttonStyle}>
+        </Button>
+        <Button type="reset">
           Reset external setting
-        </button>
+        </Button>
       </form>
-      <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem' }}>
+      <div className="flex items-center gap-3">
         <Switch
           ref={control}
           id={id + '-switch'}
@@ -121,11 +115,11 @@ export function SwitchExternalFormExample() {
           }
           onCheckedChange={() => setError('')}
         />
-        <div style={{ minWidth: 0, overflowWrap: 'anywhere' }}>
-          <label htmlFor={id + '-switch'}>External safety alerts</label>
+        <div className="min-w-0 break-words">
+          <Label htmlFor={id + '-switch'}>External safety alerts</Label>
           <p
             id={id + '-description'}
-            style={{ margin: '0.25rem 0 0', fontSize: '0.875rem' }}
+            className="mt-1 mb-0 text-sm"
           >
             Outside the form, but required by its generated form ID. Reset
             restores off.
@@ -136,7 +130,7 @@ export function SwitchExternalFormExample() {
         <p
           id={id + '-error'}
           role="alert"
-          style={{ margin: 0, overflowWrap: 'anywhere' }}
+          className="m-0 break-words"
         >
           {error}
         </p>
@@ -145,7 +139,7 @@ export function SwitchExternalFormExample() {
         id={id + '-result'}
         role="status"
         aria-label="Form result"
-        style={{ margin: 0, overflowWrap: 'anywhere' }}
+        className="m-0 break-words"
       >
         {result}
       </p>

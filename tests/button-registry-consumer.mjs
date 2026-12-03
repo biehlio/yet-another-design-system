@@ -1,3 +1,4 @@
+import { choosePlaygroundOption } from './helpers/playground-choice.mjs';
 import assert from 'node:assert/strict';
 import { execFile, spawn } from 'node:child_process';
 import { cp, mkdir, mkdtemp, readFile, rename, rm, writeFile } from 'node:fs/promises';
@@ -54,21 +55,15 @@ try {
   const playground = docs.getByRole('region', { name: 'Usage playground' });
   const label = 'Ship "quoted" <tag> {value} & \\ path ` ${safe} \u2028';
   await playground.getByLabel('Label', { exact: true }).fill(label);
-  await playground
-    .getByRole('combobox', { name: 'Variant', exact: true })
-    .selectOption('outline');
-  await playground
-    .getByRole('combobox', { name: 'Size', exact: true })
-    .selectOption('lg');
-  await playground
-    .getByRole('combobox', { name: 'Icon placement', exact: true })
-    .selectOption('start');
+  await choosePlaygroundOption(playground, 'Variant', 'outline');
+  await choosePlaygroundOption(playground, 'Size', 'lg');
+  await choosePlaygroundOption(playground, 'Icon placement', 'start');
   await playground
     .getByRole('checkbox', { name: 'Full width', exact: true })
     .check();
   async function copyExample(filename, section = playground) {
     // Intentionally copy while collapsed, exactly as a reader would.
-    await section.getByRole('button', { name: 'Copy source' }).click();
+    await section.getByRole('button', { name: 'Copy sample' }).click();
     const source = await docs.evaluate(() => navigator.clipboard.readText());
     assert.match(
       source,
@@ -77,9 +72,7 @@ try {
     await writeFile(join(consumer, 'src', filename), source);
   }
   await copyExample('copied-example.tsx');
-  await playground
-    .getByRole('combobox', { name: 'Size', exact: true })
-    .selectOption('icon');
+  await choosePlaygroundOption(playground, 'Size', 'icon');
   await playground
     .getByRole('checkbox', { name: 'Disabled', exact: true })
     .check();
@@ -93,7 +86,7 @@ try {
   await playground.getByRole('button', { name: 'Reset playground' }).click();
   const fallbackModules = [];
   for (const placement of ['start', 'end', 'none']) {
-    await playground.getByRole('combobox', { name: 'Icon placement', exact: true }).selectOption(placement);
+    await choosePlaygroundOption(playground, 'Icon placement', placement);
     for (const blankLabel of ['', '   ']) {
       await playground.getByLabel('Label', { exact: true }).fill(blankLabel);
       const filename = `copied-fallback-${fallbackModules.length}`;
@@ -214,7 +207,7 @@ export default function Page() {
   assert.equal(await icon.textContent(), '');
   assert.equal(await icon.evaluate((el) => el.disabled), true);
   assert.equal(await icon.getAttribute('aria-busy'), 'true');
-  assert.equal(await text.evaluate((el) => el.style.width), '100%');
+  assert.equal(await text.evaluate((el) => el.classList.contains('w-full')), true);
   assert.equal(
     await text.evaluate((el) => el.getBoundingClientRect().height),
     44,
@@ -308,7 +301,7 @@ export default function Page() {
   assert.deepEqual(errors, []);
   passed = true;
   console.log(
-    'Passed: LOCAL registry payload → real shadcn@4.23.1 add → fresh consumer dependencies, TypeScript, Vite + Next/RSC production builds (server-safe buttonVariants) and rendered copied text/icon/static-loading/interactive-loading examples, native loading/disabled/form behavior and enabled asChild in both themes (no Tailwind/site styles). Not a GitHub-pinned unpublished-code install.',
+    'Passed: LOCAL registry payload → real shadcn@4.23.1 add → fresh consumer dependencies, TypeScript, Vite + Next/RSC production builds (server-safe buttonVariants) and rendered copied text/icon/static-loading/interactive-loading examples, native loading/disabled/form behavior and enabled asChild in both themes (with consumer Tailwind utilities (no site stylesheet)). Not a GitHub-pinned unpublished-code install.',
   );
 } finally {
   vite?.kill('SIGTERM');

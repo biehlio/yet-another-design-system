@@ -1,3 +1,4 @@
+import { choosePlaygroundOption } from './helpers/playground-choice.mjs';
 import assert from 'node:assert/strict';
 import { readFile, rename, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
@@ -17,8 +18,8 @@ try {
     const examples = [];
     for (const [id, name] of checkboxExamples) {
       const section = docs.getByRole('region', { name, exact: true });
-      assert.equal(await section.getByRole('button', { name: 'Expand source' }).getAttribute('aria-expanded'), 'false');
-      await section.getByRole('button', { name: 'Copy source' }).click();
+      assert.equal(await section.getByRole('button', { name: 'Expand sample' }).getAttribute('aria-expanded'), 'false');
+      await section.getByRole('button', { name: 'Copy sample' }).click();
       const source = await docs.evaluate(() => navigator.clipboard.readText());
       assert.match(source, /from '@\/components\/ui\/yads-checkbox'/);
       await writeFile(join(consumer, 'src', `${id}.tsx`), source);
@@ -28,9 +29,9 @@ try {
     }
     // Also compile the generated mixed/disabled playground path, not just defaults.
     const playground = docs.getByRole('region', { name: 'Usage playground', exact: true });
-    await playground.getByRole('combobox').selectOption('indeterminate');
+    await choosePlaygroundOption(playground, 'State', 'indeterminate');
     await playground.getByRole('checkbox', { name: 'Disabled', exact: true }).check();
-    await playground.getByRole('button', { name: 'Copy source' }).click();
+    await playground.getByRole('button', { name: 'Copy sample' }).click();
     await writeFile(join(consumer, 'src/generated-mixed.tsx'), await docs.evaluate(() => navigator.clipboard.readText()));
     imports.push("import Mixed from './generated-mixed';");
     examples.push('<section aria-label="Generated mixed"><Mixed /></section>');
@@ -85,5 +86,5 @@ createRoot(document.getElementById('root')!).render(<main>${examples.join('\n')}
     }
     assert.deepEqual(errors, []);
   });
-  console.log('Passed: complete collapsed clipboard modules + mixed/disabled generation → real shadcn@4.23.1 local add, actual deps/targets, tsc + Vite production build, ref and native/controlled form contracts, external submission/reset limitation, light/dark/mobile with no site or Tailwind styles. Unpublished GitHub delivery not verified.');
+  console.log('Passed: complete collapsed clipboard modules + mixed/disabled generation → real shadcn@4.23.1 local add, actual deps/targets, tsc + Vite production build, ref and native/controlled form contracts, external submission/reset limitation, light/dark/mobile with with consumer Tailwind utilities (no site stylesheet). Unpublished GitHub delivery not verified.');
 } finally { await browser.close(); }

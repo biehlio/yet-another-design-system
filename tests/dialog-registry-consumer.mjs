@@ -19,8 +19,8 @@ try {
   const sources = [];
   for (const name of ['Usage playground', 'Controlled confirmation']) {
     const section = docs.getByRole('region', { name, exact: true });
-    assert.equal(await section.getByRole('button', { name: 'Expand source' }).getAttribute('aria-expanded'), 'false');
-    await section.getByRole('button', { name: 'Copy source' }).click();
+    assert.equal(await section.getByRole('button', { name: 'Expand sample' }).getAttribute('aria-expanded'), 'false');
+    await section.getByRole('button', { name: 'Copy sample' }).click();
     const source = await docs.evaluate(() => navigator.clipboard.readText());
     assert.match(source, /from "@\/components\/ui\/yads-dialog"/);
     assert.match(source, /from "@\/components\/ui\/yads-button"/);
@@ -103,5 +103,5 @@ createRoot(document.getElementById('root')!).render(<main><div id="scope" classN
     await page.keyboard.press('Escape');
     assert.deepEqual(errors, []);
   });
-  console.log('Passed: actual collapsed clipboard modules, real shadcn Dialog add (no Button dependency), explicit Button add, fresh TypeScript/Vite + Next/RSC builds, unsupported-prop guards, refs/defaultOpen/native props, long content, blocked background, escaped source, local completion and scoped portal themes without site CSS/Tailwind.');
+  console.log('Passed: actual collapsed clipboard modules, real shadcn Dialog add (no Button dependency), explicit Button add, fresh TypeScript/Vite + Next/RSC builds, unsupported-prop guards, refs/defaultOpen/native props, long content, blocked background, escaped source, local completion and scoped portal themes with consumer Tailwind utilities (no site stylesheet).');
 } finally { await browser?.close(); }

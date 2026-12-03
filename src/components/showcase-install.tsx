@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, type ReactNode } from 'react';
+import { Button } from '@/components/ui/button';
 
 export function ShowcaseInstall({ item, snippet, heading = 'Install from GitHub' }: { item: 'button' | 'card' | 'switch' | 'dialog' | 'checkbox' | 'input' | 'label' | 'dropdown-menu'; snippet?: string; heading?: ReactNode }) {
   const [notice, setNotice] = useState('');
@@ -16,9 +17,10 @@ export function ShowcaseInstall({ item, snippet, heading = 'Install from GitHub'
   return <>
     <h2 className="text-lg font-semibold">{heading}</h2>
     <div className="space-y-2"><code className="block break-all border p-3 text-sm" data-install-command>{command}</code>
-      <button className="underline underline-offset-4" onClick={copy}>Copy command</button>
+      <Button type="button" variant="ghost" onClick={copy}>Copy command</Button>
       <span className="ml-2 text-sm" role="status">{notice}</span>
     </div>
+    <p className="text-sm">Documentation samples use basic Tailwind utilities for layout. Install each YADS component imported by the sample.</p>
     {snippet !== undefined && <><h2 className="text-lg font-semibold">Use in React</h2>
       <pre className="overflow-auto border p-3 text-sm"><code>{snippet}</code></pre></>}
   </>;

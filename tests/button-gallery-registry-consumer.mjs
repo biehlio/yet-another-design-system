@@ -29,11 +29,11 @@ try {
         const section = docs.getByRole('region', { name, exact: true });
         assert.equal(
           await section
-            .getByRole('button', { name: 'Expand source' })
+            .getByRole('button', { name: 'Expand sample' })
             .getAttribute('aria-expanded'),
           'false',
         );
-        await section.getByRole('button', { name: 'Copy source' }).click();
+        await section.getByRole('button', { name: 'Copy sample' }).click();
         const source = await docs.evaluate(() =>
           navigator.clipboard.readText(),
         );
@@ -132,7 +132,7 @@ createRoot(document.getElementById('root')!).render(<main>${examples.join('\n')}
     },
   );
   console.log(
-    'Passed: all eight collapsed gallery clipboard modules → real shadcn@4.23.1 LOCAL candidate registry add → fresh consumer dependencies, TypeScript, production build, visible outcomes and customization in light/dark at desktop/narrow widths; no Tailwind/site styles. Unpublished GitHub-pinned delivery is not verified.',
+    'Passed: all eight collapsed gallery clipboard modules → real shadcn@4.23.1 LOCAL candidate registry add → fresh consumer dependencies, TypeScript, production build, visible outcomes and customization in light/dark at desktop/narrow widths; with consumer Tailwind utilities (no site stylesheet). Unpublished GitHub-pinned delivery is not verified.',
   );
 } finally {
   await browser.close();

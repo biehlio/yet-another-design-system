@@ -1,13 +1,16 @@
 'use client';
 
 import { useId, useState } from 'react';
+import { Button } from '@/components/ui/button';
 import { Checkbox } from '@/components/ui/checkbox';
+import { Label } from '@/components/ui/label';
 import { ExampleFrame } from '@/components/docs/example-frame';
 
 export const selectAllSource = `'use client';
 
 import { useId, useState } from 'react';
 import { Checkbox } from '@/components/ui/yads-checkbox';
+import { Label } from '@/components/ui/yads-label';
 
 export default function SelectAll() {
   const id = useId();
@@ -15,16 +18,16 @@ export default function SelectAll() {
   const all = selected.every(Boolean);
   const checked = all ? true : selected.some(Boolean) ? 'indeterminate' : false;
   return (
-    <fieldset style={{ border: 0, padding: 0, display: 'grid', gap: 16 }}>
+    <fieldset className="border-0 p-0 grid gap-4">
       <legend>Download formats</legend>
-      <label style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
+      <Label className="flex items-center gap-3">
         <Checkbox checked={checked} onCheckedChange={(value) => setSelected(selected.map(() => value === true))} />
         Select all formats
-      </label>
+      </Label>
       {['PDF', 'EPUB', 'Plain text'].map((format, index) => (
-        <div key={format} style={{ display: 'flex', alignItems: 'center', gap: 12, paddingLeft: 24 }}>
+        <div key={format} className="flex items-center gap-3 pl-6">
           <Checkbox id={id + index} checked={selected[index]} onCheckedChange={(value) => setSelected(selected.map((item, i) => i === index ? value === true : item))} />
-          <label htmlFor={id + index}>{format}</label>
+          <Label htmlFor={id + index}>{format}</Label>
         </div>
       ))}
     </fieldset>
@@ -38,16 +41,16 @@ export function CheckboxSelectAll() {
   const all = selected.every(Boolean);
   const checked = all ? true : selected.some(Boolean) ? 'indeterminate' : false;
   return (
-    <fieldset style={{ border: 0, padding: 0, display: 'grid', gap: 16 }}>
+    <fieldset className="border-0 p-0 grid gap-4">
       <legend>Download formats</legend>
-      <label style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
+      <Label className="flex items-center gap-3">
         <Checkbox checked={checked} onCheckedChange={(value) => setSelected(selected.map(() => value === true))} />
         Select all formats
-      </label>
+      </Label>
       {['PDF', 'EPUB', 'Plain text'].map((format, index) => (
-        <div key={format} style={{ display: 'flex', alignItems: 'center', gap: 12, paddingLeft: 24 }}>
+        <div key={format} className="flex items-center gap-3 pl-6">
           <Checkbox id={id + index} checked={selected[index]} onCheckedChange={(value) => setSelected(selected.map((item, i) => i === index ? value === true : item))} />
-          <label htmlFor={id + index}>{format}</label>
+          <Label htmlFor={id + index}>{format}</Label>
         </div>
       ))}
     </fieldset>
@@ -57,33 +60,35 @@ export function CheckboxSelectAll() {
 export const formSource = `'use client';
 
 import { useState } from 'react';
+import { Button } from '@/components/ui/yads-button';
 import { Checkbox } from '@/components/ui/yads-checkbox';
+import { Label } from '@/components/ui/yads-label';
 
 export default function PreferencesForm() {
   const [result, setResult] = useState('Not submitted.');
   return (
-    <form style={{ display: 'grid', gap: 16 }} onReset={() => setResult('Not submitted.')} onSubmit={(event) => {
+    <form className="grid gap-4" onReset={() => setResult('Not submitted.')} onSubmit={(event) => {
       event.preventDefault();
       const data = new FormData(event.currentTarget);
       setResult('Submitted: ' + JSON.stringify(Array.from(data.entries())));
     }}>
-      <label style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
+      <Label className="flex items-center gap-3">
         <Checkbox name="newsletter" value="weekly" defaultChecked /> Weekly newsletter
-      </label>
-      <label style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
+      </Label>
+      <Label className="flex items-center gap-3">
         <Checkbox name="terms" value="accepted" required /> Accept terms (required)
-      </label>
-      <label style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
+      </Label>
+      <Label className="flex items-center gap-3">
         <Checkbox name="unavailable" disabled /> Unavailable option
-      </label>
-      <label style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
+      </Label>
+      <Label className="flex items-center gap-3">
         <Checkbox name="included" defaultChecked disabled /> Included in your plan
-      </label>
-      <div style={{ display: 'flex', gap: 16 }}>
-        <button type="submit">Save preferences</button>
-        <button type="reset">Reset form</button>
+      </Label>
+      <div className="flex gap-4">
+        <Button type="submit">Save preferences</Button>
+        <Button type="reset">Reset form</Button>
       </div>
-      <p role="status" style={{ overflowWrap: 'anywhere' }}>{result}</p>
+      <p role="status" className="break-words">{result}</p>
     </form>
   );
 }
@@ -92,41 +97,42 @@ export default function PreferencesForm() {
 export function CheckboxForm() {
   const [result, setResult] = useState('Not submitted.');
   return (
-    <form style={{ display: 'grid', gap: 16 }} onReset={() => setResult('Not submitted.')} onSubmit={(event) => {
+    <form className="grid gap-4" onReset={() => setResult('Not submitted.')} onSubmit={(event) => {
       event.preventDefault();
       const data = new FormData(event.currentTarget);
       setResult('Submitted: ' + JSON.stringify(Array.from(data.entries())));
     }}>
-      <label style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
+      <Label className="flex items-center gap-3">
         <Checkbox name="newsletter" value="weekly" defaultChecked /> Weekly newsletter
-      </label>
-      <label style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
+      </Label>
+      <Label className="flex items-center gap-3">
         <Checkbox name="terms" value="accepted" required /> Accept terms (required)
-      </label>
-      <label style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
+      </Label>
+      <Label className="flex items-center gap-3">
         <Checkbox name="unavailable" disabled /> Unavailable option
-      </label>
-      <label style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
+      </Label>
+      <Label className="flex items-center gap-3">
         <Checkbox name="included" defaultChecked disabled /> Included in your plan
-      </label>
-      <div style={{ display: 'flex', gap: 16 }}>
-        <button type="submit">Save preferences</button>
-        <button type="reset">Reset form</button>
+      </Label>
+      <div className="flex gap-4">
+        <Button type="submit">Save preferences</Button>
+        <Button type="reset">Reset form</Button>
       </div>
-      <p role="status" style={{ overflowWrap: 'anywhere' }}>{result}</p>
+      <p role="status" className="break-words">{result}</p>
     </form>
   );
 }
 
 export const customizationSource = `import { Checkbox } from '@/components/ui/yads-checkbox';
+import { Label } from '@/components/ui/yads-label';
 
 export default function CustomCheckbox() {
   return (
     <>
       <style>{\`button.review-checkbox { width: 24px; height: 24px; border-style: dashed; }\`}</style>
-      <label style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
+      <Label className="flex items-center gap-3">
         <Checkbox className="review-checkbox" defaultChecked /> Mark as reviewed
-      </label>
+      </Label>
     </>
   );
 }
@@ -135,9 +141,9 @@ export default function CustomCheckbox() {
 export function CheckboxCustomization() {
   return <>
     <style>{`button.review-checkbox { width: 24px; height: 24px; border-style: dashed; }`}</style>
-    <label style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
+    <Label className="flex items-center gap-3">
       <Checkbox className="review-checkbox" defaultChecked /> Mark as reviewed
-    </label>
+    </Label>
   </>;
 }
 

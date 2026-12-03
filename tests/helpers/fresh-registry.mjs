@@ -6,6 +6,8 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { promisify } from 'node:util';
 
+import { prepareDocumentationConsumer } from './documentation-consumer.mjs';
+
 const run = promisify(execFile);
 
 /** Real registry installation; prepare writes copied consumer modules, verify inspects the built app. */
@@ -89,6 +91,10 @@ export async function withFreshRegistry(
       assert.ok(
         (await readFile(join(consumer, 'src/components/ui', filename))).length,
       );
+    if (githubSelector) {
+      await command(['exec', 'shadcn', 'build', '--output', payload], process.cwd());
+    }
+    await prepareDocumentationConsumer(consumer, payload);
     await command(['exec', 'tsc', '--noEmit'], consumer);
     await command(['exec', 'vite', 'build'], consumer);
     if (nextBuild) await command(['exec', 'next', 'build'], consumer);

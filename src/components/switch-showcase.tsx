@@ -75,7 +75,7 @@ export function SwitchShowcase() {
           project). No separate theme install is needed.
         </p>
         <p className="text-sm leading-relaxed">
-          Each example’s Copy source includes a complete React module with a client
+          Each example’s Copy sample includes a complete React module with a client
           boundary, instance-unique IDs and inline layout styles. No Tailwind
           utilities or site CSS are required. Label placement is layout
           composition, not a new component prop. Use <code>checked</code> with{' '}

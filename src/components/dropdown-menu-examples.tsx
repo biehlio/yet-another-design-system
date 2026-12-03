@@ -18,24 +18,24 @@ import {
   DropdownMenuPortal,
 } from "@/components/ui/dropdown-menu";
 import { ExampleFrame } from "@/components/docs/example-frame";
+import { Button } from '@/components/ui/button';
 
-const triggerStyle = {
-  border: "1px solid currentColor",
-  borderRadius: 0,
-  padding: "0.5rem 1rem",
-  background: "transparent",
-  color: "inherit",
-  font: "inherit",
-  cursor: "pointer",
-} as const;
+const customizationCss = `.custom-palette.custom-palette {
+  --yads-menu-background: #172554;
+  --yads-menu-foreground: #ffffff;
+  --yads-menu-border: #93c5fd;
+  --yads-menu-highlight: #bfdbfe;
+  --yads-menu-highlight-foreground: #172554;
+  min-width: 13rem;
+}`;
 
 export function DropdownActions() {
   const [result, setResult] = useState("No action yet.");
   return (
-    <div style={{ display: "grid", gap: "1rem", justifyItems: "start" }}>
+    <div className="grid gap-4 justify-items-start">
       <DropdownMenu>
-        <DropdownMenuTrigger style={triggerStyle}>
-          Document actions
+        <DropdownMenuTrigger asChild>
+          <Button type="button" variant="outline">Document actions</Button>
         </DropdownMenuTrigger>
         <DropdownMenuContent align="start" aria-label="Document actions">
           <DropdownMenuLabel>Project notes</DropdownMenuLabel>
@@ -83,10 +83,10 @@ export function DropdownPreferences() {
   const [lineNumbers, setLineNumbers] = useState(true);
   const [density, setDensity] = useState("Comfortable");
   return (
-    <div style={{ display: "grid", gap: "1rem", justifyItems: "start" }}>
+    <div className="grid gap-4 justify-items-start">
       <DropdownMenu>
-        <DropdownMenuTrigger style={triggerStyle}>
-          Editor preferences
+        <DropdownMenuTrigger asChild>
+          <Button type="button" variant="outline">Editor preferences</Button>
         </DropdownMenuTrigger>
         <DropdownMenuContent align="start" aria-label="Editor preferences">
           <DropdownMenuLabel>Appearance</DropdownMenuLabel>
@@ -118,11 +118,7 @@ export function DropdownPreferences() {
       </DropdownMenu>
       <div
         aria-label="Editor preview"
-        style={{
-          border: "1px solid currentColor",
-          padding: density === "Compact" ? "0.5rem" : "1rem",
-          fontFamily: "monospace",
-        }}
+        className={`border border-current font-mono ${density === 'Compact' ? 'p-2' : 'p-4'}`}
       >
         <div>{lineNumbers ? "1  " : ""}const project = &quot;notes&quot;;</div>
         <div>{lineNumbers ? "2  " : ""}export default project;</div>
@@ -138,22 +134,11 @@ export function DropdownPreferences() {
 export function DropdownCustomization() {
   return (
     <DropdownMenu>
-      <DropdownMenuTrigger style={triggerStyle}>
-        Custom palette
+      <DropdownMenuTrigger asChild>
+        <Button type="button" variant="outline">Custom palette</Button>
       </DropdownMenuTrigger>
-      <DropdownMenuContent
-        aria-label="Custom palette"
-        style={
-          {
-            "--yads-menu-background": "#172554",
-            "--yads-menu-foreground": "#ffffff",
-            "--yads-menu-border": "#93c5fd",
-            "--yads-menu-highlight": "#bfdbfe",
-            "--yads-menu-highlight-foreground": "#172554",
-            minWidth: "13rem",
-          } as React.CSSProperties
-        }
-      >
+      <DropdownMenuContent aria-label="Custom palette" className="custom-palette">
+        <style>{customizationCss}</style>
         <DropdownMenuItem>Blue highlight</DropdownMenuItem>
         <DropdownMenuItem disabled>Unavailable action</DropdownMenuItem>
       </DropdownMenuContent>
@@ -163,6 +148,7 @@ export function DropdownCustomization() {
 
 const actionsSource = `"use client";
 
+import { Button } from "@/components/ui/yads-button";
 import { useState } from "react";
 import {
   DropdownMenu, DropdownMenuTrigger, DropdownMenuContent, DropdownMenuItem,
@@ -172,9 +158,9 @@ import {
 
 export default function Example() {
   const [result, setResult] = useState("No action yet.");
-  return <div style={{ display: "grid", gap: "1rem", justifyItems: "start" }}>
+  return <div className="grid gap-4 justify-items-start">
     <DropdownMenu>
-      <DropdownMenuTrigger style={{ border: "1px solid currentColor", borderRadius: 0, padding: "0.5rem 1rem", background: "transparent", color: "inherit", font: "inherit", cursor: "pointer" }}>Document actions</DropdownMenuTrigger>
+      <DropdownMenuTrigger asChild><Button type="button" variant="outline">Document actions</Button></DropdownMenuTrigger>
       <DropdownMenuContent align="start" aria-label="Document actions">
         <DropdownMenuLabel>Project notes</DropdownMenuLabel>
         <DropdownMenuGroup aria-label="Edit document">
@@ -201,6 +187,7 @@ export default function Example() {
 
 const preferencesSource = `"use client";
 
+import { Button } from "@/components/ui/yads-button";
 import { useState } from "react";
 import {
   DropdownMenu, DropdownMenuTrigger, DropdownMenuContent, DropdownMenuCheckboxItem,
@@ -210,9 +197,9 @@ import {
 export default function Example() {
   const [lineNumbers, setLineNumbers] = useState(true);
   const [density, setDensity] = useState("Comfortable");
-  return <div style={{ display: "grid", gap: "1rem", justifyItems: "start" }}>
+  return <div className="grid gap-4 justify-items-start">
     <DropdownMenu>
-      <DropdownMenuTrigger style={{ border: "1px solid currentColor", borderRadius: 0, padding: "0.5rem 1rem", background: "transparent", color: "inherit", font: "inherit", cursor: "pointer" }}>Editor preferences</DropdownMenuTrigger>
+      <DropdownMenuTrigger asChild><Button type="button" variant="outline">Editor preferences</Button></DropdownMenuTrigger>
       <DropdownMenuContent align="start" aria-label="Editor preferences">
         <DropdownMenuLabel>Appearance</DropdownMenuLabel>
         <DropdownMenuCheckboxItem checked={lineNumbers} onCheckedChange={setLineNumbers} onSelect={event => event.preventDefault()}>Line numbers</DropdownMenuCheckboxItem>
@@ -225,7 +212,7 @@ export default function Example() {
         </DropdownMenuRadioGroup>
       </DropdownMenuContent>
     </DropdownMenu>
-    <div aria-label="Editor preview" style={{ border: "1px solid currentColor", padding: density === "Compact" ? "0.5rem" : "1rem", fontFamily: "monospace" }}>
+    <div aria-label="Editor preview" className={"border border-current font-mono " + (density === "Compact" ? "p-2" : "p-4")}>
       <div>{lineNumbers ? "1  " : ""}const project = &quot;notes&quot;;</div>
       <div>{lineNumbers ? "2  " : ""}export default project;</div>
     </div>
@@ -236,17 +223,14 @@ export default function Example() {
 
 const customizationSource = `"use client";
 
-import type { CSSProperties } from "react";
+import { Button } from "@/components/ui/yads-button";
 import { DropdownMenu, DropdownMenuTrigger, DropdownMenuContent, DropdownMenuItem } from "@/components/ui/yads-dropdown-menu";
 
 export default function Example() {
   return <DropdownMenu>
-    <DropdownMenuTrigger style={{ border: "1px solid currentColor", borderRadius: 0, padding: "0.5rem 1rem", background: "transparent", color: "inherit", font: "inherit", cursor: "pointer" }}>Custom palette</DropdownMenuTrigger>
-    <DropdownMenuContent aria-label="Custom palette" style={{
-      "--yads-menu-background": "#172554", "--yads-menu-foreground": "#ffffff",
-      "--yads-menu-border": "#93c5fd", "--yads-menu-highlight": "#bfdbfe",
-      "--yads-menu-highlight-foreground": "#172554", minWidth: "13rem",
-    } as CSSProperties}>
+    <DropdownMenuTrigger asChild><Button type="button" variant="outline">Custom palette</Button></DropdownMenuTrigger>
+    <DropdownMenuContent aria-label="Custom palette" className="custom-palette">
+      <style>{\`${customizationCss}\`}</style>
       <DropdownMenuItem>Blue highlight</DropdownMenuItem>
       <DropdownMenuItem disabled>Unavailable action</DropdownMenuItem>
     </DropdownMenuContent>

@@ -59,14 +59,12 @@ export const Default: Story = {
     );
     await expect(toggle).toHaveAccessibleName('Account updates');
     await expect(toggle).toHaveAccessibleDescription('Only important updates.');
-    await userEvent.selectOptions(
-      playground.getByRole('combobox', { name: 'Label position' }),
-      'start',
-    );
+    await userEvent.click(playground.getByRole('button', { name: 'Label position' }));
+    await userEvent.click(within(canvasElement.ownerDocument.body).getByRole('menuitemradio', { name: 'Before switch' }));
     await userEvent.click(
-      playground.getByRole('button', { name: 'Expand source' }),
+      playground.getByRole('button', { name: 'Expand sample' }),
     );
-    const source = playground.getByRole('region', { name: 'React source' });
+    const source = playground.getByRole('region', { name: 'React sample' });
     await expect(source).toHaveTextContent('useState(true)');
     await expect(source).toHaveTextContent('onCheckedChange={setChecked}');
     await expect(source).toHaveTextContent('Account updates');
@@ -82,10 +80,10 @@ export const Default: Story = {
     await expect(checked).not.toBeChecked();
     await expect(disabled).not.toBeChecked();
     await expect(
-      playground.getByRole('combobox', { name: 'Label position' }),
-    ).toHaveValue('end');
+      playground.getByRole('button', { name: 'Label position' }),
+    ).toHaveAttribute('data-value', 'end');
     await userEvent.click(
-      playground.getByRole('button', { name: 'Collapse source' }),
+      playground.getByRole('button', { name: 'Collapse sample' }),
     );
   },
 };

@@ -1,3 +1,4 @@
+import { choosePlaygroundOption } from './helpers/playground-choice.mjs';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
@@ -61,17 +62,17 @@ try {
     assert.equal(await email.evaluate(el => getComputedStyle(el).backgroundColor), theme === 'Dark' ? 'rgb(32, 34, 29)' : 'rgb(247, 247, 239)');
     await email.fill('controlled@example.com');
     assert.equal(await email.inputValue(), 'controlled@example.com');
-    await playground.getByRole('combobox', { name: 'Field state' }).selectOption('disabled');
+    await choosePlaygroundOption(playground, 'Field state', 'disabled');
     assert.ok(await email.isDisabled());
-    await playground.getByRole('combobox').focus();
+    await playground.getByRole('button', { name: 'Field state' }).focus();
     await page.keyboard.press('Shift+Tab');
     assert.equal(await email.evaluate(el => el === document.activeElement), false);
-    await playground.getByRole('combobox').selectOption('readOnly');
+    await choosePlaygroundOption(playground, 'Field state', 'readOnly');
     assert.ok(await email.evaluate(el => el.readOnly));
     await email.focus();
     await page.keyboard.type('ignored');
     assert.equal(await email.inputValue(), 'controlled@example.com');
-    await playground.getByRole('combobox').selectOption('invalid');
+    await choosePlaygroundOption(playground, 'Field state', 'invalid');
     assert.equal(await email.getAttribute('aria-invalid'), 'true');
     assert.match(await email.getAttribute('aria-describedby'), /-error$/);
     await email.focus();
@@ -99,15 +100,15 @@ try {
     assert.equal(await form.locator('form > [role=status]').innerText(), '');
     for (const id of ['input-playground', 'input-helper', 'input-form', 'input-customization']) {
       const section = page.locator(`#${id}`);
-      assert.equal(await section.getByRole('button', { name: 'Expand source' }).getAttribute('aria-expanded'), 'false');
-      await section.getByRole('button', { name: 'Copy source' }).click();
+      assert.equal(await section.getByRole('button', { name: 'Expand sample' }).getAttribute('aria-expanded'), 'false');
+      await section.getByRole('button', { name: 'Copy sample' }).click();
       const source = await page.evaluate(() => navigator.clipboard.readText());
       assert.match(source, /from "@\/components\/ui\/yads-input"/);
       assert.match(source, /export default function/);
       assert.ok(source.split('\n').length > 6);
-      await section.getByRole('button', { name: 'Expand source' }).click();
-      assert.equal(await section.getByRole('button', { name: 'Collapse source' }).getAttribute('aria-expanded'), 'true');
-      await section.getByRole('button', { name: 'Collapse source' }).click();
+      await section.getByRole('button', { name: 'Expand sample' }).click();
+      assert.equal(await section.getByRole('button', { name: 'Collapse sample' }).getAttribute('aria-expanded'), 'true');
+      await section.getByRole('button', { name: 'Collapse sample' }).click();
     }
     for (const width of [1440, 1024, 768, 390, 320]) {
       await page.setViewportSize({ width, height: 900 });

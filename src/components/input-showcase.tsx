@@ -25,7 +25,7 @@ export function InputShowcase() {
     <section id="input-installation" tabIndex={-1} aria-label="Installation" className="space-y-4">
       <ShowcaseInstall item="input" heading={<a href="#input-installation" className="underline-offset-4 hover:underline">Installation</a>} />
       <p className="text-sm leading-relaxed">Run this revision-pinned command in a project configured for shadcn. It installs <code>yads-input</code>, its scoped stylesheet and JetBrains Mono. Import <code>{'{ Input }'}</code> from <code>@/components/ui/yads-input</code> (adjust the alias to your project). No global CSS, Tailwind utilities, theme install or form library is required.</p>
-      <p className="text-sm leading-relaxed">Copy source includes the complete consumer module and any recipe CSS, even when collapsed. Interactive examples include a client boundary for React Server Component apps. Labels use native HTML; Input does not depend on other primitives.</p>
+      <p className="text-sm leading-relaxed">Copy sample includes the complete consumer module and any recipe CSS, even when collapsed. Interactive examples include a client boundary for React Server Component apps. These examples compose the separately installed YADS Label and, for form actions, Button. Input itself does not depend on other primitives.</p>
     </section>
     <InputExamples />
     <InputReference />

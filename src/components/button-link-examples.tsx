@@ -2,13 +2,15 @@
 
 import { useState } from 'react';
 import { Button } from '@/components/ui/button';
+import { Label } from '@/components/ui/label';
 import { ExampleFrame } from '@/components/docs/example-frame';
+import { Checkbox } from '@/components/ui/checkbox';
 
 const linksSource = `import { Button } from "@/components/ui/yads-button";
 
 export default function Example() {
   return (
-    <div style={{ display: "flex", flexWrap: "wrap", gap: 16, width: "100%" }}>
+    <div className="flex flex-wrap gap-4 w-full">
       <Button asChild><a href="#button-link-destination">Visit destination</a></Button>
       <Button asChild disabled><a href="#button-link-destination">Unavailable destination</a></Button>
       <p id="button-link-destination">Link destination</p>
@@ -21,16 +23,17 @@ const pendingSource = `'use client';
 
 import { useState } from "react";
 import { Button } from "@/components/ui/yads-button";
+import { Label } from "@/components/ui/yads-label";
+import { Checkbox } from "@/components/ui/yads-checkbox";
 
 export default function Example() {
   const [loading, setLoading] = useState(true);
   return (
-    <div style={{ display: "grid", gap: 16 }}>
-      <label>
-        <input type="checkbox" checked={loading}
-          onChange={(event) => setLoading(event.target.checked)} />
+    <div className="grid gap-4">
+      <Label>
+        <Checkbox checked={loading} onCheckedChange={value => setLoading(value === true)} />
         Navigation pending
-      </label>
+      </Label>
       <Button asChild loading={loading}>
         <a href="#button-pending-destination">Continue to destination</a>
       </Button>
@@ -44,12 +47,11 @@ export default function Example() {
 export function ButtonPendingLink() {
   const [loading, setLoading] = useState(true);
   return (
-    <div style={{ display: 'grid', gap: 16 }}>
-      <label>
-        <input type="checkbox" checked={loading}
-          onChange={(event) => setLoading(event.target.checked)} />
+    <div className="grid gap-4">
+      <Label>
+        <Checkbox checked={loading} onCheckedChange={value => setLoading(value === true)} />
         Navigation pending
-      </label>
+      </Label>
       <Button asChild loading={loading}>
         <a href="#button-pending-destination">Continue to destination</a>
       </Button>
@@ -78,7 +80,7 @@ export function ButtonLinkExamples() {
         nested Slot or custom component that could override the blocking props.
       </p>
       <ExampleFrame source={linksSource} preview={
-        <div style={{ display: 'flex', flexWrap: 'wrap', gap: 16, width: '100%' }}>
+        <div className="flex flex-wrap gap-4 w-full">
           <Button asChild><a href="#button-link-destination">Visit destination</a></Button>
           <Button asChild disabled><a href="#button-link-destination">Unavailable destination</a></Button>
           <p id="button-link-destination">Link destination</p>

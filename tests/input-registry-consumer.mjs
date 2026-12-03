@@ -1,3 +1,4 @@
+import { choosePlaygroundOption } from './helpers/playground-choice.mjs';
 import assert from 'node:assert/strict';
 import { execFile } from 'node:child_process';
 import { cp, mkdtemp, readFile, rm, writeFile, readdir } from 'node:fs/promises';
@@ -6,6 +7,8 @@ import { join } from 'node:path';
 import { promisify } from 'node:util';
 import { chromium } from 'playwright-core';
 import { serveInputArtifact } from './helpers/input-static-server.mjs';
+
+import { prepareDocumentationConsumer } from './helpers/documentation-consumer.mjs';
 
 const run = promisify(execFile);
 const scratch = await mkdtemp(join(tmpdir(), 'yads-input-consumer-'));
@@ -28,7 +31,7 @@ try {
   const examples = [];
   async function copySection(id, filename) {
     const section = page.locator(`#${id}`);
-    await section.getByRole('button', { name: 'Copy source' }).click();
+    await section.getByRole('button', { name: 'Copy sample' }).click();
     const source = await page.evaluate(() => navigator.clipboard.readText());
     assert.match(source, /from "@\/components\/ui\/yads-input"/);
     await writeFile(join(consumer, 'src', `${filename}.tsx`), source);
@@ -42,7 +45,7 @@ try {
   await playground.getByRole('textbox').fill('quotes"<&>{\\\n@example.com');
   await copySection('input-playground', 'escaped-value');
   for (const state of ['disabled', 'readOnly', 'invalid']) {
-    await playground.getByRole('combobox').selectOption(state);
+    await choosePlaygroundOption(playground, 'Field state', state);
     await copySection('input-playground', `state-${state}`);
   }
   await cp(join(consumer, 'src/native-contract.tsx.template'), join(consumer, 'src/native-contract.tsx'));
@@ -67,6 +70,7 @@ createRoot(document.getElementById('root')!).render(<main>${examples.join('\n')}
   assert.equal(pkg.dependencies['@fontsource-variable/jetbrains-mono'], '5.3.0');
   assert.deepEqual(Object.keys(pkg.dependencies).sort(), ['@fontsource-variable/jetbrains-mono', 'react', 'react-dom']);
   assert.doesNotMatch(await readFile(join(consumer, 'src/styles.css'), 'utf8'), /@import|@tailwind/);
+  await prepareDocumentationConsumer(consumer, payload);
   await command('pnpm', ['exec', 'tsc', '--noEmit'], consumer);
   await command('pnpm', ['exec', 'vite', 'build'], consumer);
   preview = await serveInputArtifact(join(consumer, 'dist'));
@@ -146,7 +150,7 @@ createRoot(document.getElementById('root')!).render(<main>${examples.join('\n')}
   }
   assert.deepEqual(errors, []);
   passed = true;
-  console.log('Passed actual collapsed clipboard modules and all playground states → shadcn@4.23.1 LOCAL registry add → isolated no-Tailwind consumer tsc/Vite build, label/ref/events/native attributes/FormData/constraints/reset and light/dark desktop/mobile styles. Unpublished GitHub-pinned delivery is not verified.');
+  console.log('Passed actual collapsed clipboard modules and all playground states → shadcn@4.23.1 LOCAL registry add → isolated with consumer Tailwind utilities (no site stylesheet) tsc/Vite build, label/ref/events/native attributes/FormData/constraints/reset and light/dark desktop/mobile styles. Unpublished GitHub-pinned delivery is not verified.');
 } finally {
   await browser.close();
   await docs.close();

@@ -14,7 +14,7 @@ export default function WorkspaceInformation() {
         <DialogTitle>{${JSON.stringify(title)}}</DialogTitle>
         <DialogDescription>{${JSON.stringify(description)}}</DialogDescription>
       </DialogHeader>
-      <p style={{ margin: 0 }}>Members can read notes, discuss ideas and keep a record of decisions.</p>
+      <p className="m-0">Members can read notes, discuss ideas and keep a record of decisions.</p>
       <DialogFooter><DialogClose asChild><Button type="button">Got it</Button></DialogClose></DialogFooter>
     </DialogContent>
   </Dialog>;

@@ -29,7 +29,7 @@ export function LabelShowcase() {
     <section id="label-installation" tabIndex={-1} aria-label="Installation" className="space-y-4">
       <ShowcaseInstall item="label" heading={<a href="#label-installation">Installation</a>} />
       <p className="text-sm leading-relaxed">Run this revision-pinned command in a project configured for shadcn. It installs <code>yads-label.tsx</code>, its scoped stylesheet and JetBrains Mono. Import <code>{'{ Label }'}</code> from <code>@/components/ui/yads-label</code> (adjust your alias). No separate theme install, Tailwind or Radix dependency is needed. Add a <code>dark</code> class to an ancestor for dark typography.</p>
-      <p className="text-sm leading-relaxed">Copy source includes each complete React module, native input styles and any recipe CSS, even while collapsed. Interactive examples use a client boundary in React Server Component apps.</p>
+      <p className="text-sm leading-relaxed">Copy sample includes each complete React module, native input styles and any recipe CSS, even while collapsed. Interactive examples use a client boundary in React Server Component apps.</p>
     </section>
     <section id="label-required" tabIndex={-1} aria-label="Required and helper text" className="space-y-4">
       <h2 className="text-lg font-semibold"><a href="#label-required">Required and helper text</a></h2>
@@ -38,14 +38,14 @@ export function LabelShowcase() {
     </section>
     <section id="label-customization" tabIndex={-1} aria-label="Customization" className="space-y-4">
       <h2 className="text-lg font-semibold"><a href="#label-customization">Customization</a></h2>
-      <p>Use className for layout and emphasis without changing the control association. This recipe keeps the inherited light/dark color and needs no utility CSS. Inline style can also override typography or color.</p>
+      <p>Use className for layout and emphasis without changing the control association. This recipe keeps the inherited light/dark color; basic Tailwind utilities arrange the field. Inline style can also override typography or color.</p>
       <ExampleFrame preview={<LabelCustomization />} source={labelCustomizationSource} />
     </section>
     <section id="label-accessibility" tabIndex={-1} aria-label="Accessibility" className={`${styles.reference} space-y-4`}>
       <h2 className="text-lg font-semibold"><a href="#label-accessibility">Accessibility</a></h2>
       <ul>
         <li>Use visible, descriptive text. Match htmlFor to one labelable control’s unique id; useId avoids collisions when examples repeat. Placeholder text is not a label.</li>
-        <li>The control receives keyboard focus and input; Label is not a button or an extra tab stop. Preserve the control’s focus ring. Do not put links or buttons inside a label.</li>
+        <li>The control receives keyboard focus and input; Label is not a button or an extra tab stop. Preserve the control’s focus ring. Do not put unrelated links or action buttons inside a label.</li>
         <li>Put required, disabled, aria-invalid and aria-describedby on the control as appropriate. Label has no disabled, checked or loading API. A disabled input stays disabled when its label is clicked.</li>
         <li>This component intentionally uses native label rather than Radix Label: HTML already supplies naming and click-to-focus for native inputs. Native props and ref are preserved without an additional primitive dependency. It does not implement Radix-specific mouse-selection suppression or an asChild API.</li>
       </ul>

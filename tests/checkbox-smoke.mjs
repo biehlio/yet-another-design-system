@@ -1,3 +1,4 @@
+import { choosePlaygroundOption } from './helpers/playground-choice.mjs';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { registrySchema } from 'shadcn/schema';
@@ -29,13 +30,13 @@ try {
     const control = playground.getByRole('checkbox', { name: 'Email me product updates' });
     await playground.locator('label[for]').click();
     assert.equal(await control.getAttribute('aria-checked'), 'true');
-    await playground.getByRole('combobox', { name: 'State' }).selectOption('indeterminate');
+    await choosePlaygroundOption(playground, 'State', 'indeterminate');
     assert.equal(await control.getAttribute('aria-checked'), 'mixed');
     await playground.getByRole('checkbox', { name: 'Disabled', exact: true }).check();
     await playground.locator('label[for]').click({ force: true });
     assert.equal(await control.getAttribute('aria-checked'), 'mixed');
     assert.equal(await control.isDisabled(), true);
-    await playground.getByRole('button', { name: 'Copy source' }).click();
+    await playground.getByRole('button', { name: 'Copy sample' }).click();
     const mixedSource = await page.evaluate(() => navigator.clipboard.readText());
     assert.match(mixedSource, /indeterminate/);
     assert.match(mixedSource, / disabled/);
@@ -51,15 +52,15 @@ try {
     for (const link of await page.getByRole('navigation', { name: 'Checkbox resources' }).getByRole('link').all()) assert.ok((await link.getAttribute('href')).includes(revision));
     for (const [id, name] of checkboxExamples) {
       const section = page.getByRole('region', { name, exact: true });
-      const expand = section.getByRole('button', { name: 'Expand source' });
+      const expand = section.getByRole('button', { name: 'Expand sample' });
       assert.equal(await expand.getAttribute('aria-expanded'), 'false');
-      await section.getByRole('button', { name: 'Copy source' }).click();
+      await section.getByRole('button', { name: 'Copy sample' }).click();
       const source = await page.evaluate(() => navigator.clipboard.readText());
       assert.match(source, /from '@\/components\/ui\/yads-checkbox'/);
       assert.match(source, /export default function/);
       await expand.click();
-      assert.equal((await section.getByRole('region', { name: 'React source' }).innerText()).trimEnd(), source.trimEnd());
-      await section.getByRole('button', { name: 'Collapse source' }).click();
+      assert.equal((await section.getByRole('region', { name: 'React sample' }).innerText()).trimEnd(), source.trimEnd());
+      await section.getByRole('button', { name: 'Collapse sample' }).click();
       assert.equal(await page.locator(`#${id}`).count(), 1);
     }
     await assertCheckboxExamples(page, theme);

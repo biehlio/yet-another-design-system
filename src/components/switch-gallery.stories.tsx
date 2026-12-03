@@ -128,13 +128,13 @@ export const Gallery: Story = {
       canvas.getByRole("region", { name: "Controlled state" }),
     );
     await userEvent.click(
-      controlledFrame.getByRole("button", { name: "Expand source" }),
+      controlledFrame.getByRole("button", { name: "Expand sample" }),
     );
     await expect(
-      controlledFrame.getByRole("region", { name: "React source" }),
+      controlledFrame.getByRole("region", { name: "React sample" }),
     ).toHaveTextContent("onCheckedChange={setChecked}");
     await userEvent.click(
-      controlledFrame.getByRole("button", { name: "Collapse source" }),
+      controlledFrame.getByRole("button", { name: "Collapse sample" }),
     );
   },
 };

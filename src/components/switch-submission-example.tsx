@@ -1,7 +1,9 @@
 'use client';
 
 import { useId, useState } from 'react';
+import { Button } from '@/components/ui/button';
 import { Switch } from '@/components/ui/switch';
+import { Label } from '@/components/ui/label';
 
 const fields = [
   {
@@ -50,7 +52,9 @@ const fields = [
 export const switchSubmissionSource = `"use client";
 
 import { useId, useState } from "react";
+import { Button } from "@/components/ui/yads-button";
 import { Switch } from "@/components/ui/yads-switch";
+import { Label } from "@/components/ui/yads-label";
 
 const fields = ${JSON.stringify(fields, null, 2)} as const;
 
@@ -59,7 +63,7 @@ export default function Example() {
   const [result, setResult] = useState("Submit to inspect the successful controls.");
 
   return (
-    <form id={id + "-form"} style={{ display: "grid", gap: "1rem", width: "100%", minWidth: 0 }}
+    <form id={id + "-form"} className="grid gap-4 w-full min-w-0"
       onSubmit={(event) => {
         event.preventDefault();
         // Read the browser's successful controls, not React state.
@@ -67,19 +71,19 @@ export default function Example() {
         setResult("Submitted FormData: " + JSON.stringify(entries));
       }}>
       {fields.map((field) => (
-        <div key={field.key} style={{ display: "flex", alignItems: "center", gap: "0.75rem" }}>
+        <div key={field.key} className="flex items-center gap-3">
           <Switch id={id + "-" + field.key} name={field.name || undefined}
             value={"value" in field ? field.value : undefined}
             defaultChecked={field.checked} disabled={field.disabled}
             aria-describedby={id + "-" + field.key + "-description"} />
-          <div style={{ minWidth: 0, overflowWrap: "anywhere" }}>
-            <label htmlFor={id + "-" + field.key}>{field.label}</label>
-            <p id={id + "-" + field.key + "-description"} style={{ margin: "0.25rem 0 0", fontSize: "0.875rem" }}>{field.description}</p>
+          <div className="min-w-0 break-words">
+            <Label htmlFor={id + "-" + field.key}>{field.label}</Label>
+            <p id={id + "-" + field.key + "-description"} className="mt-1 mb-0 text-sm">{field.description}</p>
           </div>
         </div>
       ))}
-      <button type="submit" style={{ justifySelf: "start", padding: "0.5rem 0.75rem", border: "1px solid currentColor", background: "transparent", color: "inherit", font: "inherit" }}>Submit preferences</button>
-      <p id={id + "-result"} role="status" style={{ margin: 0, overflowWrap: "anywhere" }}>{result}</p>
+      <Button type="submit" className="justify-self-start">Submit preferences</Button>
+      <p id={id + "-result"} role="status" className="m-0 break-words">{result}</p>
     </form>
   );
 }
@@ -94,7 +98,7 @@ export function SwitchSubmissionExample() {
   return (
     <form
       id={`${id}-form`}
-      style={{ display: 'grid', gap: '1rem', width: '100%', minWidth: 0 }}
+      className="grid gap-4 w-full min-w-0"
       onSubmit={(event) => {
         event.preventDefault();
         const entries = Array.from(new FormData(event.currentTarget).entries());
@@ -104,7 +108,7 @@ export function SwitchSubmissionExample() {
       {fields.map((field) => (
         <div
           key={field.key}
-          style={{ display: 'flex', alignItems: 'center', gap: '0.75rem' }}
+          className="flex items-center gap-3"
         >
           <Switch
             id={`${id}-${field.key}`}
@@ -114,34 +118,27 @@ export function SwitchSubmissionExample() {
             disabled={field.disabled}
             aria-describedby={`${id}-${field.key}-description`}
           />
-          <div style={{ minWidth: 0, overflowWrap: 'anywhere' }}>
-            <label htmlFor={`${id}-${field.key}`}>{field.label}</label>
+          <div className="min-w-0 break-words">
+            <Label htmlFor={`${id}-${field.key}`}>{field.label}</Label>
             <p
               id={`${id}-${field.key}-description`}
-              style={{ margin: '0.25rem 0 0', fontSize: '0.875rem' }}
+              className="mt-1 mb-0 text-sm"
             >
               {field.description}
             </p>
           </div>
         </div>
       ))}
-      <button
+      <Button
         type="submit"
-        style={{
-          justifySelf: 'start',
-          padding: '0.5rem 0.75rem',
-          border: '1px solid currentColor',
-          background: 'transparent',
-          color: 'inherit',
-          font: 'inherit',
-        }}
+        className="justify-self-start"
       >
         Submit preferences
-      </button>
+      </Button>
       <p
         id={`${id}-result`}
         role="status"
-        style={{ margin: 0, overflowWrap: 'anywhere' }}
+        className="m-0 break-words"
       >
         {result}
       </p>

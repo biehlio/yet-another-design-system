@@ -6,6 +6,7 @@ import { AnimatePresence, motion } from "framer-motion";
 import { IconMenu2, IconX } from "@tabler/icons-react";
 import { usePathname } from "next/navigation";
 import { ModeToggle } from "@/components/mode-toggle";
+import { Button } from '@/components/ui/button';
 
 interface Links {
   label: string;
@@ -133,7 +134,7 @@ export const MobileSidebar = ({
           </Link>
           <div className="flex items-center gap-2">
             <ModeToggle />
-            <button type="button" className="grid h-11 w-11 place-items-center" aria-label="Open navigation" aria-expanded={open} onClick={() => setOpen(!open)}><IconMenu2 aria-hidden="true" /></button>
+            <Button type="button" variant="ghost" size="icon" className="h-11 w-11" aria-label="Open navigation" aria-expanded={open} onClick={() => setOpen(!open)}><IconMenu2 aria-hidden="true" /></Button>
           </div>
         </div>
         <AnimatePresence>
@@ -151,12 +152,12 @@ export const MobileSidebar = ({
                 className,
               )}
             >
-              <button type="button" aria-label="Close navigation"
+              <Button type="button" variant="ghost" size="icon" aria-label="Close navigation"
                 className="absolute right-6 top-6 z-50 grid h-11 w-11 place-items-center"
                 onClick={() => setOpen(false)}
               >
                 <IconX aria-hidden="true" />
-              </button>
+              </Button>
               {children}
             </motion.div>
           )}

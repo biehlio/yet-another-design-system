@@ -76,11 +76,11 @@ try {
         const section = docs.getByRole("region", { name, exact: true });
         assert.equal(
           await section
-            .getByRole("button", { name: "Expand source" })
+            .getByRole("button", { name: "Expand sample" })
             .getAttribute("aria-expanded"),
           "false",
         );
-        await section.getByRole("button", { name: "Copy source" }).click();
+        await section.getByRole("button", { name: "Copy sample" }).click();
         const source = await docs.evaluate(() =>
           navigator.clipboard.readText(),
         );
@@ -109,8 +109,8 @@ createRoot(document.getElementById('root')!).render(<main><div id="theme-scope">
     async (url) => {
       assert.deepEqual(
         (await readdir(join(consumerPath, "src/components/ui"))).sort(),
-        ["dropdown-menu.module.css", "yads-dropdown-menu.tsx"],
-        "Installs only its own primitive and CSS",
+        ["button.module.css", "dropdown-menu.module.css", "yads-button-client.tsx", "yads-button-variants.ts", "yads-button.tsx", "yads-dropdown-menu.tsx"],
+        "Samples explicitly compose the separate Button item with Dropdown Menu",
       );
       const page = await context.newPage();
       const errors = [];
@@ -227,7 +227,7 @@ createRoot(document.getElementById('root')!).render(<main><div id="theme-scope">
     },
   );
   console.log(
-    "Passed: all actual collapsed clipboard modules, real shadcn LOCAL registry add, dependency/target checks, fresh TypeScript/Vite consumer, asChild DOM/props/refs/keyboard/selections/submenus, isolated scoped light/dark/mobile/submenu portals, live themes, system fallback and custom palette without Tailwind/site CSS",
+    "Passed: all actual collapsed clipboard modules, real shadcn LOCAL registry add, dependency/target checks, fresh TypeScript/Vite consumer, asChild DOM/props/refs/keyboard/selections/submenus, isolated scoped light/dark/mobile/submenu portals, live themes, system fallback and custom palette with consumer Tailwind utilities (no site stylesheet)",
   );
 } finally {
   await browser.close();

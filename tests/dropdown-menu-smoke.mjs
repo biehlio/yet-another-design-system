@@ -64,9 +64,9 @@ try {
     .waitFor();
   for (const name of ["Actions and export", "Preferences", "Customization"]) {
     const section = page.getByRole("region", { name, exact: true });
-    const expand = section.getByRole("button", { name: "Expand source" });
+    const expand = section.getByRole("button", { name: "Expand sample" });
     assert.equal(await expand.getAttribute("aria-expanded"), "false");
-    await section.getByRole("button", { name: "Copy source" }).click();
+    await section.getByRole("button", { name: "Copy sample" }).click();
     const source = await page.evaluate(() => navigator.clipboard.readText());
     assert.match(source, /from "@\/components\/ui\/yads-dropdown-menu"/);
     assert.match(source, /export default function Example\(\)/);
@@ -76,16 +76,16 @@ try {
     );
     assert.doesNotMatch(
       source,
-      /@\/lib\/utils|className=/,
-      "Copied module has no site utility dependencies",
+      /@\/lib\/utils|style=/,
+      "Copied module uses basic Tailwind or recipe CSS, not inline styles or private site utilities",
     );
     await expand.click();
     await section
-      .getByRole("region", { name: "React source", exact: true })
+      .getByRole("region", { name: "React sample", exact: true })
       .getByText("export default function Example()", { exact: false })
       .first()
       .waitFor();
-    await section.getByRole("button", { name: "Collapse source" }).click();
+    await section.getByRole("button", { name: "Collapse sample" }).click();
   }
   for (const theme of ["dark", "light"]) {
     await page

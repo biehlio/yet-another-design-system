@@ -26,7 +26,7 @@ export function CheckboxShowcase() {
     <section id="checkbox-installation" tabIndex={-1} aria-label="Installation" className="space-y-4">
       <ShowcaseInstall item="checkbox" heading={<a href="#checkbox-installation" className="underline-offset-4 hover:underline">Installation</a>} />
       <p className="text-sm leading-relaxed">Run this revision-pinned GitHub command in a project configured for shadcn. It installs <code>yads-checkbox</code>, its scoped stylesheet, <code>@radix-ui/react-checkbox</code> and <code>clsx</code>. No separate theme install, Label component or icon package is needed.</p>
-      <p className="text-sm leading-relaxed">Import <code>{'{ Checkbox }'}</code> from <code>@/components/ui/yads-checkbox</code> (adjust the alias to your project). Each Copy source includes a complete React module, even when collapsed, with native labels and all recipe CSS. Interactive examples use a client boundary in React Server Component apps.</p>
+      <p className="text-sm leading-relaxed">Import <code>{'{ Checkbox }'}</code> from <code>@/components/ui/yads-checkbox</code> (adjust the alias to your project). Each Copy sample includes a complete React module, even when collapsed, with YADS Label, Button where needed, and all recipe CSS. Interactive examples use a client boundary in React Server Component apps.</p>
     </section>
     <CheckboxExamples />
     <CheckboxReference />

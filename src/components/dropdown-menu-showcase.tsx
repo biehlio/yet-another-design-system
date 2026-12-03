@@ -96,7 +96,7 @@ export function DropdownMenuShowcase() {
           is required.
         </p>
         <p className="text-sm leading-relaxed">
-          Each Copy source includes a complete React module, even while
+          Each Copy sample includes a complete React module, even while
           collapsed. Examples style a native trigger inline; use a client
           boundary in React Server Component apps.
         </p>

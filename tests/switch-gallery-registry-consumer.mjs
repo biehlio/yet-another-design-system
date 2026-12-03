@@ -36,12 +36,12 @@ try {
         const section = docs.getByRole("region", { name, exact: true });
         assert.equal(
           await section
-            .getByRole("button", { name: "Expand source" })
+            .getByRole("button", { name: "Expand sample" })
             .getAttribute("aria-expanded"),
           "false",
         );
         snapshots.set(name, await galleryPreview(docs, name).ariaSnapshot());
-        await section.getByRole("button", { name: "Copy source" }).click();
+        await section.getByRole("button", { name: "Copy sample" }).click();
         const source = await docs.evaluate(() =>
           navigator.clipboard.readText(),
         );

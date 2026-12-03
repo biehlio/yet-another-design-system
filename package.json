@@ -15,6 +15,7 @@
     "lint": "eslint .",
     "typecheck": "next typegen && tsc --noEmit",
     "test:smoke": "node tests/demo-smoke.mjs",
+    "test:docs:samples": "node tests/documentation-samples-smoke.mjs",
     "test:button": "node tests/button-docs-smoke.mjs",
     "test:button:page": "node tests/button-page-smoke.mjs",
     "test:button:registry": "node tests/button-registry-consumer.mjs",

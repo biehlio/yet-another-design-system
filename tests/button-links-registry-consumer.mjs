@@ -17,8 +17,8 @@ try {
     const examples = [];
     for (const [id, name] of linkSections) {
       const section = docs.getByRole('region', { name, exact: true });
-      assert.equal(await section.getByRole('button', { name: 'Expand source' }).getAttribute('aria-expanded'), 'false');
-      await section.getByRole('button', { name: 'Copy source' }).click();
+      assert.equal(await section.getByRole('button', { name: 'Expand sample' }).getAttribute('aria-expanded'), 'false');
+      await section.getByRole('button', { name: 'Copy sample' }).click();
       const source = await docs.evaluate(() => navigator.clipboard.readText());
       assert.match(source, /from "@\/components\/ui\/yads-button"/);
       await writeFile(join(consumer, 'src', `${id}.tsx`), source);
@@ -50,5 +50,5 @@ createRoot(document.getElementById('root')!).render(<main>${examples.join('\n')}
     }
     assert.deepEqual(errors, []);
   });
-  console.log('Passed: both actual collapsed clipboard modules, real shadcn LOCAL registry add, fresh TypeScript/Vite consumer, link pointer/keyboard behavior and light/dark scoped styling without Tailwind/site CSS');
+  console.log('Passed: both actual collapsed clipboard modules, real shadcn LOCAL registry add, fresh TypeScript/Vite consumer, link pointer/keyboard behavior and light/dark scoped styling with consumer Tailwind utilities (no site stylesheet)');
 } finally { await browser.close(); }

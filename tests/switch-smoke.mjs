@@ -33,8 +33,8 @@ try {
   const preview = playground.getByRole('region', { name: 'Live preview', exact: true });
   const toggle = preview.getByRole('switch', { name: 'Push notifications' });
   const disabled = playground.getByRole('checkbox', { name: 'Disabled', exact: true });
-  const snippet = playground.getByRole('region', { name: 'React source', exact: true }).locator('pre');
-  await playground.getByRole('button', { name: 'Expand source' }).click();
+  const snippet = playground.getByRole('region', { name: 'React sample', exact: true }).locator('pre');
+  await playground.getByRole('button', { name: 'Expand sample' }).click();
   assert.match(await section.locator('[data-install-command]').innerText(), /add biehlio\/yet-another-design-system\/switch#[a-f0-9]{40}$/);
   await section.getByRole('button', { name: 'Copy command' }).click();
   assert.equal(await page.evaluate(() => navigator.clipboard.readText()), await section.locator('[data-install-command]').innerText());

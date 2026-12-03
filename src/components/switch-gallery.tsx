@@ -1,33 +1,25 @@
 "use client";
 
 import { useId, useState } from "react";
+import { Button } from "@/components/ui/button";
 import type { ReactNode } from "react";
 import { Switch } from "@/components/ui/switch";
+import { Label } from "@/components/ui/label";
 import { ExampleFrame } from "@/components/docs/example-frame";
 
-const rowStyle = {
-  display: "flex",
-  alignItems: "center",
-  gap: "0.75rem",
-  minWidth: 0,
-  maxWidth: "100%",
-} as const;
-const wrapStyle = {
-  display: "flex",
-  flexWrap: "wrap",
-  gap: "1.5rem",
-  width: "100%",
-} as const;
+const rowClass = 'flex items-center gap-3 min-w-0 max-w-full';
+const wrapClass = 'flex flex-wrap gap-6 w-full';
 const rowSource =
-  'style={{ display: "flex", alignItems: "center", gap: "0.75rem", minWidth: 0, maxWidth: "100%" }}';
+  'className="flex items-center gap-3 min-w-0 max-w-full"';
 const wrapSource =
-  'style={{ display: "flex", flexWrap: "wrap", gap: "1.5rem", width: "100%" }}';
+  'className="flex flex-wrap gap-6 w-full"';
 
 function moduleSource(body: string, controlled = false) {
   return `"use client";
 
 import { useId${controlled ? ", useState" : ""} } from "react";
-import { Switch } from "@/components/ui/yads-switch";
+${controlled ? 'import { Button } from "@/components/ui/yads-button";\n' : ''}import { Switch } from "@/components/ui/yads-switch";
+import { Label } from "@/components/ui/yads-label";
 
 export default function Example() {
   const id = useId();${controlled ? "\n  const [checked, setChecked] = useState(false);" : ""}
@@ -79,20 +71,20 @@ const comparisons = [
 function StateComparison() {
   const id = useId();
   return (
-    <div style={wrapStyle}>
+    <div className={wrapClass}>
       {comparisons.map(({ label, checked, disabled }, index) => (
-        <div key={label} style={rowStyle}>
+        <div key={label} className={rowClass}>
           <Switch
             id={`${id}-${index}`}
             defaultChecked={checked}
             disabled={disabled}
           />
-          <label
+          <Label
             htmlFor={`${id}-${index}`}
-            style={{ overflowWrap: "anywhere" }}
+            className="break-words"
           >
             {label}
-          </label>
+          </Label>
         </div>
       ))}
     </div>
@@ -110,17 +102,17 @@ function Setting({
 }) {
   const id = useId();
   return (
-    <div style={{ ...rowStyle, flexDirection: before ? "row-reverse" : "row" }}>
+    <div className={`${rowClass} ${before ? 'flex-row-reverse' : 'flex-row'}`}>
       <Switch
         id={id}
         aria-describedby={description ? `${id}-description` : undefined}
       />
-      <div style={{ minWidth: 0, overflowWrap: "anywhere" }}>
-        <label htmlFor={id}>{label}</label>
+      <div className="min-w-0 break-words">
+        <Label htmlFor={id}>{label}</Label>
         {description && (
           <p
             id={`${id}-description`}
-            style={{ margin: "0.25rem 0 0", fontSize: "0.875rem" }}
+            className="mt-1 mb-0 text-sm"
           >
             {description}
           </p>
@@ -136,13 +128,13 @@ function settingSource(
   description?: string,
   before = false,
 ) {
-  return `      <div style={{ display: "flex", alignItems: "center", gap: "0.75rem", minWidth: 0, maxWidth: "100%", flexDirection: "${before ? "row-reverse" : "row"}" }}>
+  return `      <div className="flex items-center gap-3 min-w-0 max-w-full ${before ? 'flex-row-reverse' : 'flex-row'}">
         <Switch id={id + "-${suffix}"}${description ? ` aria-describedby={id + "-${suffix}-description"}` : ""} />
-        <div style={{ minWidth: 0, overflowWrap: "anywhere" }}>
-          <label htmlFor={id + "-${suffix}"}>${label}</label>${
+        <div className="min-w-0 break-words">
+          <Label htmlFor={id + "-${suffix}"}>${label}</Label>${
             description
               ? `
-          <p id={id + "-${suffix}-description"} style={{ margin: "0.25rem 0 0", fontSize: "0.875rem" }}>${description}</p>`
+          <p id={id + "-${suffix}-description"} className="mt-1 mb-0 text-sm">${description}</p>`
               : ""
           }
         </div>
@@ -154,49 +146,33 @@ function NamedSwitch() {
   return <Switch id={id} aria-label="Mute notifications" />;
 }
 
-const applicationButtonStyle = {
-  padding: "0.5rem",
-  border: "1px solid currentColor",
-  background: "transparent",
-  color: "inherit",
-  font: "inherit",
-  cursor: "pointer",
-} as const;
-const applicationButtonSource =
-  'style={{ padding: "0.5rem", border: "1px solid currentColor", background: "transparent", color: "inherit", font: "inherit", cursor: "pointer" }}';
-const fieldsetStyle = {
-  margin: 0,
-  padding: "1rem",
-  border: "1px solid currentColor",
-  minWidth: 0,
-} as const;
+const fieldsetClass = 'm-0 p-4 border border-current min-w-0';
 const fieldsetSource =
-  'style={{ margin: 0, padding: "1rem", border: "1px solid currentColor", minWidth: 0 }}';
+  'className="m-0 p-4 border border-current min-w-0"';
 
 function ControlledSetting() {
   const id = useId();
   const [checked, setChecked] = useState(false);
   return (
-    <div style={wrapStyle}>
-      <div style={rowStyle}>
+    <div className={wrapClass}>
+      <div className={rowClass}>
         <Switch
           id={id}
           checked={checked}
           onCheckedChange={setChecked}
           aria-describedby={`${id}-status`}
         />
-        <label htmlFor={id}>Live updates</label>
+        <Label htmlFor={id}>Live updates</Label>
       </div>
       <span id={`${id}-status`} role="status">
         Live updates: {checked ? "On" : "Off"}
       </span>
-      <button
+      <Button
         type="button"
-        style={applicationButtonStyle}
         onClick={() => setChecked((value) => !value)}
       >
         Toggle from application
-      </button>
+      </Button>
     </div>
   );
 }
@@ -204,33 +180,28 @@ function ControlledSetting() {
 function UncontrolledSetting() {
   const id = useId();
   return (
-    <div style={rowStyle}>
+    <div className={rowClass}>
       <Switch id={id} defaultChecked />
-      <label htmlFor={id}>Automatic backups</label>
+      <Label htmlFor={id}>Automatic backups</Label>
     </div>
   );
 }
 
 function SettingsGroups() {
   return (
-    <div style={{ display: "grid", gap: "1.5rem", width: "100%" }}>
-      <fieldset style={fieldsetStyle}>
+    <div className="grid gap-6 w-full">
+      <fieldset className={fieldsetClass}>
         <legend>Delivery channels</legend>
         <div
-          style={{
-            display: "flex",
-            flexDirection: "column",
-            alignItems: "flex-start",
-            gap: "1rem",
-          }}
+          className="flex flex-col items-start gap-4"
         >
           <Setting label="Email updates" />
           <Setting label="SMS updates" />
         </div>
       </fieldset>
-      <fieldset style={fieldsetStyle}>
+      <fieldset className={fieldsetClass}>
         <legend>Workspace preferences</legend>
-        <div style={wrapStyle}>
+        <div className={wrapClass}>
           <Setting label="Activity sounds" />
           <Setting label="Desktop badges" />
         </div>
@@ -256,10 +227,10 @@ const customizationCss = `/* Repeating the class outranks the scoped defaults, i
 function CustomSetting() {
   const id = useId();
   return (
-    <div style={rowStyle}>
+    <div className={rowClass}>
       <style>{customizationCss}</style>
       <Switch id={id} className="yads-gallery-accent" />
-      <label htmlFor={id}>Accent setting</label>
+      <Label htmlFor={id}>Accent setting</Label>
     </div>
   );
 }
@@ -276,7 +247,7 @@ ${comparisons
   .map(
     ({ label, checked, disabled }, index) => `      <div ${rowSource}>
         <Switch id={id + "-${index}"}${checked ? " defaultChecked" : ""}${disabled ? " disabled" : ""} />
-        <label htmlFor={id + "-${index}"} style={{ overflowWrap: "anywhere" }}>${label}</label>
+        <Label htmlFor={id + "-${index}"} className="break-words">${label}</Label>
       </div>`,
   )
   .join("\n")}
@@ -324,7 +295,7 @@ ${comparisons
         id="switch-label-position"
         title="Label placement"
         preview={
-          <div style={wrapStyle}>
+          <div className={wrapClass}>
             <Setting label="Daily summary" before />
             <Setting label="Weekly summary" />
           </div>
@@ -346,10 +317,10 @@ ${settingSource("weekly", "Weekly summary")}
           `    <div ${wrapSource}>
       <div ${rowSource}>
         <Switch id={id} checked={checked} onCheckedChange={setChecked} aria-describedby={id + "-status"} />
-        <label htmlFor={id}>Live updates</label>
+        <Label htmlFor={id}>Live updates</Label>
       </div>
       <span id={id + "-status"} role="status">Live updates: {checked ? "On" : "Off"}</span>
-      <button type="button" ${applicationButtonSource} onClick={() => setChecked(value => !value)}>Toggle from application</button>
+      <Button type="button" onClick={() => setChecked(value => !value)}>Toggle from application</Button>
     </div>`,
           true,
         )}
@@ -364,7 +335,7 @@ ${settingSource("weekly", "Weekly summary")}
         preview={<UncontrolledSetting />}
         source={moduleSource(`    <div ${rowSource}>
       <Switch id={id} defaultChecked />
-      <label htmlFor={id}>Automatic backups</label>
+      <Label htmlFor={id}>Automatic backups</Label>
     </div>`)}
       >
         defaultChecked initializes this switch to on; the switch then owns its
@@ -376,10 +347,10 @@ ${settingSource("weekly", "Weekly summary")}
         id="switch-groups"
         title="Settings groups"
         preview={<SettingsGroups />}
-        source={moduleSource(`    <div style={{ display: "grid", gap: "1.5rem", width: "100%" }}>
+        source={moduleSource(`    <div className="grid gap-6 w-full">
       <fieldset ${fieldsetSource}>
         <legend>Delivery channels</legend>
-        <div style={{ display: "flex", flexDirection: "column", alignItems: "flex-start", gap: "1rem" }}>
+        <div className="flex flex-col items-start gap-4">
 ${settingSource("email", "Email updates")}
 ${settingSource("sms", "SMS updates")}
         </div>
@@ -407,7 +378,7 @@ ${settingSource("badges", "Desktop badges")}
 ${customizationCss}
 \`}</style>
       <Switch id={id} className="yads-gallery-accent" />
-      <label htmlFor={id}>Accent setting</label>
+      <Label htmlFor={id}>Accent setting</Label>
     </div>`)}
       >
         Use className, the existing scoped color variables and data-state

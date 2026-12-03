@@ -1,7 +1,12 @@
 'use client';
 
 import { useId, useState } from 'react';
+import { Button } from '@/components/ui/button';
 import { Switch } from '@/components/ui/switch';
+import { Label } from '@/components/ui/label';
+import { Input } from '@/components/ui/input';
+import { Checkbox } from '@/components/ui/checkbox';
+import { PlaygroundChoice } from '@/components/docs/playground-choice';
 import { ExampleFrame } from '@/components/docs/example-frame';
 
 const defaults = {
@@ -33,6 +38,7 @@ export function SwitchPlayground() {
 
 import { useId, useState } from "react";
 import { Switch } from "@/components/ui/yads-switch";
+import { Label } from "@/components/ui/yads-label";
 
 export default function Example() {
   const id = useId();
@@ -41,24 +47,24 @@ export default function Example() {
   const [checked, setChecked] = useState(${checked});
 
   return (
-    <div style={{ display: "flex", flexDirection: "${labelPosition === 'start' ? 'row-reverse' : 'row'}", alignItems: "center", gap: "0.75rem", width: "100%", maxWidth: "28rem" }}>
+    <div className="flex ${labelPosition === 'start' ? 'flex-row-reverse' : 'flex-row'} items-center gap-3 w-full max-w-md">
       <Switch
         id={controlId}
         checked={checked}
         onCheckedChange={setChecked}${disabled ? '\n        disabled' : ''}${!hasLabel ? '\n        aria-label={"Push notifications"}' : ''}${hasDescription ? '\n        aria-describedby={descriptionId}' : ''}
       />
-      <div style={{ flex: 1, minWidth: 0, overflowWrap: "anywhere", whiteSpace: "pre-wrap" }}>${
+      <div className="flex-1 min-w-0 break-words whitespace-pre-wrap">${
         hasLabel
           ? `
-        <label htmlFor={controlId}>{${jsxString(label)}}</label>`
+        <Label htmlFor={controlId}>{${jsxString(label)}}</Label>`
           : ''
       }${
         hasDescription
           ? `
-        <p id={descriptionId} style={{ margin: "0.25rem 0 0", fontSize: "0.875rem" }}>{${jsxString(description)}}</p>`
+        <p id={descriptionId} className="mt-1 mb-0 text-sm">{${jsxString(description)}}</p>`
           : ''
       }
-        <span role="status" style={{ display: "block", marginTop: "0.25rem", fontSize: "0.875rem" }}>{checked ? "On" : "Off"}</span>
+        <span role="status" className="block mt-1 text-sm">{checked ? "On" : "Off"}</span>
       </div>
     </div>
   );
@@ -92,14 +98,7 @@ export default function Example() {
         source={source}
         preview={
           <div
-            style={{
-              display: 'flex',
-              flexDirection: labelPosition === 'start' ? 'row-reverse' : 'row',
-              alignItems: 'center',
-              gap: '0.75rem',
-              width: '100%',
-              maxWidth: '28rem',
-            }}
+            className={`flex ${labelPosition === 'start' ? 'flex-row-reverse' : 'flex-row'} items-center gap-3 w-full max-w-md`}
           >
             <Switch
               id={controlId}
@@ -112,29 +111,20 @@ export default function Example() {
               aria-describedby={hasDescription ? descriptionId : undefined}
             />
             <div
-              style={{
-                flex: 1,
-                minWidth: 0,
-                overflowWrap: 'anywhere',
-                whiteSpace: 'pre-wrap',
-              }}
+              className="flex-1 min-w-0 break-words whitespace-pre-wrap"
             >
-              {hasLabel && <label htmlFor={controlId}>{label}</label>}
+              {hasLabel && <Label htmlFor={controlId}>{label}</Label>}
               {hasDescription && (
                 <p
                   id={descriptionId}
-                  style={{ margin: '0.25rem 0 0', fontSize: '0.875rem' }}
+                  className="mt-1 mb-0 text-sm"
                 >
                   {description}
                 </p>
               )}
               <span
                 role="status"
-                style={{
-                  display: 'block',
-                  marginTop: '0.25rem',
-                  fontSize: '0.875rem',
-                }}
+                className="block mt-1 text-sm"
               >
                 {checked ? 'On' : 'Off'}
               </span>
@@ -144,18 +134,18 @@ export default function Example() {
         controls={
           <div className="space-y-5 text-sm">
             <div className="grid gap-4 sm:grid-cols-2">
-              <label>
+              <Label>
                 Label
-                <input
-                  className={fieldClass}
+                <Input
+                  className="mt-2 w-full"
                   value={label}
                   onChange={(event) =>
                     setOptions({ ...options, label: event.target.value })
                   }
                 />
-              </label>
+              </Label>
               <div>
-                <label htmlFor={`${id}-description-input`}>Description</label>
+                <Label htmlFor={`${id}-description-input`}>Description</Label>
                 <textarea
                   id={`${id}-description-input`}
                   className={fieldClass}
@@ -165,23 +155,12 @@ export default function Example() {
                   }
                 />
               </div>
-              <label>
+              <Label>
                 Label position
-                <select
-                  className={fieldClass}
-                  value={labelPosition}
-                  onChange={(event) =>
-                    setOptions({
-                      ...options,
-                      labelPosition:
-                        event.target.value === 'start' ? 'start' : 'end',
-                    })
-                  }
-                >
-                  <option value="end">After switch</option>
-                  <option value="start">Before switch</option>
-                </select>
-              </label>
+                <PlaygroundChoice label="Label position" value={labelPosition}
+                  options={[{ value: 'end', label: 'After switch' }, { value: 'start', label: 'Before switch' }]}
+                  onValueChange={labelPosition => setOptions({ ...options, labelPosition })} />
+              </Label>
             </div>
             <p className="text-xs leading-relaxed">
               Label, description and label position are composition controls,
@@ -191,33 +170,23 @@ export default function Example() {
               try the switch.
             </p>
             <div className="flex flex-wrap items-center gap-x-6 gap-y-4">
-              <label className="flex items-center gap-2">
-                <input
-                  type="checkbox"
-                  checked={checked}
-                  onChange={(event) =>
-                    setOptions({ ...options, checked: event.target.checked })
-                  }
-                />
+              <Label className="flex items-center gap-2">
+                <Checkbox checked={checked}
+                  onCheckedChange={value => setOptions({ ...options, checked: value === true })} />
                 Checked
-              </label>
-              <label className="flex items-center gap-2">
-                <input
-                  type="checkbox"
-                  checked={disabled}
-                  onChange={(event) =>
-                    setOptions({ ...options, disabled: event.target.checked })
-                  }
-                />
+              </Label>
+              <Label className="flex items-center gap-2">
+                <Checkbox checked={disabled}
+                  onCheckedChange={value => setOptions({ ...options, disabled: value === true })} />
                 Disabled
-              </label>
-              <button
+              </Label>
+              <Button
                 type="button"
-                className="ml-auto underline underline-offset-4"
+                variant="ghost" className="ml-auto"
                 onClick={() => setOptions(defaults)}
               >
                 Reset playground
-              </button>
+              </Button>
             </div>
           </div>
         }

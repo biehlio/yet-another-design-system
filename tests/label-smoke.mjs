@@ -63,17 +63,18 @@ await withLabelStaticSite('out', async base => {
     }
     for (const name of ['Usage', 'Required and helper text', 'Customization']) {
       const section = page.getByRole('region', { name, exact: true });
-      const expand = section.getByRole('button', { name: 'Expand source' });
+      const expand = section.getByRole('button', { name: 'Expand sample' });
       assert.equal(await expand.getAttribute('aria-expanded'), 'false');
-      await section.getByRole('button', { name: 'Copy source' }).click();
+      await section.getByRole('button', { name: 'Copy sample' }).click();
       const source = await page.evaluate(() => navigator.clipboard.readText());
       assert.match(source, /import \{ Label \} from '@\/components\/ui\/yads-label'/);
       assert.match(source, /export default function/);
-      assert.match(source, /const inputStyle/);
+      assert.match(source, /const inputClass/);
+      assert.doesNotMatch(source, /style=/);
       assert.ok(source.trimEnd().endsWith('}'));
       await expand.click();
-      assert.match(await section.getByRole('region', { name: 'React source' }).innerText(), /export default function/);
-      await section.getByRole('button', { name: 'Collapse source' }).click();
+      assert.match(await section.getByRole('region', { name: 'React sample' }).innerText(), /export default function/);
+      await section.getByRole('button', { name: 'Collapse sample' }).click();
     }
     const desktop = page.getByRole('navigation', { name: 'On this page', exact: true });
     assert.equal(await desktop.getByRole('link').count(), 7);

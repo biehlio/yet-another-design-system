@@ -1,52 +1,46 @@
 'use client';
 
 import { useId, useState } from 'react';
+import { Button } from '@/components/ui/button';
 import { Switch } from '@/components/ui/switch';
-
-const buttonStyle = {
-  padding: '0.5rem 0.75rem',
-  border: '1px solid currentColor',
-  background: 'transparent',
-  color: 'inherit',
-  font: 'inherit',
-};
+import { Label } from '@/components/ui/label';
 
 export const switchUncontrolledResetSource = `"use client";
 
 import { useId, useState } from "react";
+import { Button } from "@/components/ui/yads-button";
 import { Switch } from "@/components/ui/yads-switch";
-
-const buttonStyle = { padding: "0.5rem 0.75rem", border: "1px solid currentColor", background: "transparent", color: "inherit", font: "inherit" };
+import { Label } from "@/components/ui/yads-label";
 
 export default function Example() {
   const id = useId();
   const [result, setResult] = useState("Submit to inspect FormData.");
   return (
-    <form id={id + "-form"} style={{ display: "grid", gap: "1rem", width: "100%", minWidth: 0 }}
+    <form id={id + "-form"} className="grid gap-4 w-full min-w-0"
       onReset={() => setResult("Reset requested. Submit to inspect FormData.")}
       onSubmit={(event) => {
         event.preventDefault();
         setResult("Submitted FormData: " + JSON.stringify(Array.from(new FormData(event.currentTarget).entries())));
       }}>
-      <div style={{ display: "flex", alignItems: "center", gap: "0.75rem" }}>
+      <div className="flex items-center gap-3">
         <Switch id={id + "-on"} name="initialOn" defaultChecked aria-describedby={id + "-on-description"} />
-        <div style={{ minWidth: 0, overflowWrap: "anywhere" }}>
-          <label htmlFor={id + "-on"}>Initially on</label>
-          <p id={id + "-on-description"} style={{ margin: "0.25rem 0 0", fontSize: "0.875rem" }}>Reset restores this setting to on.</p>
+        <div className="min-w-0 break-words">
+          <Label htmlFor={id + "-on"}>Initially on</Label>
+          <p id={id + "-on-description"} className="mt-1 mb-0 text-sm">Reset restores this setting to on.</p>
         </div>
       </div>
-      <div style={{ display: "flex", alignItems: "center", gap: "0.75rem" }}>
+      <div className="flex items-center gap-3">
         <Switch id={id + "-off"} name="initialOff" value="weekly" defaultChecked={false} aria-describedby={id + "-off-description"} />
-        <div style={{ minWidth: 0, overflowWrap: "anywhere" }}>
-          <label htmlFor={id + "-off"}>Initially off</label>
-          <p id={id + "-off-description"} style={{ margin: "0.25rem 0 0", fontSize: "0.875rem" }}>Reset restores this setting to off; unchecked settings are omitted.</p>
+        <div className="min-w-0 break-words">
+          <Label htmlFor={id + "-off"}>Initially off</Label>
+          <p id={id + "-off-description"} className="mt-1 mb-0 text-sm">Reset restores this setting to off; unchecked settings are omitted.</p>
         </div>
       </div>
-      <div style={{ display: "flex", flexWrap: "wrap", gap: "0.75rem" }}>
-        <button type="submit" style={buttonStyle}>Submit settings</button>
-        <button type="reset" style={buttonStyle}>Reset settings</button>
+      <div className="flex flex-wrap gap-3">
+        <Button type="submit">Submit settings</Button>
+        <Button type="reset">Reset settings</Button>
       </div>
-      <p id={id + "-result"} role="status" aria-label="Form result" style={{ margin: 0, overflowWrap: "anywhere" }}>{result}</p>
+      <p id={id + "-result"} role="status" aria-label="Form result" className="m-0 break-words">{result}</p>
     </form>
   );
 }
@@ -58,7 +52,7 @@ export function SwitchUncontrolledResetExample() {
   return (
     <form
       id={id + '-form'}
-      style={{ display: 'grid', gap: '1rem', width: '100%', minWidth: 0 }}
+      className="grid gap-4 w-full min-w-0"
       onReset={() => setResult('Reset requested. Submit to inspect FormData.')}
       onSubmit={(event) => {
         event.preventDefault();
@@ -70,24 +64,24 @@ export function SwitchUncontrolledResetExample() {
         );
       }}
     >
-      <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem' }}>
+      <div className="flex items-center gap-3">
         <Switch
           id={id + '-on'}
           name="initialOn"
           defaultChecked
           aria-describedby={id + '-on-description'}
         />
-        <div style={{ minWidth: 0, overflowWrap: 'anywhere' }}>
-          <label htmlFor={id + '-on'}>Initially on</label>
+        <div className="min-w-0 break-words">
+          <Label htmlFor={id + '-on'}>Initially on</Label>
           <p
             id={id + '-on-description'}
-            style={{ margin: '0.25rem 0 0', fontSize: '0.875rem' }}
+            className="mt-1 mb-0 text-sm"
           >
             Reset restores this setting to on.
           </p>
         </div>
       </div>
-      <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem' }}>
+      <div className="flex items-center gap-3">
         <Switch
           id={id + '-off'}
           name="initialOff"
@@ -95,29 +89,29 @@ export function SwitchUncontrolledResetExample() {
           defaultChecked={false}
           aria-describedby={id + '-off-description'}
         />
-        <div style={{ minWidth: 0, overflowWrap: 'anywhere' }}>
-          <label htmlFor={id + '-off'}>Initially off</label>
+        <div className="min-w-0 break-words">
+          <Label htmlFor={id + '-off'}>Initially off</Label>
           <p
             id={id + '-off-description'}
-            style={{ margin: '0.25rem 0 0', fontSize: '0.875rem' }}
+            className="mt-1 mb-0 text-sm"
           >
             Reset restores this setting to off; unchecked settings are omitted.
           </p>
         </div>
       </div>
-      <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.75rem' }}>
-        <button type="submit" style={buttonStyle}>
+      <div className="flex flex-wrap gap-3">
+        <Button type="submit">
           Submit settings
-        </button>
-        <button type="reset" style={buttonStyle}>
+        </Button>
+        <Button type="reset">
           Reset settings
-        </button>
+        </Button>
       </div>
       <p
         id={id + '-result'}
         role="status"
         aria-label="Form result"
-        style={{ margin: 0, overflowWrap: 'anywhere' }}
+        className="m-0 break-words"
       >
         {result}
       </p>

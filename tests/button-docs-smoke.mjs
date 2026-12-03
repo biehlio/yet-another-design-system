@@ -1,3 +1,4 @@
+import { choosePlaygroundOption } from './helpers/playground-choice.mjs';
 import assert from 'node:assert/strict';
 import { chromium } from 'playwright-core';
 
@@ -17,15 +18,11 @@ try {
   const playground = page.getByRole('region', { name: 'Usage playground' });
   const preview = playground.getByRole('region', { name: 'Live preview' });
   await playground.getByLabel('Label', { exact: true }).fill('Ship it');
-  await playground
-    .getByRole('combobox', { name: 'Variant', exact: true })
-    .selectOption('outline');
-  await playground
-    .getByRole('combobox', { name: 'Size', exact: true })
-    .selectOption('lg');
+  await choosePlaygroundOption(playground, 'Variant', 'outline');
+  await choosePlaygroundOption(playground, 'Size', 'lg');
   await preview.getByRole('button', { name: 'Ship it', exact: true }).waitFor();
-  await playground.getByRole('button', { name: 'Expand source' }).click();
-  const source = playground.getByRole('region', { name: 'React source' });
+  await playground.getByRole('button', { name: 'Expand sample' }).click();
+  const source = playground.getByRole('region', { name: 'React sample' });
   assert.match(await source.innerText(), /variant="outline"/);
   assert.match(await source.innerText(), /size="lg"/);
   assert.match(await source.innerText(), /\{"Ship it"\}/);
@@ -43,7 +40,7 @@ try {
   assert.equal(await configuredButton.evaluate((el) => getComputedStyle(el).outlineWidth), '2px');
   assert.notEqual(await configuredButton.evaluate((el) => getComputedStyle(el).outlineColor), 'rgba(0, 0, 0, 0)', 'Pending focus ring must remain visible inside an example frame');
   assert.match(await source.innerText(), /\n\s+loading\n/);
-  await playground.getByRole('button', { name: 'Copy source' }).click();
+  await playground.getByRole('button', { name: 'Copy sample' }).click();
   assert.match(await page.evaluate(() => navigator.clipboard.readText()), /\n\s+loading\n/);
   await playground.getByRole('button', { name: 'Reset playground' }).click();
   assert.equal(await loadingControl.isChecked(), false);
@@ -54,47 +51,43 @@ try {
   );
   assert.equal(
     await playground
-      .getByRole('combobox', { name: 'Variant', exact: true })
-      .inputValue(),
-    'secondary',
+      .getByRole('button', { name: 'Variant', exact: true }).getAttribute('data-value'),
+    'default',
   );
   assert.equal(
     await playground
-      .getByRole('combobox', { name: 'Size', exact: true })
-      .inputValue(),
+      .getByRole('button', { name: 'Size', exact: true }).getAttribute('data-value'),
     'default',
   );
   await preview
     .getByRole('button', { name: 'Add item', exact: true })
     .waitFor();
   // Collapsed display still copies a complete module through the real clipboard.
-  await playground.getByRole('button', { name: 'Collapse source' }).click();
+  await playground.getByRole('button', { name: 'Collapse sample' }).click();
   assert.equal(
     await playground
-      .getByRole('button', { name: 'Expand source' })
+      .getByRole('button', { name: 'Expand sample' })
       .getAttribute('aria-expanded'),
     'false',
   );
   assert.doesNotMatch(await source.innerText(), /<\/Button>/);
-  await playground.getByRole('button', { name: 'Copy source' }).focus();
+  await playground.getByRole('button', { name: 'Copy sample' }).focus();
   await page.keyboard.press('Enter');
   const copied = await page.evaluate(() => navigator.clipboard.readText());
   assert.equal(
     copied,
-    'import { Button } from "@/components/ui/yads-button";\n\nexport default function Example() {\n  return (\n    <Button\n      variant="secondary"\n      size="default"\n    >\n      {"Add item"}\n    </Button>\n  );\n}\n',
+    'import { Button } from "@/components/ui/yads-button";\n\nexport default function Example() {\n  return (\n    <Button\n      variant="default"\n      size="default"\n    >\n      {"Add item"}\n    </Button>\n  );\n}\n',
   );
   await playground
     .getByRole('status')
-    .filter({ hasText: 'Source copied.' })
+    .filter({ hasText: 'Sample copied.' })
     .waitFor();
-  await playground.getByRole('button', { name: 'Expand source' }).focus();
+  await playground.getByRole('button', { name: 'Expand sample' }).focus();
   await page.keyboard.press('Space');
   assert.equal((await source.innerText()).trim(), copied.trim());
   const label = 'Ship "quoted" <tag> {value} & \\ path';
   await playground.getByLabel('Label', { exact: true }).fill(label);
-  await playground
-    .getByRole('combobox', { name: 'Icon placement', exact: true })
-    .selectOption('only');
+  await choosePlaygroundOption(playground, 'Icon placement', 'only');
   const action = preview.getByRole('button', { name: label, exact: true });
   await action.waitFor();
   assert.equal(await action.innerText(), '');
@@ -108,7 +101,7 @@ try {
   assert.equal(await action.evaluate((el) => el.disabled), true);
   assert.equal(await action.getAttribute('aria-busy'), 'true');
   assert.equal(await action.getAttribute('aria-label'), label);
-  assert.equal(await action.evaluate((el) => el.style.width), '100%');
+  assert.equal(await action.evaluate((el) => el.classList.contains('w-full')), true);
   const availableWidth = await preview.evaluate(
     (el) =>
       el.clientWidth -
@@ -119,14 +112,15 @@ try {
     Math.abs((await action.boundingBox()).width - availableWidth) < 1,
     'Full width fills the preview content area',
   );
-  await playground.getByRole('button', { name: 'Copy source' }).click();
+  await playground.getByRole('button', { name: 'Copy sample' }).click();
   const iconSource = await page.evaluate(() => navigator.clipboard.readText());
   assert.ok(
     iconSource.includes(
       'aria-label={"Ship \\"quoted\\" \\u003ctag\\u003e {value} & \\\\ path"}',
     ),
   );
-  assert.ok(iconSource.includes('style={{ width: "100%" }}'));
+  assert.ok(iconSource.includes('className="w-full"'));
+  assert.ok(!iconSource.includes('style='));
   assert.ok(iconSource.includes('\n      disabled\n'));
   assert.ok(iconSource.includes('\n      loading\n'));
   assert.ok(iconSource.includes('<svg aria-hidden="true"'));
@@ -151,8 +145,7 @@ try {
   assert.equal(await loadingControl.isChecked(), false);
   assert.equal(
     await playground
-      .getByRole('combobox', { name: 'Icon placement', exact: true })
-      .inputValue(),
+      .getByRole('button', { name: 'Icon placement', exact: true }).getAttribute('data-value'),
     'none',
   );
   for (const [variant, background] of [
@@ -163,9 +156,7 @@ try {
     ['link', 'rgba(0, 0, 0, 0)'],
     ['destructive', 'rgb(185, 54, 50)'],
   ]) {
-    await playground
-      .getByRole('combobox', { name: 'Variant', exact: true })
-      .selectOption(variant);
+    await choosePlaygroundOption(playground, 'Variant', variant);
     assert.ok((await source.innerText()).includes(`variant="${variant}"`));
     assert.equal(
       await preview
@@ -176,9 +167,7 @@ try {
     );
   }
   for (const size of ['sm', 'lg', 'icon', 'default']) {
-    await playground
-      .getByRole('combobox', { name: 'Size', exact: true })
-      .selectOption(size);
+    await choosePlaygroundOption(playground, 'Size', size);
     assert.ok((await source.innerText()).includes(`size="${size}"`));
     assert.equal(
       await preview
@@ -188,15 +177,13 @@ try {
     );
     assert.equal(
       await playground
-        .getByRole('combobox', { name: 'Icon placement', exact: true })
+        .getByRole('button', { name: 'Icon placement', exact: true })
         .isDisabled(),
       size === 'icon',
     );
   }
   for (const placement of ['start', 'end', 'none']) {
-    await playground
-      .getByRole('combobox', { name: 'Icon placement', exact: true })
-      .selectOption(placement);
+    await choosePlaygroundOption(playground, 'Icon placement', placement);
     const markup = await preview.getByRole('button').innerHTML();
     assert.equal(markup.includes('<svg'), placement !== 'none');
     const text = await source.innerText();
@@ -207,12 +194,12 @@ try {
   }
   // #20 review: leading/trailing icons with blank text are effectively icon-only.
   for (const placement of ['start', 'end', 'none']) {
-    await playground.getByRole('combobox', { name: 'Icon placement', exact: true }).selectOption(placement);
+    await choosePlaygroundOption(playground, 'Icon placement', placement);
     for (const blankLabel of ['', '   ']) {
       await playground.getByLabel('Label', { exact: true }).fill(blankLabel);
       await preview.getByRole('button', { name: 'Add item', exact: true }).waitFor();
       assert.match(await source.innerText(), /aria-label=\{"Add item"\}/);
-      await playground.getByRole('button', { name: 'Copy source' }).click();
+      await playground.getByRole('button', { name: 'Copy sample' }).click();
       assert.match(await page.evaluate(() => navigator.clipboard.readText()), /aria-label=\{"Add item"\}/);
     }
   }
@@ -276,12 +263,12 @@ try {
       throw new DOMException('Denied', 'NotAllowedError');
     };
   });
-  await playground.getByRole('button', { name: 'Copy source' }).click();
+  await playground.getByRole('button', { name: 'Copy sample' }).click();
   await playground
     .getByRole('status')
     .filter({
       hasText:
-        'Could not copy. Expand the source, then select and copy it manually.',
+        'Could not copy. Expand the sample, then select and copy it manually.',
     })
     .waitFor();
   await installation.getByRole('button', { name: 'Copy command' }).click();

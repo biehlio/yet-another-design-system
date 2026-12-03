@@ -30,15 +30,15 @@ try {
       await section.evaluate((el) => el.getBoundingClientRect().top >= 0),
       'Heading target is not above the viewport',
     );
-    const expand = section.getByRole('button', { name: 'Expand source' });
+    const expand = section.getByRole('button', { name: 'Expand sample' });
     assert.equal(await expand.getAttribute('aria-expanded'), 'false');
-    await section.getByRole('button', { name: 'Copy source' }).focus();
+    await section.getByRole('button', { name: 'Copy sample' }).focus();
     await page.keyboard.press('Enter');
     const copied = await page.evaluate(() => navigator.clipboard.readText());
     assert.match(copied, /from "@\/components\/ui\/yads-button"/);
     assert.match(copied, /export default function Example\(\)/);
     assert.match(copied, /\n}\n$/);
-    const source = section.getByRole('region', { name: 'React source' });
+    const source = section.getByRole('region', { name: 'React sample' });
     assert.notEqual(
       (await source.innerText()).trim(),
       copied.trim(),
@@ -57,12 +57,12 @@ try {
     });
     assert.equal(
       await other
-        .getByRole('button', { name: 'Expand source' })
+        .getByRole('button', { name: 'Expand sample' })
         .getAttribute('aria-expanded'),
       'false',
       'Frames expand independently',
     );
-    await section.getByRole('button', { name: 'Collapse source' }).click();
+    await section.getByRole('button', { name: 'Collapse sample' }).click();
     await page.goto(new URL(`/button/#${id}`, base).href);
     await page.getByRole('heading', { name, exact: true }).waitFor();
     assert.ok(
@@ -91,7 +91,7 @@ try {
           await preview.evaluate((el) => el.scrollWidth <= el.clientWidth),
           `${name} preview group wraps at ${width}`,
         );
-        const source = section.getByRole('region', { name: 'React source' });
+        const source = section.getByRole('region', { name: 'React sample' });
         const colors = await source
           .locator('span')
           .evaluateAll((nodes) => [

@@ -30,7 +30,7 @@ export default function Example() {
   }
 
   return (
-    <div style={{ width: "100%" }}>
+    <div className="w-full">
       <Button type="button" loading={loading} onClick={save}>
         Save changes
       </Button>
@@ -57,7 +57,7 @@ export function ButtonLoadingAction() {
   }
 
   return (
-    <div style={{ width: "100%" }}>
+    <div className="w-full">
       <Button type="button" loading={loading} onClick={save}>
         Save changes
       </Button>
