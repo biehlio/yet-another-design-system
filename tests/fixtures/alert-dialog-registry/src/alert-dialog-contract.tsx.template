@@ -1,0 +1,56 @@
+'use client';
+
+import { useRef, useState } from 'react';
+import { Button } from '@/components/ui/yads-button';
+import { AlertDialog, AlertDialogTrigger, AlertDialogContent, AlertDialogHeader, AlertDialogTitle, AlertDialogDescription, AlertDialogFooter, AlertDialogCancel, AlertDialogAction } from '@/components/ui/yads-alert-dialog';
+
+export default function AlertContract() {
+  const trigger = useRef<HTMLButtonElement>(null);
+  const content = useRef<HTMLDivElement>(null);
+  const header = useRef<HTMLDivElement>(null);
+  const title = useRef<HTMLHeadingElement>(null);
+  const description = useRef<HTMLParagraphElement>(null);
+  const footer = useRef<HTMLDivElement>(null);
+  const cancel = useRef<HTMLButtonElement>(null);
+  const childCancel = useRef<HTMLButtonElement>(null);
+  const action = useRef<HTMLButtonElement>(null);
+  const childAction = useRef<HTMLButtonElement>(null);
+  const [events, setEvents] = useState<string[]>([]);
+  const [disabled, setDisabled] = useState(true);
+  const [background, setBackground] = useState(0);
+  const log = (event: string) => setEvents(previous => [...previous, event]);
+  const untyped = JSON.parse('{"forceMount":true}');
+  return <section aria-label="Alert Dialog contract">
+    <button type="button" onClick={() => setBackground(n => n + 1)}>Background action {background}</button>
+    <button type="button" onClick={() => trigger.current?.focus()}>Focus forwarded trigger</button>
+    <AlertDialog defaultOpen onOpenChange={open => log(`open:${open}`)}>
+      <AlertDialogTrigger ref={trigger} data-contract="trigger" onFocus={() => log('focused')} onClick={() => log('clicked')}>Reopen probe</AlertDialogTrigger>
+      <AlertDialogContent {...untyped} asChild ref={content} data-probe="forwarded" style={{ '--yads-alert-dialog-border': '#ff0000' } as React.CSSProperties}
+        onOpenAutoFocus={() => log('opened')} onEscapeKeyDown={() => log('escaped')} onCloseAutoFocus={() => log('returned')}>
+        <div data-content-child="yes">
+          <AlertDialogHeader ref={header}><AlertDialogTitle ref={title} asChild><h2>Installed ref probe</h2></AlertDialogTitle><AlertDialogDescription ref={description} asChild><p>Native refs, props and single-child composition.</p></AlertDialogDescription></AlertDialogHeader>
+          <button type="button" onClick={() => {
+            content.current!.dataset.refsChecked = String(content.current?.tagName === 'DIV' && header.current?.tagName === 'DIV' && title.current?.tagName === 'H2' && description.current?.tagName === 'P' && footer.current?.tagName === 'DIV' && cancel.current?.tagName === 'BUTTON' && cancel.current === childCancel.current && action.current?.tagName === 'BUTTON' && action.current === childAction.current);
+          }}>Check refs</button>
+          <label><input type="checkbox" checked={!disabled} onChange={event => setDisabled(!event.target.checked)} /> Enable action</label>
+          <AlertDialogFooter ref={footer}>
+            <AlertDialogCancel asChild ref={cancel}><Button ref={childCancel} type="button" variant="outline" onClick={() => log('child-cancel')}>Keep records</Button></AlertDialogCancel>
+            <AlertDialogAction asChild ref={action} disabled={disabled} data-action="forwarded" onClick={event => { event.preventDefault(); log('prevented'); }}><Button ref={childAction} type="button">Retain for review</Button></AlertDialogAction>
+          </AlertDialogFooter>
+        </div>
+      </AlertDialogContent>
+    </AlertDialog>
+    <AlertDialog><AlertDialogTrigger disabled>Disabled confirmation</AlertDialogTrigger></AlertDialog>
+    <p data-events>{events.join(', ')}</p>
+    <div className="dark"><div className="light" data-island>
+      <AlertDialog><AlertDialogTrigger>Light island confirmation</AlertDialogTrigger><AlertDialogContent><AlertDialogTitle>Island decision</AlertDialogTitle><AlertDialogDescription>Nearest explicit theme wins.</AlertDialogDescription><AlertDialogCancel>Cancel</AlertDialogCancel><AlertDialogAction>Confirm</AlertDialogAction></AlertDialogContent></AlertDialog>
+    </div></div>
+  </section>;
+}
+
+// @ts-expect-error The owned portal lifecycle cannot be force-mounted.
+export const forcedContent = <AlertDialogContent forceMount />;
+// @ts-expect-error Alert Dialog is always modal.
+export const nonModal = <AlertDialog modal={false} />;
+// @ts-expect-error No outside-dismissal callback is exposed.
+export const outside = <AlertDialogContent onInteractOutside={() => {}} />;
