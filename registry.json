@@ -65,6 +65,16 @@
       {"path": "src/components/ui/input.module.css", "type": "registry:file", "target": "@ui/input.module.css"}
     ]
   }, {
+    "name": "textarea",
+    "type": "registry:ui",
+    "title": "Textarea",
+    "description": "A native multiline field with three default rows, vertical resizing and scoped light/dark styles.",
+    "dependencies": ["@fontsource-variable/jetbrains-mono@5.3.0"],
+    "files": [
+      {"path": "src/components/ui/textarea.tsx", "type": "registry:ui", "target": "@ui/yads-textarea.tsx"},
+      {"path": "src/components/ui/textarea.module.css", "type": "registry:file", "target": "@ui/textarea.module.css"}
+    ]
+  }, {
     "name": "label",
     "type": "registry:ui",
     "title": "Label",

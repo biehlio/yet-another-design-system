@@ -13,7 +13,7 @@ try {
   const page = await context.newPage();
   const errors = [];
   page.on('pageerror', error => errors.push(error.message));
-  for (const slug of ['button', 'switch', 'checkbox', 'input', 'dialog', 'label', 'dropdown-menu']) {
+  for (const slug of ['button', 'switch', 'checkbox', 'input', 'textarea', 'dialog', 'label', 'dropdown-menu']) {
     await page.goto(new URL(`/${slug}/`, base).href);
     const copies = page.getByRole('button', { name: 'Copy sample', exact: true });
     assert.ok(await copies.count() > 0, `${slug} has samples`);
