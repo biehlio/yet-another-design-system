@@ -10,6 +10,7 @@ import { LandingPage } from '@/components/landing-page';
 import { DropdownMenuShowcase } from '@/components/dropdown-menu-showcase';
 import { InputShowcase } from '@/components/input-showcase';
 import { SliderShowcase } from '@/components/slider-showcase';
+import { TextareaShowcase } from '@/components/textarea-showcase';
 
 const showcases = new Map([
   ['button', <ButtonShowcase key="button" />],
@@ -21,6 +22,7 @@ const showcases = new Map([
   ['checkbox', <CheckboxShowcase key="checkbox" />],
   ['input', <InputShowcase key="input" />],
   ['slider', <SliderShowcase key="slider" />],
+  ['textarea', <TextareaShowcase key="textarea" />],
 ]);
 
 type PageProps = { params: Promise<{ slug?: string[] }> };

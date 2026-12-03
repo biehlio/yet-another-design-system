@@ -5,6 +5,7 @@ import { Button } from '@/components/ui/button';
 import { Switch } from '@/components/ui/switch';
 import { Label } from '@/components/ui/label';
 import { Input } from '@/components/ui/input';
+import { Textarea } from '@/components/ui/textarea';
 import { Checkbox } from '@/components/ui/checkbox';
 import { PlaygroundChoice } from '@/components/docs/playground-choice';
 import { ExampleFrame } from '@/components/docs/example-frame';
@@ -70,8 +71,6 @@ export default function Example() {
   );
 }
 `;
-  const fieldClass =
-    'mt-2 block w-full min-w-0 border border-input bg-background p-2 text-sm';
   return (
     <section
       id="switch-playground"
@@ -146,9 +145,9 @@ export default function Example() {
               </Label>
               <div>
                 <Label htmlFor={`${id}-description-input`}>Description</Label>
-                <textarea
+                <Textarea
                   id={`${id}-description-input`}
-                  className={fieldClass}
+                  className="mt-2"
                   value={description}
                   onChange={(event) =>
                     setOptions({ ...options, description: event.target.value })
