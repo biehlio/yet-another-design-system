@@ -58,5 +58,10 @@
     "group": "Components",
     "name": "Native Select",
     "slug": "native-select"
+  },
+  {
+    "group": "Components",
+    "name": "Slider",
+    "slug": "slider"
   }
 ]

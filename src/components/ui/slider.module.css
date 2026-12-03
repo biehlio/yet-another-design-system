@@ -1,0 +1,59 @@
+.slider {
+  --yads-slider-track: #727a60;
+  --yads-slider-fill: #121212;
+  --yads-slider-thumb: #f7f7ef;
+  --yads-slider-ink: #121212;
+  --yads-slider-ring: #121212;
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  min-width: 0;
+  height: 2.75rem;
+  box-sizing: border-box;
+  touch-action: none;
+  user-select: none;
+  color: var(--yads-slider-ink);
+  font: 400 1rem/1.5 'JetBrains Mono Variable', monospace;
+}
+:global(.dark) .slider {
+  --yads-slider-track: #727a60;
+  --yads-slider-fill: #eeeee2;
+  --yads-slider-thumb: #20221d;
+  --yads-slider-ink: #eeeee2;
+  --yads-slider-ring: #ffe97a;
+  color-scheme: dark;
+}
+.slider[data-orientation="vertical"] {
+  flex-direction: column;
+  width: 2.75rem;
+  height: 12rem;
+}
+.track {
+  position: relative;
+  flex-grow: 1;
+  width: 100%;
+  height: .5rem;
+  overflow: hidden;
+  background: var(--yads-slider-track);
+}
+.slider[data-orientation="vertical"] .track { width: .5rem; height: 100%; }
+.range { position: absolute; height: 100%; background: var(--yads-slider-fill); }
+.slider[data-orientation="vertical"] .range { width: 100%; height: auto; }
+.thumb {
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  width: 1.25rem;
+  height: 1.25rem;
+  border: 2px solid var(--yads-slider-ink);
+  border-radius: 0;
+  background: var(--yads-slider-thumb);
+  cursor: grab;
+}
+/* Extend the pointer target without changing Radix's measured thumb geometry. */
+.thumb::after { content: ''; position: absolute; inset: -.875rem; }
+.thumb:active { cursor: grabbing; }
+.thumb:focus-visible { outline: 2px solid var(--yads-slider-ring); outline-offset: 3px; }
+.slider[data-disabled] { opacity: .5; }
+.slider[data-disabled] .thumb { cursor: not-allowed; }
