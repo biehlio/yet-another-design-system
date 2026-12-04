@@ -111,6 +111,11 @@
   },
   {
     "group": "Components",
+    "name": "Table",
+    "slug": "table"
+  },
+  {
+    "group": "Components",
     "name": "Tabs",
     "slug": "tabs"
   },

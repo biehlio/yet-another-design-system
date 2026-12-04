@@ -4,6 +4,27 @@
   "homepage": "https://github.com/biehlio/yet-another-design-system",
   "items": [
     {
+      "name": "table",
+      "type": "registry:ui",
+      "title": "Table",
+      "description": "Native table composition with actual element refs, a separate named horizontal scroll region and scoped light/dark styles.",
+      "dependencies": [
+        "@fontsource-variable/jetbrains-mono@5.3.0"
+      ],
+      "files": [
+        {
+          "path": "src/components/ui/table.tsx",
+          "type": "registry:ui",
+          "target": "@ui/yads-table.tsx"
+        },
+        {
+          "path": "src/components/ui/table.module.css",
+          "type": "registry:file",
+          "target": "@ui/table.module.css"
+        }
+      ]
+    },
+    {
       "name": "alert",
       "type": "registry:ui",
       "title": "Alert",

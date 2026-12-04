@@ -1,0 +1,66 @@
+.table, .container {
+  --yads-table-background: #f7f7ef;
+  --yads-table-foreground: #121212;
+  --yads-table-border: #727a60;
+  --yads-table-muted: #565c4b;
+  --yads-table-surface: #e8eadf;
+  --yads-table-ring: #121212;
+  color-scheme: light;
+  box-sizing: border-box;
+  min-width: 0;
+  max-width: 100%;
+  color: var(--yads-table-foreground);
+  font: 400 .875rem/1.5 'JetBrains Mono Variable', monospace;
+}
+/* A nested explicit light boundary stops an outer dark scope. */
+@scope (:global(.dark:not([data-theme="light"])), :global([data-theme="dark"])) to (:global(.light:not(.dark):not([data-theme="dark"])), :global([data-theme="light"])) {
+  .table, .container, :scope.table, :scope.container {
+    --yads-table-background: #20221d;
+    --yads-table-foreground: #eeeee2;
+    --yads-table-border: #969c87;
+    --yads-table-muted: #b2b5a4;
+    --yads-table-surface: #30332a;
+    --yads-table-ring: #ffe97a;
+    color-scheme: dark;
+  }
+}
+.container {
+  width: 100%;
+  overflow: auto;
+  /* Breathing room for table and descendant focus outlines inside the scrollport. */
+  padding: .25rem;
+  background: var(--yads-table-background);
+}
+.table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  background: var(--yads-table-background);
+  text-align: start;
+  overflow-wrap: anywhere;
+}
+.header { background: var(--yads-table-surface); }
+.body { vertical-align: middle; }
+.footer { background: var(--yads-table-surface); font-weight: 600; }
+.row { color: inherit; }
+.head, .cell {
+  box-sizing: border-box;
+  padding: .75rem;
+  border: 0;
+  border-bottom: 1px solid var(--yads-table-border);
+  text-align: start;
+  vertical-align: inherit;
+}
+.head { font-weight: 600; }
+.caption { padding: .75rem; background: var(--yads-table-background); color: var(--yads-table-muted); caption-side: bottom; text-align: start; }
+.table a { color: inherit; text-decoration: underline; text-underline-offset: .2em; }
+.container:focus-visible, .table:focus-visible, .table :focus-visible {
+  outline: 2px solid var(--yads-table-ring);
+  outline-offset: 2px;
+}
+/* Root rings stay on their own themed surface, even on an unstyled host page. */
+.container:focus-visible, .table:focus-visible { outline-offset: -2px; }
+@media (forced-colors: active) {
+  .head, .cell { border-color: CanvasText; }
+  .container:focus-visible, .table:focus-visible, .table :focus-visible { outline-color: Highlight; }
+}

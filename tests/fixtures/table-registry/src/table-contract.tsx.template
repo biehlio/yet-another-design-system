@@ -1,0 +1,43 @@
+'use client';
+import { useCallback, useRef, useState } from 'react';
+import { Table, TableBody, TableCaption, TableCell, TableContainer, TableFooter, TableHead, TableHeader, TableRow } from '@/components/ui/yads-table';
+
+function SmallTable({ caption, ...props }: { caption: string } & React.ComponentProps<typeof Table>) {
+  return <Table {...props}><TableCaption>{caption}</TableCaption><TableBody><TableRow><TableCell>Content</TableCell></TableRow></TableBody></Table>;
+}
+export default function TableContract() {
+  const container = useRef<HTMLDivElement>(null);
+  const table = useRef<HTMLTableElement>(null);
+  const caption = useRef<HTMLTableCaptionElement>(null);
+  const header = useRef<HTMLTableSectionElement>(null);
+  const body = useRef<HTMLTableSectionElement>(null);
+  const footer = useRef<HTMLTableSectionElement>(null);
+  const row = useRef<HTMLTableRowElement>(null);
+  const head = useRef<HTMLTableCellElement>(null);
+  const cell = useRef<HTMLTableCellElement>(null);
+  const [result, setResult] = useState('');
+  const [mounted, setMounted] = useState(true);
+  const callbackRef = useCallback((node: HTMLTableElement | null) => {
+    if (node) node.dataset.callback = node.tagName;
+    return () => setResult('callback-cleanup');
+  }, []);
+  return <section aria-label="Table contract" style={{ minWidth: 0 }}>
+    <button type="button" onClick={() => setResult([container, table, caption, header, body, footer, row, head, cell].map(ref => ref.current?.tagName).join(','))}>Inspect all refs</button>
+    <button type="button" onClick={() => { container.current?.focus(); }}>Focus container ref</button>
+    <button type="button" onClick={() => setMounted(false)}>Unmount callback table</button>
+    <p id="contract-scroll-title">Native table scrolling</p>
+    <TableContainer ref={container} aria-labelledby="contract-scroll-title" data-contract="container" className="nativeContainer" title="Scroll title" onScroll={event => { event.currentTarget.dataset.scrolled = 'true'; }}>
+      <Table ref={table} id="contract-table" className="nativeTable" style={{ minWidth: '40rem' }} title="Table title" data-contract="table" onClick={event => setResult(event.currentTarget.tagName)}>
+        <TableCaption ref={caption} data-contract="caption">Native contract caption</TableCaption>
+        <TableHeader ref={header} data-contract="header"><TableRow><TableHead ref={head} id="contract-head" scope="col" colSpan={2} title="Head title" data-contract="head">Value</TableHead></TableRow></TableHeader>
+        <TableBody ref={body} data-contract="body"><TableRow ref={row} data-contract="row" onPointerDown={event => setResult(event.currentTarget.tagName + ':pointer')}><TableCell ref={cell} colSpan={2} headers="contract-head" title="Cell title" data-contract="cell" onDoubleClick={event => setResult(event.currentTarget.tagName + ':double')}>Native cell</TableCell></TableRow></TableBody>
+        <TableFooter ref={footer} data-contract="footer"><TableRow><TableCell colSpan={2}>Summary</TableCell></TableRow></TableFooter>
+      </Table>
+    </TableContainer>
+    <output data-events>{result}</output>
+    {mounted && <SmallTable caption="Callback table" ref={callbackRef} />}
+    <div className="dark"><SmallTable caption="Scoped dark" /><div className="light"><SmallTable caption="Nested light" /><div data-theme="dark"><SmallTable caption="Nested dark" /></div></div></div>
+    <SmallTable caption="Self dark" className="dark" />
+    <div data-live-theme className="light"><SmallTable caption="Live boundary" /></div>
+  </section>;
+}
