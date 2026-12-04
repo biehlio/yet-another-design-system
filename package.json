@@ -88,6 +88,9 @@
     "test:storybook": "node tests/storybook-smoke.mjs",
     "storybook": "storybook dev -p 6006",
     "build-storybook": "storybook build",
+    "test:alert": "node tests/alert-smoke.mjs",
+    "test:alert:registry": "node tests/alert-registry-consumer.mjs",
+    "test:alert:storybook": "node tests/alert-storybook.mjs",
     "test:progress": "node tests/progress-smoke.mjs",
     "test:progress:registry": "node tests/progress-registry-consumer.mjs",
     "test:progress:storybook": "node tests/progress-storybook.mjs"
