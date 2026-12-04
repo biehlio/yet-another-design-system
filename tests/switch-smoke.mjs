@@ -25,7 +25,7 @@ try {
   const errors = [];
   page.on('pageerror', error => errors.push(error.message));
   await page.goto(new URL('/#switch', demo).href);
-  await page.getByRole('navigation', { name: 'Demo components' }).getByRole('link', { name: /Switch/ }).click();
+  await page.getByRole('navigation', { name: 'Component directory', exact: true }).getByRole('link', { name: /^Switch\b/ }).click();
   await page.waitForURL(new URL('/switch/', demo).href);
   await page.reload();
   const section = page.getByRole('region', { name: 'Switch', exact: true });

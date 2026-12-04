@@ -103,7 +103,7 @@ async function run(args) {
 await run(["build-storybook"]);
 const stories = await serveInputArtifact("storybook-static");
 try {
-  await run(["test:landing", showcase]);
+  await run(["test:landing", showcase, expectedRevision]);
   await run(["test:switch", showcase]);
   await run(["test:storybook", stories.url]);
   await run(["test:smoke", showcase, stories.url]);
