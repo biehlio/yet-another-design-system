@@ -1,14 +1,10 @@
 import { choosePlaygroundOption } from './helpers/playground-choice.mjs';
-import { serveInputArtifact } from './helpers/input-static-server.mjs';
+import { assertHomepageInstallCommand, createHomepageSmokeTarget } from './helpers/homepage-smoke-target.mjs';
 import assert from 'node:assert/strict';
-import { execFileSync } from 'node:child_process';
-import { createHash } from 'node:crypto';
-import { mkdir, readFile } from 'node:fs/promises';
-import { resolve } from 'node:path';
+import { mkdir } from 'node:fs/promises';
 import catalog from '../src/lib/catalog.json' with { type: 'json' };
 import { chromium } from 'playwright-core';
 
-const revision = execFileSync('git', ['rev-parse', 'HEAD'], { encoding: 'utf8' }).trim();
 const evidence = process.env.YADS_HOMEPAGE_EVIDENCE || '/tmp/yads-homepage-discovery-evidence';
 await mkdir(evidence, { recursive: true });
 const products = catalog.filter(entry => entry.group === 'Components').sort((a, b) => a.name.localeCompare(b.name, 'en'));
@@ -21,9 +17,9 @@ const memberships = [
   ['Dialogs & popups', ['Alert Dialog', 'Dialog', 'Dropdown Menu', 'Popover', 'Tooltip']],
   ['Feedback', ['Alert', 'Badge', 'Progress', 'Skeleton']],
 ];
-const html = await readFile('out/index.html');
-const server = await serveInputArtifact('out');
-console.log(JSON.stringify({ revision, artifact: resolve('out'), homepageSha256: createHash('sha256').update(html).digest('hex'), url: server.url, evidence }));
+const server = await createHomepageSmokeTarget();
+const revision = server.expectedRevision ?? `preview-${server.homepageSha256.slice(0, 12)}`;
+console.log(JSON.stringify({ ...server, evidence }));
 let browser;
 try {
   browser = await chromium.launch({ channel: 'chrome' });
@@ -329,7 +325,7 @@ try {
       await page.getByRole('heading', { level: 1, name, exact: true }).waitFor();
       assert.equal(await page.locator('[data-notification-demo]').count(), 0);
       const command = await page.locator('[data-install-command]').innerText();
-      assert.ok(command.endsWith(`/${slug}#${revision}`), `${slug} command is pinned to tested HEAD`);
+      assertHomepageInstallCommand(command, slug, server.expectedRevision);
       if (['button', 'card', 'switch'].includes(slug)) {
         const section = page.getByRole('region', { name, exact: true });
         await section.getByRole('button', { name: 'Copy command' }).click();
@@ -350,7 +346,7 @@ try {
     }
   }
   assert.deepEqual(errors, []);
-  console.log(`Passed at ${revision}: static All inventory, all 27 destination reloads/pins, exact category memberships/counts/overlaps/A–Z, case-insensitive name/purpose search, whitespace, fixed/matching counts, All/query retention, reset/empty state, polite nonredundant status, keyboard/focus/fragment-only resets, hero/demo, separate Colors, mobile navigation and light/dark 1440/1024/768/390/320 layouts.`);
+  console.log(`Passed at ${revision}: static All inventory, all 27 destination reloads/pins (${server.expectedRevision ?? 'full-SHA shape'}), exact category memberships/counts/overlaps/A–Z, case-insensitive name/purpose search, whitespace, fixed/matching counts, All/query retention, reset/empty state, polite nonredundant status, keyboard/focus/fragment-only resets, hero/demo, separate Colors, mobile navigation and light/dark 1440/1024/768/390/320 layouts.`);
 } finally {
   await browser?.close();
   await server.close();

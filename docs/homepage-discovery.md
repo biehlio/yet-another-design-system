@@ -103,6 +103,13 @@ as `/input/`, and survive reload independently of homepage state.
   state, exact Back/Forward sequences, history-length invariants, no-op actions,
   replacing after Back without losing Forward, focus, unrelated parameters and
   mixed fragment/filter navigation. Assertions await state/navigation, not sleeps.
+- `scripts/test-landing.mjs`: forwards optional preview URL/SHA to both browser
+  suites, not the metadata unit tests, and propagates each failure.
+- `tests/helpers/homepage-smoke-target.mjs`: selects either the explicit HTTP(S)
+  preview or an owned local artifact, reports its actual hash and checks optional
+  exact command pins. Explicit target failures never fall back to local `out/`.
+- `tests/homepage-smoke-target.test.mjs`: CLI/pin contracts and a distinct owned
+  preview exercised through pnpm in an isolated fixture with no local `out/`.
 
 ## Reproduce verification
 
@@ -117,6 +124,7 @@ pnpm typecheck
 pnpm build
 pnpm build-storybook
 pnpm test:landing
+pnpm test:landing:target
 pnpm test:input
 pnpm test:input:registry
 pnpm test:input:storybook
@@ -124,9 +132,22 @@ pnpm test:release
 pnpm release:check
 ```
 
-`test:landing` runs both production-browser suites plus unit tests. Its owned
-servers bind kernel-assigned `127.0.0.1` ports, report artifact paths/revision/HTML
-hash, and close in `finally`. The Input fixtures follow the same ownership rule.
+`test:landing` runs both production-browser suites plus metadata unit tests. With
+no arguments, its owned servers bind kernel-assigned `127.0.0.1` ports, report
+artifact paths/revision/HTML hash, and close in `finally`; command pins must match
+checkout HEAD. The Input fixtures follow the same ownership rule.
+
+`pnpm test:landing <preview-url> [expected-sha]` instead runs **both** browser suites
+against the supplied HTTP(S) preview without requiring or serving local `out/`.
+The optional full SHA requires exact documentation command pins; when omitted,
+preview commands must still have full-SHA pins, but need not match local HEAD.
+The metadata unit tests receive neither argument. `release:verify` supplies its
+validated expected revision. Invalid URLs, non-HTTP(S) schemes, failed targets
+and assertion failures are errors, never a reason to inspect local output.
+
+After building, `test:landing:target` proves this through the pnpm entry point
+using a distinct copied preview and an isolated fixture without `out/`; it also
+checks strict SHA mismatch and invalid/404 target failures.
 Shared-shell regressions are `test:button:page`, `test:switch:page`,
 `test:docs:samples` and `test:theme`, each supplied the URL of an owned static
 `out/` server and cleaned up by its caller. No existing listener is reused or killed.

@@ -1,20 +1,17 @@
 import assert from 'node:assert/strict';
-import { execFileSync } from 'node:child_process';
-import { createHash } from 'node:crypto';
-import { mkdir, readFile } from 'node:fs/promises';
-import { resolve } from 'node:path';
+import { mkdir } from 'node:fs/promises';
 import { chromium } from 'playwright-core';
 import catalog from '../src/lib/catalog.json' with { type: 'json' };
-import { serveInputArtifact } from './helpers/input-static-server.mjs';
+import { createHomepageSmokeTarget } from './helpers/homepage-smoke-target.mjs';
 
-const revision = execFileSync('git', ['rev-parse', 'HEAD'], { encoding: 'utf8' }).trim();
 const evidence = process.env.YADS_HOMEPAGE_EVIDENCE || '/tmp/yads-homepage-discovery-evidence';
 await mkdir(evidence, { recursive: true });
 const products = catalog.filter(entry => entry.group === 'Components').sort((a, b) => a.name.localeCompare(b.name, 'en'));
 const forms = ['Button', 'Checkbox', 'Field', 'Input', 'Input Group', 'Label', 'Native Select', 'Radio Group', 'Select', 'Slider', 'Switch', 'Textarea'];
 const labels = { all: 'All27', forms: 'Forms12', actions: 'Actions2', 'layout-content': 'Layout & content5', 'tabs-accordions': 'Tabs & accordions2', 'dialogs-popups': 'Dialogs & popups5', feedback: 'Feedback4' };
-const server = await serveInputArtifact('out');
-console.log(JSON.stringify({ revision, artifact: resolve('out'), homepageSha256: createHash('sha256').update(await readFile('out/index.html')).digest('hex'), url: server.url, evidence }));
+const server = await createHomepageSmokeTarget();
+const revision = server.expectedRevision ?? `preview-${server.homepageSha256.slice(0, 12)}`;
+console.log(JSON.stringify({ ...server, evidence }));
 let browser;
 try {
   browser = await chromium.launch({ channel: 'chrome' });
