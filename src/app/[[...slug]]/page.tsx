@@ -1,3 +1,5 @@
+import { AlertDialogShowcase } from '@/components/alert-dialog-showcase';
+import { ProgressShowcase } from '@/components/progress-showcase';
 import { AccordionShowcase } from '@/components/accordion-showcase';
 import type { Metadata } from 'next';
 import catalog from '@/lib/catalog.json';
@@ -18,9 +20,12 @@ import { SelectShowcase } from '@/components/select-showcase';
 import { NativeSelectShowcase } from '@/components/native-select-showcase';
 import { TabsShowcase } from '@/components/tabs-showcase';
 import { TextareaShowcase } from '@/components/textarea-showcase';
+import { PopoverShowcase } from '@/components/popover-showcase';
 import { TooltipShowcase } from '@/components/tooltip-showcase';
 
 const showcases = new Map([
+  ['alert-dialog', <AlertDialogShowcase key="alert-dialog" />],
+  ['progress', <ProgressShowcase key="progress" />],
   ['accordion', <AccordionShowcase key="accordion" />],
   ['button', <ButtonShowcase key="button" />],
   ['card', <CardShowcase key="card" />],
@@ -38,6 +43,7 @@ const showcases = new Map([
   ['native-select', <NativeSelectShowcase key="native-select" />],
   ['textarea', <TextareaShowcase key="textarea" />],
   ['tabs', <TabsShowcase key="tabs" />],
+  ['popover', <PopoverShowcase key="popover" />],
   ['tooltip', <TooltipShowcase key="tooltip" />],
 ]);
 

@@ -1,0 +1,69 @@
+import { useCallback, useId, useRef, useState } from 'react';
+import { Button } from '@/components/ui/yads-button';
+import { Input } from '@/components/ui/yads-input';
+import { Field, FieldLabel } from '@/components/ui/yads-field';
+import { Popover, PopoverTrigger, PopoverContent, type PopoverProps } from '@/components/ui/yads-popover';
+
+function ThemedControls() {
+  const id = useId();
+  return <div data-controls style={{ display: 'grid', gap: '1rem' }}>
+    <Field><FieldLabel htmlFor={id}>Theme value</FieldLabel><Input id={id} defaultValue="Local" /></Field>
+    <Button type="button" variant="outline">Theme action</Button>
+  </div>;
+}
+
+function ScopePanel({ label }: { label: string }) {
+  return <Popover><PopoverTrigger>{label}</PopoverTrigger><PopoverContent aria-label={label}><ThemedControls /></PopoverContent></Popover>;
+}
+
+export default function PopoverContract() {
+  const ref = useRef<HTMLButtonElement>(null);
+  const contentRef = useRef<HTMLDivElement>(null);
+  const inputRef = useRef<HTMLInputElement>(null);
+  const [events, setEvents] = useState<string[]>([]);
+  const [mounted, setMounted] = useState(true);
+  const [open, setOpen] = useState(false);
+  const [modal, setModal] = useState(false);
+  const [showForce, setShowForce] = useState(false);
+  const [prevent, setPrevent] = useState(false);
+  const callbackRef = useCallback((node: HTMLButtonElement | null) => {
+    if (!node) return;
+    node.dataset.callbackRef = 'attached';
+    return () => setEvents(events => [...events, 'callback-cleanup']);
+  }, []);
+  const rootProps: PopoverProps = { open, onOpenChange: setOpen, modal };
+  return <section aria-label="Popover contract" style={{ display: 'grid', gap: '1rem', justifyItems: 'start' }}>
+    <Button type="button" onClick={() => ref.current?.focus()}>Focus forwarded ref</Button>
+    <label><input type="checkbox" checked={modal} onChange={event => setModal(event.target.checked)} /> Modal behavior</label>
+    <label><input type="checkbox" checked={prevent} onChange={event => setPrevent(event.target.checked)} /> Prevent dismissal</label>
+    <Popover {...rootProps}>
+      <PopoverTrigger asChild ref={ref} data-contract="trigger" onFocus={() => setEvents(events => [...events, 'focused'])} onBlur={() => setEvents(events => [...events, 'blurred'])} onClick={() => setEvents(events => [...events, 'clicked'])}>
+        <Button type="button" variant="outline" ref={node => { if (node) node.dataset.childRef = node.tagName; }}>Native action</Button>
+      </PopoverTrigger>
+      <PopoverContent asChild ref={contentRef} aria-label="Contract editor" data-contract="content"
+        onOpenAutoFocus={event => { event.preventDefault(); inputRef.current?.focus(); setEvents(events => [...events, 'open-focus']); }}
+        onCloseAutoFocus={() => setEvents(events => [...events, 'close-focus'])}
+        onEscapeKeyDown={event => { setEvents(events => [...events, 'escaped']); if (prevent) event.preventDefault(); }}
+        onPointerDownOutside={event => { setEvents(events => [...events, 'outside']); if (prevent) event.preventDefault(); }}
+        onFocusOutside={() => setEvents(events => [...events, 'focus-outside'])}>
+        <div data-content-child ref={node => { if (node) node.dataset.contentChildRef = node.tagName; }}>
+          <label htmlFor="contract-value">Contract value</label><Input id="contract-value" ref={inputRef} defaultValue="Editable" />
+          <Button type="button" onClick={() => { setEvents(events => [...events, `content-ref:${contentRef.current?.tagName}`]); setOpen(false); }}>Close editor</Button>
+        </div>
+      </PopoverContent>
+    </Popover>
+    <Button type="button" style={{ position: 'fixed', bottom: 8, left: 8 }} data-outside onClick={() => setEvents(events => [...events, 'outside-clicked'])}>Outside destination</Button>
+    <p data-events>{events.join(', ')}</p>
+    <div className="dark" data-scoped><ScopePanel label="Scoped dark" /><div data-normal><ThemedControls /></div></div>
+    <div className="dark"><div className="light" data-island><ScopePanel label="Scoped light" /><div data-normal><ThemedControls /></div><div className="dark" data-nested><ScopePanel label="Nested dark" /><div data-normal><ThemedControls /></div></div></div></div>
+    <div className="light"><div data-theme="dark" data-explicit><ScopePanel label="Data theme" /><div data-normal><ThemedControls /></div></div></div>
+    <Popover defaultOpen><PopoverTrigger>Initially open</PopoverTrigger><PopoverContent aria-label="Initial panel" data-initial>Initial uncontrolled panel.</PopoverContent></Popover>
+    <Popover><PopoverTrigger disabled>Disabled action</PopoverTrigger><PopoverContent aria-label="Unavailable">Unavailable editor.</PopoverContent></Popover>
+    <Button type="button" onClick={() => setMounted(value => !value)}>Toggle callback trigger</Button>
+    {mounted && <Popover><PopoverTrigger ref={callbackRef}>Callback action</PopoverTrigger><PopoverContent aria-label="Callback">Callback ref panel.</PopoverContent></Popover>}
+    <Popover><PopoverTrigger data-collision style={{ position: 'fixed', right: 8, top: 8 }}>Edge</PopoverTrigger><PopoverContent side="top" align="end" aria-label="Edge notes">A panel near the viewport edge with an unbroken token: abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz.</PopoverContent></Popover>
+    <Popover><PopoverTrigger>Long panel</PopoverTrigger><PopoverContent aria-label="Long panel"><Button type="button">First action</Button><div style={{ height: '1800px' }}>Tall scrollable content</div><Button type="button">Last action</Button></PopoverContent></Popover>
+    <Button type="button" onClick={() => setShowForce(true)}>Mount closed content</Button>
+    {showForce && <Popover><PopoverTrigger>Force mounted</PopoverTrigger><PopoverContent forceMount aria-label="Force mounted" style={{ display: 'none' }}>Consumer hides closed force-mounted content.</PopoverContent></Popover>}
+  </section>;
+}

@@ -5,6 +5,7 @@
   --yads-input-muted: #565c4b;
   --yads-input-ring: #121212;
   --yads-input-error: #aa2222;
+  color-scheme: light;
   display: block;
   box-sizing: border-box;
   width: 100%;
@@ -17,14 +18,17 @@
   color: var(--yads-input-foreground);
   font: 400 1rem/1.5 'JetBrains Mono Variable', monospace;
 }
-:global(.dark) .input {
-  --yads-input-background: #20221d;
-  --yads-input-foreground: #eeeee2;
-  --yads-input-border: #969c87;
-  --yads-input-muted: #b2b5a4;
-  --yads-input-ring: #ffe97a;
-  --yads-input-error: #ffaaa3;
-  color-scheme: dark;
+/* Theme scopes stop at nested explicit themes; standalone remains light. */
+@scope (:global(.dark:not([data-theme="light"])), :global([data-theme="dark"])) to (:global(.light:not(.dark):not([data-theme="dark"])), :global([data-theme="light"])) {
+  .input {
+    --yads-input-background: #20221d;
+    --yads-input-foreground: #eeeee2;
+    --yads-input-border: #969c87;
+    --yads-input-muted: #b2b5a4;
+    --yads-input-ring: #ffe97a;
+    --yads-input-error: #ffaaa3;
+    color-scheme: dark;
+  }
 }
 .input::placeholder { color: var(--yads-input-muted); opacity: 1; }
 .input:focus-visible { outline: 2px solid var(--yads-input-ring); outline-offset: 2px; }

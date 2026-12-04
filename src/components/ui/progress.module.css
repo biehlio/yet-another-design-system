@@ -1,0 +1,36 @@
+.progress {
+  --yads-progress-track: #d8dccd;
+  --yads-progress-fill: #121212;
+  position: relative;
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  height: .5rem;
+  overflow: hidden;
+  border-radius: 0;
+  background: var(--yads-progress-track);
+  color: var(--yads-progress-fill);
+  font: 400 1rem/1.5 'JetBrains Mono Variable', monospace;
+}
+:global(.dark) .progress {
+  --yads-progress-track: #565c4b;
+  --yads-progress-fill: #eeeee2;
+  color-scheme: dark;
+}
+.indicator {
+  height: 100%;
+  background: var(--yads-progress-fill);
+  transition: width 200ms ease;
+}
+.indicator[data-state="indeterminate"] {
+  width: 35%;
+  animation: yads-progress-indeterminate 1.5s ease-in-out infinite;
+}
+@keyframes yads-progress-indeterminate {
+  from { transform: translateX(-100%); }
+  to { transform: translateX(286%); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .indicator { transition: none; }
+  .indicator[data-state="indeterminate"] { animation: none; transform: translateX(93%); }
+}

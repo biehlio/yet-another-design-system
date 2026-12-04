@@ -11,6 +11,11 @@
   },
   {
     "group": "Components",
+    "name": "Alert Dialog",
+    "slug": "alert-dialog"
+  },
+  {
+    "group": "Components",
     "name": "Button",
     "slug": "button"
   },
@@ -51,6 +56,11 @@
   },
   {
     "group": "Components",
+    "name": "Progress",
+    "slug": "progress"
+  },
+  {
+    "group": "Components",
     "name": "Radio Group",
     "slug": "radio-group"
   },
@@ -88,6 +98,11 @@
     "group": "Components",
     "name": "Tabs",
     "slug": "tabs"
+  },
+  {
+    "group": "Components",
+    "name": "Popover",
+    "slug": "popover"
   },
   {
     "group": "Components",
