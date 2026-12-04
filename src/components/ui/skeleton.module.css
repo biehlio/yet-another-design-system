@@ -1,0 +1,21 @@
+.skeleton {
+  --yads-skeleton-background: #d8dccd;
+  display: block;
+  box-sizing: border-box;
+  min-width: 0;
+  flex-shrink: 0;
+  border-radius: 0;
+  background: var(--yads-skeleton-background);
+  animation: yads-skeleton-pulse 2s ease-in-out infinite;
+}
+/* Stop dark styling at the nearest explicit light boundary. */
+@scope (:global(.dark:not([data-theme="light"])), :global([data-theme="dark"])) to (:global(.light:not(.dark):not([data-theme="dark"])), :global([data-theme="light"])) {
+  .skeleton { --yads-skeleton-background: #565c4b; }
+}
+@keyframes yads-skeleton-pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: .5; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .skeleton { animation: none; }
+}

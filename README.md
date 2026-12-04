@@ -288,3 +288,16 @@ no Tailwind, reset, site styles or theme provider and respects reduced motion.
 See [Progress verification](docs/progress-documentation.md). After building, run
 `pnpm test:progress`, `pnpm test:progress:registry` and
 `pnpm test:progress:storybook`.
+
+## Skeleton
+
+`/skeleton/` uses the Input-standard documentation shell with a manual
+loading-to-content playground, composed placeholders, complete clipboard modules,
+scoped CSS customization, accessibility and API reference. Skeleton is an empty,
+noninteractive decorative div with consumer-defined dimensions, square nearest
+light/dark themes and reduced-motion support. The containing region owns loading
+state, aria-busy and status; Skeleton installs no font or package dependency.
+
+See [Skeleton verification](docs/skeleton-documentation.md). After building, run
+`pnpm test:skeleton`, `pnpm test:skeleton:registry` and
+`pnpm test:skeleton:storybook`.
