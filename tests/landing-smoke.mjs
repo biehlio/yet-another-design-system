@@ -42,8 +42,13 @@ try {
   const directory = page.getByRole('navigation', { name: 'Component directory', exact: true });
   const filters = page.getByRole('group', { name: 'Filter components by purpose' });
   const all = filters.getByRole('button', { name: 'All 27', exact: true });
+  const search = page.getByRole('searchbox', { name: 'Search components', exact: true });
+  const clear = page.getByRole('button', { name: 'Clear filters', exact: true });
+  const status = page.locator('#components').getByRole('status');
+  const empty = page.getByText(/^No components match these filters\./);
 
   async function checkResults(names) {
+    assert.equal(await status.innerText(), `${names.length} ${names.length === 1 ? 'component' : 'components'}`);
     const links = directory.getByRole('link');
     assert.deepEqual(await links.locator('span.font-medium > span:first-child').allTextContents(), names);
     const hrefs = await links.evaluateAll(links => links.map(link => link.getAttribute('href')));
@@ -69,6 +74,129 @@ try {
       }
     }
     if (page.viewportSize().width === 320) assert.ok(new Set(boxes.map(box => box.top)).size > 1, 'Mobile categories wrap into visible rows');
+  }
+
+  async function checkSearch(theme, width) {
+    const originalUrl = page.url();
+    await clear.click();
+    assert.equal(await search.inputValue(), '');
+    assert.equal(await all.getAttribute('aria-pressed'), 'true');
+    assert.equal(await page.locator('#components [role=status]').count(), 1, 'One count status, not a live results list');
+    assert.equal(await status.getAttribute('aria-live'), 'polite');
+    assert.equal(await status.getAttribute('aria-atomic'), 'true');
+    assert.equal(await directory.getAttribute('aria-live'), null);
+    const label = page.locator('label[for=homepage-component-search]');
+    assert.ok(await label.isVisible(), 'Search has a visible native label');
+    await label.click();
+    assert.ok(await search.evaluate(el => el === document.activeElement), 'Native label focuses search');
+    await page.keyboard.press('Home');
+    assert.equal(await search.evaluate(el => getComputedStyle(el).outlineWidth), '2px');
+    await search.pressSequentially('iNpUt');
+    await checkResults(['Input', 'Input Group']);
+    assert.ok(await search.evaluate(el => el === document.activeElement));
+    assert.equal(await search.inputValue(), 'iNpUt', 'Typing with an existing fragment must not reset the query');
+    // Case-only changes with the same count do not mutate/reannounce the status.
+    await status.evaluate(el => {
+      window.homepageStatusMutations = 0;
+      window.homepageStatusObserver = new MutationObserver(records => { window.homepageStatusMutations += records.length; });
+      window.homepageStatusObserver.observe(el, { childList: true, subtree: true, characterData: true });
+    });
+    await search.fill('INPUT');
+    await page.evaluate(() => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve))));
+    assert.equal(await page.evaluate(() => window.homepageStatusMutations), 0, 'Unchanged counts are not announced again');
+    await page.evaluate(() => window.homepageStatusObserver.disconnect());
+    await filters.getByRole('button', { name: 'Actions 2', exact: true }).click();
+    await checkResults([]);
+    await all.click();
+    await checkResults(['Input', 'Input Group']);
+    assert.equal(await search.inputValue(), 'INPUT', 'All removes only the category restriction');
+
+    const cases = [
+      ['Forms', 12, 'tExT', ['Input', 'Textarea']],
+      ['Actions', 2, 'TRIGGER', ['Button', 'Dropdown Menu']],
+      ['Layout & content', 5, 'content', ['Card', 'Separator']],
+      ['Tabs & accordions', 2, 'CONTENT', ['Accordion', 'Tabs']],
+      ['Dialogs & popups', 5, 'focus', ['Dialog', 'Tooltip']],
+      ['Feedback', 4, 'STATUS', ['Badge']],
+      ['All', 27, 'choose', ['Checkbox', 'Native Select', 'Radio Group', 'Select']],
+      ['All', 27, 'content', ['Accordion', 'Card', 'Popover', 'Separator', 'Skeleton', 'Tabs']],
+    ];
+    for (const [name, count, query, expected] of cases) {
+      await search.fill(query);
+      assert.ok(await search.evaluate(el => el === document.activeElement), 'Search focus stays on search');
+      const button = filters.getByRole('button', { name: `${name} ${count}`, exact: true });
+      await button.focus();
+      await page.keyboard.press('Enter');
+      await checkResults(expected);
+      assert.equal(await search.inputValue(), query, 'Changing category retains the query');
+      assert.ok(await button.evaluate(el => el === document.activeElement), 'Category focus stays on its button');
+      assert.deepEqual(await filters.getByRole('button').allTextContents(), memberships.map(([label, entries]) => `${label}${entries.length}`));
+    }
+    for (const [query, categories] of [['Button', ['Forms 12', 'Actions 2']], ['Dropdown Menu', ['Actions 2', 'Dialogs & popups 5']], ['Badge', ['Feedback 4', 'Layout & content 5']]]) {
+      await search.fill(query);
+      for (const category of ['All 27', ...categories]) {
+        await filters.getByRole('button', { name: category, exact: true }).click();
+        await checkResults([query]);
+      }
+    }
+    await search.fill('   ');
+    await all.click();
+    await checkResults(products.map(product => product.name));
+    await filters.getByRole('button', { name: 'Forms 12', exact: true }).click();
+    await checkResults(memberships[1][1]);
+    assert.equal(await search.inputValue(), '   ', 'Whitespace-only queries behave as no search without rewriting input');
+    await search.fill('  iNpUt  ');
+    await checkResults(['Input', 'Input Group']);
+    await page.locator('#components').evaluate(el => el.scrollIntoView({ block: 'start' }));
+    await page.screenshot({ path: `${evidence}/slice68-after-${revision}-${theme.toLowerCase()}-${width}-search.png` });
+    await checkFilterLayout();
+    const searchBox = await search.boundingBox();
+    assert.ok(searchBox.x >= 4 && searchBox.x + searchBox.width <= width - 4 && searchBox.height >= 44, 'Search/focus ring fits the viewport');
+    await filters.getByRole('button', { name: 'Feedback 4', exact: true }).click();
+    await search.fill('zz-no-match-'.repeat(12));
+    await checkResults([]);
+    await empty.waitFor();
+    assert.equal(await search.inputValue(), 'zz-no-match-'.repeat(12));
+    assert.equal(await filters.getByRole('button', { name: 'Feedback 4', exact: true }).getAttribute('aria-pressed'), 'true');
+    assert.equal(await clear.count(), 1, 'One persistent reset is offered in empty and nonempty states');
+    await page.locator('#components').evaluate(el => el.scrollIntoView({ block: 'start' }));
+    await page.screenshot({ path: `${evidence}/slice68-after-${revision}-${theme.toLowerCase()}-${width}-empty.png` });
+    assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), 'Empty state and long query fit');
+    await clear.focus();
+    await page.keyboard.press('Enter');
+    await checkResults(products.map(product => product.name));
+    assert.equal(await search.inputValue(), '');
+    assert.equal(await all.getAttribute('aria-pressed'), 'true');
+    assert.equal(await empty.count(), 0);
+    assert.ok(await clear.evaluate(el => el === document.activeElement), 'Reset keeps focus on the persistent reset control');
+    assert.equal(await clear.evaluate(el => getComputedStyle(el).outlineWidth), '2px');
+    assert.equal(page.url(), originalUrl, 'Local search, category changes and reset do not change URL state in #68');
+    await search.focus();
+    await page.keyboard.press('Tab');
+    assert.ok(await all.evaluate(el => el === document.activeElement), 'Search precedes categories in keyboard order');
+
+    // Only actual fragment navigation reveals a target; an existing hash must not reset ordinary edits.
+    for (const slug of ['button', 'card', 'switch']) {
+      await page.evaluate(() => { window.location.hash = 'components'; });
+      await filters.getByRole('button', { name: 'Feedback 4', exact: true }).click();
+      await search.fill('zz-no-match');
+      await page.evaluate(slug => { window.location.hash = slug; }, slug);
+      await page.waitForFunction(slug => {
+        const box = document.getElementById(slug)?.getBoundingClientRect();
+        return box && box.top >= 64 && box.top < innerHeight;
+      }, slug);
+      assert.equal(await search.inputValue(), '', 'Fragment navigation clears a query that excluded its target');
+      assert.equal(await all.getAttribute('aria-pressed'), 'true');
+      await filters.getByRole('button', { name: 'Forms 12', exact: true }).click();
+      await search.pressSequentially('input');
+      await checkResults(['Input', 'Input Group']);
+      assert.equal(await search.inputValue(), 'input', 'Typing does not repeatedly reset against the existing fragment');
+      assert.equal(new URL(page.url()).hash, `#${slug}`);
+      await page.evaluate(() => { window.location.hash = 'components'; });
+      await checkResults(['Input', 'Input Group']);
+      assert.equal(await search.inputValue(), 'input', 'Directory navigation does not clear restrictions');
+    }
+    await clear.click();
   }
 
   for (const theme of ['Light', 'Dark']) {
@@ -104,7 +232,7 @@ try {
     assert.equal(await all.getAttribute('aria-pressed'), 'true');
     await checkResults(products.map(product => product.name));
     assert.deepEqual(await filters.getByRole('button').allTextContents(), memberships.map(([name, members]) => `${name}${members.length}`));
-    assert.equal(await page.locator('#components [role=tab], #components [role=tabpanel], #components input').count(), 0, 'Category browsing is buttons, not tabs or search');
+    assert.equal(await page.locator('#components [role=tab], #components [role=tabpanel]').count(), 0, 'Category browsing is buttons, not tabs');
     await page.getByRole('link', { name: 'View components', exact: true }).click();
     assert.equal(new URL(page.url()).hash, '#components');
     assert.ok(await page.locator('#components').evaluate(el => el.getBoundingClientRect().top >= 0));
@@ -136,6 +264,7 @@ try {
     await page.waitForFunction(() => document.querySelector('#card')?.getBoundingClientRect().top >= 0 && document.querySelector('#card')?.getBoundingClientRect().top < innerHeight);
     assert.equal(await all.getAttribute('aria-pressed'), 'true');
     await checkResults(products.map(product => product.name));
+    await checkSearch(theme, 1440);
 
     for (const width of [1440, 1024, 768, 390, 320]) {
       await page.setViewportSize({ width, height: 900 });
@@ -143,11 +272,11 @@ try {
       await checkFilterLayout();
       assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `No horizontal overflow at ${theme}/${width}`);
       await page.evaluate(() => window.scrollTo(0, 0));
-      await page.screenshot({ path: `${evidence}/after-${revision}-${theme.toLowerCase()}-${width}-hero.png` });
+      await page.screenshot({ path: `${evidence}/slice68-after-${revision}-${theme.toLowerCase()}-${width}-hero.png` });
       await page.locator('#components').evaluate(el => el.scrollIntoView({ block: 'start' }));
-      await page.screenshot({ path: `${evidence}/after-${revision}-${theme.toLowerCase()}-${width}-directory.png` });
+      await page.screenshot({ path: `${evidence}/slice68-after-${revision}-${theme.toLowerCase()}-${width}-directory.png` });
       await page.evaluate(() => window.scrollTo(0, 0));
-      await page.screenshot({ path: `${evidence}/after-${revision}-${theme.toLowerCase()}-${width}-full.png`, fullPage: true });
+      await page.screenshot({ path: `${evidence}/slice68-after-${revision}-${theme.toLowerCase()}-${width}-full.png`, fullPage: true });
       for (const link of await directory.getByRole('link').all()) {
         assert.ok(await link.evaluate(el => {
           const box = el.getBoundingClientRect();
@@ -164,9 +293,10 @@ try {
           assert.ok(await button.evaluate(el => el === document.activeElement));
           assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
           await filters.evaluate(el => el.scrollIntoView({ block: 'start' }));
-          await page.screenshot({ path: `${evidence}/after-${revision}-${theme.toLowerCase()}-320-${name.split(' ')[0].toLowerCase()}.png` });
+          await page.screenshot({ path: `${evidence}/slice68-after-${revision}-${theme.toLowerCase()}-320-${name.split(' ')[0].toLowerCase()}.png` });
         }
         await all.click();
+        await checkSearch(theme, width);
       }
     }
     for (const slug of ['button', 'card', 'switch']) {
@@ -220,7 +350,7 @@ try {
     }
   }
   assert.deepEqual(errors, []);
-  console.log(`Passed at ${revision}: static All inventory, all 27 destination reloads/pins, exact category memberships/counts/overlaps/A–Z, keyboard/focus/anchors, hero/demo, separate Colors, mobile navigation and light/dark 1440/1024/768/390/320 layouts.`);
+  console.log(`Passed at ${revision}: static All inventory, all 27 destination reloads/pins, exact category memberships/counts/overlaps/A–Z, case-insensitive name/purpose search, whitespace, fixed/matching counts, All/query retention, reset/empty state, polite nonredundant status, keyboard/focus/fragment-only resets, hero/demo, separate Colors, mobile navigation and light/dark 1440/1024/768/390/320 layouts.`);
 } finally {
   await browser?.close();
   await server.close();

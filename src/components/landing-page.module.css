@@ -9,6 +9,9 @@
 .intro { animation: enter .45s ease-out both; }
 .demo { display: flex; justify-content: flex-end; animation: enter .55s ease-out both; }
 .directory { grid-column: 1 / -1; min-width: 0; scroll-margin-top: 6rem; }
+.search { max-width: 28rem; margin-top: 1.5rem; }
+.resultControls { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem 1rem; margin-bottom: 1.5rem; }
+.emptyState { border-top: 1px solid hsl(var(--border)); padding: 1.5rem 0; line-height: 1.75; }
 .filters { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1.5rem 0; }
 .filter {
   display: inline-flex;

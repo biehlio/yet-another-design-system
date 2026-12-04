@@ -74,3 +74,8 @@ export const homepageComponents = buildHomepageComponents(catalog, homepageMetad
 export function componentsInCategory(category: HomepageCategory) {
   return homepageComponents.filter(component => category === 'all' || component.categories.some(id => id === category));
 }
+
+export function searchHomepageComponents(category: HomepageCategory, query: string) {
+  const text = query.trim().toLowerCase();
+  return componentsInCategory(category).filter(component => component.name.toLowerCase().includes(text) || component.purpose.toLowerCase().includes(text));
+}
