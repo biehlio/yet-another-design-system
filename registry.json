@@ -2,7 +2,17 @@
   "$schema": "https://ui.shadcn.com/schema/registry.json",
   "name": "yet-another-design-system",
   "homepage": "https://github.com/biehlio/yet-another-design-system",
-  "items": [
+  "items": [{
+    "name": "alert",
+    "type": "registry:ui",
+    "title": "Alert",
+    "description": "Persistent native inline feedback with optional title, description and decorative icon, default/destructive variants and scoped light/dark styles.",
+    "dependencies": ["@fontsource-variable/jetbrains-mono@5.3.0"],
+    "files": [
+      {"path": "src/components/ui/alert.tsx", "type": "registry:ui", "target": "@ui/yads-alert.tsx"},
+      {"path": "src/components/ui/alert.module.css", "type": "registry:file", "target": "@ui/alert.module.css"}
+    ]
+  },
 {
   "name": "progress",
   "type": "registry:ui",

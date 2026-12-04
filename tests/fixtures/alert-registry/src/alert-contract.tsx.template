@@ -1,0 +1,69 @@
+import { useCallback, useRef, useState } from 'react';
+import { Alert, AlertTitle, AlertDescription, type AlertProps, type AlertTitleProps, type AlertDescriptionProps } from '@/components/ui/yads-alert';
+
+const native: AlertProps = { variant: 'destructive', role: 'status', title: 'Native attributes', 'aria-label': 'Native notice', style: { borderInlineStartWidth: '5px' } };
+const titleProps: AlertTitleProps = { id: 'native-title', title: 'Title attributes' };
+const descriptionProps: AlertDescriptionProps = { id: 'native-description', title: 'Description attributes' };
+// @ts-expect-error Only default and destructive variants are supported.
+const variant: AlertProps = { variant: 'success' };
+// @ts-expect-error Alert is not a form input.
+const disabled: AlertProps = { disabled: true };
+// @ts-expect-error Alert has no modal open state.
+const open: AlertProps = { open: true };
+// @ts-expect-error The wrapper always renders a div.
+const asChild: AlertProps = { asChild: true };
+// @ts-expect-error Icons are children, not an icon prop.
+const icon: AlertProps = { icon: 'check' };
+// @ts-expect-error Title has no variant API.
+const titleVariant: AlertTitleProps = { variant: 'destructive' };
+void [variant, disabled, open, asChild, icon, titleVariant];
+
+function Icon() {
+  return <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" /></svg>;
+}
+
+export default function AlertContract() {
+  const rootRef = useRef<HTMLDivElement>(null);
+  const titleRef = useRef<HTMLDivElement>(null);
+  const descriptionRef = useRef<HTMLDivElement>(null);
+  const [events, setEvents] = useState('');
+  const [attached, setAttached] = useState(true);
+  const callbackRef = useCallback((node: HTMLDivElement | null) => {
+    if (node) node.dataset.callbackRef = node.tagName;
+    return () => setEvents('callback-cleanup');
+  }, []);
+  return <section aria-label="Alert contract">
+    <button type="button" onClick={() => {
+      setEvents([rootRef.current?.tagName, titleRef.current?.tagName, descriptionRef.current?.tagName].join(':'));
+      rootRef.current?.focus();
+    }}>Inspect forwarded refs</button>
+    <Alert {...native} ref={rootRef} tabIndex={-1} className="nativeNotice" data-contract="root" onClick={() => setEvents('clicked')} onPointerDown={() => setEvents('pointer')} aria-describedby="native-description">
+      <AlertTitle {...titleProps} ref={titleRef} className="nativeTitle" onClick={event => { event.stopPropagation(); setEvents('title-click'); }}>Native title</AlertTitle>
+      <AlertDescription {...descriptionProps} ref={descriptionRef} className="nativeDescription" onClick={event => { event.stopPropagation(); setEvents('description-click'); }}>Native description</AlertDescription>
+    </Alert>
+    <button type="button" onClick={() => setAttached(current => !current)}>Toggle callback ref</button>
+    {attached && <Alert aria-label="Callback notice" ref={callbackRef}><AlertTitle>Callback title</AlertTitle></Alert>}
+    <output data-events>{events}</output>
+    <Alert aria-label="Default notice"><AlertTitle>Default assertive role</AlertTitle></Alert>
+    <Alert role="region" aria-label="Non-live notice"><AlertDescription><p>Persistent context.</p><a href="#details">Notice details</a></AlertDescription></Alert>
+    <Alert role={undefined} data-no-role><AlertTitle>No role override</AlertTitle></Alert>
+    <Alert role="status" aria-live="off" aria-atomic="false" aria-label="Explicit live override"><AlertTitle>Application-owned ARIA</AlertTitle></Alert>
+    <form><Alert role="region" aria-label="Form display">Not an input</Alert><button type="button">Form action</button></form>
+    <div className="dark">
+      <Alert role="region" aria-label="Scoped dark"><AlertTitle>Dark</AlertTitle></Alert>
+      <div className="light" data-class-boundary><Alert role="region" aria-label="Class light"><AlertTitle>Light island</AlertTitle></Alert></div>
+      <div data-theme="light" data-live-boundary><Alert role="region" aria-label="Data light"><AlertTitle>Data light island</AlertTitle></Alert>
+        <div className="dark"><Alert role="region" aria-label="Deeper dark"><AlertTitle>Dark again</AlertTitle></Alert></div>
+      </div>
+    </div>
+    <div className="light dark" data-theme="light"><Alert role="region" aria-label="Explicit light wins">Light data beats classes</Alert></div>
+    <div className="light" data-theme="dark"><Alert role="region" aria-label="Explicit dark wins">Dark data beats class</Alert></div>
+    <div className="light dark"><Alert role="region" aria-label="Dark class wins">Dark beats light class</Alert></div>
+    <Alert className="light" role="region" aria-label="Self light">Light on root</Alert>
+    <Alert data-theme="dark" role="region" aria-label="Self dark">Dark on root</Alert>
+    <Alert role="region" aria-label="Long content"><Icon /><AlertTitle>{'LongReviewTitle'.repeat(40)}</AlertTitle><AlertDescription><p>{'UnbrokenReference'.repeat(40)}</p><ul><li>List content wraps.</li></ul></AlertDescription></Alert>
+    <Alert role="region" aria-label="Icon description"><Icon /><AlertDescription>Description without title</AlertDescription></Alert>
+    <Alert role="region" aria-label="Plain text">Plain text without parts</Alert>
+    <p id="details">Details destination</p>
+  </section>;
+}

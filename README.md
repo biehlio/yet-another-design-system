@@ -288,3 +288,16 @@ no Tailwind, reset, site styles or theme provider and respects reduced motion.
 See [Progress verification](docs/progress-documentation.md). After building, run
 `pnpm test:progress`, `pnpm test:progress:registry` and
 `pnpm test:progress:storybook`.
+
+
+## Alert
+
+`/alert/` documents persistent native inline feedback, distinct from Alert Dialog.
+The Input-standard page includes role/variant/content/icon controls, complete
+clipboard modules, native form-result composition, scoped customization and
+accessibility/API guidance. Default role=alert is assertive; override it with
+status for polite feedback or a named region for non-live context. Initial-render
+announcements are not guaranteed. Only default/destructive variants are included.
+
+See [Alert verification](docs/alert-documentation.md). After building, run
+`pnpm test:alert`, `pnpm test:alert:registry` and `pnpm test:alert:storybook`.
