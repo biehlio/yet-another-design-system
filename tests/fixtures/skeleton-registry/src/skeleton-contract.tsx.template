@@ -1,0 +1,54 @@
+import { useCallback, useRef, useState } from 'react';
+import { Skeleton, type SkeletonProps } from '@/components/ui/yads-skeleton';
+
+const native: SkeletonProps = { title: 'Decorative shape', id: 'native-shape', style: { width: 120, height: 24 } };
+// @ts-expect-error Skeleton is an empty placeholder.
+const children: SkeletonProps = { children: 'incorrect' };
+// @ts-expect-error Skeleton has no loading lifecycle API.
+const loading: SkeletonProps = { loading: true };
+// @ts-expect-error Skeleton has no text sizing API.
+const text: SkeletonProps = { text: 'incorrect' };
+// @ts-expect-error Skeleton cannot be interactive.
+const tabIndex: SkeletonProps = { tabIndex: 0 };
+// @ts-expect-error Skeleton cannot announce itself.
+const role: SkeletonProps = { role: 'status' };
+// @ts-expect-error Skeleton is always hidden from accessibility APIs.
+const hidden: SkeletonProps = { 'aria-hidden': false };
+// @ts-expect-error Skeleton is always inert.
+const inert: SkeletonProps = { inert: false };
+// @ts-expect-error Skeleton has no editable content.
+const contentEditable: SkeletonProps = { contentEditable: true };
+// @ts-expect-error Skeleton has no live-region API.
+const live: SkeletonProps = { 'aria-live': 'polite' };
+// @ts-expect-error Skeleton has no HTML content API.
+const html: SkeletonProps = { dangerouslySetInnerHTML: { __html: 'incorrect' } };
+void [children, loading, text, tabIndex, role, hidden, inert, contentEditable, live, html];
+
+export default function SkeletonContract() {
+  const ref = useRef<HTMLDivElement>(null);
+  const [events, setEvents] = useState('');
+  const [attached, setAttached] = useState(true);
+  const [dark, setDark] = useState(false);
+  const callbackRef = useCallback((node: HTMLDivElement | null) => {
+    if (node) node.dataset.callbackRef = node.tagName;
+    return () => setEvents('callback-cleanup');
+  }, []);
+  return <section aria-label="Skeleton contract">
+    <button type="button" onClick={() => setEvents(`ref:${ref.current?.tagName}:${ref.current?.getAttribute('data-contract')}`)}>Inspect forwarded ref</button>
+    <Skeleton {...native} ref={ref} className="nativeSkeleton" data-contract="root" onClick={() => setEvents('clicked')} onPointerDown={() => setEvents('pointer')} />
+    <button type="button" onClick={() => setAttached(current => !current)}>Toggle callback ref</button>
+    {attached && <Skeleton data-callback style={{ width: 80, height: 16 }} ref={callbackRef} />}
+    <p data-events>{events}</p>
+    <form><Skeleton style={{ width: 100, height: 16 }} /><button>Submit locally</button></form>
+    <div className="dark"><Skeleton data-theme-probe="outer-dark" style={{ width: 100, height: 16 }} />
+      <div className="light"><Skeleton data-theme-probe="inner-light" style={{ width: 100, height: 16 }} />
+        <div data-theme="dark"><Skeleton data-theme-probe="inner-dark" style={{ width: 100, height: 16 }} /></div>
+      </div>
+      <div className="dark" data-theme="light"><Skeleton data-theme-probe="attribute-light" style={{ width: 100, height: 16 }} /></div>
+    </div>
+    <div className="light" data-theme="dark"><Skeleton data-theme-probe="attribute-dark" style={{ width: 100, height: 16 }} /></div>
+    <button type="button" onClick={() => setDark(current => !current)}>Toggle nested theme</button>
+    <div data-theme={dark ? 'dark' : 'light'}><Skeleton data-theme-probe="live" style={{ width: 100, height: 16 }} /></div>
+    <Skeleton data-unsized />
+  </section>;
+}

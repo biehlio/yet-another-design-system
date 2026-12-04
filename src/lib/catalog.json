@@ -66,6 +66,11 @@
   },
   {
     "group": "Components",
+    "name": "Skeleton",
+    "slug": "skeleton"
+  },
+  {
+    "group": "Components",
     "name": "Progress",
     "slug": "progress"
   },

@@ -301,3 +301,16 @@ announcements are not guaranteed. Only default/destructive variants are included
 
 See [Alert verification](docs/alert-documentation.md). After building, run
 `pnpm test:alert`, `pnpm test:alert:registry` and `pnpm test:alert:storybook`.
+
+## Skeleton
+
+`/skeleton/` uses the Input-standard documentation shell with a manual
+loading-to-content playground, composed placeholders, complete clipboard modules,
+scoped CSS customization, accessibility and API reference. Skeleton is an empty,
+noninteractive decorative div with consumer-defined dimensions, square nearest
+light/dark themes and reduced-motion support. The containing region owns loading
+state, aria-busy and status; Skeleton installs no font or package dependency.
+
+See [Skeleton verification](docs/skeleton-documentation.md). After building, run
+`pnpm test:skeleton`, `pnpm test:skeleton:registry` and
+`pnpm test:skeleton:storybook`.

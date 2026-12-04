@@ -1,0 +1,5 @@
+/* Intentionally no Tailwind, reset, global variables, font or site styles. */
+body { margin: 1rem; }
+main { display: grid; gap: 2rem; }
+main > section { min-width: 0; }
+output { overflow-wrap: anywhere; }
