@@ -1,0 +1,66 @@
+.badge {
+  --yads-badge-ink: #121212;
+  --yads-badge-paper: #f7f7ef;
+  --yads-badge-muted: #d8dccd;
+  --yads-badge-border: #727a60;
+  --yads-badge-danger: #aa2222;
+  --yads-badge-on-danger: #fff;
+  --yads-badge-focus: #121212;
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  gap: .375rem;
+  max-width: 100%;
+  min-width: 0;
+  padding: .125rem .5rem;
+  border: 1px solid transparent;
+  border-radius: 0;
+  font: 500 .75rem/1.5 'JetBrains Mono Variable', monospace;
+  vertical-align: middle;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  text-decoration: none;
+  color-scheme: light;
+}
+/* Scope proximity selects the nearest explicit theme, including live/nested boundaries. */
+@scope (:global(.dark)) {
+  :scope.badge, .badge {
+    --yads-badge-ink: #eeeee2;
+    --yads-badge-paper: #20221d;
+    --yads-badge-muted: #414638;
+    --yads-badge-border: #969c87;
+    --yads-badge-danger: #ffaaa3;
+    --yads-badge-on-danger: #121212;
+    --yads-badge-focus: #ffe97a;
+    color-scheme: dark;
+  }
+}
+@scope (:global(.light)) {
+  :scope.badge, .badge {
+    --yads-badge-ink: #121212;
+    --yads-badge-paper: #f7f7ef;
+    --yads-badge-muted: #d8dccd;
+    --yads-badge-border: #727a60;
+    --yads-badge-danger: #aa2222;
+    --yads-badge-on-danger: #fff;
+    --yads-badge-focus: #121212;
+    color-scheme: light;
+  }
+}
+.default { background: var(--yads-badge-ink); color: var(--yads-badge-paper); }
+.secondary { background: var(--yads-badge-muted); color: var(--yads-badge-ink); }
+.destructive { background: var(--yads-badge-danger); color: var(--yads-badge-on-danger); }
+.outline { background: var(--yads-badge-paper); color: var(--yads-badge-ink); border-color: var(--yads-badge-border); }
+.badge > svg { width: .875rem; height: .875rem; flex: none; }
+a.badge[href] { text-decoration: underline; text-underline-offset: .15em; }
+a.badge[href]:hover { text-decoration-thickness: 2px; }
+.badge:focus-visible {
+  outline: 2px solid var(--yads-badge-focus);
+  outline-offset: 2px;
+  /* Two contrasting bands keep focus visible on consumer-owned backgrounds. */
+  box-shadow: 0 0 0 2px var(--yads-badge-paper);
+}
+@media (forced-colors: active) {
+  .badge { border-color: CanvasText; }
+  .badge:focus-visible { outline-color: Highlight; }
+}

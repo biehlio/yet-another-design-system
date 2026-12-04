@@ -1,0 +1,63 @@
+import { Component, Fragment, useCallback, useRef, useState, type ReactNode } from 'react';
+import { Badge, type BadgeProps, type BadgeVariant } from '@/components/ui/yads-badge';
+
+const native: BadgeProps = { title: 'Native attributes', id: 'native-badge', style: { padding: '6px' }, onMouseEnter: event => { const node: HTMLElement = event.currentTarget; void node; } };
+const variant: BadgeVariant = 'outline';
+// @ts-expect-error Badge is not a form control.
+const disabled: BadgeProps = { disabled: true };
+// @ts-expect-error Anchor-specific props belong on the child.
+const href: BadgeProps = { href: '#destination' };
+// @ts-expect-error Badge has no size API.
+const size: BadgeProps = { size: 'large' };
+// @ts-expect-error Only the four documented variants are supported.
+const invalidVariant: BadgeProps = { variant: 'success' };
+void [disabled, href, size, invalidVariant];
+
+class InvalidChildBoundary extends Component<{ children: ReactNode; name: string }, { failed: boolean }> {
+  state = { failed: false };
+  static getDerivedStateFromError() { return { failed: true }; }
+  render() { return this.state.failed ? <p>Rejected {this.props.name}</p> : this.props.children; }
+}
+
+function CustomLink() { return <a href="#bad">Custom link</a>; }
+
+export default function BadgeContract() {
+  const ref = useRef<HTMLElement>(null);
+  const spanRef = useRef<HTMLSpanElement>(null);
+  const linkRef = useRef<HTMLElement>(null);
+  const childRef = useRef<HTMLAnchorElement>(null);
+  const [events, setEvents] = useState('');
+  const [attached, setAttached] = useState(true);
+  const callbackRef = useCallback((node: HTMLElement | null) => {
+    if (node) node.dataset.callbackRef = node.tagName;
+    return () => setEvents('callback-cleanup');
+  }, []);
+  return <section aria-label="Badge contract">
+    <button type="button" onClick={() => setEvents(`ref:${ref.current?.tagName}:${ref.current?.dataset.contract}`)}>Inspect forwarded ref</button>
+    <Badge {...native} ref={ref} className="nativeBadge" data-contract="root" onClick={() => setEvents('clicked')} onPointerDown={() => setEvents('pointer')}>Native badge</Badge>
+    <Badge ref={spanRef}>Span-typed ref</Badge>
+    <button type="button" onClick={() => setAttached(current => !current)}>Toggle callback ref</button>
+    {attached && <><Badge ref={callbackRef}>Callback badge</Badge><Badge asChild ref={callbackRef}><a href="#contract-destination">Callback link</a></Badge></>}
+    <p data-events>{events}</p>
+    <form><Badge>Form display</Badge></form>
+    <div className="dark"><Badge>Scoped dark</Badge><div className="light"><Badge>Nested light</Badge><div className="dark"><Badge>Nested dark</Badge></div></div></div>
+    <div data-live-theme className="light"><Badge>Live boundary</Badge></div>
+    <Badge className="dark">Self dark</Badge>
+    <Badge asChild variant={variant} ref={linkRef} title="Parent title" className="parentBadge" style={{ padding: '5px', borderWidth: '2px' }} onClick={event => { const result = `parent:${event.defaultPrevented}:${event.currentTarget.tagName}`; setEvents(current => `${current}|${result}`); }}>
+      <a ref={childRef} href="#contract-destination" target="_self" rel="author" title="Child title" className="childBadge" style={{ padding: '7px' }} onClick={event => { event.preventDefault(); setEvents('child'); }}>Composed link</a>
+    </Badge>
+    <button type="button" onClick={() => {
+      if (linkRef.current instanceof HTMLAnchorElement) {
+        linkRef.current.focus();
+        setEvents(`link:${linkRef.current.tagName}:${childRef.current === linkRef.current}:${linkRef.current.hash}`);
+      }
+    }}>Focus link ref</button>
+    <p id="contract-destination" tabIndex={-1}>Contract destination</p>
+    <div style={{ width: '8rem', maxWidth: '100%' }}><Badge><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M0 0h16v16H0z" /></svg><span>{'UnbrokenLabel'.repeat(10)}</span></Badge></div>
+    <InvalidChildBoundary name="custom component"><Badge asChild><CustomLink /></Badge></InvalidChildBoundary>
+    <InvalidChildBoundary name="button"><Badge asChild><button>Invalid button</button></Badge></InvalidChildBoundary>
+    <InvalidChildBoundary name="fragment"><Badge asChild><Fragment><a href="#bad">Invalid fragment</a></Fragment></Badge></InvalidChildBoundary>
+    <InvalidChildBoundary name="text"><Badge asChild>Invalid text</Badge></InvalidChildBoundary>
+    <InvalidChildBoundary name="siblings"><Badge asChild><a href="#a">One</a><a href="#b">Two</a></Badge></InvalidChildBoundary>
+  </section>;
+}
