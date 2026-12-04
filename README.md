@@ -314,3 +314,17 @@ state, aria-busy and status; Skeleton installs no font or package dependency.
 See [Skeleton verification](docs/skeleton-documentation.md). After building, run
 `pnpm test:skeleton`, `pnpm test:skeleton:registry` and
 `pnpm test:skeleton:storybook`.
+
+## Separator
+
+`/separator/` uses the Input-standard documentation shell with an orientation /
+meaning playground, height-defined composition, scoped CSS customization,
+accessibility and API reference. Separator is a noninteractive Radix line:
+horizontal and decorative by default, with semantic separation as an opt-in.
+Vertical lines need a definite parent height or their own explicit height.
+The independent two-file registry item installs only Radix Separator, no font,
+Tailwind, reset or provider. FieldSeparator remains a separate Field composition.
+
+See [Separator verification](docs/separator-documentation.md). After building, run
+`pnpm test:separator`, `pnpm test:separator:registry` and
+`pnpm test:separator:storybook`.

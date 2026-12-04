@@ -71,6 +71,11 @@
   },
   {
     "group": "Components",
+    "name": "Separator",
+    "slug": "separator"
+  },
+  {
+    "group": "Components",
     "name": "Skeleton",
     "slug": "skeleton"
   },

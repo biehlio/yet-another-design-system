@@ -1,0 +1,43 @@
+import { useCallback, useRef, useState } from 'react';
+import { Separator, type SeparatorProps } from '@/components/ui/yads-separator';
+
+const nativeProps: SeparatorProps = { id: 'native-line', title: 'Section boundary', 'aria-label': 'Content boundary' };
+// @ts-expect-error Separator orientation is not arbitrary text.
+const invalidOrientation: SeparatorProps = { orientation: 'diagonal' };
+// @ts-expect-error decorative must be boolean.
+const invalidDecorative: SeparatorProps = { decorative: 'yes' };
+void invalidOrientation; void invalidDecorative;
+
+export default function SeparatorContract() {
+  const ref = useRef<HTMLDivElement>(null);
+  const [events, setEvents] = useState('');
+  const [callback, setCallback] = useState(true);
+  const [dark, setDark] = useState(false);
+  const callbackRef = useCallback((node: HTMLDivElement | null) => {
+    if (node) node.dataset.callbackRef = node.tagName;
+    return () => setEvents('callback-cleanup');
+  }, []);
+  return <section aria-label="Separator contract" style={{ display: 'grid', gap: 16 }}>
+    <button type="button" onClick={() => setEvents(`ref:${ref.current?.tagName}:${ref.current?.dataset.contract}`)}>Inspect forwarded ref</button>
+    <Separator {...nativeProps} ref={ref} className="nativeSeparator" data-contract="root"
+      style={{ width: 120 }} onClick={() => setEvents('clicked')} onPointerDown={() => setEvents('pointer')} />
+    <button type="button" onClick={() => setCallback(value => !value)}>Toggle callback ref</button>
+    {callback && <Separator data-callback ref={callbackRef} />}
+    <output data-events>{events}</output>
+    <Separator decorative={false} data-semantic="horizontal" />
+    <div style={{ height: 80 }}><Separator decorative={false} orientation="vertical" data-semantic="vertical" /></div>
+    <div><Separator orientation="vertical" data-unsized /></div>
+    <Separator orientation="vertical" style={{ height: 36 }} data-sized />
+    <Separator asChild decorative={false}><div data-as-child title="Composed boundary" /></Separator>
+    <div className="dark" style={{ display: 'grid', gap: 16 }}>
+      <Separator data-theme-probe="outer-dark" />
+      <div className="light"><Separator data-theme-probe="inner-light" />
+        <div className="dark"><Separator data-theme-probe="inner-dark" /></div>
+      </div>
+      <div className="dark" data-theme="light"><Separator data-theme-probe="attribute-light" /></div>
+      <div className="light" data-theme="dark"><Separator data-theme-probe="attribute-dark" /></div>
+    </div>
+    <div className={dark ? 'dark' : 'light'}><Separator data-theme-probe="live" /></div>
+    <button type="button" onClick={() => setDark(value => !value)}>Toggle nested theme</button>
+  </section>;
+}

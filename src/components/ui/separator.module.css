@@ -1,0 +1,15 @@
+.separator {
+  --yads-separator-background: #d8dccd;
+  display: block;
+  box-sizing: border-box;
+  flex-shrink: 0;
+  border: 0;
+  border-radius: 0;
+  background: var(--yads-separator-background);
+}
+.separator[data-orientation='horizontal'] { width: 100%; height: 1px; }
+.separator[data-orientation='vertical'] { width: 1px; height: 100%; }
+/* Stop dark styling at the nearest explicit light boundary. */
+@scope (:global(.dark:not([data-theme="light"])), :global([data-theme="dark"])) to (:global(.light:not(.dark):not([data-theme="dark"])), :global([data-theme="light"])) {
+  .separator { --yads-separator-background: #565c4b; }
+}
