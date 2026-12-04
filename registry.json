@@ -4,6 +4,27 @@
   "homepage": "https://github.com/biehlio/yet-another-design-system",
   "items": [
     {
+      "name": "separator",
+      "type": "registry:ui",
+      "title": "Separator",
+      "description": "Noninteractive Radix horizontal or vertical separation with decorative defaults, semantic opt-in and scoped square light/dark styles.",
+      "dependencies": [
+        "@radix-ui/react-separator@1.2.0"
+      ],
+      "files": [
+        {
+          "path": "src/components/ui/separator.tsx",
+          "type": "registry:ui",
+          "target": "@ui/yads-separator.tsx"
+        },
+        {
+          "path": "src/components/ui/separator.module.css",
+          "type": "registry:file",
+          "target": "@ui/separator.module.css"
+        }
+      ]
+    },
+    {
       "name": "alert",
       "type": "registry:ui",
       "title": "Alert",

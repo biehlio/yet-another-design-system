@@ -1,5 +1,6 @@
 import { AlertShowcase } from '@/components/alert-showcase';
 import { BadgeShowcase } from '@/components/badge-showcase';
+import { SeparatorShowcase } from '@/components/separator-showcase';
 import { SkeletonShowcase } from '@/components/skeleton-showcase';
 import { AlertDialogShowcase } from '@/components/alert-dialog-showcase';
 import { ProgressShowcase } from '@/components/progress-showcase';
@@ -29,6 +30,7 @@ import { TooltipShowcase } from '@/components/tooltip-showcase';
 const showcases = new Map([
   ['alert', <AlertShowcase key="alert" />],
   ['badge', <BadgeShowcase key="badge" />],
+  ['separator', <SeparatorShowcase key="separator" />],
   ['skeleton', <SkeletonShowcase key="skeleton" />],
   ['alert-dialog', <AlertDialogShowcase key="alert-dialog" />],
   ['progress', <ProgressShowcase key="progress" />],
