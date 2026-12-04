@@ -107,516 +107,256 @@
         }
       ]
     },
+
+{
+  "name": "progress",
+  "type": "registry:ui",
+  "title": "Progress",
+  "description": "Noninteractive Radix progress with determinate and indeterminate states and scoped light/dark styles.",
+  "dependencies": [
+    "@radix-ui/react-progress@1.2.1",
+    "@fontsource-variable/jetbrains-mono@5.3.0"
+  ],
+  "files": [
     {
-      "name": "progress",
+      "path": "src/components/ui/progress.tsx",
       "type": "registry:ui",
-      "title": "Progress",
-      "description": "Noninteractive Radix progress with determinate and indeterminate states and scoped light/dark styles.",
-      "dependencies": [
-        "@radix-ui/react-progress@1.2.1",
-        "@fontsource-variable/jetbrains-mono@5.3.0"
-      ],
-      "files": [
-        {
-          "path": "src/components/ui/progress.tsx",
-          "type": "registry:ui",
-          "target": "@ui/yads-progress.tsx"
-        },
-        {
-          "path": "src/components/ui/progress.module.css",
-          "type": "registry:file",
-          "target": "@ui/progress.module.css"
-        }
-      ]
+      "target": "@ui/yads-progress.tsx"
     },
     {
-      "name": "alert-dialog",
+      "path": "src/components/ui/progress.module.css",
+      "type": "registry:file",
+      "target": "@ui/progress.module.css"
+    }
+  ]
+},
+{
+  "name": "alert-dialog",
+  "type": "registry:ui",
+  "title": "Alert Dialog",
+  "description": "An explicit destructive-action confirmation with safe cancel focus, modal semantics and scoped live portal themes.",
+  "dependencies": [
+    "@radix-ui/react-alert-dialog@1.2.1",
+    "@fontsource-variable/jetbrains-mono@5.3.0"
+  ],
+  "files": [
+    {
+      "path": "src/components/ui/alert-dialog.tsx",
       "type": "registry:ui",
-      "title": "Alert Dialog",
-      "description": "An explicit destructive-action confirmation with safe cancel focus, modal semantics and scoped live portal themes.",
-      "dependencies": [
-        "@radix-ui/react-alert-dialog@1.2.1",
-        "@fontsource-variable/jetbrains-mono@5.3.0"
-      ],
-      "files": [
-        {
-          "path": "src/components/ui/alert-dialog.tsx",
-          "type": "registry:ui",
-          "target": "@ui/yads-alert-dialog.tsx"
-        },
-        {
-          "path": "src/components/ui/alert-dialog.module.css",
-          "type": "registry:file",
-          "target": "@ui/alert-dialog.module.css"
-        }
-      ]
+      "target": "@ui/yads-alert-dialog.tsx"
     },
+    {
+      "path": "src/components/ui/alert-dialog.module.css",
+      "type": "registry:file",
+      "target": "@ui/alert-dialog.module.css"
+    }
+  ]
+},
     {
       "name": "popover",
       "type": "registry:ui",
       "title": "Popover",
       "description": "Interactive anchored content with scoped live portal themes.",
-      "dependencies": [
-        "@radix-ui/react-popover@1.3.1",
-        "@fontsource-variable/jetbrains-mono@5.3.0"
-      ],
+      "dependencies": ["@radix-ui/react-popover@1.3.1", "@fontsource-variable/jetbrains-mono@5.3.0"],
       "files": [
-        {
-          "path": "src/components/ui/popover.tsx",
-          "type": "registry:ui",
-          "target": "@ui/yads-popover.tsx"
-        },
-        {
-          "path": "src/components/ui/popover.module.css",
-          "type": "registry:file",
-          "target": "@ui/popover.module.css"
-        }
+        {"path": "src/components/ui/popover.tsx", "type": "registry:ui", "target": "@ui/yads-popover.tsx"},
+        {"path": "src/components/ui/popover.module.css", "type": "registry:file", "target": "@ui/popover.module.css"}
       ]
-    },
-    {
-      "name": "tooltip",
-      "type": "registry:ui",
-      "title": "Tooltip",
-      "description": "A supplemental Radix hover/focus description with scoped live portal themes and local timing.",
-      "dependencies": [
-        "@radix-ui/react-tooltip@1.4.1",
-        "@fontsource-variable/jetbrains-mono@5.3.0"
-      ],
-      "files": [
-        {
-          "path": "src/components/ui/tooltip.tsx",
-          "type": "registry:ui",
-          "target": "@ui/yads-tooltip.tsx"
-        },
-        {
-          "path": "src/components/ui/tooltip.module.css",
-          "type": "registry:file",
-          "target": "@ui/tooltip.module.css"
-        }
-      ]
-    },
-    {
-      "name": "accordion",
-      "type": "registry:ui",
-      "title": "Accordion",
-      "description": "Radix single/multiple disclosures with semantic headings, keyboard navigation and scoped light/dark CSS.",
-      "dependencies": [
-        "@radix-ui/react-accordion@1.3.1",
-        "@fontsource-variable/jetbrains-mono@5.3.0"
-      ],
-      "files": [
-        {
-          "path": "src/components/ui/accordion.tsx",
-          "type": "registry:ui",
-          "target": "@ui/yads-accordion.tsx"
-        },
-        {
-          "path": "src/components/ui/accordion.module.css",
-          "type": "registry:file",
-          "target": "@ui/accordion.module.css"
-        }
-      ]
-    },
-    {
-      "name": "button",
-      "type": "registry:ui",
-      "title": "Button",
-      "description": "A square, monospaced Button with six variants, four sizes and a scoped light/dark theme.",
-      "dependencies": [
-        "@radix-ui/react-slot",
-        "class-variance-authority",
-        "@fontsource-variable/jetbrains-mono@5.3.0"
-      ],
-      "files": [
-        {
-          "path": "src/components/ui/button.tsx",
-          "type": "registry:ui",
-          "target": "@ui/yads-button.tsx"
-        },
-        {
-          "path": "src/components/ui/yads-button-client.tsx",
-          "type": "registry:ui",
-          "target": "@ui/yads-button-client.tsx"
-        },
-        {
-          "path": "src/components/ui/yads-button-variants.ts",
-          "type": "registry:ui",
-          "target": "@ui/yads-button-variants.ts"
-        },
-        {
-          "path": "src/components/ui/button.module.css",
-          "type": "registry:file",
-          "target": "@ui/button.module.css"
-        }
-      ]
-    },
-    {
-      "name": "card",
-      "type": "registry:ui",
-      "title": "Card",
-      "description": "A square, monospaced surface with optional header, title, description, content and footer.",
-      "dependencies": [
-        "clsx",
-        "@fontsource-variable/jetbrains-mono@5.3.0"
-      ],
-      "files": [
-        {
-          "path": "src/components/ui/card.tsx",
-          "type": "registry:ui",
-          "target": "@ui/yads-card.tsx"
-        },
-        {
-          "path": "src/components/ui/card.module.css",
-          "type": "registry:file",
-          "target": "@ui/card.module.css"
-        }
-      ]
-    },
-    {
-      "name": "switch",
-      "type": "registry:ui",
-      "title": "Switch",
-      "description": "An accessible on/off control with scoped light/dark styles, keyboard focus and disabled states.",
-      "dependencies": [
-        "@radix-ui/react-switch@^1.3.3",
-        "clsx"
-      ],
-      "files": [
-        {
-          "path": "src/components/ui/switch.tsx",
-          "type": "registry:ui",
-          "target": "@ui/yads-switch.tsx"
-        },
-        {
-          "path": "src/components/ui/switch.module.css",
-          "type": "registry:file",
-          "target": "@ui/switch.module.css"
-        }
-      ]
-    },
-    {
-      "name": "dialog",
-      "type": "registry:ui",
-      "title": "Dialog",
-      "description": "An accessible modal with a body portal, focus management and scoped light/dark styles.",
-      "dependencies": [
-        "@radix-ui/react-dialog",
-        "@fontsource-variable/jetbrains-mono@5.3.0"
-      ],
-      "files": [
-        {
-          "path": "src/components/ui/yads-dialog.tsx",
-          "type": "registry:ui",
-          "target": "@ui/yads-dialog.tsx"
-        },
-        {
-          "path": "src/components/ui/dialog.module.css",
-          "type": "registry:file",
-          "target": "@ui/dialog.module.css"
-        }
-      ]
-    },
-    {
-      "name": "checkbox",
-      "type": "registry:ui",
-      "title": "Checkbox",
-      "description": "A square Radix checkbox with checked, unchecked and indeterminate states, native forms and scoped light/dark CSS.",
-      "dependencies": [
-        "@radix-ui/react-checkbox",
-        "clsx"
-      ],
-      "files": [
-        {
-          "path": "src/components/ui/checkbox.tsx",
-          "type": "registry:ui",
-          "target": "@ui/yads-checkbox.tsx"
-        },
-        {
-          "path": "src/components/ui/checkbox.module.css",
-          "type": "registry:file",
-          "target": "@ui/checkbox.module.css"
-        }
-      ]
-    },
-    {
-      "name": "radio-group",
-      "type": "registry:ui",
-      "title": "Radio Group",
-      "description": "A monospaced Radix single-choice group with circular indicators, native forms and scoped light/dark styles.",
-      "dependencies": [
-        "@radix-ui/react-radio-group@^1.5.1",
-        "@fontsource-variable/jetbrains-mono@5.3.0"
-      ],
-      "files": [
-        {
-          "path": "src/components/ui/radio-group.tsx",
-          "type": "registry:ui",
-          "target": "@ui/yads-radio-group.tsx"
-        },
-        {
-          "path": "src/components/ui/radio-group.module.css",
-          "type": "registry:file",
-          "target": "@ui/radio-group.module.css"
-        }
-      ]
-    },
-    {
-      "name": "field",
-      "type": "registry:ui",
-      "title": "Field",
-      "description": "Compositional native labels, descriptions, errors and fieldsets with scoped responsive layouts.",
-      "dependencies": [
-        "@fontsource-variable/jetbrains-mono@5.3.0"
-      ],
-      "files": [
-        {
-          "path": "src/components/ui/field.tsx",
-          "type": "registry:ui",
-          "target": "@ui/yads-field.tsx"
-        },
-        {
-          "path": "src/components/ui/field.module.css",
-          "type": "registry:file",
-          "target": "@ui/field.module.css"
-        }
-      ]
-    },
-    {
-      "name": "input-group",
-      "type": "registry:ui",
-      "title": "Input Group",
-      "description": "Native Input/Textarea with text, icon and action addons, scoped composite light/dark styles and native forms.",
-      "dependencies": [
-        "@fontsource-variable/jetbrains-mono@5.3.0"
-      ],
-      "files": [
-        {
-          "path": "src/components/ui/input-group.tsx",
-          "type": "registry:ui",
-          "target": "@ui/yads-input-group.tsx"
-        },
-        {
-          "path": "src/components/ui/input-group.module.css",
-          "type": "registry:file",
-          "target": "@ui/input-group.module.css"
-        },
-        {
-          "path": "src/components/ui/input.tsx",
-          "type": "registry:ui",
-          "target": "@ui/yads-input.tsx"
-        },
-        {
-          "path": "src/components/ui/input.module.css",
-          "type": "registry:file",
-          "target": "@ui/input.module.css"
-        },
-        {
-          "path": "src/components/ui/textarea.tsx",
-          "type": "registry:ui",
-          "target": "@ui/yads-textarea.tsx"
-        },
-        {
-          "path": "src/components/ui/textarea.module.css",
-          "type": "registry:file",
-          "target": "@ui/textarea.module.css"
-        }
-      ]
-    },
-    {
-      "name": "input",
-      "type": "registry:ui",
-      "title": "Input",
-      "description": "A labeled native input with scoped light/dark styles, visible focus and native form behavior.",
-      "dependencies": [
-        "@fontsource-variable/jetbrains-mono@5.3.0"
-      ],
-      "files": [
-        {
-          "path": "src/components/ui/input.tsx",
-          "type": "registry:ui",
-          "target": "@ui/yads-input.tsx"
-        },
-        {
-          "path": "src/components/ui/input.module.css",
-          "type": "registry:file",
-          "target": "@ui/input.module.css"
-        }
-      ]
-    },
-    {
-      "name": "textarea",
-      "type": "registry:ui",
-      "title": "Textarea",
-      "description": "A native multiline field with three default rows, vertical resizing and scoped light/dark styles.",
-      "dependencies": [
-        "@fontsource-variable/jetbrains-mono@5.3.0"
-      ],
-      "files": [
-        {
-          "path": "src/components/ui/textarea.tsx",
-          "type": "registry:ui",
-          "target": "@ui/yads-textarea.tsx"
-        },
-        {
-          "path": "src/components/ui/textarea.module.css",
-          "type": "registry:file",
-          "target": "@ui/textarea.module.css"
-        }
-      ]
-    },
-    {
-      "name": "label",
-      "type": "registry:ui",
-      "title": "Label",
-      "description": "A native, monospaced label with scoped light/dark typography and explicit control association.",
-      "dependencies": [
-        "@fontsource-variable/jetbrains-mono@5.3.0"
-      ],
-      "files": [
-        {
-          "path": "src/components/ui/label.tsx",
-          "type": "registry:ui",
-          "target": "@ui/yads-label.tsx"
-        },
-        {
-          "path": "src/components/ui/label.module.css",
-          "type": "registry:file",
-          "target": "@ui/label.module.css"
-        }
-      ]
-    },
-    {
-      "name": "dropdown-menu",
-      "type": "registry:ui",
-      "title": "Dropdown Menu",
-      "description": "A square, monospaced action menu with scoped portal themes, checkbox/radio items and submenus.",
-      "dependencies": [
-        "@radix-ui/react-dropdown-menu",
-        "@radix-ui/react-slot",
-        "lucide-react@0.577.0",
-        "@fontsource-variable/jetbrains-mono@5.3.0"
-      ],
-      "files": [
-        {
-          "path": "src/components/ui/dropdown-menu.tsx",
-          "type": "registry:ui",
-          "target": "@ui/yads-dropdown-menu.tsx"
-        },
-        {
-          "path": "src/components/ui/dropdown-menu.module.css",
-          "type": "registry:file",
-          "target": "@ui/dropdown-menu.module.css"
-        }
-      ]
-    },
-    {
-      "name": "select",
-      "type": "registry:ui",
-      "title": "Select",
-      "description": "A single-choice Radix select with grouped options, native forms and scoped portal themes.",
-      "dependencies": [
-        "@radix-ui/react-select@2.4.1",
-        "@fontsource-variable/jetbrains-mono@5.3.0"
-      ],
-      "files": [
-        {
-          "path": "src/components/ui/select.tsx",
-          "type": "registry:ui",
-          "target": "@ui/yads-select.tsx"
-        },
-        {
-          "path": "src/components/ui/select.module.css",
-          "type": "registry:file",
-          "target": "@ui/select.module.css"
-        }
-      ]
-    },
-    {
-      "name": "native-select",
-      "type": "registry:ui",
-      "title": "Native Select",
-      "description": "A square native select with numeric size/multiple, native option groups and scoped light/dark CSS.",
-      "dependencies": [
-        "@fontsource-variable/jetbrains-mono@5.3.0"
-      ],
-      "files": [
-        {
-          "path": "src/components/ui/native-select.tsx",
-          "type": "registry:ui",
-          "target": "@ui/yads-native-select.tsx"
-        },
-        {
-          "path": "src/components/ui/native-select.module.css",
-          "type": "registry:file",
-          "target": "@ui/native-select.module.css"
-        }
-      ]
-    },
-    {
-      "name": "slider",
-      "type": "registry:ui",
-      "title": "Slider",
-      "description": "A square Radix slider with single and range thumbs, accessible names and scoped light/dark styles.",
-      "dependencies": [
-        "@radix-ui/react-slider@^1.6.1",
-        "@fontsource-variable/jetbrains-mono@5.3.0"
-      ],
-      "files": [
-        {
-          "path": "src/components/ui/slider.tsx",
-          "type": "registry:ui",
-          "target": "@ui/yads-slider.tsx"
-        },
-        {
-          "path": "src/components/ui/slider.module.css",
-          "type": "registry:file",
-          "target": "@ui/slider.module.css"
-        }
-      ]
-    },
-    {
-      "name": "tabs",
-      "type": "registry:ui",
-      "title": "Tabs",
-      "description": "Square, monospaced Radix tabs with controlled/uncontrolled selection, orientation, activation modes and scoped light/dark CSS.",
-      "dependencies": [
-        "@radix-ui/react-tabs@1.1.21",
-        "@fontsource-variable/jetbrains-mono@5.3.0"
-      ],
-      "files": [
-        {
-          "path": "src/components/ui/tabs.tsx",
-          "type": "registry:ui",
-          "target": "@ui/yads-tabs.tsx"
-        },
-        {
-          "path": "src/components/ui/tabs.module.css",
-          "type": "registry:file",
-          "target": "@ui/tabs.module.css"
-        }
-      ]
-    },
-    {
-      "name": "avatar",
-      "type": "registry:ui",
-      "title": "Avatar",
-      "description": "Square Radix image/fallback composition with scoped light/dark typography and native props/ref.",
-      "dependencies": [
-        "@radix-ui/react-avatar@1.3.1",
-        "@fontsource-variable/jetbrains-mono@5.3.0"
-      ],
-      "files": [
-        {
-          "path": "src/components/ui/avatar.tsx",
-          "type": "registry:ui",
-          "target": "@ui/yads-avatar.tsx"
-        },
-        {
-          "path": "src/components/ui/avatar.module.css",
-          "type": "registry:file",
-          "target": "@ui/avatar.module.css"
-        }
-      ]
-    }
-  ]
+    },{
+    "name": "tooltip",
+    "type": "registry:ui",
+    "title": "Tooltip",
+    "description": "A supplemental Radix hover/focus description with scoped live portal themes and local timing.",
+    "dependencies": ["@radix-ui/react-tooltip@1.4.1", "@fontsource-variable/jetbrains-mono@5.3.0"],
+    "files": [
+      {"path": "src/components/ui/tooltip.tsx", "type": "registry:ui", "target": "@ui/yads-tooltip.tsx"},
+      {"path": "src/components/ui/tooltip.module.css", "type": "registry:file", "target": "@ui/tooltip.module.css"}
+    ]
+  }, {
+    "name": "accordion",
+    "type": "registry:ui",
+    "title": "Accordion",
+    "description": "Radix single/multiple disclosures with semantic headings, keyboard navigation and scoped light/dark CSS.",
+    "dependencies": ["@radix-ui/react-accordion@1.3.1", "@fontsource-variable/jetbrains-mono@5.3.0"],
+    "files": [
+      {"path": "src/components/ui/accordion.tsx", "type": "registry:ui", "target": "@ui/yads-accordion.tsx"},
+      {"path": "src/components/ui/accordion.module.css", "type": "registry:file", "target": "@ui/accordion.module.css"}
+    ]
+  }, {
+    "name": "button",
+    "type": "registry:ui",
+    "title": "Button",
+    "description": "A square, monospaced Button with six variants, four sizes and a scoped light/dark theme.",
+    "dependencies": ["@radix-ui/react-slot", "class-variance-authority", "@fontsource-variable/jetbrains-mono@5.3.0"],
+    "files": [
+      {"path": "src/components/ui/button.tsx", "type": "registry:ui", "target": "@ui/yads-button.tsx"},
+      {"path": "src/components/ui/yads-button-client.tsx", "type": "registry:ui", "target": "@ui/yads-button-client.tsx"},
+      {"path": "src/components/ui/yads-button-variants.ts", "type": "registry:ui", "target": "@ui/yads-button-variants.ts"},
+      {"path": "src/components/ui/button.module.css", "type": "registry:file", "target": "@ui/button.module.css"}
+    ]
+  }, {
+    "name": "card",
+    "type": "registry:ui",
+    "title": "Card",
+    "description": "A square, monospaced surface with optional header, title, description, content and footer.",
+    "dependencies": ["clsx", "@fontsource-variable/jetbrains-mono@5.3.0"],
+    "files": [
+      {"path": "src/components/ui/card.tsx", "type": "registry:ui", "target": "@ui/yads-card.tsx"},
+      {"path": "src/components/ui/card.module.css", "type": "registry:file", "target": "@ui/card.module.css"}
+    ]
+  }, {
+    "name": "switch",
+    "type": "registry:ui",
+    "title": "Switch",
+    "description": "An accessible on/off control with scoped light/dark styles, keyboard focus and disabled states.",
+    "dependencies": ["@radix-ui/react-switch@^1.3.3", "clsx"],
+    "files": [
+      {"path": "src/components/ui/switch.tsx", "type": "registry:ui", "target": "@ui/yads-switch.tsx"},
+      {"path": "src/components/ui/switch.module.css", "type": "registry:file", "target": "@ui/switch.module.css"}
+    ]
+  }, {
+    "name": "dialog",
+    "type": "registry:ui",
+    "title": "Dialog",
+    "description": "An accessible modal with a body portal, focus management and scoped light/dark styles.",
+    "dependencies": ["@radix-ui/react-dialog", "@fontsource-variable/jetbrains-mono@5.3.0"],
+    "files": [
+      {"path": "src/components/ui/yads-dialog.tsx", "type": "registry:ui", "target": "@ui/yads-dialog.tsx"},
+      {"path": "src/components/ui/dialog.module.css", "type": "registry:file", "target": "@ui/dialog.module.css"}
+    ]
+  }, {
+    "name": "checkbox",
+    "type": "registry:ui",
+    "title": "Checkbox",
+    "description": "A square Radix checkbox with checked, unchecked and indeterminate states, native forms and scoped light/dark CSS.",
+    "dependencies": ["@radix-ui/react-checkbox", "clsx"],
+    "files": [
+      {"path": "src/components/ui/checkbox.tsx", "type": "registry:ui", "target": "@ui/yads-checkbox.tsx"},
+      {"path": "src/components/ui/checkbox.module.css", "type": "registry:file", "target": "@ui/checkbox.module.css"}
+    ]
+  }, {
+    "name": "radio-group",
+    "type": "registry:ui",
+    "title": "Radio Group",
+    "description": "A monospaced Radix single-choice group with circular indicators, native forms and scoped light/dark styles.",
+    "dependencies": ["@radix-ui/react-radio-group@^1.5.1", "@fontsource-variable/jetbrains-mono@5.3.0"],
+    "files": [
+      {"path": "src/components/ui/radio-group.tsx", "type": "registry:ui", "target": "@ui/yads-radio-group.tsx"},
+      {"path": "src/components/ui/radio-group.module.css", "type": "registry:file", "target": "@ui/radio-group.module.css"}
+    ]
+  }, {
+    "name": "field",
+    "type": "registry:ui",
+    "title": "Field",
+    "description": "Compositional native labels, descriptions, errors and fieldsets with scoped responsive layouts.",
+    "dependencies": ["@fontsource-variable/jetbrains-mono@5.3.0"],
+    "files": [
+      {"path": "src/components/ui/field.tsx", "type": "registry:ui", "target": "@ui/yads-field.tsx"},
+      {"path": "src/components/ui/field.module.css", "type": "registry:file", "target": "@ui/field.module.css"}
+    ]
+  }, {
+    "name": "input-group",
+    "type": "registry:ui",
+    "title": "Input Group",
+    "description": "Native Input/Textarea with text, icon and action addons, scoped composite light/dark styles and native forms.",
+    "dependencies": ["@fontsource-variable/jetbrains-mono@5.3.0"],
+    "files": [
+      {"path": "src/components/ui/input-group.tsx", "type": "registry:ui", "target": "@ui/yads-input-group.tsx"},
+      {"path": "src/components/ui/input-group.module.css", "type": "registry:file", "target": "@ui/input-group.module.css"},
+      {"path": "src/components/ui/input.tsx", "type": "registry:ui", "target": "@ui/yads-input.tsx"},
+      {"path": "src/components/ui/input.module.css", "type": "registry:file", "target": "@ui/input.module.css"},
+      {"path": "src/components/ui/textarea.tsx", "type": "registry:ui", "target": "@ui/yads-textarea.tsx"},
+      {"path": "src/components/ui/textarea.module.css", "type": "registry:file", "target": "@ui/textarea.module.css"}
+    ]
+  }, {
+    "name": "input",
+    "type": "registry:ui",
+    "title": "Input",
+    "description": "A labeled native input with scoped light/dark styles, visible focus and native form behavior.",
+    "dependencies": ["@fontsource-variable/jetbrains-mono@5.3.0"],
+    "files": [
+      {"path": "src/components/ui/input.tsx", "type": "registry:ui", "target": "@ui/yads-input.tsx"},
+      {"path": "src/components/ui/input.module.css", "type": "registry:file", "target": "@ui/input.module.css"}
+    ]
+  }, {
+    "name": "textarea",
+    "type": "registry:ui",
+    "title": "Textarea",
+    "description": "A native multiline field with three default rows, vertical resizing and scoped light/dark styles.",
+    "dependencies": ["@fontsource-variable/jetbrains-mono@5.3.0"],
+    "files": [
+      {"path": "src/components/ui/textarea.tsx", "type": "registry:ui", "target": "@ui/yads-textarea.tsx"},
+      {"path": "src/components/ui/textarea.module.css", "type": "registry:file", "target": "@ui/textarea.module.css"}
+    ]
+  }, {
+    "name": "label",
+    "type": "registry:ui",
+    "title": "Label",
+    "description": "A native, monospaced label with scoped light/dark typography and explicit control association.",
+    "dependencies": ["@fontsource-variable/jetbrains-mono@5.3.0"],
+    "files": [
+      {"path": "src/components/ui/label.tsx", "type": "registry:ui", "target": "@ui/yads-label.tsx"},
+      {"path": "src/components/ui/label.module.css", "type": "registry:file", "target": "@ui/label.module.css"}
+    ]
+  }, {
+    "name": "dropdown-menu",
+    "type": "registry:ui",
+    "title": "Dropdown Menu",
+    "description": "A square, monospaced action menu with scoped portal themes, checkbox/radio items and submenus.",
+    "dependencies": ["@radix-ui/react-dropdown-menu", "@radix-ui/react-slot", "lucide-react@0.577.0", "@fontsource-variable/jetbrains-mono@5.3.0"],
+    "files": [
+      {"path": "src/components/ui/dropdown-menu.tsx", "type": "registry:ui", "target": "@ui/yads-dropdown-menu.tsx"},
+      {"path": "src/components/ui/dropdown-menu.module.css", "type": "registry:file", "target": "@ui/dropdown-menu.module.css"}
+    ]
+  }, {
+    "name": "select",
+    "type": "registry:ui",
+    "title": "Select",
+    "description": "A single-choice Radix select with grouped options, native forms and scoped portal themes.",
+    "dependencies": ["@radix-ui/react-select@2.4.1", "@fontsource-variable/jetbrains-mono@5.3.0"],
+    "files": [
+      {"path": "src/components/ui/select.tsx", "type": "registry:ui", "target": "@ui/yads-select.tsx"},
+      {"path": "src/components/ui/select.module.css", "type": "registry:file", "target": "@ui/select.module.css"}
+    ]
+  }, {
+    "name": "native-select",
+    "type": "registry:ui",
+    "title": "Native Select",
+    "description": "A square native select with numeric size/multiple, native option groups and scoped light/dark CSS.",
+    "dependencies": ["@fontsource-variable/jetbrains-mono@5.3.0"],
+    "files": [
+      {"path": "src/components/ui/native-select.tsx", "type": "registry:ui", "target": "@ui/yads-native-select.tsx"},
+      {"path": "src/components/ui/native-select.module.css", "type": "registry:file", "target": "@ui/native-select.module.css"}
+    ]
+  }, {
+    "name": "slider",
+    "type": "registry:ui",
+    "title": "Slider",
+    "description": "A square Radix slider with single and range thumbs, accessible names and scoped light/dark styles.",
+    "dependencies": ["@radix-ui/react-slider@^1.6.1", "@fontsource-variable/jetbrains-mono@5.3.0"],
+    "files": [
+      {"path": "src/components/ui/slider.tsx", "type": "registry:ui", "target": "@ui/yads-slider.tsx"},
+      {"path": "src/components/ui/slider.module.css", "type": "registry:file", "target": "@ui/slider.module.css"}
+    ]
+  }, {
+    "name": "tabs",
+    "type": "registry:ui",
+    "title": "Tabs",
+    "description": "Square, monospaced Radix tabs with controlled/uncontrolled selection, orientation, activation modes and scoped light/dark CSS.",
+    "dependencies": ["@radix-ui/react-tabs@1.1.21", "@fontsource-variable/jetbrains-mono@5.3.0"],
+    "files": [
+      {"path": "src/components/ui/tabs.tsx", "type": "registry:ui", "target": "@ui/yads-tabs.tsx"},
+      {"path": "src/components/ui/tabs.module.css", "type": "registry:file", "target": "@ui/tabs.module.css"}
+    ]
+  }, {
+    "name": "avatar",
+    "type": "registry:ui",
+    "title": "Avatar",
+    "description": "Square Radix image/fallback composition with scoped light/dark typography and native props/ref.",
+    "dependencies": ["@radix-ui/react-avatar@1.3.1", "@fontsource-variable/jetbrains-mono@5.3.0"],
+    "files": [
+      {"path": "src/components/ui/avatar.tsx", "type": "registry:ui", "target": "@ui/yads-avatar.tsx"},
+      {"path": "src/components/ui/avatar.module.css", "type": "registry:file", "target": "@ui/avatar.module.css"}
+    ]
+  }]
 }
