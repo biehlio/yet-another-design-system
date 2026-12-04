@@ -16,6 +16,11 @@
   },
   {
     "group": "Components",
+    "name": "Badge",
+    "slug": "badge"
+  },
+  {
+    "group": "Components",
     "name": "Button",
     "slug": "button"
   },

@@ -88,6 +88,9 @@
     "test:storybook": "node tests/storybook-smoke.mjs",
     "storybook": "storybook dev -p 6006",
     "build-storybook": "storybook build",
+    "test:badge": "node tests/badge-smoke.mjs",
+    "test:badge:registry": "node tests/badge-registry-consumer.mjs",
+    "test:badge:storybook": "node tests/badge-storybook.mjs",
     "test:progress": "node tests/progress-smoke.mjs",
     "test:progress:registry": "node tests/progress-registry-consumer.mjs",
     "test:progress:storybook": "node tests/progress-storybook.mjs"
