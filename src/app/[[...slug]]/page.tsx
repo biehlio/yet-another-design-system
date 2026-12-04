@@ -1,4 +1,5 @@
 import { TableShowcase } from '@/components/table-showcase';
+import { AvatarShowcase } from '@/components/avatar-showcase';
 import { AlertShowcase } from '@/components/alert-showcase';
 import { BadgeShowcase } from '@/components/badge-showcase';
 import { SkeletonShowcase } from '@/components/skeleton-showcase';
@@ -29,6 +30,7 @@ import { TooltipShowcase } from '@/components/tooltip-showcase';
 
 const showcases = new Map([
   ['table', <TableShowcase key="table" />],
+  ['avatar', <AvatarShowcase key="avatar" />],
   ['alert', <AlertShowcase key="alert" />],
   ['badge', <BadgeShowcase key="badge" />],
   ['skeleton', <SkeletonShowcase key="skeleton" />],

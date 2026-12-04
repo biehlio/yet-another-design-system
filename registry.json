@@ -327,5 +327,15 @@
       {"path": "src/components/ui/tabs.tsx", "type": "registry:ui", "target": "@ui/yads-tabs.tsx"},
       {"path": "src/components/ui/tabs.module.css", "type": "registry:file", "target": "@ui/tabs.module.css"}
     ]
+  }, {
+    "name": "avatar",
+    "type": "registry:ui",
+    "title": "Avatar",
+    "description": "Square Radix image/fallback composition with scoped light/dark typography and native props/ref.",
+    "dependencies": ["@radix-ui/react-avatar@1.3.1", "@fontsource-variable/jetbrains-mono@5.3.0"],
+    "files": [
+      {"path": "src/components/ui/avatar.tsx", "type": "registry:ui", "target": "@ui/yads-avatar.tsx"},
+      {"path": "src/components/ui/avatar.module.css", "type": "registry:file", "target": "@ui/avatar.module.css"}
+    ]
   }]
 }
