@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import catalog from '../src/lib/catalog.json' with { type: 'json' };
 import registry from '../registry.json' with { type: 'json' };
-import { buildHomepageComponents, componentsInCategory, homepageCategories, homepageComponents, homepageMetadata, searchHomepageComponents } from '../src/lib/homepage-components.ts';
+import { buildHomepageComponents, componentForHomepageHash, componentsInCategory, homepageCategories, homepageComponents, homepageDiscoveryUrl, homepageMetadata, readHomepageDiscoveryState, searchHomepageComponents, stateForHomepageAnchor } from '../src/lib/homepage-components.ts';
 
 test('homepage components cover every catalog and registry product once, excluding tokens', () => {
   const slugs = homepageComponents.map(component => component.slug).sort();
@@ -53,6 +53,59 @@ test('homepage whitespace search preserves each full category and fixed membersh
     searchHomepageComponents(id, 'zz-no-match');
     assert.deepEqual(componentsInCategory(id), members);
   }
+});
+
+test('homepage URL state round-trips categories and encoded query text, preserving unrelated parameters and fragments', () => {
+  for (const { id } of homepageCategories) {
+    for (const query of ['', '  ', '  InPuT  ', 'café ☕ + & = # ? % /']) {
+      const original = new URL('https://example.test/?utm=a%20b&tag=one&tag=two&category=invalid&q=old#components');
+      const state = { category: id, query };
+      const next = homepageDiscoveryUrl(original, state);
+      assert.deepEqual(readHomepageDiscoveryState(next.search), state);
+      assert.equal(next.pathname, '/');
+      assert.equal(next.hash, '#components');
+      assert.equal(next.searchParams.get('utm'), 'a b');
+      assert.deepEqual(next.searchParams.getAll('tag'), ['one', 'two']);
+      assert.equal(next.searchParams.has('category'), id !== 'all');
+      assert.equal(next.searchParams.has('q'), query !== '');
+      assert.equal(original.searchParams.get('category'), 'invalid', 'Writer does not mutate its input URL');
+    }
+  }
+  const next = homepageDiscoveryUrl(new URL('https://example.test/?category=forms&category=actions&q=old&q=new#%62utton'), { category: 'all', query: '' });
+  assert.equal(next.search, '');
+  assert.equal(next.hash, '#%62utton');
+});
+
+test('homepage URL parsing falls back independently for missing, unknown, duplicate or malformed owned parameters', () => {
+  const cases = [
+    ['', 'all', ''],
+    ['?category=unknown&q=INPUT', 'all', 'INPUT'],
+    ['?category=Forms&q=zz-no-match', 'all', 'zz-no-match'],
+    ['?category=forms&category=actions&q=input', 'all', 'input'],
+    ['?category=forms&q=input&q=button', 'forms', ''],
+    ['?category=forms&q=input&%71=button', 'forms', ''],
+    ['?category=%zz&q=input', 'all', 'input'],
+    ['?category=forms&q=%zz', 'forms', ''],
+    ['?category=forms&q=%C3%28', 'forms', ''],
+    ['?category=forms&q=%ED%A0%80', 'forms', ''],
+    ['?category=%zz&q=%E0%A4%A', 'all', ''],
+    ['?category=forms&q', 'forms', ''],
+    ['?category=&q=+++', 'all', '   '],
+    ['?%63ategory=forms&%71=Input+Group', 'forms', 'Input Group'],
+    ['?q=%25%26%3D%2B%23', 'all', '%&=+#'],
+    ['?q=zz-no-match', 'all', 'zz-no-match'],
+    ['?unrelated=%zz&category=feedback&q=status', 'feedback', 'status'],
+  ];
+  for (const [search, category, query] of cases) assert.deepEqual(readHomepageDiscoveryState(search), { category, query }, search);
+});
+
+test('homepage anchor priority resets only excluded component targets and safely decodes fragments', () => {
+  const state = { category: 'forms', query: 'input' };
+  for (const hash of ['#input', '#input-group', '#components', '#unknown', '#%E0%A4%A']) assert.equal(stateForHomepageAnchor(state, hash), state);
+  for (const hash of ['#button', '#card', '#switch', '#%62utton']) assert.deepEqual(stateForHomepageAnchor(state, hash), { category: 'all', query: '' });
+  assert.equal(componentForHomepageHash('#%62utton').slug, 'button');
+  assert.equal(componentForHomepageHash('#%E0%A4%A'), undefined);
+  assert.equal(componentForHomepageHash('#components'), undefined);
 });
 
 test('homepage coverage rejects invalid slugs, duplicate entries and incomplete metadata', () => {

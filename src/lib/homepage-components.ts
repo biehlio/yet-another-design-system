@@ -12,6 +12,7 @@ export const homepageCategories = [
 ] as const;
 
 export type HomepageCategory = typeof homepageCategories[number]['id'];
+export type HomepageDiscoveryState = { category: HomepageCategory; query: string };
 type ComponentCategory = Exclude<HomepageCategory, 'all'>;
 type DiscoveryMetadata = { slug: string; purpose: string; categories: ComponentCategory[] };
 type CatalogEntry = { group: string; name: string; slug: string };
@@ -78,4 +79,51 @@ export function componentsInCategory(category: HomepageCategory) {
 export function searchHomepageComponents(category: HomepageCategory, query: string) {
   const text = query.trim().toLowerCase();
   return componentsInCategory(category).filter(component => component.name.toLowerCase().includes(text) || component.purpose.toLowerCase().includes(text));
+}
+
+// URLSearchParams tolerates broken percent/UTF-8 escapes. Owned parameters instead
+// fall back independently, including duplicates, without discarding valid searches.
+function singleHomepageParameter(search: string, name: string) {
+  let count = 0;
+  let value: string | undefined;
+  for (const part of search.replace(/^\?/, '').split('&')) {
+    const separator = part.indexOf('=');
+    const key = separator < 0 ? part : part.slice(0, separator);
+    let decodedKey;
+    try { decodedKey = decodeURIComponent(key.replace(/\+/g, ' ')); } catch { continue; }
+    if (decodedKey !== name) continue;
+    count++;
+    try { value = decodeURIComponent((separator < 0 ? '' : part.slice(separator + 1)).replace(/\+/g, ' ')); } catch { value = undefined; }
+  }
+  return count === 1 ? value : undefined;
+}
+
+export function readHomepageDiscoveryState(search: string): HomepageDiscoveryState {
+  const category = singleHomepageParameter(search, 'category');
+  return {
+    category: homepageCategories.find(entry => entry.id === category)?.id ?? 'all',
+    query: singleHomepageParameter(search, 'q') ?? '',
+  };
+}
+
+export function homepageDiscoveryUrl(url: URL, state: HomepageDiscoveryState) {
+  const next = new URL(url);
+  next.searchParams.delete('category');
+  next.searchParams.delete('q');
+  if (state.category !== 'all') next.searchParams.set('category', state.category);
+  if (state.query !== '') next.searchParams.set('q', state.query);
+  return next;
+}
+
+export function componentForHomepageHash(hash: string) {
+  let slug;
+  try { slug = decodeURIComponent(hash.slice(1)); } catch { return undefined; }
+  return homepageComponents.find(component => component.slug === slug);
+}
+
+export function stateForHomepageAnchor(state: HomepageDiscoveryState, hash: string): HomepageDiscoveryState {
+  const target = componentForHomepageHash(hash);
+  return target && !searchHomepageComponents(state.category, state.query).some(component => component.slug === target.slug)
+    ? { category: 'all', query: '' }
+    : state;
 }

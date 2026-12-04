@@ -148,7 +148,7 @@ try {
     await search.fill('  iNpUt  ');
     await checkResults(['Input', 'Input Group']);
     await page.locator('#components').evaluate(el => el.scrollIntoView({ block: 'start' }));
-    await page.screenshot({ path: `${evidence}/slice68-after-${revision}-${theme.toLowerCase()}-${width}-search.png` });
+    await page.screenshot({ path: `${evidence}/final-after-${revision}-${theme.toLowerCase()}-${width}-search.png` });
     await checkFilterLayout();
     const searchBox = await search.boundingBox();
     assert.ok(searchBox.x >= 4 && searchBox.x + searchBox.width <= width - 4 && searchBox.height >= 44, 'Search/focus ring fits the viewport');
@@ -160,7 +160,7 @@ try {
     assert.equal(await filters.getByRole('button', { name: 'Feedback 4', exact: true }).getAttribute('aria-pressed'), 'true');
     assert.equal(await clear.count(), 1, 'One persistent reset is offered in empty and nonempty states');
     await page.locator('#components').evaluate(el => el.scrollIntoView({ block: 'start' }));
-    await page.screenshot({ path: `${evidence}/slice68-after-${revision}-${theme.toLowerCase()}-${width}-empty.png` });
+    await page.screenshot({ path: `${evidence}/final-after-${revision}-${theme.toLowerCase()}-${width}-empty.png` });
     assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), 'Empty state and long query fit');
     await clear.focus();
     await page.keyboard.press('Enter');
@@ -170,7 +170,7 @@ try {
     assert.equal(await empty.count(), 0);
     assert.ok(await clear.evaluate(el => el === document.activeElement), 'Reset keeps focus on the persistent reset control');
     assert.equal(await clear.evaluate(el => getComputedStyle(el).outlineWidth), '2px');
-    assert.equal(page.url(), originalUrl, 'Local search, category changes and reset do not change URL state in #68');
+    assert.equal(page.url(), originalUrl, 'Reset restores the default URL while preserving its fragment and unrelated parameters');
     await search.focus();
     await page.keyboard.press('Tab');
     assert.ok(await all.evaluate(el => el === document.activeElement), 'Search precedes categories in keyboard order');
@@ -272,11 +272,11 @@ try {
       await checkFilterLayout();
       assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `No horizontal overflow at ${theme}/${width}`);
       await page.evaluate(() => window.scrollTo(0, 0));
-      await page.screenshot({ path: `${evidence}/slice68-after-${revision}-${theme.toLowerCase()}-${width}-hero.png` });
+      await page.screenshot({ path: `${evidence}/final-after-${revision}-${theme.toLowerCase()}-${width}-hero.png` });
       await page.locator('#components').evaluate(el => el.scrollIntoView({ block: 'start' }));
-      await page.screenshot({ path: `${evidence}/slice68-after-${revision}-${theme.toLowerCase()}-${width}-directory.png` });
+      await page.screenshot({ path: `${evidence}/final-after-${revision}-${theme.toLowerCase()}-${width}-directory.png` });
       await page.evaluate(() => window.scrollTo(0, 0));
-      await page.screenshot({ path: `${evidence}/slice68-after-${revision}-${theme.toLowerCase()}-${width}-full.png`, fullPage: true });
+      await page.screenshot({ path: `${evidence}/final-after-${revision}-${theme.toLowerCase()}-${width}-full.png`, fullPage: true });
       for (const link of await directory.getByRole('link').all()) {
         assert.ok(await link.evaluate(el => {
           const box = el.getBoundingClientRect();
@@ -293,7 +293,7 @@ try {
           assert.ok(await button.evaluate(el => el === document.activeElement));
           assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
           await filters.evaluate(el => el.scrollIntoView({ block: 'start' }));
-          await page.screenshot({ path: `${evidence}/slice68-after-${revision}-${theme.toLowerCase()}-320-${name.split(' ')[0].toLowerCase()}.png` });
+          await page.screenshot({ path: `${evidence}/final-after-${revision}-${theme.toLowerCase()}-320-${name.split(' ')[0].toLowerCase()}.png` });
         }
         await all.click();
         await checkSearch(theme, width);
