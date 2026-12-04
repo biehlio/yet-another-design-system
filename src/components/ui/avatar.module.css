@@ -1,0 +1,33 @@
+.avatar {
+  --yads-avatar-background: #d8dccd;
+  --yads-avatar-foreground: #121212;
+  display: inline-flex;
+  position: relative;
+  box-sizing: border-box;
+  width: 2.5rem;
+  height: 2.5rem;
+  flex-shrink: 0;
+  overflow: hidden;
+  border-radius: 0;
+  vertical-align: middle;
+  color-scheme: light;
+  font: 500 .875rem/1 'JetBrains Mono Variable', monospace;
+}
+/* Explicit data-theme wins over a conflicting class; scopes stop at light boundaries. */
+@scope (:global(.dark:not([data-theme="light"])), :global([data-theme="dark"])) to (:global(.light:not(.dark):not([data-theme="dark"])), :global([data-theme="light"])) {
+  :scope.avatar, .avatar {
+    --yads-avatar-background: #414638;
+    --yads-avatar-foreground: #eeeee2;
+    color-scheme: dark;
+  }
+}
+.image { display: block; width: 100%; height: 100%; object-fit: cover; }
+.fallback {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  align-items: center;
+  justify-content: center;
+  background: var(--yads-avatar-background);
+  color: var(--yads-avatar-foreground);
+}

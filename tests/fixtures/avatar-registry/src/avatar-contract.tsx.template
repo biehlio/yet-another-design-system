@@ -1,0 +1,53 @@
+import { useCallback, useRef, useState } from 'react';
+import { Avatar, AvatarImage, AvatarFallback, type AvatarProps, type AvatarImageProps, type AvatarFallbackProps } from '@/components/ui/yads-avatar';
+
+const portrait = `data:image/svg+xml,${encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="160" height="80"><path fill="#727a60" d="M0 0h160v80H0z"/></svg>')}`;
+const native: AvatarProps = { title: 'Contributor', id: 'native-avatar', style: { width: 64, height: 64 } };
+const imageProps: AvatarImageProps = { src: portrait, alt: 'Alex Morgan', crossOrigin: 'anonymous', referrerPolicy: 'no-referrer', decoding: 'async', draggable: false };
+const fallbackProps: AvatarFallbackProps = { role: 'img', 'aria-label': 'Alex Morgan', delayMs: 0 };
+// @ts-expect-error Avatar has no generated profile service or size API.
+const size: AvatarProps = { size: 'large' };
+// @ts-expect-error Radix fallback delay is numeric.
+const delay: AvatarFallbackProps = { delayMs: '600' };
+// @ts-expect-error Loading status callback receives a Radix state, not a native event.
+const status: AvatarImageProps = { onLoadingStatusChange: (event: Event) => {} };
+void [size, delay, status];
+
+export default function AvatarContract() {
+  const ref = useRef<HTMLSpanElement>(null);
+  const image = useRef<HTMLImageElement>(null);
+  const fallback = useRef<HTMLSpanElement>(null);
+  const [src, setSrc] = useState(portrait);
+  const [events, setEvents] = useState('');
+  const [attached, setAttached] = useState(true);
+  const [dark, setDark] = useState(false);
+  const callbackRef = useCallback((node: HTMLSpanElement | null) => {
+    if (node) node.dataset.callbackRef = node.tagName;
+    return () => setEvents('callback-cleanup');
+  }, []);
+  const probe = (name: string) => <Avatar data-theme-probe={name}><AvatarFallback>AM</AvatarFallback></Avatar>;
+  return <section aria-label="Avatar contract">
+    <button type="button" onClick={() => setEvents(`ref:${ref.current?.tagName}:${image.current?.tagName ?? '-'}:${fallback.current?.tagName ?? '-'}`)}>Inspect forwarded refs</button>
+    <Avatar {...native} ref={ref} className="nativeAvatar" data-contract="root" onClick={() => setEvents('clicked')} onPointerDown={() => setEvents('pointer')}>
+      <AvatarImage {...imageProps} src={src} ref={image} data-contract="image" onLoad={() => setEvents('image-load')} />
+      <AvatarFallback {...fallbackProps} ref={fallback} data-contract="fallback">AM</AvatarFallback>
+    </Avatar>
+    <button type="button" onClick={() => setSrc('')}>Remove source</button>
+    <button type="button" onClick={() => setSrc(portrait)}>Restore source</button>
+    <button type="button" onClick={() => setAttached(current => !current)}>Toggle callback ref</button>
+    {attached && <Avatar data-callback ref={callbackRef}><AvatarFallback>AM</AvatarFallback></Avatar>}
+    <p data-events>{events}</p>
+    <div className="dark">{probe('outer-dark')}
+      <div className="light">{probe('inner-light')}
+        <div data-theme="dark">{probe('inner-dark')}</div>
+      </div>
+      <div className="dark" data-theme="light">{probe('attribute-light')}</div>
+    </div>
+    <div className="light" data-theme="dark">{probe('attribute-dark')}</div>
+    <Avatar className="dark" data-theme-probe="root-dark"><AvatarFallback>AM</AvatarFallback></Avatar>
+    <button type="button" onClick={() => setDark(current => !current)}>Toggle nested theme</button>
+    <div data-theme={dark ? 'dark' : 'light'}>{probe('live')}</div>
+    <Avatar asChild><div data-as-child><AvatarFallback>AM</AvatarFallback></div></Avatar>
+    <button type="button" aria-label="Open Alex Morgan profile"><Avatar aria-hidden="true"><AvatarImage src={portrait} alt="" /><AvatarFallback>AM</AvatarFallback></Avatar></button>
+  </section>;
+}
