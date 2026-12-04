@@ -69,7 +69,10 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   const { slug } = await params;
   const entry = catalog.find(entry => entry.slug === slug?.[0]);
-  return { title: entry ? `${entry.name} | Yet Another Design System` : 'Yet Another Design System | React components' };
+  return {
+    title: entry ? `${entry.name} | Yet Another Design System` : 'Yet Another Design System | React components',
+    ...(!slug?.length && { description: 'Explore the complete collection of React components with scoped light and dark styles. Install just the primitives you need.' }),
+  };
 }
 
 export default async function Page({ params }: PageProps) {

@@ -84,7 +84,7 @@
     "test:switch:forms:storybook": "node tests/switch-forms-storybook.mjs",
     "test:switch:forms:registry": "node tests/switch-forms-registry-consumer.mjs",
     "test:theme": "node tests/theme-hydration.mjs",
-    "test:landing": "node tests/landing-smoke.mjs",
+    "test:landing": "node --test tests/homepage-components.test.mjs && node tests/landing-smoke.mjs",
     "test:storybook": "node tests/storybook-smoke.mjs",
     "storybook": "storybook dev -p 6006",
     "build-storybook": "storybook build",
