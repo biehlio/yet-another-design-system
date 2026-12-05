@@ -53,6 +53,19 @@ export default function NativeContract() {
     <Collapsible><CollapsibleTrigger>Default button</CollapsibleTrigger><CollapsibleContent>Default content</CollapsibleContent></Collapsible>
     <Collapsible defaultOpen><CollapsibleTrigger onClick={event => event.preventDefault()}>Prevented toggle</CollapsibleTrigger><CollapsibleContent>Still open</CollapsibleContent></Collapsible>
     <div className="dark"><ThemeProbe name="outer-dark" /><div className="light"><ThemeProbe name="inner-light" /><div className="dark"><ThemeProbe name="inner-dark" /></div></div><div data-theme="light"><ThemeProbe name="attribute-light" /><div data-theme="dark"><ThemeProbe name="attribute-dark" /></div></div></div>
+    <div className="dark"><Collapsible defaultOpen data-theme-probe="styled-outer-dark">
+      <CollapsibleTrigger>Styled outer dark</CollapsibleTrigger>
+      <CollapsibleContent><div className="light"><Collapsible defaultOpen data-theme-probe="styled-inner-light">
+        <CollapsibleTrigger>Styled inner light</CollapsibleTrigger>
+        <CollapsibleContent>
+          <label>Nested light input<input style={{ maxWidth: '100%', boxSizing: 'border-box' }} /></label>
+          <div className="dark"><Collapsible defaultOpen data-theme-probe="styled-inner-dark">
+            <CollapsibleTrigger>Styled inner dark</CollapsibleTrigger>
+            <CollapsibleContent><label>Nested dark input<input style={{ maxWidth: '100%', boxSizing: 'border-box' }} /></label></CollapsibleContent>
+          </Collapsible></div>
+        </CollapsibleContent>
+      </Collapsible></div></CollapsibleContent>
+    </Collapsible></div>
     <div className="dark" data-theme="light"><ThemeProbe name="conflict-light" /></div>
     <div className="light" data-theme="dark"><ThemeProbe name="conflict-dark" /></div>
     <button type="button" onClick={() => setLiveDark(value => !value)}>Toggle nested theme</button>
