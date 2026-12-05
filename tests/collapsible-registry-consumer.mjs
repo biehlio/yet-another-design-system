@@ -123,7 +123,7 @@ createRoot(document.getElementById('root')!).render(<main><NativeContract />${ex
   await draft.fill('Retained text');
   await trigger.click();
   assert.equal(await native.locator('[data-submitted]').innerText(), '', 'Trigger is non-submitting');
-  assert.equal(await native.getByRole('textbox').count(), 0);
+  assert.equal(await draft.count(), 0);
   assert.equal(await native.locator('[data-contract=content] input').count(), 1);
   await trigger.press('Tab');
   assert.ok(await native.getByRole('button', { name: 'Submit contract' }).evaluate(el => el === document.activeElement));
@@ -164,6 +164,19 @@ createRoot(document.getElementById('root')!).render(<main><NativeContract />${ex
     const contentLink = section('collapsible-uncontrolled').getByRole('link', { name: 'Contact the workshop', exact: true });
     assert.equal(await contentLink.evaluate(el => getComputedStyle(el).color), theme === 'dark' ? 'rgb(238, 238, 226)' : 'rgb(18, 18, 18)', 'Content links remain legible without a reset');
     for (const [probe, expected] of [['outer-dark', 'dark'], ['inner-light', 'light'], ['inner-dark', 'dark'], ['attribute-light', 'light'], ['attribute-dark', 'dark'], ['conflict-light', 'light'], ['conflict-dark', 'dark']]) await verifyTheme(native.locator(`[data-theme-probe="${probe}"]`), expected);
+    for (const [probe, expected] of [['styled-outer-dark', 'dark'], ['styled-inner-light', 'light'], ['styled-inner-dark', 'dark']]) {
+      const root = native.locator(`[data-theme-probe="${probe}"]`);
+      await verifyTheme(root, expected);
+      assert.equal(await root.evaluate(el => getComputedStyle(el).colorScheme), expected, `${probe} root color scheme`);
+      for (const part of await root.locator(':scope > button, :scope > div[id][data-state]').all()) {
+        assert.equal(await part.evaluate(el => getComputedStyle(el).colorScheme), expected, `${probe} part color scheme`);
+      }
+    }
+    for (const theme of ['light', 'dark']) {
+      const input = native.getByRole('textbox', { name: `Nested ${theme} input`, exact: true });
+      assert.ok(await input.isVisible());
+      assert.equal(await input.evaluate(el => getComputedStyle(el).colorScheme), theme, `Native input inherits nested ${theme} scheme`);
+    }
     const live = native.locator('[data-theme-probe="live"]');
     await verifyTheme(live, 'light');
     await native.getByRole('button', { name: 'Toggle nested theme' }).click();

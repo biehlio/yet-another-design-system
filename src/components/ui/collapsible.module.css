@@ -5,6 +5,7 @@
   --yads-collapsible-hover: #e8e9dd;
   --yads-collapsible-ring: #121212;
   box-sizing: border-box;
+  color-scheme: light;
   color: var(--yads-collapsible-foreground);
   font: 400 1rem/1.5 'JetBrains Mono Variable', monospace;
 }
