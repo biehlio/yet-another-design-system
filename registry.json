@@ -4,6 +4,17 @@
   "homepage": "https://github.com/biehlio/yet-another-design-system",
   "items": [
     {
+      "name": "breadcrumb",
+      "type": "registry:ui",
+      "title": "Breadcrumb",
+      "description": "Native labeled navigation and ordered hierarchy with links, current page, decorative separators and scoped light/dark styles.",
+      "dependencies": ["@fontsource-variable/jetbrains-mono@5.3.0"],
+      "files": [
+        {"path": "src/components/ui/breadcrumb.tsx", "type": "registry:ui", "target": "@ui/yads-breadcrumb.tsx"},
+        {"path": "src/components/ui/breadcrumb.module.css", "type": "registry:file", "target": "@ui/breadcrumb.module.css"}
+      ]
+    },
+    {
       "name": "collapsible",
       "type": "registry:ui",
       "title": "Collapsible",

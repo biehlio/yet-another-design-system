@@ -330,3 +330,19 @@ Tailwind, reset or provider. FieldSeparator remains a separate Field composition
 See [Separator verification](docs/separator-documentation.md). After building, run
 `pnpm test:separator`, `pnpm test:separator:registry` and
 `pnpm test:separator:storybook`.
+
+## Breadcrumb
+
+`/breadcrumb/` uses the Input-standard documentation shell with an editable
+current page / separator playground, native local links, long wrapping paths,
+optional decorative ellipsis, complete copyable modules and API/accessibility
+reference. Breadcrumb is a labeled nav and ordered list, not a router: native
+anchor refs/props and Tab/Enter behavior remain intact. No asChild, Next Link,
+automatic hierarchy, truncation or Dropdown Menu dependency is included.
+
+The independent two-file registry item installs only JetBrains Mono, without
+Tailwind, reset, site CSS or provider. Scoped themes follow the nearest explicit
+class/data-theme boundary with native CSS @scope support. Homepage discovery
+lists Breadcrumb in Layout & content. See [Breadcrumb verification](docs/breadcrumb-documentation.md).
+After building, run `pnpm test:breadcrumb`, `pnpm test:breadcrumb:registry` and
+`pnpm test:breadcrumb:storybook`.

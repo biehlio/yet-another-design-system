@@ -1,6 +1,6 @@
 # Homepage component discovery
 
-The homepage lists all 28 installable component products in A–Z order, with their
+The homepage lists all 29 installable component products in A–Z order, with their
 catalog names, short purposes and existing documentation links. Colors remains a
 separate design-token resource. The hero, notification demo and documentation
 sidebar retain their existing behavior; this taxonomy affects only the homepage.
@@ -9,19 +9,19 @@ sidebar retain their existing behavior; this taxonomy affects only the homepage.
 
 | Label | URL category | Fixed count |
 | --- | --- | ---: |
-| All | `all` (default, omitted on writes) | 28 |
+| All | `all` (default, omitted on writes) | 29 |
 | Forms | `forms` | 12 |
 | Actions | `actions` | 2 |
-| Layout & content | `layout-content` | 5 |
+| Layout & content | `layout-content` | 6 |
 | Tabs & accordions | `tabs-accordions` | 3 |
 | Dialogs & popups | `dialogs-popups` | 5 |
 | Feedback | `feedback` | 4 |
 
 Only one category is selected. Button overlaps Forms/Actions, Dropdown Menu
 Actions/Dialogs & popups, and Badge Layout & content/Feedback. Counts therefore
-do not sum to 28. Results never duplicate a component. Collapsible joins Accordion
+do not sum to 29. Results never duplicate a component. Collapsible joins Accordion
 and Tabs in Tabs & accordions: it reveals one independent section rather than
-coordinating a group.
+coordinating a group. Breadcrumb belongs to Layout & content for authored page hierarchies.
 
 Search is a case-insensitive substring match against each exact name or purpose,
 within the selected category. Matching trims surrounding whitespace; the input
@@ -99,7 +99,7 @@ as `/input/`, and survive reload independently of homepage state.
   purposes, category/search intersections, URL round-trips, malformed/duplicate
   parameters and anchor priority.
 - `tests/landing-smoke.mjs`: complete inventory and taxonomy, matching/reset/status,
-  keyboard/focus, demo/sidebar, all 28 destinations/reloads/pins and responsive
+  keyboard/focus, demo/sidebar, all catalog destinations/reloads/pins and responsive
   production-browser assertions.
 - `tests/homepage-history-smoke.mjs`: shared URLs/reloads, encoding and invalid
   state, exact Back/Forward sequences, history-length invariants, no-op actions,

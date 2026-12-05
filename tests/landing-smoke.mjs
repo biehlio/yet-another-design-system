@@ -12,7 +12,7 @@ const memberships = [
   ['All', products.map(product => product.name)],
   ['Forms', ['Button', 'Checkbox', 'Field', 'Input', 'Input Group', 'Label', 'Native Select', 'Radio Group', 'Select', 'Slider', 'Switch', 'Textarea']],
   ['Actions', ['Button', 'Dropdown Menu']],
-  ['Layout & content', ['Avatar', 'Badge', 'Card', 'Separator', 'Table']],
+  ['Layout & content', ['Avatar', 'Badge', 'Breadcrumb', 'Card', 'Separator', 'Table']],
   ['Tabs & accordions', ['Accordion', 'Collapsible', 'Tabs']],
   ['Dialogs & popups', ['Alert Dialog', 'Dialog', 'Dropdown Menu', 'Popover', 'Tooltip']],
   ['Feedback', ['Alert', 'Badge', 'Progress', 'Skeleton']],
@@ -110,7 +110,7 @@ try {
     const cases = [
       ['Forms', 12, 'tExT', ['Input', 'Textarea']],
       ['Actions', 2, 'TRIGGER', ['Button', 'Dropdown Menu']],
-      ['Layout & content', 5, 'content', ['Card', 'Separator']],
+      ['Layout & content', memberships.find(([name]) => name === 'Layout & content')[1].length, 'content', ['Card', 'Separator']],
       ['Tabs & accordions', 3, 'CONTENT', ['Accordion', 'Collapsible', 'Tabs']],
       ['Dialogs & popups', 5, 'focus', ['Dialog', 'Tooltip']],
       ['Feedback', 4, 'STATUS', ['Badge']],
@@ -128,7 +128,7 @@ try {
       assert.ok(await button.evaluate(el => el === document.activeElement), 'Category focus stays on its button');
       assert.deepEqual(await filters.getByRole('button').allTextContents(), memberships.map(([label, entries]) => `${label}${entries.length}`));
     }
-    for (const [query, categories] of [['Button', ['Forms 12', 'Actions 2']], ['Dropdown Menu', ['Actions 2', 'Dialogs & popups 5']], ['Badge', ['Feedback 4', 'Layout & content 5']]]) {
+    for (const [query, categories] of [['Button', ['Forms 12', 'Actions 2']], ['Dropdown Menu', ['Actions 2', 'Dialogs & popups 5']], ['Badge', ['Feedback 4', `Layout & content ${memberships.find(([name]) => name === 'Layout & content')[1].length}`]]]) {
       await search.fill(query);
       for (const category of [`All ${products.length}`, ...categories]) {
         await filters.getByRole('button', { name: category, exact: true }).click();

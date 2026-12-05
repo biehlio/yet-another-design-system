@@ -46,6 +46,11 @@ test('homepage search combines each category with names and purposes, retaining 
   }
 });
 
+test('homepage Layout & content includes Breadcrumb with a distinct searchable purpose', () => {
+  assert.deepEqual(componentsInCategory('layout-content').map(component => component.name), ['Avatar', 'Badge', 'Breadcrumb', 'Card', 'Separator', 'Table']);
+  assert.deepEqual(searchHomepageComponents('layout-content', 'hierarchy').map(component => component.name), ['Breadcrumb']);
+});
+
 test('homepage whitespace search preserves each full category and fixed membership counts', () => {
   for (const { id } of homepageCategories) {
     const members = componentsInCategory(id);

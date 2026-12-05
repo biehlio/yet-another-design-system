@@ -23,6 +23,7 @@ export const homepageMetadata: DiscoveryMetadata[] = [
   { slug: 'alert-dialog', purpose: 'Ask for confirmation before an important action.', categories: ['dialogs-popups'] },
   { slug: 'avatar', purpose: 'Identify a person with an image or initials.', categories: ['layout-content'] },
   { slug: 'badge', purpose: 'Mark status, counts or categories.', categories: ['layout-content', 'feedback'] },
+  { slug: 'breadcrumb', purpose: 'Show the current location in a page hierarchy.', categories: ['layout-content'] },
   { slug: 'button', purpose: 'Trigger an action or follow a link.', categories: ['forms', 'actions'] },
   { slug: 'card', purpose: 'Group related content and actions on a surface.', categories: ['layout-content'] },
   { slug: 'checkbox', purpose: 'Choose one or more independent options.', categories: ['forms'] },
