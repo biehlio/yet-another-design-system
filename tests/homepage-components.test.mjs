@@ -6,7 +6,7 @@ import { buildHomepageComponents, componentForHomepageHash, componentsInCategory
 
 test('homepage components cover every catalog and registry product once, excluding tokens', () => {
   const slugs = homepageComponents.map(component => component.slug).sort();
-  assert.equal(slugs.length, 27);
+  assert.equal(slugs.length, catalog.filter(entry => entry.group === 'Components').length);
   assert.deepEqual(slugs, catalog.filter(entry => entry.group === 'Components').map(entry => entry.slug).sort());
   assert.deepEqual(slugs, registry.items.map(item => item.name).sort());
   assert.equal(new Set(slugs).size, slugs.length);
@@ -44,6 +44,11 @@ test('homepage search combines each category with names and purposes, retaining 
   for (const [query, categories] of [['Button', ['forms', 'actions']], ['Dropdown Menu', ['actions', 'dialogs-popups']], ['Badge', ['feedback', 'layout-content']]]) {
     for (const category of ['all', ...categories]) assert.deepEqual(searchHomepageComponents(category, query).map(result => result.name), [query]);
   }
+});
+
+test('homepage Layout & content includes Breadcrumb with a distinct searchable purpose', () => {
+  assert.deepEqual(componentsInCategory('layout-content').map(component => component.name), ['Avatar', 'Badge', 'Breadcrumb', 'Card', 'Separator', 'Table']);
+  assert.deepEqual(searchHomepageComponents('layout-content', 'hierarchy').map(component => component.name), ['Breadcrumb']);
 });
 
 test('homepage whitespace search preserves each full category and fixed membership counts', () => {

@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import { mkdir } from 'node:fs/promises';
 import { chromium } from 'playwright-core';
+import { componentsInCategory, homepageCategories } from '../src/lib/homepage-components.ts';
 import catalog from '../src/lib/catalog.json' with { type: 'json' };
 import { createHomepageSmokeTarget } from './helpers/homepage-smoke-target.mjs';
 
@@ -8,7 +9,7 @@ const evidence = process.env.YADS_HOMEPAGE_EVIDENCE || '/tmp/yads-homepage-disco
 await mkdir(evidence, { recursive: true });
 const products = catalog.filter(entry => entry.group === 'Components').sort((a, b) => a.name.localeCompare(b.name, 'en'));
 const forms = ['Button', 'Checkbox', 'Field', 'Input', 'Input Group', 'Label', 'Native Select', 'Radio Group', 'Select', 'Slider', 'Switch', 'Textarea'];
-const labels = { all: 'All27', forms: 'Forms12', actions: 'Actions2', 'layout-content': 'Layout & content5', 'tabs-accordions': 'Tabs & accordions2', 'dialogs-popups': 'Dialogs & popups5', feedback: 'Feedback4' };
+const labels = Object.fromEntries(homepageCategories.map(({ id, name }) => [id, `${name}${componentsInCategory(id).length}`]));
 const server = await createHomepageSmokeTarget();
 const revision = server.expectedRevision ?? `preview-${server.homepageSha256.slice(0, 12)}`;
 console.log(JSON.stringify({ ...server, evidence }));
@@ -26,7 +27,7 @@ try {
       const search = page.getByRole('searchbox', { name: 'Search components', exact: true });
       const clear = page.getByRole('button', { name: 'Clear filters', exact: true });
       const filters = page.getByRole('group', { name: 'Filter components by purpose' });
-      const all = filters.getByRole('button', { name: 'All 27', exact: true });
+      const all = filters.getByRole('button', { name: `All ${products.length}`, exact: true });
       const actions = filters.getByRole('button', { name: 'Actions 2', exact: true });
       const formsButton = filters.getByRole('button', { name: 'Forms 12', exact: true });
       const historyLength = () => page.evaluate(() => history.length);

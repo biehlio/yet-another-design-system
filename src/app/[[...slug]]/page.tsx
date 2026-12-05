@@ -1,3 +1,4 @@
+import { BreadcrumbShowcase } from '@/components/breadcrumb-showcase';
 import { TableShowcase } from '@/components/table-showcase';
 import { AvatarShowcase } from '@/components/avatar-showcase';
 import { AlertShowcase } from '@/components/alert-showcase';
@@ -30,6 +31,7 @@ import { PopoverShowcase } from '@/components/popover-showcase';
 import { TooltipShowcase } from '@/components/tooltip-showcase';
 
 const showcases = new Map([
+  ['breadcrumb', <BreadcrumbShowcase key="breadcrumb" />],
   ['table', <TableShowcase key="table" />],
   ['avatar', <AvatarShowcase key="avatar" />],
   ['alert', <AlertShowcase key="alert" />],
