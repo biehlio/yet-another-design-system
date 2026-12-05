@@ -6,7 +6,7 @@ import { buildHomepageComponents, componentForHomepageHash, componentsInCategory
 
 test('homepage components cover every catalog and registry product once, excluding tokens', () => {
   const slugs = homepageComponents.map(component => component.slug).sort();
-  assert.equal(slugs.length, 27);
+  assert.equal(slugs.length, catalog.filter(entry => entry.group === 'Components').length);
   assert.deepEqual(slugs, catalog.filter(entry => entry.group === 'Components').map(entry => entry.slug).sort());
   assert.deepEqual(slugs, registry.items.map(item => item.name).sort());
   assert.equal(new Set(slugs).size, slugs.length);
@@ -117,4 +117,11 @@ test('homepage coverage rejects invalid slugs, duplicate entries and incomplete 
   for (const replacement of [{ purpose: ' ' }, { categories: [] }, { categories: ['typo'] }, { categories: ['all'] }, { categories: ['forms', 'forms'] }]) {
     assert.throws(() => buildHomepageComponents(catalog, [{ ...first, ...replacement }, ...homepageMetadata.slice(1)]), /Missing homepage purpose|Invalid homepage categories/);
   }
+});
+
+test('Pagination is discoverable only in Layout & content with an exact purpose', () => {
+  const pagination = homepageComponents.find(component => component.slug === 'pagination');
+  assert.deepEqual(pagination.categories, ['layout-content']);
+  assert.equal(pagination.purpose, 'Navigate between pages of results.');
+  assert.deepEqual(componentsInCategory('layout-content').map(component => component.name), ['Avatar', 'Badge', 'Card', 'Pagination', 'Separator', 'Table']);
 });

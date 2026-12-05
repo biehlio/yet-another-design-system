@@ -12,7 +12,7 @@ const memberships = [
   ['All', products.map(product => product.name)],
   ['Forms', ['Button', 'Checkbox', 'Field', 'Input', 'Input Group', 'Label', 'Native Select', 'Radio Group', 'Select', 'Slider', 'Switch', 'Textarea']],
   ['Actions', ['Button', 'Dropdown Menu']],
-  ['Layout & content', ['Avatar', 'Badge', 'Card', 'Separator', 'Table']],
+  ['Layout & content', ['Avatar', 'Badge', 'Card', 'Pagination', 'Separator', 'Table']],
   ['Tabs & accordions', ['Accordion', 'Tabs']],
   ['Dialogs & popups', ['Alert Dialog', 'Dialog', 'Dropdown Menu', 'Popover', 'Tooltip']],
   ['Feedback', ['Alert', 'Badge', 'Progress', 'Skeleton']],
@@ -27,7 +27,7 @@ try {
   const staticContext = await browser.newContext({ javaScriptEnabled: false });
   const staticPage = await staticContext.newPage();
   await staticPage.goto(server.url);
-  assert.equal(await staticPage.getByRole('navigation', { name: 'Component directory' }).getByRole('link').count(), 27);
+  assert.equal(await staticPage.getByRole('navigation', { name: 'Component directory' }).getByRole('link').count(), products.length);
   await staticContext.close();
 
   const context = await browser.newContext({ reducedMotion: 'reduce', permissions: ['clipboard-read', 'clipboard-write'] });
@@ -37,7 +37,7 @@ try {
   page.on('console', message => { if (message.type() === 'error') errors.push(message.text()); });
   const directory = page.getByRole('navigation', { name: 'Component directory', exact: true });
   const filters = page.getByRole('group', { name: 'Filter components by purpose' });
-  const all = filters.getByRole('button', { name: 'All 27', exact: true });
+  const all = filters.getByRole('button', { name: `All ${products.length}`, exact: true });
   const search = page.getByRole('searchbox', { name: 'Search components', exact: true });
   const clear = page.getByRole('button', { name: 'Clear filters', exact: true });
   const status = page.locator('#components').getByRole('status');
@@ -110,12 +110,12 @@ try {
     const cases = [
       ['Forms', 12, 'tExT', ['Input', 'Textarea']],
       ['Actions', 2, 'TRIGGER', ['Button', 'Dropdown Menu']],
-      ['Layout & content', 5, 'content', ['Card', 'Separator']],
+      ['Layout & content', 6, 'content', ['Card', 'Separator']],
       ['Tabs & accordions', 2, 'CONTENT', ['Accordion', 'Tabs']],
       ['Dialogs & popups', 5, 'focus', ['Dialog', 'Tooltip']],
       ['Feedback', 4, 'STATUS', ['Badge']],
-      ['All', 27, 'choose', ['Checkbox', 'Native Select', 'Radio Group', 'Select']],
-      ['All', 27, 'content', ['Accordion', 'Card', 'Popover', 'Separator', 'Skeleton', 'Tabs']],
+      ['All', products.length, 'choose', ['Checkbox', 'Native Select', 'Radio Group', 'Select']],
+      ['All', products.length, 'content', ['Accordion', 'Card', 'Popover', 'Separator', 'Skeleton', 'Tabs']],
     ];
     for (const [name, count, query, expected] of cases) {
       await search.fill(query);
@@ -128,9 +128,9 @@ try {
       assert.ok(await button.evaluate(el => el === document.activeElement), 'Category focus stays on its button');
       assert.deepEqual(await filters.getByRole('button').allTextContents(), memberships.map(([label, entries]) => `${label}${entries.length}`));
     }
-    for (const [query, categories] of [['Button', ['Forms 12', 'Actions 2']], ['Dropdown Menu', ['Actions 2', 'Dialogs & popups 5']], ['Badge', ['Feedback 4', 'Layout & content 5']]]) {
+    for (const [query, categories] of [['Button', ['Forms 12', 'Actions 2']], ['Dropdown Menu', ['Actions 2', 'Dialogs & popups 5']], ['Badge', ['Feedback 4', 'Layout & content 6']]]) {
       await search.fill(query);
-      for (const category of ['All 27', ...categories]) {
+      for (const category of [`All ${products.length}`, ...categories]) {
         await filters.getByRole('button', { name: category, exact: true }).click();
         await checkResults([query]);
       }
@@ -200,7 +200,7 @@ try {
     await page.goto(server.url);
     await page.getByRole('heading', { level: 1, name: 'React components with a shared style.' }).waitFor();
     assert.equal(await page.locator('[data-install-command]').count(), 0, 'Homepage is not an installable product');
-    assert.ok((await page.locator('#landing-title + p').innerText()).startsWith('27 components'));
+    assert.ok((await page.locator('#landing-title + p').innerText()).startsWith(`${products.length} components`));
     await page.getByRole('button', { name: 'Toggle theme' }).click();
     await page.getByRole('menuitem', { name: theme, exact: true }).click();
     await page.locator(`html.${theme.toLowerCase()}`).waitFor();
@@ -346,7 +346,7 @@ try {
     }
   }
   assert.deepEqual(errors, []);
-  console.log(`Passed at ${revision}: static All inventory, all 27 destination reloads/pins (${server.expectedRevision ?? 'full-SHA shape'}), exact category memberships/counts/overlaps/A–Z, case-insensitive name/purpose search, whitespace, fixed/matching counts, All/query retention, reset/empty state, polite nonredundant status, keyboard/focus/fragment-only resets, hero/demo, separate Colors, mobile navigation and light/dark 1440/1024/768/390/320 layouts.`);
+  console.log(`Passed at ${revision}: static All inventory, all ${products.length} destination reloads/pins (${server.expectedRevision ?? 'full-SHA shape'}), exact category memberships/counts/overlaps/A–Z, case-insensitive name/purpose search, whitespace, fixed/matching counts, All/query retention, reset/empty state, polite nonredundant status, keyboard/focus/fragment-only resets, hero/demo, separate Colors, mobile navigation and light/dark 1440/1024/768/390/320 layouts.`);
 } finally {
   await browser?.close();
   await server.close();

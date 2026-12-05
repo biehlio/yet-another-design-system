@@ -1,0 +1,48 @@
+import { useCallback, useRef, useState } from 'react';
+import { Pagination, PaginationContent, PaginationItem, PaginationLink, PaginationPrevious, PaginationNext, PaginationEllipsis } from '@/components/ui/yads-pagination';
+
+function ThemePager({ label, className, theme }: { label: string; className?: string; theme?: string }) {
+  return <Pagination aria-label={label} className={className} data-theme={theme}><PaginationContent><PaginationItem><PaginationLink href="#contract-destination" isActive>1</PaginationLink></PaginationItem></PaginationContent></Pagination>;
+}
+export default function PaginationContract() {
+  const nav = useRef<HTMLElement>(null);
+  const list = useRef<HTMLUListElement>(null);
+  const item = useRef<HTMLLIElement>(null);
+  const link = useRef<HTMLAnchorElement>(null);
+  const previous = useRef<HTMLAnchorElement>(null);
+  const next = useRef<HTMLAnchorElement>(null);
+  const ellipsis = useRef<HTMLSpanElement>(null);
+  const [result, setResult] = useState('');
+  const [callbackVisible, setCallbackVisible] = useState(true);
+  const callback = useCallback((node: HTMLAnchorElement | null) => {
+    if (node) node.dataset.callbackRef = node.tagName;
+    return () => setResult('callback-cleanup');
+  }, []);
+  return <section aria-label="Pagination contract" style={{ minWidth: 0 }}>
+    <button type="button" onClick={() => {
+      setResult([nav.current, list.current, item.current, link.current, previous.current, next.current, ellipsis.current].map(node => node?.tagName).join(':'));
+      link.current?.focus();
+    }}>Inspect refs</button>
+    <button type="button" onClick={() => setCallbackVisible(!callbackVisible)}>Toggle callback</button>
+    <Pagination aria-label="Native results" ref={nav} id="native-pagination" title="Native nav" data-contract="nav" className="nativePagination" style={{ border: '2px dashed' }}>
+      <PaginationContent ref={list} data-contract="list"><PaginationItem ref={item} data-contract="item" value={2}>
+        <PaginationLink ref={link} href="#contract-destination" title="Native anchor" target="_self" rel="author" className="nativeLink" style={{ padding: '7px' }} data-contract="link" isActive onPointerDown={event => setResult(`pointer:${event.currentTarget.tagName}`)} onClick={event => setResult(`click:${event.currentTarget.tagName}`)}>Native page</PaginationLink>
+      </PaginationItem>
+      <PaginationItem><PaginationPrevious ref={previous} data-contract="previous" disabled href="#must-not-navigate" onClick={() => setResult('disabled-clicked')} /></PaginationItem>
+      <PaginationItem><PaginationNext ref={next} data-contract="next" href="#contract-destination" /></PaginationItem>
+      <PaginationItem><PaginationEllipsis ref={ellipsis} data-contract="ellipsis" title="Omitted pages" /></PaginationItem>
+      </PaginationContent>
+    </Pagination>
+    {callbackVisible && <Pagination aria-label="Callback results"><PaginationContent><PaginationItem><PaginationLink ref={callback} href="#contract-destination">Callback link</PaginationLink></PaginationItem></PaginationContent></Pagination>}
+    <output data-events>{result}</output>
+    <h3 id="contract-destination" tabIndex={-1}>Native destination</h3>
+    <div className="dark">
+      <ThemePager label="Outer dark" />
+      <div className="light"><ThemePager label="Nested light" /><div data-theme="dark"><ThemePager label="Deeper dark" /></div></div>
+      <div data-theme="light" data-live-theme><ThemePager label="Live light" /></div>
+      <ThemePager label="Self light" className="light" />
+    </div>
+    <div className="light"><ThemePager label="Self dark" className="dark" /></div>
+    <ThemePager label="Data self dark" theme="dark" />
+  </section>;
+}

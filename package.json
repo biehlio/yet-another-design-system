@@ -109,7 +109,10 @@
     "test:avatar:storybook": "node tests/avatar-storybook.mjs",
     "test:separator": "node tests/separator-smoke.mjs",
     "test:separator:registry": "node tests/separator-registry-consumer.mjs",
-    "test:separator:storybook": "node tests/separator-storybook.mjs"
+    "test:separator:storybook": "node tests/separator-storybook.mjs",
+    "test:pagination": "node tests/pagination-smoke.mjs",
+    "test:pagination:registry": "node tests/pagination-registry-consumer.mjs",
+    "test:pagination:storybook": "node tests/pagination-storybook.mjs"
   },
   "dependencies": {
     "@fontsource-variable/jetbrains-mono": "5.3.0",
