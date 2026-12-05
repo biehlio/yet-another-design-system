@@ -1,0 +1,47 @@
+.root, .trigger, .content {
+  --yads-collapsible-background: #f7f7ef;
+  --yads-collapsible-foreground: #121212;
+  --yads-collapsible-border: #727a60;
+  --yads-collapsible-hover: #e8e9dd;
+  --yads-collapsible-ring: #121212;
+  box-sizing: border-box;
+  color: var(--yads-collapsible-foreground);
+  font: 400 1rem/1.5 'JetBrains Mono Variable', monospace;
+}
+.root { width: 100%; min-width: 0; background: var(--yads-collapsible-background); overflow-wrap: anywhere; }
+.trigger {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .5rem;
+  max-width: 100%;
+  min-height: 2.75rem;
+  margin: 0;
+  padding: .625rem .75rem;
+  border: 1px solid var(--yads-collapsible-border);
+  border-radius: 0;
+  background: var(--yads-collapsible-background);
+  font-weight: 600;
+  text-align: start;
+  overflow-wrap: anywhere;
+  cursor: pointer;
+}
+.trigger:hover:not(:disabled) { background: var(--yads-collapsible-hover); }
+.trigger:focus-visible { outline: 2px solid var(--yads-collapsible-ring); outline-offset: 2px; }
+.trigger:disabled { opacity: .5; cursor: not-allowed; }
+.content { min-width: 0; padding-block: .75rem; overflow-wrap: anywhere; }
+.content :where(a) { color: inherit; text-decoration: underline; text-underline-offset: .15em; }
+.content :where(a):focus-visible { outline: 2px solid var(--yads-collapsible-ring); outline-offset: 2px; }
+/* Retain force-mounted state without exposing closed controls to focus or AT. */
+.content[data-state='closed'] { display: none; }
+/* Nearest explicit light boundaries stop an outer dark scope. */
+@scope (:global(.dark:not([data-theme="light"])), :global([data-theme="dark"])) to (:global(.light:not(.dark):not([data-theme="dark"])), :global([data-theme="light"])) {
+  .root, .trigger, .content {
+    --yads-collapsible-background: #20221d;
+    --yads-collapsible-foreground: #eeeee2;
+    --yads-collapsible-border: #969c87;
+    --yads-collapsible-hover: #303329;
+    --yads-collapsible-ring: #ffe97a;
+    color-scheme: dark;
+  }
+}

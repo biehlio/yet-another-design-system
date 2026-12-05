@@ -6,7 +6,7 @@ import { buildHomepageComponents, componentForHomepageHash, componentsInCategory
 
 test('homepage components cover every catalog and registry product once, excluding tokens', () => {
   const slugs = homepageComponents.map(component => component.slug).sort();
-  assert.equal(slugs.length, 27);
+  assert.equal(slugs.length, catalog.filter(entry => entry.group === 'Components').length);
   assert.deepEqual(slugs, catalog.filter(entry => entry.group === 'Components').map(entry => entry.slug).sort());
   assert.deepEqual(slugs, registry.items.map(item => item.name).sort());
   assert.equal(new Set(slugs).size, slugs.length);
@@ -33,12 +33,12 @@ test('homepage search combines each category with names and purposes, retaining 
     ['forms', 'tExT', ['Input', 'Textarea']],
     ['actions', 'TRIGGER', ['Button', 'Dropdown Menu']],
     ['layout-content', 'content', ['Card', 'Separator']],
-    ['tabs-accordions', 'CONTENT', ['Accordion', 'Tabs']],
+    ['tabs-accordions', 'CONTENT', ['Accordion', 'Collapsible', 'Tabs']],
     ['dialogs-popups', 'focus', ['Dialog', 'Tooltip']],
     ['feedback', 'STATUS', ['Badge']],
     ['actions', 'choose', []],
     ['all', 'choose', ['Checkbox', 'Native Select', 'Radio Group', 'Select']],
-    ['all', 'content', ['Accordion', 'Card', 'Popover', 'Separator', 'Skeleton', 'Tabs']],
+    ['all', 'content', ['Accordion', 'Card', 'Collapsible', 'Popover', 'Separator', 'Skeleton', 'Tabs']],
   ];
   for (const [category, query, names] of cases) assert.deepEqual(searchHomepageComponents(category, query).map(result => result.name), names);
   for (const [query, categories] of [['Button', ['forms', 'actions']], ['Dropdown Menu', ['actions', 'dialogs-popups']], ['Badge', ['feedback', 'layout-content']]]) {
@@ -117,4 +117,12 @@ test('homepage coverage rejects invalid slugs, duplicate entries and incomplete 
   for (const replacement of [{ purpose: ' ' }, { categories: [] }, { categories: ['typo'] }, { categories: ['all'] }, { categories: ['forms', 'forms'] }]) {
     assert.throws(() => buildHomepageComponents(catalog, [{ ...first, ...replacement }, ...homepageMetadata.slice(1)]), /Missing homepage purpose|Invalid homepage categories/);
   }
+});
+
+test('Collapsible is a single disclosure in Tabs & accordions, distinct from Accordion', () => {
+  const component = homepageComponents.find(entry => entry.slug === 'collapsible');
+  assert.equal(component.name, 'Collapsible');
+  assert.equal(component.purpose, 'Reveal or hide a single section of content.');
+  assert.deepEqual(component.categories, ['tabs-accordions']);
+  assert.deepEqual(componentsInCategory('tabs-accordions').map(entry => entry.name), ['Accordion', 'Collapsible', 'Tabs']);
 });

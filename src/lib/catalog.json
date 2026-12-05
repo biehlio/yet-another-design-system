@@ -41,6 +41,11 @@
   },
   {
     "group": "Components",
+    "name": "Collapsible",
+    "slug": "collapsible"
+  },
+  {
+    "group": "Components",
     "name": "Switch",
     "slug": "switch"
   },

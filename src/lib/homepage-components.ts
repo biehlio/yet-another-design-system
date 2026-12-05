@@ -26,6 +26,7 @@ export const homepageMetadata: DiscoveryMetadata[] = [
   { slug: 'button', purpose: 'Trigger an action or follow a link.', categories: ['forms', 'actions'] },
   { slug: 'card', purpose: 'Group related content and actions on a surface.', categories: ['layout-content'] },
   { slug: 'checkbox', purpose: 'Choose one or more independent options.', categories: ['forms'] },
+  { slug: 'collapsible', purpose: 'Reveal or hide a single section of content.', categories: ['tabs-accordions'] },
   { slug: 'dialog', purpose: 'Open a focused task above the page.', categories: ['dialogs-popups'] },
   { slug: 'dropdown-menu', purpose: 'Open a menu of actions from a trigger.', categories: ['actions', 'dialogs-popups'] },
   { slug: 'field', purpose: 'Connect a form control with its label and messages.', categories: ['forms'] },

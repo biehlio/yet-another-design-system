@@ -1,0 +1,61 @@
+import { useCallback, useRef, useState } from 'react';
+import { Collapsible, CollapsibleTrigger, CollapsibleContent, type CollapsibleProps, type CollapsibleTriggerProps, type CollapsibleContentProps } from '@/components/ui/yads-collapsible';
+import { Button } from '@/components/ui/yads-button';
+
+const rootProps: CollapsibleProps = { defaultOpen: true, title: 'Forwarded root' };
+const triggerProps: CollapsibleTriggerProps = { title: 'Forwarded trigger', asChild: true };
+const contentProps: CollapsibleContentProps = { forceMount: true, title: 'Forwarded content' };
+// @ts-expect-error Expansion is boolean, not a string value.
+const badRoot: CollapsibleProps = { open: 'yes' };
+// @ts-expect-error Content mounting accepts true, not arbitrary text.
+const badContent: CollapsibleContentProps = { forceMount: 'always' };
+// @ts-expect-error There is no group mode on a single disclosure.
+const badMode: CollapsibleProps = { type: 'multiple' };
+void [badRoot, badContent, badMode];
+
+function ThemeProbe({ name }: { name: string }) {
+  return <Collapsible defaultOpen data-theme-probe={name}><CollapsibleTrigger>{name}</CollapsibleTrigger><CollapsibleContent>Nested content</CollapsibleContent></Collapsible>;
+}
+export default function NativeContract() {
+  const root = useRef<HTMLDivElement>(null);
+  const trigger = useRef<HTMLButtonElement>(null);
+  const content = useRef<HTMLDivElement>(null);
+  const [events, setEvents] = useState<string[]>([]);
+  const [open, setOpen] = useState(true);
+  const [disabled, setDisabled] = useState(false);
+  const [callbackMounted, setCallbackMounted] = useState(true);
+  const [liveDark, setLiveDark] = useState(false);
+  const [submitted, setSubmitted] = useState('');
+  const callbackRef = useCallback((node: HTMLDivElement | null) => { node?.setAttribute('data-callback-ref', node.tagName); return () => setEvents(previous => [...previous, 'callback-cleanup']); }, []);
+  const mark = (name: string) => setEvents(previous => [...previous, name]);
+  return <section aria-label="Native contract">
+    <button type="button" onClick={() => { trigger.current?.focus(); mark(`refs:${root.current?.tagName}:${trigger.current?.tagName}:${content.current?.tagName}`); }}>Focus forwarded ref</button>
+    <form onSubmit={event => { event.preventDefault(); setSubmitted(JSON.stringify(Object.fromEntries(new FormData(event.currentTarget)))); }}>
+      <Collapsible {...rootProps} open={open} defaultOpen={undefined} onOpenChange={setOpen} disabled={disabled} ref={root} data-contract="root" id="native-disclosure" className="nativeRoot">
+        <CollapsibleTrigger {...triggerProps} ref={trigger} data-contract="trigger" id="native-toggle" onFocus={() => mark('focused')} onBlur={() => mark('blurred')} onClick={() => mark('clicked')}>
+          <Button type="button" onClick={() => mark('child-clicked')} aria-label="Native toggle">Native toggle</Button>
+        </CollapsibleTrigger>
+        <CollapsibleContent {...contentProps} ref={content} data-contract="content" role="region" aria-labelledby="native-toggle">
+          <label>Retained note<input name="draft" defaultValue="Draft" /></label>
+        </CollapsibleContent>
+      </Collapsible>
+      <button type="submit">Submit contract</button>
+    </form>
+    <button type="button" onClick={() => setOpen(false)}>Close controlled</button>
+    <button type="button" onClick={() => setDisabled(value => !value)}>Toggle disabled</button>
+    <output data-events>{events.join(',')}</output><output data-submitted>{submitted}</output>
+    <Collapsible asChild defaultOpen ref={node => node?.setAttribute('data-ref-target', node.tagName)}><article data-contract="composed-root" title="Composed root">
+      <CollapsibleTrigger>Composed toggle</CollapsibleTrigger>
+      <CollapsibleContent asChild ref={node => node?.setAttribute('data-ref-target', node.tagName)}><section data-contract="composed-content" title="Composed content">Composed details</section></CollapsibleContent>
+    </article></Collapsible>
+    {callbackMounted && <Collapsible data-callback ref={callbackRef}><CollapsibleTrigger>Callback trigger</CollapsibleTrigger><CollapsibleContent>Callback content</CollapsibleContent></Collapsible>}
+    <button type="button" onClick={() => setCallbackMounted(value => !value)}>Toggle callback ref</button>
+    <Collapsible><CollapsibleTrigger>Default button</CollapsibleTrigger><CollapsibleContent>Default content</CollapsibleContent></Collapsible>
+    <Collapsible defaultOpen><CollapsibleTrigger onClick={event => event.preventDefault()}>Prevented toggle</CollapsibleTrigger><CollapsibleContent>Still open</CollapsibleContent></Collapsible>
+    <div className="dark"><ThemeProbe name="outer-dark" /><div className="light"><ThemeProbe name="inner-light" /><div className="dark"><ThemeProbe name="inner-dark" /></div></div><div data-theme="light"><ThemeProbe name="attribute-light" /><div data-theme="dark"><ThemeProbe name="attribute-dark" /></div></div></div>
+    <div className="dark" data-theme="light"><ThemeProbe name="conflict-light" /></div>
+    <div className="light" data-theme="dark"><ThemeProbe name="conflict-dark" /></div>
+    <button type="button" onClick={() => setLiveDark(value => !value)}>Toggle nested theme</button>
+    <div data-theme={liveDark ? 'dark' : 'light'}><ThemeProbe name="live" /></div>
+  </section>;
+}
