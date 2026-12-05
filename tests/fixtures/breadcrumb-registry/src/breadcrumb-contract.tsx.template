@@ -1,0 +1,49 @@
+'use client';
+import { useCallback, useRef, useState } from 'react';
+import { Breadcrumb, BreadcrumbList, BreadcrumbItem, BreadcrumbLink, BreadcrumbPage, BreadcrumbSeparator, BreadcrumbEllipsis } from '@/components/ui/yads-breadcrumb';
+
+function SmallPath({ name, ...props }: { name: string } & React.ComponentProps<typeof Breadcrumb>) {
+  return <Breadcrumb aria-label={name} {...props}><BreadcrumbList><BreadcrumbItem><BreadcrumbPage>{name}</BreadcrumbPage></BreadcrumbItem></BreadcrumbList></Breadcrumb>;
+}
+export default function BreadcrumbContract() {
+  const nav = useRef<HTMLElement>(null);
+  const list = useRef<HTMLOListElement>(null);
+  const item = useRef<HTMLLIElement>(null);
+  const link = useRef<HTMLAnchorElement>(null);
+  const page = useRef<HTMLSpanElement>(null);
+  const separator = useRef<HTMLLIElement>(null);
+  const ellipsis = useRef<HTMLSpanElement>(null);
+  const [result, setResult] = useState('');
+  const [mounted, setMounted] = useState(true);
+  const callbackRef = useCallback((node: HTMLAnchorElement | null) => {
+    if (node) node.dataset.callback = node.tagName;
+    return () => setResult('callback-cleanup');
+  }, []);
+  return <section aria-label="Breadcrumb contract" style={{ minWidth: 0 }}>
+    <button type="button" onClick={() => setResult([nav, list, item, link, page, separator, ellipsis].map(ref => ref.current?.tagName).join(','))}>Inspect all refs</button>
+    <button type="button" onClick={() => { link.current?.focus(); setResult(link.current?.href ?? 'missing'); }}>Focus link ref</button>
+    <button type="button" onClick={() => setMounted(false)}>Unmount callback link</button>
+    <p id="contract-path-title">Native hierarchy</p>
+    <Breadcrumb ref={nav} aria-labelledby="contract-path-title" id="contract-nav" className="nativePath" style={{ padding: '6px' }} title="Nav title" data-contract="nav" onPointerDown={event => setResult(event.currentTarget.tagName + ':pointer')}>
+      <BreadcrumbList ref={list} start={2} title="List title" data-contract="list">
+        <BreadcrumbItem ref={item} value={2} title="Item title" data-contract="item"><BreadcrumbLink ref={link} id="contract-link" href="#contract-destination" target="_self" rel="author" hrefLang="en" className="nativeLink" title="Link title" data-contract="link" onClick={event => setResult(event.currentTarget.tagName + ':click')}>Library</BreadcrumbLink></BreadcrumbItem>
+        <BreadcrumbSeparator ref={separator} title="Separator title" data-contract="separator">/</BreadcrumbSeparator>
+        <BreadcrumbItem aria-hidden="true"><BreadcrumbEllipsis ref={ellipsis} title="Ellipsis title" data-contract="ellipsis" /></BreadcrumbItem>
+        <BreadcrumbSeparator />
+        <BreadcrumbItem><BreadcrumbPage ref={page} title="Page title" data-contract="page">Current</BreadcrumbPage></BreadcrumbItem>
+      </BreadcrumbList>
+    </Breadcrumb>
+    <p id="contract-destination" tabIndex={-1}>Native link destination.</p>
+    <output data-events>{result}</output>
+    {mounted && <Breadcrumb aria-label="Callback path"><BreadcrumbList><BreadcrumbItem><BreadcrumbLink ref={callbackRef} href="#contract-destination">Callback link</BreadcrumbLink></BreadcrumbItem></BreadcrumbList></Breadcrumb>}
+    <Breadcrumb aria-label="Default page navigation"><BreadcrumbList><BreadcrumbItem><BreadcrumbLink href="data:text/plain,guide" download="guide.txt">Download guide</BreadcrumbLink></BreadcrumbItem></BreadcrumbList></Breadcrumb>
+    <Breadcrumb data-default-name><BreadcrumbList><BreadcrumbItem><BreadcrumbPage>Default name</BreadcrumbPage></BreadcrumbItem></BreadcrumbList></Breadcrumb>
+    <div className="dark"><SmallPath name="Scoped dark" /><div className="light"><SmallPath name="Nested light" /><div data-theme="dark"><SmallPath name="Nested dark" /></div></div></div>
+    <SmallPath name="Self dark" className="dark" />
+    <div data-theme="dark"><div data-theme="light"><SmallPath name="Data light" /><div className="dark"><SmallPath name="Data nested dark" /></div></div></div>
+    <SmallPath name="Conflicting light" className="dark" data-theme="light" />
+    <SmallPath name="Conflicting dark" className="light" data-theme="dark" />
+    <div data-live-theme className="light"><SmallPath name="Live boundary" /></div>
+    <Breadcrumb aria-label="Unbroken path" style={{ maxWidth: '12rem' }}><BreadcrumbList><BreadcrumbItem><BreadcrumbLink href="#contract-destination">{'UnbrokenAncestor'.repeat(12)}</BreadcrumbLink></BreadcrumbItem><BreadcrumbSeparator /><BreadcrumbItem><BreadcrumbPage>{'UnbrokenCurrent'.repeat(12)}</BreadcrumbPage></BreadcrumbItem></BreadcrumbList></Breadcrumb>
+  </section>;
+}
