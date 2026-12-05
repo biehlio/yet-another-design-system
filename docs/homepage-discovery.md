@@ -1,25 +1,27 @@
 # Homepage component discovery
 
-The homepage lists all 29 installable component products in A–Z order, with their
+The homepage lists all 30 installable component products in A–Z order, with their
 catalog names, short purposes and existing documentation links. Colors remains a
-separate design-token resource. The hero, notification demo and documentation
-sidebar retain their existing behavior; this taxonomy affects only the homepage.
+separate design-token resource. Pagination belongs to Layout & content with the
+purpose “Navigate between pages of results.” The hero, notification demo and
+documentation sidebar retain their existing behavior; this taxonomy affects only
+the homepage.
 
 ## Categories and search
 
 | Label | URL category | Fixed count |
 | --- | --- | ---: |
-| All | `all` (default, omitted on writes) | 29 |
+| All | `all` (default, omitted on writes) | 30 |
 | Forms | `forms` | 12 |
 | Actions | `actions` | 2 |
-| Layout & content | `layout-content` | 6 |
+| Layout & content | `layout-content` | 7 |
 | Tabs & accordions | `tabs-accordions` | 3 |
 | Dialogs & popups | `dialogs-popups` | 5 |
 | Feedback | `feedback` | 4 |
 
 Only one category is selected. Button overlaps Forms/Actions, Dropdown Menu
 Actions/Dialogs & popups, and Badge Layout & content/Feedback. Counts therefore
-do not sum to 29. Results never duplicate a component. Collapsible joins Accordion
+do not sum to 30. Results never duplicate a component. Collapsible joins Accordion
 and Tabs in Tabs & accordions: it reveals one independent section rather than
 coordinating a group. Breadcrumb belongs to Layout & content for authored page hierarchies.
 

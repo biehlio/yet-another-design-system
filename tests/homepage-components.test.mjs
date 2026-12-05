@@ -47,7 +47,7 @@ test('homepage search combines each category with names and purposes, retaining 
 });
 
 test('homepage Layout & content includes Breadcrumb with a distinct searchable purpose', () => {
-  assert.deepEqual(componentsInCategory('layout-content').map(component => component.name), ['Avatar', 'Badge', 'Breadcrumb', 'Card', 'Separator', 'Table']);
+  assert.deepEqual(componentsInCategory('layout-content').map(component => component.name), ['Avatar', 'Badge', 'Breadcrumb', 'Card', 'Pagination', 'Separator', 'Table']);
   assert.deepEqual(searchHomepageComponents('layout-content', 'hierarchy').map(component => component.name), ['Breadcrumb']);
 });
 
@@ -130,4 +130,11 @@ test('Collapsible is a single disclosure in Tabs & accordions, distinct from Acc
   assert.equal(component.purpose, 'Reveal or hide a single section of content.');
   assert.deepEqual(component.categories, ['tabs-accordions']);
   assert.deepEqual(componentsInCategory('tabs-accordions').map(entry => entry.name), ['Accordion', 'Collapsible', 'Tabs']);
+});
+
+test('Pagination is discoverable only in Layout & content with an exact purpose', () => {
+  const pagination = homepageComponents.find(component => component.slug === 'pagination');
+  assert.deepEqual(pagination.categories, ['layout-content']);
+  assert.equal(pagination.purpose, 'Navigate between pages of results.');
+  assert.deepEqual(componentsInCategory('layout-content').map(component => component.name), ['Avatar', 'Badge', 'Breadcrumb', 'Card', 'Pagination', 'Separator', 'Table']);
 });

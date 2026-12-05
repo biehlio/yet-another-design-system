@@ -148,5 +148,10 @@
     "group": "Components",
     "name": "Tooltip",
     "slug": "tooltip"
+  },
+  {
+    "group": "Components",
+    "name": "Pagination",
+    "slug": "pagination"
   }
 ]

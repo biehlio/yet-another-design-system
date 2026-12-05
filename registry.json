@@ -4,6 +4,27 @@
   "homepage": "https://github.com/biehlio/yet-another-design-system",
   "items": [
     {
+      "name": "pagination",
+      "type": "registry:ui",
+      "title": "Pagination",
+      "description": "Native named page navigation with current-page links, unavailable boundaries, decorative ellipsis and scoped light/dark styles.",
+      "dependencies": [
+        "@fontsource-variable/jetbrains-mono@5.3.0"
+      ],
+      "files": [
+        {
+          "path": "src/components/ui/pagination.tsx",
+          "type": "registry:ui",
+          "target": "@ui/yads-pagination.tsx"
+        },
+        {
+          "path": "src/components/ui/pagination.module.css",
+          "type": "registry:file",
+          "target": "@ui/pagination.module.css"
+        }
+      ]
+    },
+    {
       "name": "breadcrumb",
       "type": "registry:ui",
       "title": "Breadcrumb",

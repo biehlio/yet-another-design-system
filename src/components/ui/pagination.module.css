@@ -1,0 +1,62 @@
+.pagination {
+  --yads-pagination-background: #f7f7ef;
+  --yads-pagination-foreground: #121212;
+  --yads-pagination-border: #727a60;
+  --yads-pagination-surface: #e8eadf;
+  --yads-pagination-ring: #121212;
+  color-scheme: light;
+  box-sizing: border-box;
+  min-width: 0;
+  max-width: 100%;
+  color: var(--yads-pagination-foreground);
+  background: var(--yads-pagination-background);
+  font: 400 .875rem/1.5 'JetBrains Mono Variable', monospace;
+  padding: .25rem;
+}
+/* The nearest explicit light boundary stops an outer dark scope. */
+@scope (:global(.dark:not([data-theme="light"])), :global([data-theme="dark"])) to (:global(.light:not(.dark):not([data-theme="dark"])), :global([data-theme="light"])) {
+  .pagination, :scope.pagination {
+    --yads-pagination-background: #20221d;
+    --yads-pagination-foreground: #eeeee2;
+    --yads-pagination-border: #969c87;
+    --yads-pagination-surface: #30332a;
+    --yads-pagination-ring: #ffe97a;
+    color-scheme: dark;
+  }
+}
+.content {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.item { min-width: 0; max-width: 100%; margin: 0; padding: 0; }
+.link, .ellipsis {
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .5rem;
+  min-width: 2.75rem;
+  min-height: 2.75rem;
+  max-width: 100%;
+  padding: .5rem .75rem;
+  border: 1px solid transparent;
+  border-radius: 0;
+  color: inherit;
+  font: inherit;
+  overflow-wrap: anywhere;
+  text-align: center;
+}
+.link { background: var(--yads-pagination-background); text-decoration: underline; text-underline-offset: .2em; }
+.link:hover { background: var(--yads-pagination-surface); }
+.link[aria-current="page"] { border-color: var(--yads-pagination-border); background: var(--yads-pagination-surface); font-weight: 600; }
+.link[aria-disabled="true"] { border-style: dashed; border-color: var(--yads-pagination-border); text-decoration: none; cursor: not-allowed; }
+.link:focus-visible { outline: 2px solid var(--yads-pagination-ring); outline-offset: 2px; }
+@media (forced-colors: active) {
+  .link[aria-current="page"], .link[aria-disabled="true"] { border-color: CanvasText; }
+  .link:focus-visible { outline-color: Highlight; }
+}

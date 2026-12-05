@@ -113,6 +113,9 @@
     "test:separator": "node tests/separator-smoke.mjs",
     "test:separator:registry": "node tests/separator-registry-consumer.mjs",
     "test:separator:storybook": "node tests/separator-storybook.mjs",
+    "test:pagination": "node tests/pagination-smoke.mjs",
+    "test:pagination:registry": "node tests/pagination-registry-consumer.mjs",
+    "test:pagination:storybook": "node tests/pagination-storybook.mjs",
     "test:collapsible": "node tests/collapsible-smoke.mjs",
     "test:collapsible:registry": "node tests/collapsible-registry-consumer.mjs",
     "test:collapsible:storybook": "node tests/collapsible-storybook.mjs"

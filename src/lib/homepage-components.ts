@@ -35,6 +35,7 @@ export const homepageMetadata: DiscoveryMetadata[] = [
   { slug: 'input-group', purpose: 'Pair an input with addons and actions.', categories: ['forms'] },
   { slug: 'label', purpose: 'Give a form control an accessible name.', categories: ['forms'] },
   { slug: 'native-select', purpose: 'Choose an option with the native browser select.', categories: ['forms'] },
+  { slug: 'pagination', purpose: 'Navigate between pages of results.', categories: ['layout-content'] },
   { slug: 'popover', purpose: 'Show interactive content beside a trigger.', categories: ['dialogs-popups'] },
   { slug: 'progress', purpose: 'Show how far a task has progressed.', categories: ['feedback'] },
   { slug: 'radio-group', purpose: 'Choose one option from a visible set.', categories: ['forms'] },
