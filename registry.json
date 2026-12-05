@@ -4,6 +4,28 @@
   "homepage": "https://github.com/biehlio/yet-another-design-system",
   "items": [
     {
+      "name": "collapsible",
+      "type": "registry:ui",
+      "title": "Collapsible",
+      "description": "A single independent Radix disclosure with native composition, retained mounting and scoped square monospaced light/dark styles.",
+      "dependencies": [
+        "@radix-ui/react-collapsible@1.2.1",
+        "@fontsource-variable/jetbrains-mono@5.3.0"
+      ],
+      "files": [
+        {
+          "path": "src/components/ui/collapsible.tsx",
+          "type": "registry:ui",
+          "target": "@ui/yads-collapsible.tsx"
+        },
+        {
+          "path": "src/components/ui/collapsible.module.css",
+          "type": "registry:file",
+          "target": "@ui/collapsible.module.css"
+        }
+      ]
+    },
+    {
       "name": "separator",
       "type": "registry:ui",
       "title": "Separator",
