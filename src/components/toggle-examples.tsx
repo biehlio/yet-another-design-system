@@ -2,6 +2,7 @@
 
 import { useRef, useState } from 'react';
 import { Toggle } from '@/components/ui/toggle';
+import { Button } from '@/components/ui/button';
 import { ExampleFrame } from '@/components/docs/example-frame';
 import { PlaygroundChoice } from '@/components/docs/playground-choice';
 
@@ -40,7 +41,7 @@ export function TogglePlayground() {
     <ExampleFrame source={togglePlaygroundSource(pressed, disabled, icon)} preview={<FormattingExample pressed={pressed} onPressedChange={setPressed} disabled={disabled} icon={icon} />} controls={<div className="flex flex-wrap items-end gap-4 text-sm">
       <div>Availability<PlaygroundChoice label="Availability" value={disabled ? 'disabled' : 'enabled'} options={['enabled', 'disabled']} onValueChange={next => setDisabled(next === 'disabled')} /></div>
       <div>Label<PlaygroundChoice label="Label" value={icon ? 'icon' : 'text'} options={['text', 'icon']} onValueChange={next => setIcon(next === 'icon')} /></div>
-      <button type="button" onClick={() => { setPressed(false); setDisabled(false); setIcon(false); }}>Reset playground</button>
+      <Button type="button" variant="ghost" onClick={() => { setPressed(false); setDisabled(false); setIcon(false); }}>Reset playground</Button>
     </div>} />
   </section>;
 }
@@ -71,7 +72,7 @@ export default function CustomizationExample() {
   const [clicks, setClicks] = useState(0);
   return <div style={{ display: 'grid', gap: '1rem', justifyItems: 'start', maxWidth: '36rem' }}>
     <style>{${JSON.stringify(recipe)}}</style>
-    <button type="button" onClick={() => ref.current?.focus()}>Focus annotations</button>
+    <button type="button" style={{ minHeight: '2.75rem' }} onClick={() => ref.current?.focus()}>Focus annotations</button>
     <Toggle asChild ref={ref} className="workshopToggle" title="Review annotations" onClick={() => setClicks(value => value + 1)}>
       <button type="button">Annotations</button>
     </Toggle>
@@ -84,7 +85,7 @@ export function ToggleCustomizationExample() {
   const [clicks, setClicks] = useState(0);
   return <div style={{ display: 'grid', gap: '1rem', justifyItems: 'start', maxWidth: '36rem' }}>
     <style>{recipe}</style>
-    <button type="button" onClick={() => ref.current?.focus()}>Focus annotations</button>
+    <button type="button" style={{ minHeight: '2.75rem' }} onClick={() => ref.current?.focus()}>Focus annotations</button>
     <Toggle asChild ref={ref} className="workshopToggle" title="Review annotations" onClick={() => setClicks(value => value + 1)}><button type="button">Annotations</button></Toggle>
     <p role="status" style={{ margin: 0 }}>Activations: {clicks}</p>
   </div>;

@@ -36,6 +36,7 @@ async function command(executable, args, cwd) {
   console.log(`> ${executable} ${args.join(' ')} (cwd: ${cwd})`);
   const result = await run(executable, args, { cwd, timeout: 240_000, maxBuffer: 5_000_000 });
   console.log(result.stdout, result.stderr);
+  assert.doesNotMatch(result.stdout + result.stderr, /You need to create a components\.json|Proceed\?/, 'Commands must complete without interactive setup');
 }
 async function verifyTheme(toggle, theme) {
   assert.equal(await toggle.evaluate(el => getComputedStyle(el).color), theme === 'dark' ? 'rgb(238, 238, 226)' : 'rgb(18, 18, 18)');
@@ -46,6 +47,8 @@ try {
   await new Promise(resolve => server.listen(0, '127.0.0.1', resolve));
   const url = `http://127.0.0.1:${server.address().port}`;
   await cp(new URL('./fixtures/toggle-registry/', import.meta.url), consumer, { recursive: true });
+  const config = JSON.parse(await readFile(join(consumer, 'components.json'), 'utf8'));
+  assert.equal(config.aliases.ui, '@/components/ui', 'Fresh consumer must be configured before non-interactive shadcn add');
   browser = await chromium.launch({ channel: 'chrome' });
   const context = await browser.newContext({ permissions: ['clipboard-read', 'clipboard-write'], reducedMotion: 'reduce', colorScheme: 'dark' });
   const page = await context.newPage();
