@@ -18,7 +18,7 @@ import { useState } from 'react';
 export default function LayersExample() {
   const [value, setValue] = useState${multiple ? '<string[]>' : '<string>'}(${JSON.stringify(multiple ? selected : selected[0] || '')});
   const selected = ${multiple ? 'value' : 'value ? [value] : []'};
-  return <div style={{ display: 'grid', gap: '1rem', maxWidth: '36rem' }}>
+  return <div style={{ display: 'grid', gap: '1rem', width: '100%', minWidth: 0, maxWidth: '36rem' }}>
     <ToggleGroup type="${multiple ? 'multiple' : 'single'}" value={value} onValueChange={setValue} aria-label="Preview layers" aria-orientation="${vertical ? 'vertical' : 'horizontal'}" orientation="${vertical ? 'vertical' : 'horizontal'}" dir="${rtl ? 'rtl' : 'ltr'}"${disabled ? ' disabled' : ''}>
       {['Notes', 'Guides', 'Warnings'].map(layer => <ToggleGroupItem key={layer} value={layer}>{layer}</ToggleGroupItem>)}
     </ToggleGroup>
@@ -40,7 +40,7 @@ export function ToggleGroupPlayground() {
   return <section id="toggle-group-playground" tabIndex={-1} aria-labelledby="toggle-group-playground-title" className="space-y-4">
     <h2 id="toggle-group-playground-title" className="text-xl font-semibold"><a href="#toggle-group-playground">Usage playground</a></h2>
     <p className="text-sm leading-relaxed">Show one preview layer or several together. Activate a selected action again to clear it. Arrow keys move focus, not selection. Copy sample preserves the current mode, values, availability, orientation and direction.</p>
-    <ExampleFrame source={toggleGroupPlaygroundSource(multiple, selected, disabled, vertical, rtl)} preview={<div style={{ display: 'grid', gap: '1rem', maxWidth: '36rem' }}>
+    <ExampleFrame source={toggleGroupPlaygroundSource(multiple, selected, disabled, vertical, rtl)} preview={<div style={{ display: 'grid', gap: '1rem', width: '100%', minWidth: 0, maxWidth: '36rem' }}>
       <ToggleGroup {...selection} aria-label="Preview layers" disabled={disabled} aria-orientation={vertical ? 'vertical' : 'horizontal'} orientation={vertical ? 'vertical' : 'horizontal'} dir={rtl ? 'rtl' : 'ltr'}>
         {layers.map(layer => <ToggleGroupItem key={layer} value={layer}>{layer}</ToggleGroupItem>)}
       </ToggleGroup>
@@ -57,7 +57,7 @@ export function ToggleGroupPlayground() {
 }
 export const uncontrolledSource = `${imports}
 export default function UncontrolledExample() {
-  return <div style={{ display: 'grid', gap: '1rem', maxWidth: '36rem' }}>
+  return <div style={{ display: 'grid', gap: '1rem', width: '100%', minWidth: 0, maxWidth: '36rem' }}>
     <ToggleGroup type="multiple" defaultValue={['Notes']} aria-label="Review tools">
       <ToggleGroupItem value="Notes">Notes</ToggleGroupItem>
       <ToggleGroupItem value="Guides" disabled aria-describedby="guides-unavailable">Guides</ToggleGroupItem>
@@ -72,7 +72,7 @@ export default function UncontrolledExample() {
 }
 `;
 export function ToggleGroupUncontrolledExample() {
-  return <div style={{ display: 'grid', gap: '1rem', maxWidth: '36rem' }}>
+  return <div style={{ display: 'grid', gap: '1rem', width: '100%', minWidth: 0, maxWidth: '36rem' }}>
     <ToggleGroup type="multiple" defaultValue={['Notes']} aria-label="Review tools">
       <ToggleGroupItem value="Notes">Notes</ToggleGroupItem>
       <ToggleGroupItem value="Guides" disabled aria-describedby="toggle-group-guides-unavailable">Guides</ToggleGroupItem>
@@ -93,7 +93,7 @@ export default function CustomizationExample() {
   const rootRef = useRef<HTMLDivElement>(null);
   const itemRef = useRef<HTMLButtonElement>(null);
   const [clicks, setClicks] = useState(0);
-  return <div style={{ display: 'grid', gap: '1rem', maxWidth: '36rem' }}>
+  return <div style={{ display: 'grid', gap: '1rem', width: '100%', minWidth: 0, maxWidth: '36rem' }}>
     <style>{${JSON.stringify(recipe)}}</style>
     <button type="button" style={{ minHeight: '2.75rem' }} onClick={() => itemRef.current?.focus()}>Focus annotations</button>
     <ToggleGroup type="multiple" ref={rootRef} aria-label="Custom review tools" title="Review annotations">
@@ -109,7 +109,7 @@ export function ToggleGroupCustomizationExample() {
   const rootRef = useRef<HTMLDivElement>(null);
   const itemRef = useRef<HTMLButtonElement>(null);
   const [clicks, setClicks] = useState(0);
-  return <div style={{ display: 'grid', gap: '1rem', maxWidth: '36rem' }}>
+  return <div style={{ display: 'grid', gap: '1rem', width: '100%', minWidth: 0, maxWidth: '36rem' }}>
     <style>{recipe}</style>
     <button type="button" style={{ minHeight: '2.75rem' }} onClick={() => itemRef.current?.focus()}>Focus annotations</button>
     <ToggleGroup type="multiple" ref={rootRef} aria-label="Custom review tools" title="Review annotations">

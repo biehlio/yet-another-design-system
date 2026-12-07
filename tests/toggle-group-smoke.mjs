@@ -85,6 +85,10 @@ try {
     }
     for (const width of [1440, 1024, 768, 390, 320]) {
       await page.setViewportSize({ width, height: 900 });
+      await verifyNavigation(single);
+      for (const preview of await page.getByRole('region', { name: 'Live preview', exact: true }).all()) {
+        assert.ok(await preview.evaluate(el => el.scrollWidth <= el.clientWidth), `${theme}/${width} live preview fits without clipping`);
+      }
       assert.equal(await trigger.evaluate(el => getComputedStyle(el).animationName), 'none');
       assert.equal(await trigger.evaluate(el => getComputedStyle(el).transitionDuration), '0s');
       assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `${theme}/${width} fits`);
