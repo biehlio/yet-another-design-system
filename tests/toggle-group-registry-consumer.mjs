@@ -1,3 +1,4 @@
+import { choosePlaygroundOption } from './helpers/playground-choice.mjs';
 import assert from 'node:assert/strict';
 import { execFile } from 'node:child_process';
 import { createServer } from 'node:http';
@@ -6,7 +7,7 @@ import { tmpdir } from 'node:os';
 import { join, resolve, sep, extname } from 'node:path';
 import { promisify } from 'node:util';
 import { chromium } from 'playwright-core';
-import { chooseGroupOption, verifySingle, verifyMultiple, verifyNavigation, verifyExamples } from './helpers/toggle-group-contract.mjs';
+import { verifySingle, verifyMultiple, verifyNavigation, verifyExamples } from './helpers/toggle-group-contract.mjs';
 
 const run = promisify(execFile);
 const scratch = await mkdtemp(join(tmpdir(), 'yads-toggle-group-consumer-'));
@@ -67,15 +68,15 @@ try {
   const playground = page.locator('#toggle-group-playground');
   for (const mode of ['single', 'multiple']) for (const availability of ['enabled', 'disabled']) for (const orientation of ['horizontal', 'vertical']) for (const dir of ['ltr', 'rtl']) {
     await playground.getByRole('button', { name: 'Reset playground' }).click();
-    await chooseGroupOption(playground, 'Selection', mode);
-    await chooseGroupOption(playground, 'Availability', availability);
-    await chooseGroupOption(playground, 'Orientation', orientation);
-    await chooseGroupOption(playground, 'Direction', dir);
+    await choosePlaygroundOption(playground, 'Selection', mode);
+    await choosePlaygroundOption(playground, 'Availability', availability);
+    await choosePlaygroundOption(playground, 'Orientation', orientation);
+    await choosePlaygroundOption(playground, 'Direction', dir);
     await copySection('toggle-group-playground', `state-${mode}-${availability}-${orientation}-${dir}`);
   }
   for (const mode of ['single', 'multiple']) {
     await playground.getByRole('button', { name: 'Reset playground' }).click();
-    await chooseGroupOption(playground, 'Selection', mode);
+    await choosePlaygroundOption(playground, 'Selection', mode);
     await playground.getByRole(mode === 'single' ? 'radio' : 'button', { name: 'Notes', exact: true }).click();
     await copySection('toggle-group-playground', `empty-${mode}`);
   }

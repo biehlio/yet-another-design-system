@@ -1,12 +1,4 @@
 import assert from 'node:assert/strict';
-import { choosePlaygroundOption } from './playground-choice.mjs';
-
-export async function chooseGroupOption(scope, label, value) {
-  await choosePlaygroundOption(scope, label, value);
-  // Menu closing restores focus asynchronously; do not race the next keyboard probe.
-  await assertFocus(scope.getByRole('button', { name: label, exact: true }));
-}
-
 export async function verifySingle(group) {
   const notes = group.getByRole('radio', { name: 'Notes', exact: true });
   const warnings = group.getByRole('radio', { name: 'Warnings', exact: true });

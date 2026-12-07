@@ -1,10 +1,11 @@
+import { choosePlaygroundOption } from './helpers/playground-choice.mjs';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import { registrySchema } from 'shadcn/schema';
 import { chromium } from 'playwright-core';
 import { serveInputArtifact } from './helpers/input-static-server.mjs';
-import { chooseGroupOption, verifySingle, verifyMultiple, verifyNavigation, verifyExamples } from './helpers/toggle-group-contract.mjs';
+import { verifySingle, verifyMultiple, verifyNavigation, verifyExamples } from './helpers/toggle-group-contract.mjs';
 
 const item = registrySchema.parse(JSON.parse(readFileSync('registry.json', 'utf8'))).items.find(item => item.name === 'toggle-group');
 assert.deepEqual(item.dependencies, ['@radix-ui/react-toggle-group@1.2.2', '@fontsource-variable/jetbrains-mono@5.3.0']);
@@ -56,17 +57,17 @@ try {
     const single = playground.getByRole('radiogroup', { name: 'Preview layers' });
     await verifySingle(single);
     await verifyNavigation(single);
-    await chooseGroupOption(playground, 'Availability', 'disabled');
+    await choosePlaygroundOption(playground, 'Availability', 'disabled');
     assert.ok(await single.getByRole('radio', { name: 'Notes' }).isDisabled());
     assert.equal(await single.getByRole('radio', { name: 'Notes' }).getAttribute('aria-checked'), 'true');
     await playground.getByRole('button', { name: 'Reset playground' }).click();
     for (const orientation of ['horizontal', 'vertical']) for (const dir of ['ltr', 'rtl']) {
-      await chooseGroupOption(playground, 'Orientation', orientation);
-      await chooseGroupOption(playground, 'Direction', dir);
+      await choosePlaygroundOption(playground, 'Orientation', orientation);
+      await choosePlaygroundOption(playground, 'Direction', dir);
       await verifyNavigation(single, { vertical: orientation === 'vertical', rtl: dir === 'rtl' });
     }
     await playground.getByRole('button', { name: 'Reset playground' }).click();
-    await chooseGroupOption(playground, 'Selection', 'multiple');
+    await choosePlaygroundOption(playground, 'Selection', 'multiple');
     await verifyMultiple(playground.getByRole('toolbar', { name: 'Preview layers' }));
     await playground.getByRole('button', { name: 'Reset playground' }).click();
     const trigger = single.getByRole('radio', { name: 'Notes', exact: true });

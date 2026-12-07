@@ -54,6 +54,7 @@ pnpm build-storybook
 pnpm test:toggle-group
 pnpm test:toggle-group:registry
 pnpm test:toggle-group:storybook
+pnpm test:toggle-group:focus
 pnpm test:landing
 pnpm test:landing:target
 pnpm test:input
@@ -94,3 +95,24 @@ deployment. Browser coverage is Chrome-only, not cross-engine or physical
 assistive-technology testing. Legacy release:check targets #14 Button/Card/Switch;
 Toggle Group adds its own exact-HEAD resource/install checks and all-catalog
 landing destination coverage. No push, master merge, issue closure or #76 work.
+
+## Focus investigation follow-up
+
+The raw Radix/YADS minimal reproduction in `test:toggle-group:focus` asserts
+both selection modes and both exit directions. Initial Tab enters First. After
+clicking the already-focused First item, Shift+Tab to Before then Tab reentry
+lands on Root, which has no item outline. ArrowRight does not move focus from
+Root. One additional Tab reaches First, and Enter activates it. Forward Tab to
+After then Shift+Tab reentry reaches First normally. This is a recoverable
+upstream Radix 1.2.2 boundary, explicitly disclosed in Accessibility; it is
+flagged for the independent reviewer's merge verdict, not silently treated as
+normal roving-focus behavior. The wrapper does not change the upstream API.
+
+The legacy Toggle focus failure was a separate test synchronization issue:
+menu hidden preceded Radix's deferred trigger-focus restoration. Diagnostic
+traces captured focus returning to Label after the test focused Italic. The
+shared test helper now waits for actual trigger focus before returning, so
+subsequent keyboard assertions cannot race that restoration. No retry-to-green
+is used for the follow-up validation. Earlier complete gates remain attributed
+to cb28079b446f2528eeb54be3d12305134430f96b; follow-up checks identify their own
+commit in the external evidence log.
