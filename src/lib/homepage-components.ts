@@ -48,6 +48,7 @@ export const homepageMetadata: DiscoveryMetadata[] = [
   { slug: 'tabs', purpose: 'Switch between related panels of content.', categories: ['tabs-accordions'] },
   { slug: 'textarea', purpose: 'Enter multiple lines of text.', categories: ['forms'] },
   { slug: 'toggle', purpose: 'Keep an action pressed or unpressed.', categories: ['actions'] },
+  { slug: 'toggle-group', purpose: 'Select one or several persistent actions together.', categories: ['actions'] },
   { slug: 'tooltip', purpose: 'Explain a control on hover or keyboard focus.', categories: ['dialogs-popups'] },
 ];
 

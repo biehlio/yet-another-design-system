@@ -11,7 +11,7 @@ const products = catalog.filter(entry => entry.group === 'Components').sort((a, 
 const memberships = [
   ['All', products.map(product => product.name)],
   ['Forms', ['Button', 'Checkbox', 'Field', 'Input', 'Input Group', 'Label', 'Native Select', 'Radio Group', 'Select', 'Slider', 'Switch', 'Textarea']],
-  ['Actions', ['Button', 'Dropdown Menu', 'Toggle']],
+  ['Actions', ['Button', 'Dropdown Menu', 'Toggle', 'Toggle Group']],
   ['Layout & content', ['Avatar', 'Badge', 'Breadcrumb', 'Card', 'Pagination', 'Separator', 'Table']],
   ['Tabs & accordions', ['Accordion', 'Collapsible', 'Tabs']],
   ['Dialogs & popups', ['Alert Dialog', 'Dialog', 'Dropdown Menu', 'Popover', 'Tooltip']],
