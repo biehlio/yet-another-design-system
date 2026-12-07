@@ -138,3 +138,13 @@ test('Pagination is discoverable only in Layout & content with an exact purpose'
   assert.equal(pagination.purpose, 'Navigate between pages of results.');
   assert.deepEqual(componentsInCategory('layout-content').map(component => component.name), ['Avatar', 'Badge', 'Breadcrumb', 'Card', 'Pagination', 'Separator', 'Table']);
 });
+
+
+test('Toggle is discoverable in Actions only with a distinct searchable purpose', () => {
+  const toggle = homepageComponents.find(component => component.slug === 'toggle');
+  assert.deepEqual(toggle.categories, ['actions']);
+  assert.equal(toggle.purpose, 'Keep an action pressed or unpressed.');
+  assert.deepEqual(componentsInCategory('actions').map(component => component.name), ['Button', 'Dropdown Menu', 'Toggle']);
+  assert.deepEqual(searchHomepageComponents('actions', 'pressed').map(component => component.name), ['Toggle']);
+  assert.deepEqual(searchHomepageComponents('forms', 'Toggle'), []);
+});
