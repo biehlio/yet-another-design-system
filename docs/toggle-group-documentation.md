@@ -99,14 +99,17 @@ landing destination coverage. No push, master merge, issue closure or #76 work.
 ## Focus investigation follow-up
 
 The raw Radix/YADS minimal reproduction in `test:toggle-group:focus` asserts
-both selection modes and both exit directions. Initial Tab enters First. After
-clicking the already-focused First item, Shift+Tab to Before then Tab reentry
-lands on Root, which has no item outline. ArrowRight does not move focus from
-Root. One additional Tab reaches First, and Enter activates it. Forward Tab to
-After then Shift+Tab reentry reaches First normally. This is a recoverable
-upstream Radix 1.2.2 boundary, explicitly disclosed in Accessibility; it is
-flagged for the independent reviewer's merge verdict, not silently treated as
-normal roving-focus behavior. The wrapper does not change the upstream API.
+both selection modes and both exit directions in light/dark at 1440px and 320px.
+Initial Tab enters First. After clicking the already-focused First item,
+Shift+Tab to Before then Tab reentry lands on Root. YADS gives keyboard-focused
+Root a theme-aware 2px outline, overriding Radix's inline outline suppression.
+The reproduction asserts its color, width, offset and unclipped bounds, captures
+Root focus, then asserts and captures visible item focus after Tab recovery.
+ArrowRight does not move focus from Root. One additional Tab reaches First, and
+Enter activates it. Forward Tab to After then Shift+Tab reentry reaches First
+normally. This recoverable upstream Radix 1.2.2 boundary remains disclosed in
+Accessibility, not silently treated as normal roving-focus behavior. The wrapper
+does not change the upstream API or focus sequence.
 
 The legacy Toggle focus failure was a separate test synchronization issue:
 menu hidden preceded Radix's deferred trigger-focus restoration. Diagnostic
