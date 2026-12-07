@@ -11,7 +11,7 @@ const products = catalog.filter(entry => entry.group === 'Components').sort((a, 
 const memberships = [
   ['All', products.map(product => product.name)],
   ['Forms', ['Button', 'Checkbox', 'Field', 'Input', 'Input Group', 'Label', 'Native Select', 'Radio Group', 'Select', 'Slider', 'Switch', 'Textarea']],
-  ['Actions', ['Button', 'Dropdown Menu']],
+  ['Actions', ['Button', 'Dropdown Menu', 'Toggle', 'Toggle Group']],
   ['Layout & content', ['Avatar', 'Badge', 'Breadcrumb', 'Card', 'Pagination', 'Separator', 'Table']],
   ['Tabs & accordions', ['Accordion', 'Collapsible', 'Tabs']],
   ['Dialogs & popups', ['Alert Dialog', 'Dialog', 'Dropdown Menu', 'Popover', 'Tooltip']],
@@ -37,6 +37,7 @@ try {
   page.on('console', message => { if (message.type() === 'error') errors.push(message.text()); });
   const directory = page.getByRole('navigation', { name: 'Component directory', exact: true });
   const filters = page.getByRole('group', { name: 'Filter components by purpose' });
+  const membershipCount = name => memberships.find(([label]) => label === name)[1].length;
   const all = filters.getByRole('button', { name: `All ${products.length}`, exact: true });
   const search = page.getByRole('searchbox', { name: 'Search components', exact: true });
   const clear = page.getByRole('button', { name: 'Clear filters', exact: true });
@@ -101,7 +102,7 @@ try {
     await page.evaluate(() => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve))));
     assert.equal(await page.evaluate(() => window.homepageStatusMutations), 0, 'Unchanged counts are not announced again');
     await page.evaluate(() => window.homepageStatusObserver.disconnect());
-    await filters.getByRole('button', { name: 'Actions 2', exact: true }).click();
+    await filters.getByRole('button', { name: `Actions ${membershipCount('Actions')}`, exact: true }).click();
     await checkResults([]);
     await all.click();
     await checkResults(['Input', 'Input Group']);
@@ -109,7 +110,7 @@ try {
 
     const cases = [
       ['Forms', 12, 'tExT', ['Input', 'Textarea']],
-      ['Actions', 2, 'TRIGGER', ['Button', 'Dropdown Menu']],
+      ['Actions', membershipCount('Actions'), 'TRIGGER', ['Button', 'Dropdown Menu']],
       ['Layout & content', memberships.find(([name]) => name === 'Layout & content')[1].length, 'content', ['Card', 'Separator']],
       ['Tabs & accordions', 3, 'CONTENT', ['Accordion', 'Collapsible', 'Tabs']],
       ['Dialogs & popups', 5, 'focus', ['Dialog', 'Tooltip']],
@@ -128,7 +129,7 @@ try {
       assert.ok(await button.evaluate(el => el === document.activeElement), 'Category focus stays on its button');
       assert.deepEqual(await filters.getByRole('button').allTextContents(), memberships.map(([label, entries]) => `${label}${entries.length}`));
     }
-    for (const [query, categories] of [['Button', ['Forms 12', 'Actions 2']], ['Dropdown Menu', ['Actions 2', 'Dialogs & popups 5']], ['Badge', ['Feedback 4', `Layout & content ${memberships.find(([name]) => name === 'Layout & content')[1].length}`]]]) {
+    for (const [query, categories] of [['Button', ['Forms 12', `Actions ${membershipCount('Actions')}`]], ['Dropdown Menu', [`Actions ${membershipCount('Actions')}`, 'Dialogs & popups 5']], ['Badge', ['Feedback 4', `Layout & content ${memberships.find(([name]) => name === 'Layout & content')[1].length}`]]]) {
       await search.fill(query);
       for (const category of [`All ${products.length}`, ...categories]) {
         await filters.getByRole('button', { name: category, exact: true }).click();

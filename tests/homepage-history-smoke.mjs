@@ -28,7 +28,7 @@ try {
       const clear = page.getByRole('button', { name: 'Clear filters', exact: true });
       const filters = page.getByRole('group', { name: 'Filter components by purpose' });
       const all = filters.getByRole('button', { name: `All ${products.length}`, exact: true });
-      const actions = filters.getByRole('button', { name: 'Actions 2', exact: true });
+      const actions = filters.getByRole('button', { name: `Actions ${componentsInCategory('actions').length}`, exact: true });
       const formsButton = filters.getByRole('button', { name: 'Forms 12', exact: true });
       const historyLength = () => page.evaluate(() => history.length);
       async function state(category, query, names) {

@@ -1,0 +1,56 @@
+.root {
+  box-sizing: border-box;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .5rem;
+  max-width: 100%;
+  min-width: 0;
+}
+.root[data-orientation='vertical'] { flex-direction: column; align-items: flex-start; }
+.root, .item { --yads-toggle-group-ring: #121212; }
+/* Radix suppresses Root's outline inline; keyboard reentry can focus Root itself. */
+.root:focus-visible { outline: 2px solid var(--yads-toggle-group-ring) !important; outline-offset: 2px; }
+.item {
+  --yads-toggle-group-background: #f7f7ef;
+  --yads-toggle-group-foreground: #121212;
+  --yads-toggle-group-border: #727a60;
+  --yads-toggle-group-hover: #e8e9dd;
+  --yads-toggle-group-pressed: #dce1cb;
+  box-sizing: border-box;
+  color-scheme: light;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .5rem;
+  max-width: 100%;
+  min-width: 2.75rem;
+  min-height: 2.75rem;
+  margin: 0;
+  padding: .625rem .75rem;
+  border: 1px solid var(--yads-toggle-group-border);
+  border-radius: 0;
+  background: var(--yads-toggle-group-background);
+  color: var(--yads-toggle-group-foreground);
+  font: 400 1rem/1.5 'JetBrains Mono Variable', monospace;
+  text-align: center;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  cursor: pointer;
+}
+.item:hover:not(:disabled) { background: var(--yads-toggle-group-hover); }
+.item[data-state='on'] { background: var(--yads-toggle-group-pressed); box-shadow: inset 0 -3px 0 currentColor; }
+.item:focus-visible { outline: 2px solid var(--yads-toggle-group-ring); outline-offset: 2px; }
+.item:disabled { opacity: .5; cursor: not-allowed; }
+/* Nearest explicit light boundaries stop an outer dark scope. No motion is added. */
+@scope (:global(.dark:not([data-theme="light"])), :global([data-theme="dark"])) to (:global(.light:not(.dark):not([data-theme="dark"])), :global([data-theme="light"])) {
+  .root, .item { --yads-toggle-group-ring: #ffe97a; }
+  .item {
+    --yads-toggle-group-background: #20221d;
+    --yads-toggle-group-foreground: #eeeee2;
+    --yads-toggle-group-border: #969c87;
+    --yads-toggle-group-hover: #303329;
+    --yads-toggle-group-pressed: #414832;
+    color-scheme: dark;
+  }
+}

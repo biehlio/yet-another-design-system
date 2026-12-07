@@ -4,6 +4,50 @@
   "homepage": "https://github.com/biehlio/yet-another-design-system",
   "items": [
     {
+      "name": "toggle-group",
+      "type": "registry:ui",
+      "title": "Toggle Group",
+      "description": "Single or multiple persistent actions with roving keyboard focus.",
+      "dependencies": [
+        "@radix-ui/react-toggle-group@1.2.2",
+        "@fontsource-variable/jetbrains-mono@5.3.0"
+      ],
+      "files": [
+        {
+          "path": "src/components/ui/toggle-group.tsx",
+          "type": "registry:ui",
+          "target": "@ui/yads-toggle-group.tsx"
+        },
+        {
+          "path": "src/components/ui/toggle-group.module.css",
+          "type": "registry:ui",
+          "target": "@ui/toggle-group.module.css"
+        }
+      ]
+    },
+    {
+      "name": "toggle",
+      "type": "registry:ui",
+      "title": "Toggle",
+      "description": "A square, monospaced pressed/unpressed action with Radix button semantics.",
+      "dependencies": [
+        "@radix-ui/react-toggle@1.2.2",
+        "@fontsource-variable/jetbrains-mono@5.3.0"
+      ],
+      "files": [
+        {
+          "path": "src/components/ui/toggle.tsx",
+          "type": "registry:ui",
+          "target": "@ui/yads-toggle.tsx"
+        },
+        {
+          "path": "src/components/ui/toggle.module.css",
+          "type": "registry:file",
+          "target": "@ui/toggle.module.css"
+        }
+      ]
+    },
+    {
       "name": "pagination",
       "type": "registry:ui",
       "title": "Pagination",

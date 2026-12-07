@@ -146,6 +146,11 @@
   },
   {
     "group": "Components",
+    "name": "Toggle",
+    "slug": "toggle"
+  },
+  {
+    "group": "Components",
     "name": "Tooltip",
     "slug": "tooltip"
   },
@@ -153,5 +158,10 @@
     "group": "Components",
     "name": "Pagination",
     "slug": "pagination"
+  },
+  {
+    "group": "Components",
+    "name": "Toggle Group",
+    "slug": "toggle-group"
   }
 ]

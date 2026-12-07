@@ -1,0 +1,65 @@
+import { useCallback, useRef, useState } from 'react';
+import { ToggleGroup, ToggleGroupItem, type ToggleGroupProps, type ToggleGroupItemProps } from '@/components/ui/yads-toggle-group';
+
+const single: ToggleGroupProps = { type: 'single', value: '', onValueChange: next => { const text: string = next; void text; } };
+const multiple: ToggleGroupProps = { type: 'multiple', value: [], onValueChange: next => { const array: string[] = next; void array; } };
+const item: ToggleGroupItemProps = { value: 'notes', name: 'layer', form: 'native-form' };
+void single; void multiple; void item;
+// @ts-expect-error Single takes a string.
+const invalid: ToggleGroupProps = { type: 'single', value: [] };
+// @ts-expect-error Multiple takes an array.
+const invalidMultiple: ToggleGroupProps = { type: 'multiple', value: 'Notes' };
+// @ts-expect-error Item cannot own selection.
+const invalidItem: ToggleGroupItemProps = { value: 'Notes', pressed: true };
+void invalid; void invalidMultiple; void invalidItem;
+
+function ThemeProbe({ name }: { name: string }) {
+  return <ToggleGroup type="multiple" aria-label={name}><ToggleGroupItem value="probe" data-theme-probe={name}>{name}</ToggleGroupItem></ToggleGroup>;
+}
+export default function NativeContract() {
+  const root = useRef<HTMLDivElement>(null);
+  const ref = useRef<HTMLButtonElement>(null);
+  const [value, setValue] = useState<string[]>([]);
+  const [disabled, setDisabled] = useState(false);
+  const [events, setEvents] = useState<string[]>([]);
+  const [submitted, setSubmitted] = useState('');
+  const [mounted, setMounted] = useState(true);
+  const [liveDark, setLiveDark] = useState(false);
+  const record = (event: string) => setEvents(previous => [...previous, event]);
+  const callback = useCallback((element: HTMLButtonElement | null) => {
+    if (element) element.dataset.callbackRef = element.tagName;
+    return () => setEvents(previous => [...previous, 'callback-cleanup']);
+  }, []);
+  return <section aria-label="Native contract">
+    <form id="native-form" onSubmit={event => { event.preventDefault(); setSubmitted(JSON.stringify(Object.fromEntries(new FormData(event.currentTarget)))); }}>
+      <button type="button" onClick={() => { record(`refs:${root.current?.tagName}/${ref.current?.tagName}`); ref.current?.focus(); }}>Focus forwarded refs</button>
+      <ToggleGroup type="multiple" ref={root} value={value} onValueChange={next => { setValue(next); record(`changed:${next.join(',')}`); }} disabled={disabled} aria-label="Native tools" id="native-root" title="Root title" className="nativeRoot" style={{ gap: '12px' }} onClick={() => record('root-clicked')} onFocus={() => record('root-focused')}>
+        <ToggleGroupItem asChild value="Notes" ref={ref} id="native-item" title="Forwarded title" className="nativeItem" name="layer" onFocus={() => record('focused')} onBlur={() => record('blurred')} onClick={() => record('clicked')} onKeyDown={() => record('keyed')}>
+          <button type="button" onClick={() => record('child-clicked')}>Native formatting</button>
+        </ToggleGroupItem>
+        <ToggleGroupItem value="Warnings">Warnings</ToggleGroupItem>
+      </ToggleGroup>
+      <ToggleGroup type="single" aria-label="Default single"><ToggleGroupItem value="default" name="defaultLayer">Default button</ToggleGroupItem></ToggleGroup>
+      <ToggleGroup type="single" aria-label="Prevented tools" defaultValue="prevented"><ToggleGroupItem value="prevented" onClick={event => event.preventDefault()}>Prevented action</ToggleGroupItem></ToggleGroup>
+      <ToggleGroup type="single" aria-label="Locked tools" value="" onValueChange={() => record('locked-request')}><ToggleGroupItem value="locked">Locked controlled</ToggleGroupItem></ToggleGroup>
+      <ToggleGroup type="single" defaultValue="Notes" disabled aria-label="Disabled tools"><ToggleGroupItem value="Notes">Disabled selected</ToggleGroupItem></ToggleGroup>
+      <button type="submit">Submit contract</button><button type="reset">Reset form</button>
+    </form>
+    <button type="button" onClick={() => setDisabled(value => !value)}>Toggle disabled</button>
+    <button type="button" onClick={() => setValue([])}>Clear controlled</button>
+    <button type="button" onClick={() => setMounted(value => !value)}>Toggle callback ref</button>
+    <ToggleGroup type="multiple" asChild aria-label="Composed root"><div data-composed-root>{mounted && <ToggleGroupItem value="callback" ref={callback} data-callback>Callback action</ToggleGroupItem>}</div></ToggleGroup>
+    <output data-events>{events.join('|')}</output><output data-submitted>{submitted}</output>
+    <div className="dark"><ThemeProbe name="outer-dark" />
+      <div className="light"><ThemeProbe name="inner-light" /><div className="dark"><ThemeProbe name="inner-dark" /></div></div>
+      <div data-theme="light"><ThemeProbe name="attribute-light" /></div>
+      <div className="dark" data-theme="light"><ThemeProbe name="conflict-light" /></div>
+    </div>
+    <div className="light"><div data-theme="dark"><ThemeProbe name="attribute-dark" /></div><div className="light" data-theme="dark"><ThemeProbe name="conflict-dark" /></div></div>
+    <div data-theme={liveDark ? 'dark' : 'light'}><ThemeProbe name="live" /></div>
+    <button type="button" onClick={() => setLiveDark(value => !value)}>Toggle nested theme</button>
+    <ToggleGroup type="multiple" aria-label="Long labels"><ToggleGroupItem value="long">{'unbroken-workshop-annotation-'.repeat(12)}</ToggleGroupItem></ToggleGroup>
+    {(['horizontal', 'vertical'] as const).flatMap(orientation => (['ltr', 'rtl'] as const).flatMap(dir => [true, false].map(loop => <ToggleGroup key={`${orientation}-${dir}-${loop}`} type="single" aria-label={`Navigation ${orientation} ${dir} ${loop}`} aria-orientation={orientation} orientation={orientation} dir={dir} loop={loop} defaultValue="first"><ToggleGroupItem value="first">First</ToggleGroupItem><ToggleGroupItem value="disabled" disabled>Disabled</ToggleGroupItem><ToggleGroupItem value="last">Last</ToggleGroupItem></ToggleGroup>)))}
+    <ToggleGroup type="multiple" aria-label="No roving" rovingFocus={false}><ToggleGroupItem value="first">First</ToggleGroupItem><ToggleGroupItem value="last">Last</ToggleGroupItem></ToggleGroup>
+  </section>;
+}
