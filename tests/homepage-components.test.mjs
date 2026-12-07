@@ -144,7 +144,17 @@ test('Toggle is discoverable in Actions only with a distinct searchable purpose'
   const toggle = homepageComponents.find(component => component.slug === 'toggle');
   assert.deepEqual(toggle.categories, ['actions']);
   assert.equal(toggle.purpose, 'Keep an action pressed or unpressed.');
-  assert.deepEqual(componentsInCategory('actions').map(component => component.name), ['Button', 'Dropdown Menu', 'Toggle']);
+  assert.deepEqual(componentsInCategory('actions').map(component => component.name), ['Button', 'Dropdown Menu', 'Toggle', 'Toggle Group']);
   assert.deepEqual(searchHomepageComponents('actions', 'pressed').map(component => component.name), ['Toggle']);
   assert.deepEqual(searchHomepageComponents('forms', 'Toggle'), []);
+});
+
+test('Toggle Group is Actions only without changing other category membership', () => {
+  const component = homepageComponents.find(entry => entry.slug === 'toggle-group');
+  assert.deepEqual(component.categories, ['actions']);
+  assert.equal(component.purpose, 'Select one or several persistent actions together.');
+  assert.deepEqual(searchHomepageComponents('actions', 'several').map(entry => entry.slug), ['toggle-group']);
+  for (const { id } of homepageCategories.filter(entry => !['all', 'actions'].includes(entry.id))) {
+    assert.ok(!componentsInCategory(id).some(entry => entry.slug === 'toggle-group'));
+  }
 });
