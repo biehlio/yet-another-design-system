@@ -1,0 +1,43 @@
+import { createRef, useCallback, useRef, useState } from 'react';
+import { AspectRatio, type AspectRatioProps } from '@/components/ui/yads-aspect-ratio';
+
+const typed: AspectRatioProps = { ratio: 1.25, title: 'Typed frame', onClick: event => { const div: HTMLDivElement = event.currentTarget; void div; } };
+// @ts-expect-error Numeric ratio only.
+const invalidRatio = <AspectRatio ratio="wide" />;
+// @ts-expect-error Ref targets a div, not a button.
+const invalidRef = <AspectRatio ref={createRef<HTMLButtonElement>()} />;
+// @ts-expect-error Layout only, no variants.
+const invalidVariant = <AspectRatio variant="outlined" />;
+// @ts-expect-error No native image props on frame.
+const invalidSrc = <AspectRatio src="chart.svg" />;
+void [invalidRatio, invalidRef, invalidVariant, invalidSrc, typed];
+
+export default function NativeContract() {
+  const ref = useRef<HTMLDivElement>(null);
+  const [events, setEvents] = useState<string[]>([]);
+  const [ratio, setRatio] = useState(16 / 9);
+  const [compact, setCompact] = useState(false);
+  const [mounted, setMounted] = useState(true);
+  const [callback, setCallback] = useState('');
+  const callbackRef = useCallback((node: HTMLDivElement | null) => { setCallback(node?.tagName || 'unmounted'); return () => setCallback('cleanup'); }, []);
+  const record = (value: string) => setEvents(events => [...events, value]);
+  return <section aria-label="Native contract">
+    <button type="button" onClick={() => { record(ref.current?.tagName || 'missing'); ref.current?.focus(); }}>Focus native ref</button>
+    <button type="button" onClick={() => setRatio(value => value === 1.25 ? 16 / 9 : 1.25)}>Change native ratio</button>
+    <button type="button" onClick={() => setCompact(value => !value)}>Resize native parent</button>
+    <button type="button" onClick={() => setMounted(value => !value)}>Toggle callback ref</button>
+    <div data-native-parent style={{ width: compact ? '60%' : '100%', maxWidth: compact ? '288px' : '480px', minWidth: 0 }}>
+      <AspectRatio ref={ref} ratio={ratio} id="native-frame" data-native-frame data-ratio={ratio} tabIndex={-1} title="Native frame title" aria-label="Native frame" role="group" className="nativeFrame" style={{ display: 'grid', placeItems: 'center', outlineOffset: '2px' }} onFocus={() => record('focused')} onBlur={() => record('blurred')} onClick={() => record('clicked')} onKeyDown={() => record('keyed')}>
+        <button type="button" onClick={() => record('child-clicked')}>Native child</button>
+      </AspectRatio>
+    </div>
+    <div style={{ width: '100%', maxWidth: '320px' }}>
+      {mounted && <AspectRatio asChild ratio={3 / 4} data-composed-frame ref={callbackRef} title="Composed title" className="composedFrame" style={{ display: 'grid', placeItems: 'center' }} onClick={() => record('composed-click')}>
+        <section aria-label="Composed frame" data-child-prop="retained" onClick={() => record('child-composed-click')}>Composed content</section>
+      </AspectRatio>}
+    </div>
+    <p data-callback>{callback}</p>
+    <output data-events>{events.join(',')}</output>
+    <style>{'.nativeFrame:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }'}</style>
+  </section>;
+}

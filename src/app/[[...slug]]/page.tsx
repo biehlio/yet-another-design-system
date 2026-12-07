@@ -1,3 +1,4 @@
+import { AspectRatioShowcase } from '@/components/aspect-ratio-showcase';
 import { ToggleGroupShowcase } from '@/components/toggle-group-showcase';
 import { ToggleShowcase } from '@/components/toggle-showcase';
 import { PaginationShowcase } from '@/components/pagination-showcase';
@@ -35,6 +36,7 @@ import { PopoverShowcase } from '@/components/popover-showcase';
 import { TooltipShowcase } from '@/components/tooltip-showcase';
 
 const showcases = new Map([
+  ['aspect-ratio', <AspectRatioShowcase key="aspect-ratio" />],
   ['toggle-group', <ToggleGroupShowcase key="toggle-group" />],
   ['toggle', <ToggleShowcase key="toggle" />],
   ['pagination', <PaginationShowcase key="pagination" />],

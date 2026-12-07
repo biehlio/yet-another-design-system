@@ -125,7 +125,10 @@
     "test:toggle-group": "node tests/toggle-group-smoke.mjs",
     "test:toggle-group:registry": "node tests/toggle-group-registry-consumer.mjs",
     "test:toggle-group:storybook": "node tests/toggle-group-storybook.mjs",
-    "test:toggle-group:focus": "node tests/toggle-group-focus-reentry.mjs"
+    "test:toggle-group:focus": "node tests/toggle-group-focus-reentry.mjs",
+    "test:aspect-ratio": "node tests/aspect-ratio-smoke.mjs",
+    "test:aspect-ratio:registry": "node tests/aspect-ratio-registry-consumer.mjs",
+    "test:aspect-ratio:storybook": "node tests/aspect-ratio-storybook.mjs"
   },
   "dependencies": {
     "@fontsource-variable/jetbrains-mono": "5.3.0",

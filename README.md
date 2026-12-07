@@ -358,3 +358,17 @@ See [Toggle verification](docs/toggle-documentation.md) for the scoped theme
 support limits, fresh registry consumer and serial validation commands.
 Storybook **Components / Toggle** covers nine stories with keyboard, disabled,
 controlled native composition/ref and non-submitting button assertions.
+
+## Aspect Ratio
+
+`/aspect-ratio/` reserves a parent-width-based frame for media or bounded content.
+The Input-standard page includes ratio/width/fit controls, default square,
+accessible self-contained media, native interactive content, asChild/ref
+composition, complete clipboard modules, pinned installation and API guidance.
+The one-file registry installs only Radix Aspect Ratio: no font, stylesheet,
+Tailwind, reset, provider or Next Image. Media styling and accessible names remain
+consumer-owned. Discovery is **Layout & content** only.
+See [Aspect Ratio verification](docs/aspect-ratio-documentation.md). After building,
+run `pnpm test:aspect-ratio`, `pnpm test:aspect-ratio:registry` and
+`pnpm test:aspect-ratio:storybook`. Storybook **Components / Aspect Ratio** covers
+11 stories including dynamic dimensions, child keyboard interaction and refs.
