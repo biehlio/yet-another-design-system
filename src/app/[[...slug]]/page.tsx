@@ -1,3 +1,4 @@
+import { ToggleShowcase } from '@/components/toggle-showcase';
 import { PaginationShowcase } from '@/components/pagination-showcase';
 import { BreadcrumbShowcase } from '@/components/breadcrumb-showcase';
 import { CollapsibleShowcase } from '@/components/collapsible-showcase';
@@ -33,6 +34,7 @@ import { PopoverShowcase } from '@/components/popover-showcase';
 import { TooltipShowcase } from '@/components/tooltip-showcase';
 
 const showcases = new Map([
+  ['toggle', <ToggleShowcase key="toggle" />],
   ['pagination', <PaginationShowcase key="pagination" />],
   ['breadcrumb', <BreadcrumbShowcase key="breadcrumb" />],
   ['collapsible', <CollapsibleShowcase key="collapsible" />],

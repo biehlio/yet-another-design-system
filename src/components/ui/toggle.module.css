@@ -1,0 +1,44 @@
+.toggle {
+  --yads-toggle-background: #f7f7ef;
+  --yads-toggle-foreground: #121212;
+  --yads-toggle-border: #727a60;
+  --yads-toggle-hover: #e8e9dd;
+  --yads-toggle-pressed: #dce1cb;
+  --yads-toggle-ring: #121212;
+  box-sizing: border-box;
+  color-scheme: light;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .5rem;
+  max-width: 100%;
+  min-width: 2.75rem;
+  min-height: 2.75rem;
+  margin: 0;
+  padding: .625rem .75rem;
+  border: 1px solid var(--yads-toggle-border);
+  border-radius: 0;
+  background: var(--yads-toggle-background);
+  color: var(--yads-toggle-foreground);
+  font: 400 1rem/1.5 'JetBrains Mono Variable', monospace;
+  text-align: center;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  cursor: pointer;
+}
+.toggle:hover:not(:disabled) { background: var(--yads-toggle-hover); }
+.toggle[data-state='on'] { background: var(--yads-toggle-pressed); box-shadow: inset 0 -3px 0 currentColor; }
+.toggle:focus-visible { outline: 2px solid var(--yads-toggle-ring); outline-offset: 2px; }
+.toggle:disabled { opacity: .5; cursor: not-allowed; }
+/* Nearest explicit light boundaries stop an outer dark scope. No motion is added. */
+@scope (:global(.dark:not([data-theme="light"])), :global([data-theme="dark"])) to (:global(.light:not(.dark):not([data-theme="dark"])), :global([data-theme="light"])) {
+  .toggle {
+    --yads-toggle-background: #20221d;
+    --yads-toggle-foreground: #eeeee2;
+    --yads-toggle-border: #969c87;
+    --yads-toggle-hover: #303329;
+    --yads-toggle-pressed: #414832;
+    --yads-toggle-ring: #ffe97a;
+    color-scheme: dark;
+  }
+}

@@ -1,0 +1,54 @@
+import { useCallback, useRef, useState } from 'react';
+import { Toggle, type ToggleProps } from '@/components/ui/yads-toggle';
+
+const valid: ToggleProps = { defaultPressed: false, onPressedChange: next => { const boolean: boolean = next; void boolean; }, form: 'native-form', name: 'format', value: 'italic' };
+// @ts-expect-error Boolean pressed state only.
+const invalid: ToggleProps = { pressed: 'true' };
+// @ts-expect-error No extra sizes.
+const invalidSize: ToggleProps = { size: 'small' };
+void invalid; void invalidSize;
+
+export default function NativeContract() {
+  const ref = useRef<HTMLButtonElement>(null);
+  const [pressed, setPressed] = useState(false);
+  const [disabled, setDisabled] = useState(false);
+  const [events, setEvents] = useState<string[]>([]);
+  const [submitted, setSubmitted] = useState('');
+  const [callbackMounted, setCallbackMounted] = useState(true);
+  const [liveDark, setLiveDark] = useState(false);
+  const record = (event: string) => setEvents(previous => [...previous, event]);
+  const callback = useCallback((element: HTMLButtonElement | null) => {
+    if (element) element.dataset.callbackRef = element.tagName;
+    return () => setEvents(previous => [...previous, 'callback-cleanup']);
+  }, []);
+  return <section aria-label="Native contract">
+    <form id="native-form" onSubmit={event => { event.preventDefault(); setSubmitted(JSON.stringify(Object.fromEntries(new FormData(event.currentTarget)))); }}>
+      <button type="button" onClick={() => { record(`ref:${ref.current?.tagName}`); ref.current?.focus(); }}>Focus forwarded ref</button>
+      <Toggle asChild ref={ref} pressed={pressed} onPressedChange={next => { setPressed(next); record(`changed:${next}`); }} disabled={disabled} id="native-toggle" title="Forwarded title" className="nativeToggle" data-contract="toggle" name="format" value="italic" onFocus={() => record('focused')} onBlur={() => record('blurred')} onClick={() => record('clicked')} onKeyDown={() => record('keyed')}>
+        <button type="button" onClick={() => record('child-clicked')}>Native formatting</button>
+      </Toggle>
+      <Toggle {...valid}>Default button</Toggle>
+      <Toggle defaultPressed onClick={event => event.preventDefault()}>Prevented action</Toggle>
+      <Toggle pressed={false} onPressedChange={() => record('locked-request')}>Locked controlled</Toggle>
+      <Toggle defaultPressed disabled>Disabled pressed</Toggle>
+      <button type="submit">Submit contract</button>
+      <button type="reset">Reset form</button>
+    </form>
+    <button type="button" onClick={() => setDisabled(value => !value)}>Toggle disabled</button>
+    <button type="button" onClick={() => setPressed(false)}>Clear controlled</button>
+    <button type="button" onClick={() => setCallbackMounted(value => !value)}>Toggle callback ref</button>
+    {callbackMounted && <Toggle ref={callback} data-callback>Callback action</Toggle>}
+    <output data-events>{events.join('|')}</output><output data-submitted>{submitted}</output>
+    <div className="dark"><Toggle data-theme-probe="outer-dark">Outer dark</Toggle>
+      <div className="light"><Toggle data-theme-probe="inner-light">Inner light</Toggle><div className="dark"><Toggle data-theme-probe="inner-dark">Inner dark</Toggle></div></div>
+      <div data-theme="light"><Toggle data-theme-probe="attribute-light">Attribute light</Toggle></div>
+      <div className="dark" data-theme="light"><Toggle data-theme-probe="conflict-light">Conflict light</Toggle></div>
+    </div>
+    <div className="light"><div data-theme="dark"><Toggle data-theme-probe="attribute-dark">Attribute dark</Toggle></div>
+      <div className="light" data-theme="dark"><Toggle data-theme-probe="conflict-dark">Conflict dark</Toggle></div>
+    </div>
+    <div data-theme={liveDark ? 'dark' : 'light'}><Toggle data-theme-probe="live">Live theme</Toggle></div>
+    <button type="button" onClick={() => setLiveDark(value => !value)}>Toggle nested theme</button>
+    <Toggle>{'unbroken-workshop-annotation-'.repeat(12)}</Toggle>
+  </section>;
+}
