@@ -47,7 +47,7 @@ test('homepage search combines each category with names and purposes, retaining 
 });
 
 test('homepage Layout & content includes Breadcrumb with a distinct searchable purpose', () => {
-  assert.deepEqual(componentsInCategory('layout-content').map(component => component.name), ['Avatar', 'Badge', 'Breadcrumb', 'Card', 'Pagination', 'Separator', 'Table']);
+  assert.deepEqual(componentsInCategory('layout-content').map(component => component.name), ['Aspect Ratio', 'Avatar', 'Badge', 'Breadcrumb', 'Card', 'Pagination', 'Separator', 'Table']);
   assert.deepEqual(searchHomepageComponents('layout-content', 'hierarchy').map(component => component.name), ['Breadcrumb']);
 });
 
@@ -136,7 +136,7 @@ test('Pagination is discoverable only in Layout & content with an exact purpose'
   const pagination = homepageComponents.find(component => component.slug === 'pagination');
   assert.deepEqual(pagination.categories, ['layout-content']);
   assert.equal(pagination.purpose, 'Navigate between pages of results.');
-  assert.deepEqual(componentsInCategory('layout-content').map(component => component.name), ['Avatar', 'Badge', 'Breadcrumb', 'Card', 'Pagination', 'Separator', 'Table']);
+  assert.deepEqual(componentsInCategory('layout-content').map(component => component.name), ['Aspect Ratio', 'Avatar', 'Badge', 'Breadcrumb', 'Card', 'Pagination', 'Separator', 'Table']);
 });
 
 
@@ -156,5 +156,15 @@ test('Toggle Group is Actions only without changing other category membership', 
   assert.deepEqual(searchHomepageComponents('actions', 'several').map(entry => entry.slug), ['toggle-group']);
   for (const { id } of homepageCategories.filter(entry => !['all', 'actions'].includes(entry.id))) {
     assert.ok(!componentsInCategory(id).some(entry => entry.slug === 'toggle-group'));
+  }
+});
+
+test('Aspect Ratio is Layout & content only with a distinct searchable purpose', () => {
+  const component = homepageComponents.find(entry => entry.slug === 'aspect-ratio');
+  assert.deepEqual(component.categories, ['layout-content']);
+  assert.equal(component.purpose, 'Reserve a width-based frame for media.');
+  assert.deepEqual(searchHomepageComponents('layout-content', 'width-based').map(entry => entry.slug), ['aspect-ratio']);
+  for (const { id } of homepageCategories.filter(entry => !['all', 'layout-content'].includes(entry.id))) {
+    assert.ok(!componentsInCategory(id).some(entry => entry.slug === 'aspect-ratio'));
   }
 });

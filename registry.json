@@ -4,6 +4,22 @@
   "homepage": "https://github.com/biehlio/yet-another-design-system",
   "items": [
     {
+      "name": "aspect-ratio",
+      "type": "registry:ui",
+      "title": "Aspect Ratio",
+      "description": "Reserve a width-based frame for media or bounded content.",
+      "dependencies": [
+        "@radix-ui/react-aspect-ratio@1.2.1"
+      ],
+      "files": [
+        {
+          "path": "src/components/ui/aspect-ratio.tsx",
+          "type": "registry:ui",
+          "target": "@ui/yads-aspect-ratio.tsx"
+        }
+      ]
+    },
+    {
       "name": "toggle-group",
       "type": "registry:ui",
       "title": "Toggle Group",

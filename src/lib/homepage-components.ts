@@ -21,6 +21,7 @@ export const homepageMetadata: DiscoveryMetadata[] = [
   { slug: 'accordion', purpose: 'Expand and collapse sections of content.', categories: ['tabs-accordions'] },
   { slug: 'alert', purpose: 'Highlight an important message in context.', categories: ['feedback'] },
   { slug: 'alert-dialog', purpose: 'Ask for confirmation before an important action.', categories: ['dialogs-popups'] },
+  { slug: 'aspect-ratio', purpose: 'Reserve a width-based frame for media.', categories: ['layout-content'] },
   { slug: 'avatar', purpose: 'Identify a person with an image or initials.', categories: ['layout-content'] },
   { slug: 'badge', purpose: 'Mark status, counts or categories.', categories: ['layout-content', 'feedback'] },
   { slug: 'breadcrumb', purpose: 'Show the current location in a page hierarchy.', categories: ['layout-content'] },

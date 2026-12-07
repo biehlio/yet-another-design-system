@@ -1,27 +1,27 @@
 # Homepage component discovery
 
-The homepage lists all 30 installable component products in A–Z order, with their
+The homepage lists all installable component products in A–Z order, with their
 catalog names, short purposes and existing documentation links. Colors remains a
 separate design-token resource. Pagination belongs to Layout & content with the
-purpose “Navigate between pages of results.” The hero, notification demo and
+purpose “Navigate between pages of results.” Aspect Ratio belongs only to Layout & content with the purpose “Reserve a width-based frame for media.” Toggle and Toggle Group belong only to Actions. The hero, notification demo and
 documentation sidebar retain their existing behavior; this taxonomy affects only
 the homepage.
 
 ## Categories and search
 
-| Label | URL category | Fixed count |
+| Label | URL category | Membership count |
 | --- | --- | ---: |
-| All | `all` (default, omitted on writes) | 30 |
+| All | `all` (default, omitted on writes) | Derived from catalog (currently 33) |
 | Forms | `forms` | 12 |
-| Actions | `actions` | 2 |
-| Layout & content | `layout-content` | 7 |
+| Actions | `actions` | 4 |
+| Layout & content | `layout-content` | 8 |
 | Tabs & accordions | `tabs-accordions` | 3 |
 | Dialogs & popups | `dialogs-popups` | 5 |
 | Feedback | `feedback` | 4 |
 
 Only one category is selected. Button overlaps Forms/Actions, Dropdown Menu
 Actions/Dialogs & popups, and Badge Layout & content/Feedback. Counts therefore
-do not sum to 30. Results never duplicate a component. Collapsible joins Accordion
+do not sum to the total. Counts are derived from the catalog and membership metadata, not duplicated in UI code. Results never duplicate a component. Collapsible joins Accordion
 and Tabs in Tabs & accordions: it reveals one independent section rather than
 coordinating a group. Breadcrumb belongs to Layout & content for authored page hierarchies.
 
