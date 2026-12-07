@@ -346,3 +346,15 @@ class/data-theme boundary with native CSS @scope support. Homepage discovery
 lists Breadcrumb in Layout & content. See [Breadcrumb verification](docs/breadcrumb-documentation.md).
 After building, run `pnpm test:breadcrumb`, `pnpm test:breadcrumb:registry` and
 `pnpm test:breadcrumb:storybook`.
+
+### Toggle
+
+Toggle is an independently installable pressed/unpressed action in **Actions**,
+not a momentary Button, setting Switch or form Checkbox. Its Input-standard
+`/toggle/` page includes controlled/uncontrolled, disabled and icon-only examples,
+complete clipboard modules, pinned installation/resources, customization,
+accessibility and native API details. No Tailwind/reset/provider is required.
+See [Toggle verification](docs/toggle-documentation.md) for the scoped theme
+support limits, fresh registry consumer and serial validation commands.
+Storybook **Components / Toggle** covers nine stories with keyboard, disabled,
+controlled native composition/ref and non-submitting button assertions.

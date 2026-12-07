@@ -146,6 +146,11 @@
   },
   {
     "group": "Components",
+    "name": "Toggle",
+    "slug": "toggle"
+  },
+  {
+    "group": "Components",
     "name": "Tooltip",
     "slug": "tooltip"
   },
