@@ -1,0 +1,9 @@
+revision: 8904f100d6ce226b9fd1883e6e89ef155d8c1cdb
+status-before: clean
+command: node tests/slider-smoke.mjs
+started: 2026-12-09T00:21:12.082Z
+Slider built documentation: http://127.0.0.1:64744
+Passed Slider registry isolation, docs discovery/pinned commands/resources/clipboard, controlled state/range/vertical, help/error associations, form/reset and both-theme desktop/mobile navigation/layout.
+
+exit-code: 0
+finished: 2026-12-09T00:21:17.553Z

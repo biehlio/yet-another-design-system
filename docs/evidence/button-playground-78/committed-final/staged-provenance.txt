@@ -1,0 +1,4 @@
+PASS: all 98 staged paths, 100644 modes and blob hashes match reviewed source snapshots/current files.
+Reviewed complete diff SHA-256: 3a3029edf601531f2fd2ca7b10957cb7622d105d0e1784ed5b2d9696ffcb447c.
+Git staged diff globally sorts paths; reviewed diff concatenated tracked then new paths, so presentation ordering differs.
+Five raw evidence logs required command-local core.autocrlf=false add --renormalize to bypass core.autocrlf=input and stat cache. No config/content changed.

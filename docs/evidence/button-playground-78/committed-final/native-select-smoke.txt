@@ -1,0 +1,9 @@
+revision: 8904f100d6ce226b9fd1883e6e89ef155d8c1cdb
+status-before: clean
+command: node tests/native-select-smoke.mjs
+started: 2026-12-09T00:20:40.171Z
+NativeSelect built showcase: http://127.0.0.1:64686
+Passed NativeSelect manifest/source isolation, discovery, pinned command/complete clipboard examples, native label/focus/controlled states, disabled groups/options, validation, numeric size/multiple and uncontrolled form submit/reset, resources/API/navigation/fragments and light/dark 1440/1024/768/390/320 layouts.
+
+exit-code: 0
+finished: 2026-12-09T00:20:46.858Z

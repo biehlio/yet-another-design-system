@@ -1,0 +1,8 @@
+revision: 8904f100d6ce226b9fd1883e6e89ef155d8c1cdb
+status-before: clean
+command: node tests/button-gallery-smoke.mjs http://127.0.0.1:64313
+started: 2026-12-09T00:18:48.118Z
+Passed: gallery comparisons, icons, width, disabled and meaningful className/buttonVariants overrides
+
+exit-code: 0
+finished: 2026-12-09T00:18:52.084Z

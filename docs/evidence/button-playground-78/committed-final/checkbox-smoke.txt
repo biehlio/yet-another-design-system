@@ -1,0 +1,8 @@
+revision: 8904f100d6ce226b9fd1883e6e89ef155d8c1cdb
+status-before: clean
+command: node tests/checkbox-smoke.mjs http://127.0.0.1:64653
+started: 2026-12-09T00:20:26.661Z
+Passed: Checkbox manifest, clipboard modules, playground, native labels/Space/Enter, all states, form validation/submission/reset, scoped light/dark styles, resources and responsive navigation at 1440/1024/768/390/320.
+
+exit-code: 0
+finished: 2026-12-09T00:20:31.996Z

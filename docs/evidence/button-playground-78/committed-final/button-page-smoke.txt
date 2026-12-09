@@ -1,0 +1,8 @@
+revision: 8904f100d6ce226b9fd1883e6e89ef155d8c1cdb
+status-before: clean
+command: node tests/button-page-smoke.mjs http://127.0.0.1:64290
+started: 2026-12-09T00:18:17.196Z
+Passed: complete Button reader journey, all TOC/heading targets, passive active tracking, direct fragments, mobile keyboard selection/Escape/focus, API/resources, both themes at 1440/1024/768/390/320
+
+exit-code: 0
+finished: 2026-12-09T00:18:48.100Z

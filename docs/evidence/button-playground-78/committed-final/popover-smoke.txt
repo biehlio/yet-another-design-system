@@ -1,0 +1,9 @@
+revision: 8904f100d6ce226b9fd1883e6e89ef155d8c1cdb
+status-before: clean
+command: node tests/popover-smoke.mjs
+started: 2026-12-09T00:21:35.384Z
+Popover built showcase: http://127.0.0.1:64783
+Passed isolated manifest, discovery/pinned resources/install clipboard, complete source frames, interactive keyboard/focus/return/Escape/outside/modal trap, controlled local form, four preferred sides, touch activation, navigation/fragments/API, reduced-motion and light/dark 1440/1024/768/390/320 layouts.
+
+exit-code: 0
+finished: 2026-12-09T00:21:42.948Z

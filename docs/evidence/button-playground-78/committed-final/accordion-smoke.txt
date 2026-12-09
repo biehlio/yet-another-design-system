@@ -1,0 +1,9 @@
+revision: 8904f100d6ce226b9fd1883e6e89ef155d8c1cdb
+status-before: clean
+command: node tests/accordion-smoke.mjs
+started: 2026-12-09T00:21:17.569Z
+Accordion built showcase: http://127.0.0.1:64757
+Passed Accordion registry closure/isolation, discovery, pinned command/clipboard, all modes/disabled/keyboard/focus/associations/reduced motion, complete examples, API/navigation/fragments and light/dark 1440/1024/768/390/320 layouts.
+
+exit-code: 0
+finished: 2026-12-09T00:21:23.541Z

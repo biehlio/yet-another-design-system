@@ -1,0 +1,8 @@
+revision: 8904f100d6ce226b9fd1883e6e89ef155d8c1cdb
+status-before: clean
+command: node tests/switch-docs-smoke.mjs http://127.0.0.1:64497
+started: 2026-12-09T00:19:36.679Z
+Passed: controlled Switch playground, direct/checked controls, disabled label, configuration/source, escaping, fallback naming, keyboard expansion/copy failure and reset.
+
+exit-code: 0
+finished: 2026-12-09T00:19:38.234Z

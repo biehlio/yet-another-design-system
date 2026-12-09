@@ -1,0 +1,492 @@
+[
+  {
+    "path": "docs/button-documentation.md",
+    "mode": "100644",
+    "sha256": "ee35794f7fd79be3bc9df5345d3716b70ca680c96ed058ec5feb1d29ef8d86a0"
+  },
+  {
+    "path": "docs/button-playground-accessibility.md",
+    "mode": "100644",
+    "sha256": "9bc766de57f1dd103ef8dcaf14a0ed288e4b38bd3385acb2b5b46f693ae33213"
+  },
+  {
+    "path": "docs/evidence/button-playground-78/Dark-1440-disabled.png",
+    "mode": "100644",
+    "sha256": "ab6bb0e18759302a5d444aab0f31d11b53686464be11b8d6ba1cfe8d6a8e008f"
+  },
+  {
+    "path": "docs/evidence/button-playground-78/Dark-1440-initial.png",
+    "mode": "100644",
+    "sha256": "5ce649abd8fac845cc0c3f2cbf8f8fa55befb9ea950a2c101c7a406471d68189"
+  },
+  {
+    "path": "docs/evidence/button-playground-78/Dark-390-disabled.png",
+    "mode": "100644",
+    "sha256": "f72296dad2482b8a78cbaaf7bd653a0f39b7ee37beff36dd287f1ce2f89e4084"
+  },
+  {
+    "path": "docs/evidence/button-playground-78/Dark-390-initial.png",
+    "mode": "100644",
+    "sha256": "f0bbaa7b5b2cb0b9b3b7b567edd70febaa169f6aa472577c41759a221bf3e157"
+  },
+  {
+    "path": "docs/evidence/button-playground-78/Light-1440-disabled.png",
+    "mode": "100644",
+    "sha256": "72eedd613738757a8b420625a9fc6feb097cde6d88a0fd261a36ffa4b6a227e2"
+  },
+  {
+    "path": "docs/evidence/button-playground-78/Light-1440-initial.png",
+    "mode": "100644",
+    "sha256": "9c53806f8719d3a549649a586a04f3c7e583781a3d506d54865ee11b6c976674"
+  },
+  {
+    "path": "docs/evidence/button-playground-78/Light-390-disabled.png",
+    "mode": "100644",
+    "sha256": "17ddf5ac490d78bab4ac0bd4c94178eaf5597f1b135e22f05e355cc678373031"
+  },
+  {
+    "path": "docs/evidence/button-playground-78/Light-390-initial.png",
+    "mode": "100644",
+    "sha256": "9ed877fb02703a33a72d572a304bfc7ea856c154c587d24b410eafafdbe51723"
+  },
+  {
+    "path": "docs/evidence/button-playground-78/accordion-smoke.txt",
+    "mode": "100644",
+    "sha256": "3d10650c49e3964001d5b1130f1d10b79df14a03b87efcd66573329eeb82da67"
+  },
+  {
+    "path": "docs/evidence/button-playground-78/alert-smoke.txt",
+    "mode": "100644",
+    "sha256": "f5976d656c95115555aa77cc1c21e149a85b474afbde2ca23d4795e762d396bf"
+  },
+  {
+    "path": "docs/evidence/button-playground-78/arrow-focus-timing-failure.txt",
+    "mode": "100644",
+    "sha256": "60d7f356cb0c6ebbeb6ddb7fe4e587ca461e92c3db3d79cf7440ae68e6d7980e"
+  },
+  {
+    "path": "docs/evidence/button-playground-78/aspect-ratio-smoke.txt",
+    "mode": "100644",
+    "sha256": "459e64729e96dd145620c645820847ab886f573d7c5a2c25b58d0479febcc9bf"
+  },
+  {
+    "path": "docs/evidence/button-playground-78/avatar-smoke.txt",
+    "mode": "100644",
+    "sha256": "33388f787ac0f36f9047c65659ee71b18a0acfcd329496471b743820c6e32578"
+  },
+  {
+    "path": "docs/evidence/button-playground-78/axe-base.json",
+    "mode": "100644",
+    "sha256": "142f97b28e0134e52eec05b0f7714e98452baaabbd0e2b6613467ffd7ee1c655"
+  },
+  {
+    "path": "docs/evidence/button-playground-78/axe-base.txt",
+    "mode": "100644",
+    "sha256": "30f2948724702b1576ff4ae660f4b331106add18b74eed6d128ff54d797b3a1b"
+  },
+  {
+    "path": "docs/evidence/button-playground-78/axe-candidate.json",
+    "mode": "100644",
+    "sha256": "920112bcebaff5d83fecc34d13ad8b3edc5a857bbb2391ac563d9f23602b5c78"
+  },
+  {
+    "path": "docs/evidence/button-playground-78/axe-candidate.txt",
+    "mode": "100644",
+    "sha256": "2dbfa54b4db3a6c60538a43dda7e72ad6e7c42deb5acbd6c3d97bb919aedebd2"
+  },
+  {
+    "path": "docs/evidence/button-playground-78/axe-final.json",
+    "mode": "100644",
+    "sha256": "842e0ec0cc8562372413946ea79eead6e97a13546a77401304b44667839cd0a9"
+  },
+  {
+    "path": "docs/evidence/button-playground-78/axe-final.txt",
+    "mode": "100644",
+    "sha256": "d68afef839bf023e347fa03eda9e24159ad7b7d0448825b02d968cbd042b1311"
+  },
+  {
+    "path": "docs/evidence/button-playground-78/axe-install.txt",
+    "mode": "100644",
+    "sha256": "b7d023e83cc7c07b64b6d6cc85332bd11f0420e7edfc0cb676ec3dc5180be9ac"
+  },
+  {
+    "path": "docs/evidence/button-playground-78/axe-snapshot-harness-failure.txt",
+    "mode": "100644",
+    "sha256": "684612a890dac622d22c3a0409d75118633b3d02a4bb284907b977b4bab996d4"
+  },
+  {
+    "path": "docs/evidence/button-playground-78/badge-smoke.txt",
+    "mode": "100644",
+    "sha256": "c9f942958678c118cff607d8fee6f621d807909ffb2aec2c31e0190e05b8a5e2"
+  },
+  {
+    "path": "docs/evidence/button-playground-78/base-build.txt",
+    "mode": "100644",
+    "sha256": "91b568d0b9859113eb39237ee3e295ee542ee5b9c5196dd291c3cdc9d914ae9c"
+  },
+  {
+    "path": "docs/evidence/button-playground-78/breadcrumb-smoke.txt",
+    "mode": "100644",
+    "sha256": "db419f561f3680adc09a281848177f8ce58730808e7cb5fd8e139e22300b742d"
+  },
+  {
+    "path": "docs/evidence/button-playground-78/build.txt",
+    "mode": "100644",
+    "sha256": "5c556ba3704171ee872590847f43b6ca5dddf66c390808a80a3e7633cbf73cc0"
+  },
+  {
+    "path": "docs/evidence/button-playground-78/button-docs-smoke.txt",
+    "mode": "100644",
+    "sha256": "230f3b31e3a6f75866a5b0efa4f1314f4eab7aef7cb5222226c5f506e73d7bf4"
+  },
+  {
+    "path": "docs/evidence/button-playground-78/button-gallery-registry-consumer.txt",
+    "mode": "100644",
+    "sha256": "2b4b8d5e0b4a9d9ede6b43482e52d96ebaf8a9d74a3ad170cb4899ab2423ae1c"
+  },
+  {
+    "path": "docs/evidence/button-playground-78/button-gallery-smoke.txt",
+    "mode": "100644",
+    "sha256": "10a989dd50b7aad0c75a699eb80d12eb7f92e0c389a7f4a596a3354762a8d5c8"
+  },
+  {
+    "path": "docs/evidence/button-playground-78/button-links-registry-consumer.txt",
+    "mode": "100644",
+    "sha256": "4f87641ec9402db3ded1582449e58a3a84a8b15d24dcd534e823f41ba38afd3e"
+  },
+  {
+    "path": "docs/evidence/button-playground-78/button-links-smoke.txt",
+    "mode": "100644",
+    "sha256": "666bfa7bb1756cbbe45edbe8eeca405e3eea8159ed379dd3520c166cf8e6bb51"
+  },
+  {
+    "path": "docs/evidence/button-playground-78/button-page-smoke.txt",
+    "mode": "100644",
+    "sha256": "4b4b5cb5bd4aec67e5e3279082677d595f1eb5c42230e881791ee3209646208c"
+  },
+  {
+    "path": "docs/evidence/button-playground-78/button-registry-consumer.txt",
+    "mode": "100644",
+    "sha256": "c768563eacbe5b0f736076ebc2b38941421acdeaeaee29c541da6ea50c01742b"
+  },
+  {
+    "path": "docs/evidence/button-playground-78/checkbox-smoke.txt",
+    "mode": "100644",
+    "sha256": "b19d7398f8ed7f30b97b478350e1a760b68041063b3ff3bea5c571b524a9fc39"
+  },
+  {
+    "path": "docs/evidence/button-playground-78/collapsible-smoke.txt",
+    "mode": "100644",
+    "sha256": "5b4f94651fd8b1a9632581eb7e895b46173b3ed861e90f2861cb799b0459e3ad"
+  },
+  {
+    "path": "docs/evidence/button-playground-78/consumers.txt",
+    "mode": "100644",
+    "sha256": "ffabff0c8d9de471efd4ec8b4ce869e201a4e1e9879a2c3760e09e02d3fab509"
+  },
+  {
+    "path": "docs/evidence/button-playground-78/field-smoke.txt",
+    "mode": "100644",
+    "sha256": "2d30048b18055bc3b1818d6f8d0cdcb3e5a7344bb55783c8077deac72fdf09df"
+  },
+  {
+    "path": "docs/evidence/button-playground-78/final-affected-validation.txt",
+    "mode": "100644",
+    "sha256": "52b6920ad39bff5d8ba79de90b67576ecebb275e91888878ee5860474e79b1af"
+  },
+  {
+    "path": "docs/evidence/button-playground-78/final-button-validation.txt",
+    "mode": "100644",
+    "sha256": "c6aa8040ff169ad7f7f768035ad27f2aee6d9cc33d578e6e1c44be38f43322c5"
+  },
+  {
+    "path": "docs/evidence/button-playground-78/final-release-build.txt",
+    "mode": "100644",
+    "sha256": "b8c244a078037efa640a69212244e2b0e1f8a4c4f89e570888aa44956bc2cab6"
+  },
+  {
+    "path": "docs/evidence/button-playground-78/green-build.txt",
+    "mode": "100644",
+    "sha256": "bee30b01b4f07f839b4529acd4505b1d8e4980421496d8e915e6a50561491099"
+  },
+  {
+    "path": "docs/evidence/button-playground-78/green.txt",
+    "mode": "100644",
+    "sha256": "f79accbac804e21edb1b8550260921a24c970cd6fd1e4fef1b682ca975e1e39b"
+  },
+  {
+    "path": "docs/evidence/button-playground-78/helper-green.txt",
+    "mode": "100644",
+    "sha256": "d32a4767b3fc88877e926abf89ee1ee9d4a6336d52bc01ac254f9b0e6ca93226"
+  },
+  {
+    "path": "docs/evidence/button-playground-78/helper-menu-name-harness-failure.txt",
+    "mode": "100644",
+    "sha256": "77b4507062038cdad8126f3b875050079e4ae975e6a58063b68f10ae50840fcf"
+  },
+  {
+    "path": "docs/evidence/button-playground-78/helper-red.txt",
+    "mode": "100644",
+    "sha256": "c5837af0cd6467d8482da29f46a0ccfbadede83bdd4b303bfd8a26abf9b1b1a4"
+  },
+  {
+    "path": "docs/evidence/button-playground-78/input-group-smoke.txt",
+    "mode": "100644",
+    "sha256": "d33409758659db19e35d80b4b1c9e704ae68a2be1744d30c8b93849eac97ab70"
+  },
+  {
+    "path": "docs/evidence/button-playground-78/input-smoke.txt",
+    "mode": "100644",
+    "sha256": "d2cc49d84f52858b4e64429518e750efaed74b2c35d5484044e206849895e8da"
+  },
+  {
+    "path": "docs/evidence/button-playground-78/install.txt",
+    "mode": "100644",
+    "sha256": "319135b3213fc24772517d2074aaadf13ee47ddad8404fd59b2d98386d619e08"
+  },
+  {
+    "path": "docs/evidence/button-playground-78/lighthouse-install.txt",
+    "mode": "100644",
+    "sha256": "19106eedca4dc835798203884436f0676a5f0584aaff203464cc198d724ad7b1"
+  },
+  {
+    "path": "docs/evidence/button-playground-78/lighthouse-setup-failure.txt",
+    "mode": "100644",
+    "sha256": "e1ca755e9b104104053e2ca3b3a65e2513fcdc86ffa61b08abf7d1578232d43d"
+  },
+  {
+    "path": "docs/evidence/button-playground-78/lighthouse-summary.json",
+    "mode": "100644",
+    "sha256": "b8e5a8727808150ec3d52735e758d158371a7c47782d55344ed1032a8daf7d7b"
+  },
+  {
+    "path": "docs/evidence/button-playground-78/lighthouse.mjs.txt",
+    "mode": "100644",
+    "sha256": "5367a50b7074b4d919d960beb9e9ebb36408cea80d96b7dc9c0d91fb3379cdfd"
+  },
+  {
+    "path": "docs/evidence/button-playground-78/lighthouse.txt",
+    "mode": "100644",
+    "sha256": "b8e5a8727808150ec3d52735e758d158371a7c47782d55344ed1032a8daf7d7b"
+  },
+  {
+    "path": "docs/evidence/button-playground-78/lint.txt",
+    "mode": "100644",
+    "sha256": "08cb691c56c2fe73a16293d5f8c13210856eb79411fdbd9d5175236c744734ee"
+  },
+  {
+    "path": "docs/evidence/button-playground-78/native-select-smoke.txt",
+    "mode": "100644",
+    "sha256": "20d45d0298f3396a6d6fdeedd228df02b8ca080b4e1b9d3200d9b672dae6d122"
+  },
+  {
+    "path": "docs/evidence/button-playground-78/other-unit-tests.txt",
+    "mode": "100644",
+    "sha256": "c5535ca6473f73bbad5a9474105bba4c13e99d960007bf53d540e0f16b7a5f77"
+  },
+  {
+    "path": "docs/evidence/button-playground-78/playground-choice-smoke.txt",
+    "mode": "100644",
+    "sha256": "7f90ab1fd65c78e7f7a04be15e7ff83ee24231e22632080b157c715f8e7c06c0"
+  },
+  {
+    "path": "docs/evidence/button-playground-78/popover-smoke.txt",
+    "mode": "100644",
+    "sha256": "080f4ea26813f0a6c68aa3a1a52ef6d990d058934c63e03c8a5d469da431b285"
+  },
+  {
+    "path": "docs/evidence/button-playground-78/progress-smoke.txt",
+    "mode": "100644",
+    "sha256": "cb39c067917db2746462a67b43313c9e0c9d3e4052ed874c76fe1d86f9653096"
+  },
+  {
+    "path": "docs/evidence/button-playground-78/radio-group-smoke.txt",
+    "mode": "100644",
+    "sha256": "e4376dd813a966dc700e88329276c25d97e50e36ec07d48395ac2e97cdeae4f9"
+  },
+  {
+    "path": "docs/evidence/button-playground-78/red-tracer.mjs.txt",
+    "mode": "100644",
+    "sha256": "235a36d856c9c6ce9a4c15a81ba4e81935a98ab6b566bd34ad1a457d36260476"
+  },
+  {
+    "path": "docs/evidence/button-playground-78/red.txt",
+    "mode": "100644",
+    "sha256": "00d63fe0443ce543136fa4b75a0feaea0175be6562886814758b9b685e5ca444"
+  },
+  {
+    "path": "docs/evidence/button-playground-78/release-build.txt",
+    "mode": "100644",
+    "sha256": "cabb0bc8d4f7519654b9d33a2268730b970816617b125bdcae48b773d80e48d5"
+  },
+  {
+    "path": "docs/evidence/button-playground-78/results.jsonl",
+    "mode": "100644",
+    "sha256": "e1a4d6b043d2dd2daf0c47e2e7cb3010325e41e03878ba5a26f2bd73a1eaa135"
+  },
+  {
+    "path": "docs/evidence/button-playground-78/run-serial.mjs.txt",
+    "mode": "100644",
+    "sha256": "2dcd8a03ec300df86c25c35d74bf45bbd07bd829c93bc7a54dc0c5f0c34a2b36"
+  },
+  {
+    "path": "docs/evidence/button-playground-78/select-smoke.txt",
+    "mode": "100644",
+    "sha256": "8993ee60718662e6b3d0a01fd9f998f7960747aa4061882b67daa0ebf9e0750c"
+  },
+  {
+    "path": "docs/evidence/button-playground-78/separator-smoke.txt",
+    "mode": "100644",
+    "sha256": "035475e9c9c101acdf113ed7a11cf1ef197bfbf02a5614e76d29ab0e6a125493"
+  },
+  {
+    "path": "docs/evidence/button-playground-78/skeleton-smoke.txt",
+    "mode": "100644",
+    "sha256": "4a92cbec0506fb8df97b45c81883cb409ff9d40d57889723b073284b5b3bdbee"
+  },
+  {
+    "path": "docs/evidence/button-playground-78/slider-smoke.txt",
+    "mode": "100644",
+    "sha256": "e7bc2191dc48ec599d6b8fc7499057c28f0534b4c637dbd808641cda5b0ba8eb"
+  },
+  {
+    "path": "docs/evidence/button-playground-78/storybook-build.txt",
+    "mode": "100644",
+    "sha256": "ad6b91c8f30be6f486e8ce2a9d22aff443b428e1372adf5467ba19fc6cfefb3a"
+  },
+  {
+    "path": "docs/evidence/button-playground-78/storybook-smoke.txt",
+    "mode": "100644",
+    "sha256": "28320dc9f9ede667bf24a1cf9f6097f5ad096a416aaefe87a098040183784b04"
+  },
+  {
+    "path": "docs/evidence/button-playground-78/switch-docs-smoke.txt",
+    "mode": "100644",
+    "sha256": "1aee76b0eeb9dc297f00b6f039ad140a4a3c7ae6aff440364f5609a07fb2c370"
+  },
+  {
+    "path": "docs/evidence/button-playground-78/switch-page-smoke.txt",
+    "mode": "100644",
+    "sha256": "c6cd948df5671abb8fb1ac7f8675f50e9514e64feb4f9f1c75ebe68c2967fb73"
+  },
+  {
+    "path": "docs/evidence/button-playground-78/switch-smoke.txt",
+    "mode": "100644",
+    "sha256": "1a2e2529dca01b510a0aeedd9f88914217f934197ce369dc22beb40d465615ec"
+  },
+  {
+    "path": "docs/evidence/button-playground-78/table-smoke.txt",
+    "mode": "100644",
+    "sha256": "622ac4889a60e4cebd30b4b09ec1adafa9282660bd4b04b2cb4af8530524f482"
+  },
+  {
+    "path": "docs/evidence/button-playground-78/tabs-smoke.txt",
+    "mode": "100644",
+    "sha256": "a83c6c56f33dab420d2acb1292921fb62f3e5248475b1b224c16b13364e9a931"
+  },
+  {
+    "path": "docs/evidence/button-playground-78/tested-code-manifest.json",
+    "mode": "100644",
+    "sha256": "274958843614f9bad1a7432b3fa37bcd59b9095a2576ef8086a24b9223828dcd"
+  },
+  {
+    "path": "docs/evidence/button-playground-78/textarea-docs-smoke.txt",
+    "mode": "100644",
+    "sha256": "e4f78258a0b16b6617f64d3eb836cd6cc73308b96aded60fa286c935f0719cf3"
+  },
+  {
+    "path": "docs/evidence/button-playground-78/textarea-storybook.txt",
+    "mode": "100644",
+    "sha256": "6f28c0b4ee0c1a6564ac4191fe4cbcae3228d9ff93f5b89ed88e1de499cdc347"
+  },
+  {
+    "path": "docs/evidence/button-playground-78/toggle-group-smoke.txt",
+    "mode": "100644",
+    "sha256": "dc788e744dbbd986fb06046ae81a51b6e7d7e21e2e39d905c9509b805a682720"
+  },
+  {
+    "path": "docs/evidence/button-playground-78/toggle-smoke.txt",
+    "mode": "100644",
+    "sha256": "544964ad30cc8530ecf517a3845c172f11c08dbe8b35d66dc18941a490514b4a"
+  },
+  {
+    "path": "docs/evidence/button-playground-78/tooltip-smoke.txt",
+    "mode": "100644",
+    "sha256": "a4c9833c591e0b4fb29e2fa668cecfde6b513849cd58d0ca37e4b067f1d2fcc4"
+  },
+  {
+    "path": "docs/evidence/button-playground-78/typecheck-slice.txt",
+    "mode": "100644",
+    "sha256": "70bdd554686c51f4f54d615930372e70b1a846547f859f598a8db0bfabb90983"
+  },
+  {
+    "path": "docs/evidence/button-playground-78/typecheck.txt",
+    "mode": "100644",
+    "sha256": "70bdd554686c51f4f54d615930372e70b1a846547f859f598a8db0bfabb90983"
+  },
+  {
+    "path": "package.json",
+    "mode": "100644",
+    "sha256": "a5c4f86f2dce9ed746c3a468a4e24b85b0ed9e80c27d7d8153ee339fc9c2bd07"
+  },
+  {
+    "path": "pnpm-lock.yaml",
+    "mode": "100644",
+    "sha256": "de86c669fde3893d350f9ccbca96cf4247c01a9e6096dc7cd57982c95306ff2c"
+  },
+  {
+    "path": "src/components/docs/playground-choice.tsx",
+    "mode": "100644",
+    "sha256": "80ab773940ef352ec4761f9654f86d0405a738d51c1d15d2fe1f63e3868d97e4"
+  },
+  {
+    "path": "src/components/switch-playground.stories.tsx",
+    "mode": "100644",
+    "sha256": "d78555ca2a8e06a73a4ccb3d55dbe0b386a33e93b5e5df5c512c5c9c6ba396e6"
+  },
+  {
+    "path": "src/components/ui/stories/button.stories.tsx",
+    "mode": "100644",
+    "sha256": "dfa5ae2d208297e14f3fbe70c6315a68f6d46a55ec7b7e201538dfa08a356860"
+  },
+  {
+    "path": "src/components/ui/stories/textarea.stories.tsx",
+    "mode": "100644",
+    "sha256": "84b392ce195e333d93ddece186bc359e47be77731d5a25667b1d4732a98fe354"
+  },
+  {
+    "path": "tests/button-docs-smoke.mjs",
+    "mode": "100644",
+    "sha256": "f60c5119dde943427991ba939724177da974caf32b6dadcbb7e0e569904cdbef"
+  },
+  {
+    "path": "tests/helpers/playground-choice.mjs",
+    "mode": "100644",
+    "sha256": "1677b3f15834ccaebcc4874d71d42945fb0942a84d0302a93e955ec7f5b736f2"
+  },
+  {
+    "path": "tests/input-smoke.mjs",
+    "mode": "100644",
+    "sha256": "a291675aab82ac003ff74b8b6353c72ac3dc2a397d6a67db95030e4665d27284"
+  },
+  {
+    "path": "tests/native-select-smoke.mjs",
+    "mode": "100644",
+    "sha256": "21e2e233232e61a2971840b5e73637fd6fd135234864d8a8e8e5b8b29ed965b6"
+  },
+  {
+    "path": "tests/playground-choice-a11y.mjs",
+    "mode": "100644",
+    "sha256": "53c1e9401a7cec5e5b1389c9d2014e02c1c036cf27698efbd58ed1ae2d6d31f8"
+  },
+  {
+    "path": "tests/playground-choice-smoke.mjs",
+    "mode": "100644",
+    "sha256": "e31f8a444a0197539b670df296cca891b47dc401cc21653802b022cde4c4c01e"
+  },
+  {
+    "path": "tests/switch-docs-smoke.mjs",
+    "mode": "100644",
+    "sha256": "5bd71aa64d2f3c7212575fe435f5fc52e488ecc5b42ea6261f2cc2fd9f2114e9"
+  }
+]

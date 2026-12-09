@@ -1,0 +1,9 @@
+revision: 8904f100d6ce226b9fd1883e6e89ef155d8c1cdb
+status-before: clean
+command: node tests/toggle-group-smoke.mjs
+started: 2026-12-09T00:23:13.892Z
+Toggle Group built showcase: http://127.0.0.1:65060
+Passed Toggle Group isolated registry/discovery, pinned command/resources/clipboard, controlled/uncontrolled/disabled/Enter/Space/aria-pressed/focus/reduced motion, customization, navigation/fragments/API and light/dark 1440/1024/768/390/320px layouts.
+
+exit-code: 0
+finished: 2026-12-09T00:23:24.286Z

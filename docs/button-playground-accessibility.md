@@ -1,12 +1,61 @@
 # Shared playground accessible names — #78 implementation evidence
 
-**Status: implementation ready for independent review; not accepted or closed.**
+**Status: independently reviewed and committed; final clean-commit checks pass;
+parent acceptance and #78 closure pending.**
 This report concerns [#78](https://github.com/biehlio/yet-another-design-system/issues/78)
 only. The bounded Chrome audit in #77 is still **incomplete**. Documentation
 parity means equivalent reference-documentation coverage/usability, not
 accessibility acceptance, identical styling or API compatibility.
 
-## Scope and provenance
+## Final committed-candidate evidence
+
+Tested implementation commit **A**:
+`8904f100d6ce226b9fd1883e6e89ef155d8c1cdb`, on `fix/button-accessibility-audit`.
+It preserves all 98 reviewed file contents/modes against the fixed baseline
+`e6a2d9f94ef391e0a2e4675c33dff35c66d1a4a7`; the original complete review diff's
+SHA-256 is `3a3029edf601531f2fd2ca7b10957cb7622d105d0e1784ed5b2d9696ffcb447c`.
+The independent Standards and Spec reviewers both approved **#78 only**, with no
+required fixes. Their [summaries](evidence/button-playground-78/committed-final/reviews.md)
+and [canonical reviewed-blob manifest](evidence/button-playground-78/committed-final/staged-blob-manifest.json)
+are durable.
+
+All final checks ran **serially at clean A**, with an empty index, once each:
+release build (including lint/typecheck/local/release tests/production export/
+registry build/revision verification), Storybook build, 27-consumer naming
+regression, affected consumer/page flows, three fresh real pinned-shadcn Button
+consumer contracts, affected stories, 20 axe scans and supporting Lighthouse.
+Every command passed; no failed checks were retried or weakened. The 20 scoped
+axe scans have zero violations **and zero incomplete results**. Lighthouse's
+individual label/name audit passes; its score 100 is not a conformance claim.
+
+[Final evidence index](evidence/button-playground-78/committed-final/README.md),
+[exact commands/results](evidence/button-playground-78/committed-final/commands.jsonl),
+[release log](evidence/button-playground-78/committed-final/release-build.txt),
+[axe results](evidence/button-playground-78/committed-final/axe-summary.json) and
+[Lighthouse results](evidence/button-playground-78/committed-final/lighthouse-summary.json)
+supersede the earlier provisional validation below. Full individual audit JSON,
+rendered trees, screenshots and all final command logs are retained alongside.
+Owned browser/server flows were closed; no unrelated process was stopped.
+
+This later evidence-only commit **B** changes documentation/evidence only. Its
+[changed-path record](evidence/button-playground-78/committed-final/evidence-only-paths.txt)
+and [non-documentation object parity](evidence/button-playground-78/committed-final/runtime-tree-parity.json)
+are recorded separately. Runtime/tests/dependencies/configuration are identical
+to A. The tested export/source/install metadata pins **A**, not B; no build or
+browser result is attributed to B. Post-commit diff/clean/parity checks and B's
+exact SHA accompany the parent acceptance request and any authorized #78 closure.
+B's global staged diff-check reports whitespace in four unmodified raw command
+logs only; the supervisor approved preserving those bytes, with a selective
+check excluding exactly those logs. [Full output and exact exceptions](evidence/button-playground-78/committed-final/diff-check-exceptions.json)
+are retained; no global B diff-check success is claimed.
+No merge, push, PR, parent edit or later-ticket implementation was performed.
+**The overall bounded Chrome audit remains incomplete**, with the limitations
+below unchanged.
+
+## Pre-commit scope and provenance (historical)
+
+The remainder records the reviewed implementation process before A; statements
+about provisional working-tree state refer to that earlier stage, not final HEAD.
 
 - Worktree: `yads-component-worktrees/button-accessibility-audit`;
   branch: `fix/button-accessibility-audit`.
@@ -235,8 +284,9 @@ Review bundle: `/tmp/yads-a11y-ticket-78/review/` contains `changes.diff` (inclu
 new files), `files.txt`, `base-sha.txt`, `head-sha.txt`, `commits.txt`, `issue.json`,
 `parent.json`, `blockers.json`, `standards-sources.txt`, `evidence-paths.txt`,
 source snapshots and baseline standards. Reviewers need only file tools.
-Two-axis independent review and any ensuing corrections remain required before
-acceptance/commit. No issue is closed by this report.
+At that pre-commit stage, two-axis independent review remained required. Both
+axes subsequently approved the unchanged candidate, as recorded above. No issue
+is closed by this report; final parent acceptance remains a separate gate.
 
 Cleanup: all owned browser/server flows finished and cleanup ran, including
 owned consumer process-group cleanup. A final process inspection found no

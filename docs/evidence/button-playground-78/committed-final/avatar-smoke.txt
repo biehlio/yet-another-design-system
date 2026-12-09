@@ -1,0 +1,9 @@
+revision: 8904f100d6ce226b9fd1883e6e89ef155d8c1cdb
+status-before: clean
+command: node tests/avatar-smoke.mjs
+started: 2026-12-09T00:22:34.869Z
+Avatar built showcase: http://127.0.0.1:64887
+Passed Avatar registry closure, discovery, pinned install/resources/clipboard, success/loading/error/source recovery/stale cancellation/delay, meaningful/decorative names, cropping/sizing, navigation/API and light/dark 1440/1024/768/390/320px layouts.
+
+exit-code: 0
+finished: 2026-12-09T00:22:47.400Z
