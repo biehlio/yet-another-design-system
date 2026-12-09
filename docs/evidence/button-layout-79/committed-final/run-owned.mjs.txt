@@ -1,0 +1,9 @@
+import { spawn } from 'node:child_process';
+import { serveInputArtifact } from '/Users/mattbiehl/Documents/Mappings/yads-component-worktrees/button-accessibility-audit/tests/helpers/input-static-server.mjs';
+const site=await serveInputArtifact('out');
+try {
+ console.log('Owned production showcase',site.url);
+ const child=spawn(process.execPath,[process.argv[2],site.url,...process.argv.slice(3)],{stdio:'inherit',env:process.env});
+ const code=await new Promise((resolve,reject)=>{child.once('error',reject);child.once('exit',resolve);});
+ if(code!==0)process.exitCode=code??1;
+}finally{await site.close();}

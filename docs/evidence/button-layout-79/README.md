@@ -1,7 +1,13 @@
-# #79 evidence index — provisional candidate
+# #79 evidence index
 
-Read [the report](../../button-layout-accessibility.md) first. **Independent review
-and parent acceptance pending; #79 open, overall #77 audit incomplete.**
+Read [the report](../../button-layout-accessibility.md) and the
+[clean committed-A final validation](committed-final/README.md) first. Both
+independent reviews approved; all 14 clean-A commands passed serially once.
+**Final parent acceptance pending; #79 open, overall #77 audit incomplete.**
+
+The artifacts directly in this directory below are the original **provisional**
+precommit evidence, retained unchanged for truthful historical provenance.
+`committed-final/` contains the later exact committed-revision results.
 
 ## Revision
 

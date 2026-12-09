@@ -1,0 +1,23 @@
+{
+  "testOwnedProcessesRemaining": [],
+  "unrelatedProcessesStopped": false,
+  "excludedInspectionAncestorPids": [
+    693,
+    754,
+    758,
+    8818,
+    8819,
+    9013,
+    54676,
+    54677,
+    74196,
+    81550
+  ],
+  "procedure": "ps pid/ppid/comm/args, restrict to Chrome or node executable and test-owned profile/consumer path; exclude inspector process and ancestors",
+  "packagingFalsePositive": {
+    "outcome": "initial evidence-collection assertion failed (not a behavioral test failure)",
+    "cause": "substring search of complete ps command matched the collecting bash heredoc script itself (PID 49668)",
+    "supervisorDisposition": "approved correcting only external packaging process filter; no behavioral tests retried or tracked code changes"
+  },
+  "retainedInactiveScratch": "/var/folders/7g/zxgzrjpn70j3_lw4jz1t9mhc0000gn/T/yads-button-consumer-PdV82r"
+}

@@ -1,0 +1,12 @@
+{
+  "testedImplementation": "c58e6215a919294f7ba1ed47700686a72a30cc82",
+  "evidenceCommit": "commit containing this record; identify with git log -- this path",
+  "permittedChangePrefix": "docs/",
+  "evidenceOnlyPathCount": 230,
+  "nonDocumentationTrackedObjects": 694,
+  "nonDocumentationObjectsUnchanged": true,
+  "nonDocumentationModesUnchanged": "verified against index tree before evidence commit; independently repeat git diff A B -- . :(exclude)docs",
+  "checksAttributedTo": "clean A only; evidence-only B not built",
+  "all14BehavioralCommandsPassedOnce": true,
+  "rawLogWhitespaceExceptions": []
+}

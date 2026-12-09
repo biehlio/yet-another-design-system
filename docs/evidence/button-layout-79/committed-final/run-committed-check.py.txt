@@ -1,0 +1,14 @@
+import sys,subprocess,time,json,pathlib,os,hashlib,datetime
+name,*args=sys.argv[1:]
+root=pathlib.Path('/tmp/yads-a11y-ticket-79'); output=root/'committed-final';output.mkdir(exist_ok=True)
+head=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip()
+assert head=='c58e6215a919294f7ba1ed47700686a72a30cc82'
+assert not subprocess.check_output(['git','status','--porcelain=v1']), 'Must test clean committed HEAD'
+assert not (output/f'{name}.txt').exists(), 'No overwrite or hidden retry'
+start=time.time(); started=datetime.datetime.now(datetime.timezone.utc).isoformat()
+with (output/f'{name}.txt').open('w') as log:
+ result=subprocess.run(args,stdout=log,stderr=subprocess.STDOUT)
+record={'name':name,'command':args,'exitCode':result.returncode,'seconds':round(time.time()-start,2),'startedUtc':started,'head':head,'provenance':'clean committed implementation HEAD; exact reviewed files preserved','cleanAtStart':True,'cleanAtEnd':not bool(subprocess.check_output(['git','status','--porcelain=v1'])),'codeManifestSha256':hashlib.sha256((root/'tested-code-manifest.json').read_bytes()).hexdigest(),'environment':{k:os.environ[k] for k in ['YADS_KEEP_CONSUMER','YADS_BUTTON_LAYOUT_EVIDENCE'] if k in os.environ}}
+with (output/'commands.jsonl').open('a') as log:log.write(json.dumps(record)+'\n')
+print(json.dumps(record));print((output/f'{name}.txt').read_text()[-1800:])
+sys.exit(result.returncode or (0 if record['cleanAtEnd'] else 1))

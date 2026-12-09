@@ -1,13 +1,53 @@
 # Button zoom, text resizing and spacing — #79
 
-**Implementation ready for independent review; no final acceptance claimed.**
-[#79](https://github.com/biehlio/yet-another-design-system/issues/79) remains open.
+**Both independent reviews approved; clean committed implementation checks passed.**
+Final parent acceptance is pending; [#79](https://github.com/biehlio/yet-another-design-system/issues/79)
+remains open until explicit acceptance and closure.
 The overall bounded Chrome audit in #77 remains **incomplete**, including the
 later focus-obscuration and contrast work. No later-ticket implementation is
 included here. Documentation parity means equivalent reference-documentation
 coverage/usability, not identical styling, API equivalence or accessibility acceptance.
 
-## Provenance and scope
+## Committed final candidate
+
+Tested implementation **A**: `c58e6215a919294f7ba1ed47700686a72a30cc82`, on
+`fix/button-accessibility-audit`. Before committing, the complete 258-file diff
+matched the independently reviewed binary diff byte-for-byte (SHA-256
+`e6f932dadc429664a0a1bc30cf35cdea51350fdede117c83f5d1a6200fcd774c`). All reviewed
+file contents/modes are preserved in A. No product/test/configuration changes
+followed review; optional settings-reader deduplication was intentionally omitted.
+
+All **14 final clean-A commands passed serially once** with clean source/index
+before and after every command, no behavioral failure or retry-to-green. These
+include release build (lint/typecheck/local/release tests/export/registry), all
+24 real-zoom/text/spacing layouts, two fresh actual CLI consumer installations
+and standalone builds, shared choices, Button/Switch regressions, 20 scoped axe
+scans (zero violations/incompletes), homepage contracts, release check and visible
+Chrome Settings corroboration. Exact outputs, environment, command times and
+revision assertions are in the [committed-final evidence index](evidence/button-layout-79/committed-final/README.md).
+Release/install/source metadata pins **A**, not the baseline or a later evidence commit.
+
+Parent authorized **evidence-only B** for these durable outputs and this report,
+with no runtime/test/dependency/configuration edits and no claim B was built.
+Use `git log -- docs/evidence/button-layout-79/committed-final/README.md` to locate B;
+its exact docs-only paths and non-documentation tree/mode parity to A are retained
+in that directory. Both independent [review summaries and limitations](evidence/button-layout-79/committed-final/reviews.md)
+are durable. Required #79 slice verification is resolved; parent final acceptance
+remains a separate gate. Overall #77 remains incomplete.
+
+The final process inspection found no owned Chrome/consumer preview processes;
+all flows closed their owned resources. A packaging-only collector assertion
+initially matched its own inspection shell; parent approved correcting that
+external filter, and `committed-final/cleanup.json` records the false positive
+and executable/ancestor-aware result. No behavioral check was rerun, no test was
+weakened, and no unrelated process was stopped. No merge, push, PR, parent edit
+or later-ticket work occurred.
+
+## Original provisional provenance and scope
+
+The remainder records the reviewed precommit investigation and provisional runs.
+Its unchanged-HEAD/no-commit statements describe that earlier stage only; the
+clean-A results and subsequent evidence-only B above supersede final provenance.
 
 - Worktree: `yads-component-worktrees/button-accessibility-audit`, branch
   `fix/button-accessibility-audit`. Initial source and index were clean.
@@ -175,7 +215,7 @@ all intentional local scrolling as failure or giving every scroll region a
 blanket exception. Narrative and controls remain in the page's single horizontal
 extent. See the retained [Reflow guidance](evidence/button-layout-79/reflow.txt).
 
-## Final serial validation and durable artifacts
+## Original provisional serial validation and durable artifacts
 
 [Exact commands, environment switches and code identity](evidence/button-layout-79/commands.jsonl)
 and **full output** in [logs/](evidence/button-layout-79/logs/) identify the last
@@ -237,8 +277,10 @@ The retained `run-owned.mjs.txt` demonstrates a kernel-allocated server with
 Review bundle: `/tmp/yads-a11y-ticket-79/review/` contains complete binary-inclusive
 diff, file/commit lists, fixed baseline/HEAD, issue/parent/blockers, baseline
 standards, source snapshots and evidence paths for file-only reviewers.
-Independent Standards and Spec reviews, any requested corrections, and parent
-acceptance remain required. Nothing here closes #79 or accepts the overall audit.
+At that provisional stage, independent Standards and Spec review and parent
+acceptance were still required. Both axes have since approved the unchanged
+candidate; clean-A checks and review records are linked above. Final parent
+acceptance remains pending. Nothing here closes #79 or accepts the overall audit.
 
 This is a bounded Chrome result, not WCAG certification or full conformance.
 Comprehensive focus obscuration, original whole-page API/code contrast unknowns,

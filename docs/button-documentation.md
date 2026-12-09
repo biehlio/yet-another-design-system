@@ -28,7 +28,8 @@ and `button-parity-verification.md` for the durable documentation-parity accepta
 The separate [shared playground naming correction evidence](button-playground-accessibility.md)
 tracks #78's reviewed, revision-specific accessibility results. The separate
 [zoom, text resizing and spacing report](button-layout-accessibility.md) records
-#79's provisional implementation and rendered checks, pending independent review.
+#79's independently reviewed implementation and clean committed-revision rendered
+checks, pending final parent acceptance.
 Documentation parity does not establish accessibility acceptance or complete the
 bounded Chrome audit.
 

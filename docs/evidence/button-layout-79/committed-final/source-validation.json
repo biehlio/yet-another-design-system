@@ -1,0 +1,13 @@
+{
+  "authoritativeWhitespaceGate": "git diff --cached --check",
+  "result": "passed (no diagnostics)",
+  "exceptions": [],
+  "externalCollectorCorrection": {
+    "initialAssertion": "required git diff --no-index --check /dev/null <new file> return code 0",
+    "observed": "return code 1, empty stdout and stderr for new README; ordinary file difference, not whitespace diagnostics",
+    "subsequentState": "docs-only index staging and parity verification ran afterward; no product source change or behavioral check rerun",
+    "supervisorDisposition": "approved record correction and use staged diff-check as authoritative"
+  },
+  "indexAfterEvidenceCommit": "expected empty; verify after commit rather than claim prospectively",
+  "sourceStateDuringTests": "all 14 commands clean at start/end at A, independently recorded in commands.jsonl"
+}

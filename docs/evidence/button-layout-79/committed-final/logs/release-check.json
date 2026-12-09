@@ -1,0 +1,3 @@
+{
+  "output": "\n> yet-another-design-system@0.1.0 release:check /Users/mattbiehl/Documents/Mappings/yads-component-worktrees/button-accessibility-audit\n> node scripts/release.mjs check\n\nRelease export verified: c58e6215a919294f7ba1ed47700686a72a30cc82\n"
+}
