@@ -1,0 +1,20 @@
+node:internal/modules/cjs/loader:1420
+  const err = new Error(message);
+              ^
+
+Error: Cannot find module 'chrome-launcher'
+Require stack:
+- /private/tmp/yads-a11y-ticket-78/tools/node_modules/lighthouse/package.json
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1420:15)
+    at require.resolve (node:internal/modules/helpers:163:19)
+    at file:///private/tmp/yads-a11y-ticket-78/lighthouse.mjs:7:59
+    at ModuleJob.run (node:internal/modules/esm/module_job:377:25)
+    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:691:26)
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/private/tmp/yads-a11y-ticket-78/tools/node_modules/lighthouse/package.json'
+  ]
+}
+
+Node.js v24.10.0

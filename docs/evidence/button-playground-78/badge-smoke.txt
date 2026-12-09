@@ -1,0 +1,3 @@
+> node tests/badge-smoke.mjs
+Badge built showcase: http://127.0.0.1:63543
+Passed Badge registry isolation, discovery, pinned install/resources, five complete clipboard modules, variants/icons/counts/wrapping/link keyboard/focus, customization, navigation/fragments/API and light/dark 1440/1024/768/390/320px layouts.

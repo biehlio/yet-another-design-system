@@ -1,0 +1,3 @@
+> node tests/tabs-smoke.mjs
+Tabs built showcase: http://127.0.0.1:63474
+Passed Tabs manifest/isolation, discovery, clipboard/resources, controlled playground, all orientation/activation keyboard modes, disabled/roving/associations, default unmount + forceMount retention/forms, API/navigation and light/dark 1440/1024/768/390/320 layouts.

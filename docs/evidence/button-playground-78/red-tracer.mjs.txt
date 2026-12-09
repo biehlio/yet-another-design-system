@@ -1,0 +1,15 @@
+import assert from 'node:assert/strict';
+import { chromium } from 'playwright-core';
+import { serveInputArtifact } from './helpers/input-static-server.mjs';
+const site = await serveInputArtifact('out');
+let browser;
+try {
+  browser = await chromium.launch({ channel: 'chrome' });
+  const page = await browser.newPage({ reducedMotion: 'reduce' });
+  page.setDefaultTimeout(5000);
+  await page.goto(`${site.url}/button/`);
+  const playground = page.getByRole('region', { name: 'Usage playground', exact: true });
+  const variant = playground.getByRole('button', { name: /(?=.*\bVariant\b)(?=.*\bdefault\b)/ });
+  assert.equal(await variant.count(), 1, `Variant must include its visible default selection: ${await playground.ariaSnapshot()}`);
+  console.log('Passed: Button Variant computed accessible name includes field and visible selection');
+} finally { await browser?.close(); await site.close(); }

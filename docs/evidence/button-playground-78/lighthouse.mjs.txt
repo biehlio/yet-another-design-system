@@ -1,0 +1,25 @@
+import { createRequire } from 'node:module';
+import { pathToFileURL } from 'node:url';
+import { resolve } from 'node:path';
+import { writeFile } from 'node:fs/promises';
+import lighthouse from './tools/node_modules/lighthouse/core/index.js';
+const require = createRequire(new URL('./tools/node_modules/lighthouse/package.json', import.meta.url));
+const chromeLauncher = await import(pathToFileURL(require.resolve('chrome-launcher')));
+const { serveInputArtifact } = await import(pathToFileURL(resolve('tests/helpers/input-static-server.mjs')));
+const site = await serveInputArtifact('out');
+let chrome;
+try {
+  chrome = await chromeLauncher.launch({ chromePath: '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', chromeFlags: ['--headless', '--no-sandbox'] });
+  const result = await lighthouse(`${site.url}/button/`, { port: chrome.port, onlyCategories: ['accessibility'], output: ['json', 'html'], logLevel: 'error' });
+  await writeFile('/tmp/yads-a11y-ticket-78/lighthouse.json', result.report[0]);
+  await writeFile('/tmp/yads-a11y-ticket-78/lighthouse.html', result.report[1]);
+  const summary = {
+    version: result.lhr.lighthouseVersion, environment: result.lhr.environment,
+    score: result.lhr.categories.accessibility.score,
+    labelInName: result.lhr.audits['label-content-name-mismatch'],
+    failures: Object.values(result.lhr.audits).filter(audit => audit.score === 0),
+    manual: Object.values(result.lhr.audits).filter(audit => audit.scoreDisplayMode === 'manual'),
+  };
+  await writeFile('/tmp/yads-a11y-ticket-78/lighthouse-summary.json', JSON.stringify(summary, null, 2)+'\n');
+  console.log(JSON.stringify(summary, null, 2));
+} finally { await chrome?.kill(); await site.close(); }

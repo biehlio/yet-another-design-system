@@ -1,0 +1,2 @@
+> node tests/button-gallery-smoke.mjs http://127.0.0.1:63004
+Passed: gallery comparisons, icons, width, disabled and meaningful className/buttonVariants overrides

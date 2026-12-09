@@ -1,0 +1,3 @@
+> node tests/popover-smoke.mjs
+Popover built showcase: http://127.0.0.1:63489
+Passed isolated manifest, discovery/pinned resources/install clipboard, complete source frames, interactive keyboard/focus/return/Escape/outside/modal trap, controlled local form, four preferred sides, touch activation, navigation/fragments/API, reduced-motion and light/dark 1440/1024/768/390/320 layouts.

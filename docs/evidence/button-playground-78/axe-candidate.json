@@ -1,0 +1,2242 @@
+[
+  {
+    "artifact": "Dark-1440-changed.json",
+    "chrome": "158.0.8127.108",
+    "axeVersion": "4.14.1",
+    "theme": "Dark",
+    "width": 1440,
+    "state": "changed",
+    "violations": [],
+    "incomplete": [],
+    "labelInNamePasses": [
+      {
+        "target": [
+          "#radix-_R_haqaav5utb_"
+        ],
+        "html": "<button class=\"HjQxJG_button HjQxJG_outline HjQxJG_regular mt-2 w-full !justify-between\" type=\"button\" aria-label=\"Variant: outline\" data-value=\"outline\" id=\"radix-_R_haqaav5utb_\" aria-haspopup=\"menu\" aria-expanded=\"false\" data-state=\"closed\">"
+      },
+      {
+        "target": [
+          "#radix-_R_iaqaav5utb_"
+        ],
+        "html": "<button class=\"HjQxJG_button HjQxJG_outline HjQxJG_regular mt-2 w-full !justify-between\" type=\"button\" aria-label=\"Size: default\" data-value=\"default\" id=\"radix-_R_iaqaav5utb_\" aria-haspopup=\"menu\" aria-expanded=\"false\" data-state=\"closed\">"
+      },
+      {
+        "target": [
+          "#radix-_R_kaqaav5utb_"
+        ],
+        "html": "<button class=\"HjQxJG_button HjQxJG_outline HjQxJG_regular mt-2 w-full !justify-between\" type=\"button\" aria-label=\"Icon placement: Leading\" data-value=\"start\" id=\"radix-_R_kaqaav5utb_\" aria-haspopup=\"menu\" aria-expanded=\"false\" data-state=\"closed\">"
+      }
+    ],
+    "passedRules": [
+      "aria-allowed-attr",
+      "aria-conditional-attr",
+      "aria-deprecated-role",
+      "aria-hidden-focus",
+      "aria-prohibited-attr",
+      "aria-required-attr",
+      "aria-roles",
+      "aria-valid-attr-value",
+      "aria-valid-attr",
+      "button-name",
+      "color-contrast",
+      "duplicate-id-aria",
+      "form-field-multiple-labels",
+      "label-content-name-mismatch",
+      "label",
+      "link-name",
+      "nested-interactive",
+      "target-size"
+    ],
+    "inapplicableRules": [
+      "area-alt",
+      "aria-braille-equivalent",
+      "aria-command-name",
+      "aria-hidden-body",
+      "aria-input-field-name",
+      "aria-meter-name",
+      "aria-progressbar-name",
+      "aria-required-children",
+      "aria-required-parent",
+      "aria-tab-name",
+      "aria-toggle-field-name",
+      "aria-tooltip-name",
+      "autocomplete-valid",
+      "avoid-inline-spacing",
+      "blink",
+      "definition-list",
+      "dlitem",
+      "document-title",
+      "frame-focusable-content",
+      "frame-title-unique",
+      "frame-title",
+      "html-has-lang",
+      "html-lang-valid",
+      "html-xml-lang-mismatch",
+      "image-alt",
+      "input-button-name",
+      "input-image-alt",
+      "link-in-text-block",
+      "list",
+      "listitem",
+      "marquee",
+      "meta-refresh",
+      "meta-viewport",
+      "object-alt",
+      "role-img-alt",
+      "scrollable-region-focusable",
+      "select-name",
+      "server-side-image-map",
+      "summary-name",
+      "svg-img-alt",
+      "td-headers-attr",
+      "th-has-data-cells",
+      "valid-lang",
+      "video-caption",
+      "no-autoplay-audio"
+    ]
+  },
+  {
+    "artifact": "Dark-1440-disabled.json",
+    "chrome": "158.0.8127.108",
+    "axeVersion": "4.14.1",
+    "theme": "Dark",
+    "width": 1440,
+    "state": "disabled",
+    "violations": [],
+    "incomplete": [],
+    "labelInNamePasses": [
+      {
+        "target": [
+          "#radix-_R_haqaav5utb_"
+        ],
+        "html": "<button class=\"HjQxJG_button HjQxJG_outline HjQxJG_regular mt-2 w-full !justify-between\" type=\"button\" aria-label=\"Variant: outline\" data-value=\"outline\" id=\"radix-_R_haqaav5utb_\" aria-haspopup=\"menu\" aria-expanded=\"false\" data-state=\"closed\">"
+      },
+      {
+        "target": [
+          "#radix-_R_iaqaav5utb_"
+        ],
+        "html": "<button class=\"HjQxJG_button HjQxJG_outline HjQxJG_regular mt-2 w-full !justify-between\" type=\"button\" aria-label=\"Size: icon\" data-value=\"icon\" id=\"radix-_R_iaqaav5utb_\" aria-haspopup=\"menu\" aria-expanded=\"false\" data-state=\"closed\">"
+      },
+      {
+        "target": [
+          "#radix-_R_kaqaav5utb_"
+        ],
+        "html": "<button class=\"HjQxJG_button HjQxJG_outline HjQxJG_regular mt-2 w-full !justify-between\" type=\"button\" aria-label=\"Icon placement: Icon only\" data-value=\"only\" id=\"radix-_R_kaqaav5utb_\" aria-haspopup=\"menu\" aria-expanded=\"false\" data-state=\"closed\" disabled=\"\">"
+      }
+    ],
+    "passedRules": [
+      "aria-allowed-attr",
+      "aria-conditional-attr",
+      "aria-deprecated-role",
+      "aria-hidden-focus",
+      "aria-prohibited-attr",
+      "aria-required-attr",
+      "aria-roles",
+      "aria-valid-attr-value",
+      "aria-valid-attr",
+      "button-name",
+      "color-contrast",
+      "duplicate-id-aria",
+      "form-field-multiple-labels",
+      "label-content-name-mismatch",
+      "label",
+      "link-name",
+      "nested-interactive",
+      "target-size"
+    ],
+    "inapplicableRules": [
+      "area-alt",
+      "aria-braille-equivalent",
+      "aria-command-name",
+      "aria-hidden-body",
+      "aria-input-field-name",
+      "aria-meter-name",
+      "aria-progressbar-name",
+      "aria-required-children",
+      "aria-required-parent",
+      "aria-tab-name",
+      "aria-toggle-field-name",
+      "aria-tooltip-name",
+      "autocomplete-valid",
+      "avoid-inline-spacing",
+      "blink",
+      "definition-list",
+      "dlitem",
+      "document-title",
+      "frame-focusable-content",
+      "frame-title-unique",
+      "frame-title",
+      "html-has-lang",
+      "html-lang-valid",
+      "html-xml-lang-mismatch",
+      "image-alt",
+      "input-button-name",
+      "input-image-alt",
+      "link-in-text-block",
+      "list",
+      "listitem",
+      "marquee",
+      "meta-refresh",
+      "meta-viewport",
+      "object-alt",
+      "role-img-alt",
+      "scrollable-region-focusable",
+      "select-name",
+      "server-side-image-map",
+      "summary-name",
+      "svg-img-alt",
+      "td-headers-attr",
+      "th-has-data-cells",
+      "valid-lang",
+      "video-caption",
+      "no-autoplay-audio"
+    ]
+  },
+  {
+    "artifact": "Dark-1440-initial.json",
+    "chrome": "158.0.8127.108",
+    "axeVersion": "4.14.1",
+    "theme": "Dark",
+    "width": 1440,
+    "state": "initial",
+    "violations": [],
+    "incomplete": [],
+    "labelInNamePasses": [
+      {
+        "target": [
+          "#radix-_R_haqaav5utb_"
+        ],
+        "html": "<button class=\"HjQxJG_button HjQxJG_outline HjQxJG_regular mt-2 w-full !justify-between\" type=\"button\" aria-label=\"Variant: default\" data-value=\"default\" id=\"radix-_R_haqaav5utb_\" aria-haspopup=\"menu\" aria-expanded=\"false\" data-state=\"closed\">"
+      },
+      {
+        "target": [
+          "#radix-_R_iaqaav5utb_"
+        ],
+        "html": "<button class=\"HjQxJG_button HjQxJG_outline HjQxJG_regular mt-2 w-full !justify-between\" type=\"button\" aria-label=\"Size: default\" data-value=\"default\" id=\"radix-_R_iaqaav5utb_\" aria-haspopup=\"menu\" aria-expanded=\"false\" data-state=\"closed\">"
+      },
+      {
+        "target": [
+          "#radix-_R_kaqaav5utb_"
+        ],
+        "html": "<button class=\"HjQxJG_button HjQxJG_outline HjQxJG_regular mt-2 w-full !justify-between\" type=\"button\" aria-label=\"Icon placement: None\" data-value=\"none\" id=\"radix-_R_kaqaav5utb_\" aria-haspopup=\"menu\" aria-expanded=\"false\" data-state=\"closed\">"
+      }
+    ],
+    "passedRules": [
+      "aria-allowed-attr",
+      "aria-conditional-attr",
+      "aria-deprecated-role",
+      "aria-hidden-focus",
+      "aria-prohibited-attr",
+      "aria-required-attr",
+      "aria-roles",
+      "aria-valid-attr-value",
+      "aria-valid-attr",
+      "button-name",
+      "color-contrast",
+      "duplicate-id-aria",
+      "form-field-multiple-labels",
+      "label-content-name-mismatch",
+      "label",
+      "link-name",
+      "nested-interactive",
+      "target-size"
+    ],
+    "inapplicableRules": [
+      "area-alt",
+      "aria-braille-equivalent",
+      "aria-command-name",
+      "aria-hidden-body",
+      "aria-input-field-name",
+      "aria-meter-name",
+      "aria-progressbar-name",
+      "aria-required-children",
+      "aria-required-parent",
+      "aria-tab-name",
+      "aria-toggle-field-name",
+      "aria-tooltip-name",
+      "autocomplete-valid",
+      "avoid-inline-spacing",
+      "blink",
+      "definition-list",
+      "dlitem",
+      "document-title",
+      "frame-focusable-content",
+      "frame-title-unique",
+      "frame-title",
+      "html-has-lang",
+      "html-lang-valid",
+      "html-xml-lang-mismatch",
+      "image-alt",
+      "input-button-name",
+      "input-image-alt",
+      "link-in-text-block",
+      "list",
+      "listitem",
+      "marquee",
+      "meta-refresh",
+      "meta-viewport",
+      "object-alt",
+      "role-img-alt",
+      "scrollable-region-focusable",
+      "select-name",
+      "server-side-image-map",
+      "summary-name",
+      "svg-img-alt",
+      "td-headers-attr",
+      "th-has-data-cells",
+      "valid-lang",
+      "video-caption",
+      "no-autoplay-audio"
+    ]
+  },
+  {
+    "artifact": "Dark-1440-open.json",
+    "chrome": "158.0.8127.108",
+    "axeVersion": "4.14.1",
+    "theme": "Dark",
+    "width": 1440,
+    "state": "open",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "tags": [
+          "cat.color",
+          "wcag2aa",
+          "wcag143",
+          "TTv5",
+          "TT13.c",
+          "EN-301-549",
+          "EN-9.1.4.3",
+          "ACT",
+          "RGAAv4",
+          "RGAA-3.2.1"
+        ],
+        "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+        "nodes": [
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "contrastRatio": 0,
+                  "fontSize": "10.5pt (14px)",
+                  "fontWeight": "normal",
+                  "messageKey": "bgOverlap",
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "relatedNodes": [],
+                "impact": "serious",
+                "message": "Element's background color could not be determined because it is overlapped by another element"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "serious",
+            "html": "<button class=\"HjQxJG_button HjQxJG_default HjQxJG_regular\">Add item</button>",
+            "target": [
+              "#button-playground > .U60b7W_frame > .U60b7W_preview[aria-label=\"Live preview\"][role=\"region\"] > .HjQxJG_default.HjQxJG_regular.HjQxJG_button"
+            ],
+            "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+          }
+        ]
+      }
+    ],
+    "labelInNamePasses": [],
+    "passedRules": [
+      "aria-allowed-attr",
+      "aria-conditional-attr",
+      "aria-deprecated-role",
+      "aria-hidden-focus",
+      "aria-prohibited-attr",
+      "aria-required-attr",
+      "aria-required-children",
+      "aria-required-parent",
+      "aria-roles",
+      "aria-toggle-field-name",
+      "aria-valid-attr-value",
+      "aria-valid-attr",
+      "avoid-inline-spacing",
+      "color-contrast",
+      "duplicate-id-aria",
+      "nested-interactive",
+      "target-size"
+    ],
+    "inapplicableRules": [
+      "area-alt",
+      "aria-braille-equivalent",
+      "aria-command-name",
+      "aria-hidden-body",
+      "aria-input-field-name",
+      "aria-meter-name",
+      "aria-progressbar-name",
+      "aria-tab-name",
+      "aria-tooltip-name",
+      "autocomplete-valid",
+      "blink",
+      "button-name",
+      "definition-list",
+      "dlitem",
+      "document-title",
+      "form-field-multiple-labels",
+      "frame-focusable-content",
+      "frame-title-unique",
+      "frame-title",
+      "html-has-lang",
+      "html-lang-valid",
+      "html-xml-lang-mismatch",
+      "image-alt",
+      "input-button-name",
+      "input-image-alt",
+      "label-content-name-mismatch",
+      "label",
+      "link-in-text-block",
+      "link-name",
+      "list",
+      "listitem",
+      "marquee",
+      "meta-refresh",
+      "meta-viewport",
+      "object-alt",
+      "role-img-alt",
+      "scrollable-region-focusable",
+      "select-name",
+      "server-side-image-map",
+      "summary-name",
+      "svg-img-alt",
+      "td-headers-attr",
+      "th-has-data-cells",
+      "valid-lang",
+      "video-caption",
+      "no-autoplay-audio"
+    ]
+  },
+  {
+    "artifact": "Dark-1440-reset.json",
+    "chrome": "158.0.8127.108",
+    "axeVersion": "4.14.1",
+    "theme": "Dark",
+    "width": 1440,
+    "state": "reset",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "tags": [
+          "cat.color",
+          "wcag2aa",
+          "wcag143",
+          "TTv5",
+          "TT13.c",
+          "EN-301-549",
+          "EN-9.1.4.3",
+          "ACT",
+          "RGAAv4",
+          "RGAA-3.2.1"
+        ],
+        "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+        "nodes": [
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "contrastRatio": 0,
+                  "fontSize": "10.5pt (14px)",
+                  "fontWeight": "normal",
+                  "messageKey": "bgOverlap",
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "relatedNodes": [],
+                "impact": "serious",
+                "message": "Element's background color could not be determined because it is overlapped by another element"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "serious",
+            "html": "<button class=\"HjQxJG_button HjQxJG_default HjQxJG_regular\">Add item</button>",
+            "target": [
+              "#button-playground > .U60b7W_frame > .U60b7W_preview[aria-label=\"Live preview\"][role=\"region\"] > .HjQxJG_default.HjQxJG_regular.HjQxJG_button"
+            ],
+            "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+          }
+        ]
+      }
+    ],
+    "labelInNamePasses": [
+      {
+        "target": [
+          "#radix-_R_haqaav5utb_"
+        ],
+        "html": "<button class=\"HjQxJG_button HjQxJG_outline HjQxJG_regular mt-2 w-full !justify-between\" type=\"button\" aria-label=\"Variant: default\" data-value=\"default\" id=\"radix-_R_haqaav5utb_\" aria-haspopup=\"menu\" aria-expanded=\"false\" data-state=\"closed\">"
+      },
+      {
+        "target": [
+          "#radix-_R_iaqaav5utb_"
+        ],
+        "html": "<button class=\"HjQxJG_button HjQxJG_outline HjQxJG_regular mt-2 w-full !justify-between\" type=\"button\" aria-label=\"Size: default\" data-value=\"default\" id=\"radix-_R_iaqaav5utb_\" aria-haspopup=\"menu\" aria-expanded=\"false\" data-state=\"closed\">"
+      },
+      {
+        "target": [
+          "#radix-_R_kaqaav5utb_"
+        ],
+        "html": "<button class=\"HjQxJG_button HjQxJG_outline HjQxJG_regular mt-2 w-full !justify-between\" type=\"button\" aria-label=\"Icon placement: None\" data-value=\"none\" id=\"radix-_R_kaqaav5utb_\" aria-haspopup=\"menu\" aria-expanded=\"false\" data-state=\"closed\">"
+      }
+    ],
+    "passedRules": [
+      "aria-allowed-attr",
+      "aria-conditional-attr",
+      "aria-deprecated-role",
+      "aria-hidden-focus",
+      "aria-prohibited-attr",
+      "aria-required-attr",
+      "aria-roles",
+      "aria-valid-attr-value",
+      "aria-valid-attr",
+      "button-name",
+      "color-contrast",
+      "duplicate-id-aria",
+      "form-field-multiple-labels",
+      "label-content-name-mismatch",
+      "label",
+      "link-name",
+      "nested-interactive",
+      "target-size"
+    ],
+    "inapplicableRules": [
+      "area-alt",
+      "aria-braille-equivalent",
+      "aria-command-name",
+      "aria-hidden-body",
+      "aria-input-field-name",
+      "aria-meter-name",
+      "aria-progressbar-name",
+      "aria-required-children",
+      "aria-required-parent",
+      "aria-tab-name",
+      "aria-toggle-field-name",
+      "aria-tooltip-name",
+      "autocomplete-valid",
+      "avoid-inline-spacing",
+      "blink",
+      "definition-list",
+      "dlitem",
+      "document-title",
+      "frame-focusable-content",
+      "frame-title-unique",
+      "frame-title",
+      "html-has-lang",
+      "html-lang-valid",
+      "html-xml-lang-mismatch",
+      "image-alt",
+      "input-button-name",
+      "input-image-alt",
+      "link-in-text-block",
+      "list",
+      "listitem",
+      "marquee",
+      "meta-refresh",
+      "meta-viewport",
+      "object-alt",
+      "role-img-alt",
+      "scrollable-region-focusable",
+      "select-name",
+      "server-side-image-map",
+      "summary-name",
+      "svg-img-alt",
+      "td-headers-attr",
+      "th-has-data-cells",
+      "valid-lang",
+      "video-caption",
+      "no-autoplay-audio"
+    ]
+  },
+  {
+    "artifact": "Dark-390-changed.json",
+    "chrome": "158.0.8127.108",
+    "axeVersion": "4.14.1",
+    "theme": "Dark",
+    "width": 390,
+    "state": "changed",
+    "violations": [],
+    "incomplete": [],
+    "labelInNamePasses": [
+      {
+        "target": [
+          "#radix-_R_haqaav5utb_"
+        ],
+        "html": "<button class=\"HjQxJG_button HjQxJG_outline HjQxJG_regular mt-2 w-full !justify-between\" type=\"button\" aria-label=\"Variant: outline\" data-value=\"outline\" id=\"radix-_R_haqaav5utb_\" aria-haspopup=\"menu\" aria-expanded=\"false\" data-state=\"closed\">"
+      },
+      {
+        "target": [
+          "#radix-_R_iaqaav5utb_"
+        ],
+        "html": "<button class=\"HjQxJG_button HjQxJG_outline HjQxJG_regular mt-2 w-full !justify-between\" type=\"button\" aria-label=\"Size: default\" data-value=\"default\" id=\"radix-_R_iaqaav5utb_\" aria-haspopup=\"menu\" aria-expanded=\"false\" data-state=\"closed\">"
+      },
+      {
+        "target": [
+          "#radix-_R_kaqaav5utb_"
+        ],
+        "html": "<button class=\"HjQxJG_button HjQxJG_outline HjQxJG_regular mt-2 w-full !justify-between\" type=\"button\" aria-label=\"Icon placement: Leading\" data-value=\"start\" id=\"radix-_R_kaqaav5utb_\" aria-haspopup=\"menu\" aria-expanded=\"false\" data-state=\"closed\">"
+      }
+    ],
+    "passedRules": [
+      "aria-allowed-attr",
+      "aria-conditional-attr",
+      "aria-deprecated-role",
+      "aria-hidden-focus",
+      "aria-prohibited-attr",
+      "aria-required-attr",
+      "aria-roles",
+      "aria-valid-attr-value",
+      "aria-valid-attr",
+      "button-name",
+      "color-contrast",
+      "duplicate-id-aria",
+      "form-field-multiple-labels",
+      "label-content-name-mismatch",
+      "label",
+      "link-name",
+      "nested-interactive",
+      "scrollable-region-focusable",
+      "target-size"
+    ],
+    "inapplicableRules": [
+      "area-alt",
+      "aria-braille-equivalent",
+      "aria-command-name",
+      "aria-hidden-body",
+      "aria-input-field-name",
+      "aria-meter-name",
+      "aria-progressbar-name",
+      "aria-required-children",
+      "aria-required-parent",
+      "aria-tab-name",
+      "aria-toggle-field-name",
+      "aria-tooltip-name",
+      "autocomplete-valid",
+      "avoid-inline-spacing",
+      "blink",
+      "definition-list",
+      "dlitem",
+      "document-title",
+      "frame-focusable-content",
+      "frame-title-unique",
+      "frame-title",
+      "html-has-lang",
+      "html-lang-valid",
+      "html-xml-lang-mismatch",
+      "image-alt",
+      "input-button-name",
+      "input-image-alt",
+      "link-in-text-block",
+      "list",
+      "listitem",
+      "marquee",
+      "meta-refresh",
+      "meta-viewport",
+      "object-alt",
+      "role-img-alt",
+      "select-name",
+      "server-side-image-map",
+      "summary-name",
+      "svg-img-alt",
+      "td-headers-attr",
+      "th-has-data-cells",
+      "valid-lang",
+      "video-caption",
+      "no-autoplay-audio"
+    ]
+  },
+  {
+    "artifact": "Dark-390-disabled.json",
+    "chrome": "158.0.8127.108",
+    "axeVersion": "4.14.1",
+    "theme": "Dark",
+    "width": 390,
+    "state": "disabled",
+    "violations": [],
+    "incomplete": [],
+    "labelInNamePasses": [
+      {
+        "target": [
+          "#radix-_R_haqaav5utb_"
+        ],
+        "html": "<button class=\"HjQxJG_button HjQxJG_outline HjQxJG_regular mt-2 w-full !justify-between\" type=\"button\" aria-label=\"Variant: outline\" data-value=\"outline\" id=\"radix-_R_haqaav5utb_\" aria-haspopup=\"menu\" aria-expanded=\"false\" data-state=\"closed\">"
+      },
+      {
+        "target": [
+          "#radix-_R_iaqaav5utb_"
+        ],
+        "html": "<button class=\"HjQxJG_button HjQxJG_outline HjQxJG_regular mt-2 w-full !justify-between\" type=\"button\" aria-label=\"Size: icon\" data-value=\"icon\" id=\"radix-_R_iaqaav5utb_\" aria-haspopup=\"menu\" aria-expanded=\"false\" data-state=\"closed\">"
+      },
+      {
+        "target": [
+          "#radix-_R_kaqaav5utb_"
+        ],
+        "html": "<button class=\"HjQxJG_button HjQxJG_outline HjQxJG_regular mt-2 w-full !justify-between\" type=\"button\" aria-label=\"Icon placement: Icon only\" data-value=\"only\" id=\"radix-_R_kaqaav5utb_\" aria-haspopup=\"menu\" aria-expanded=\"false\" data-state=\"closed\" disabled=\"\">"
+      }
+    ],
+    "passedRules": [
+      "aria-allowed-attr",
+      "aria-conditional-attr",
+      "aria-deprecated-role",
+      "aria-hidden-focus",
+      "aria-prohibited-attr",
+      "aria-required-attr",
+      "aria-roles",
+      "aria-valid-attr-value",
+      "aria-valid-attr",
+      "button-name",
+      "color-contrast",
+      "duplicate-id-aria",
+      "form-field-multiple-labels",
+      "label-content-name-mismatch",
+      "label",
+      "link-name",
+      "nested-interactive",
+      "scrollable-region-focusable",
+      "target-size"
+    ],
+    "inapplicableRules": [
+      "area-alt",
+      "aria-braille-equivalent",
+      "aria-command-name",
+      "aria-hidden-body",
+      "aria-input-field-name",
+      "aria-meter-name",
+      "aria-progressbar-name",
+      "aria-required-children",
+      "aria-required-parent",
+      "aria-tab-name",
+      "aria-toggle-field-name",
+      "aria-tooltip-name",
+      "autocomplete-valid",
+      "avoid-inline-spacing",
+      "blink",
+      "definition-list",
+      "dlitem",
+      "document-title",
+      "frame-focusable-content",
+      "frame-title-unique",
+      "frame-title",
+      "html-has-lang",
+      "html-lang-valid",
+      "html-xml-lang-mismatch",
+      "image-alt",
+      "input-button-name",
+      "input-image-alt",
+      "link-in-text-block",
+      "list",
+      "listitem",
+      "marquee",
+      "meta-refresh",
+      "meta-viewport",
+      "object-alt",
+      "role-img-alt",
+      "select-name",
+      "server-side-image-map",
+      "summary-name",
+      "svg-img-alt",
+      "td-headers-attr",
+      "th-has-data-cells",
+      "valid-lang",
+      "video-caption",
+      "no-autoplay-audio"
+    ]
+  },
+  {
+    "artifact": "Dark-390-initial.json",
+    "chrome": "158.0.8127.108",
+    "axeVersion": "4.14.1",
+    "theme": "Dark",
+    "width": 390,
+    "state": "initial",
+    "violations": [],
+    "incomplete": [],
+    "labelInNamePasses": [
+      {
+        "target": [
+          "#radix-_R_haqaav5utb_"
+        ],
+        "html": "<button class=\"HjQxJG_button HjQxJG_outline HjQxJG_regular mt-2 w-full !justify-between\" type=\"button\" aria-label=\"Variant: default\" data-value=\"default\" id=\"radix-_R_haqaav5utb_\" aria-haspopup=\"menu\" aria-expanded=\"false\" data-state=\"closed\">"
+      },
+      {
+        "target": [
+          "#radix-_R_iaqaav5utb_"
+        ],
+        "html": "<button class=\"HjQxJG_button HjQxJG_outline HjQxJG_regular mt-2 w-full !justify-between\" type=\"button\" aria-label=\"Size: default\" data-value=\"default\" id=\"radix-_R_iaqaav5utb_\" aria-haspopup=\"menu\" aria-expanded=\"false\" data-state=\"closed\">"
+      },
+      {
+        "target": [
+          "#radix-_R_kaqaav5utb_"
+        ],
+        "html": "<button class=\"HjQxJG_button HjQxJG_outline HjQxJG_regular mt-2 w-full !justify-between\" type=\"button\" aria-label=\"Icon placement: None\" data-value=\"none\" id=\"radix-_R_kaqaav5utb_\" aria-haspopup=\"menu\" aria-expanded=\"false\" data-state=\"closed\">"
+      }
+    ],
+    "passedRules": [
+      "aria-allowed-attr",
+      "aria-conditional-attr",
+      "aria-deprecated-role",
+      "aria-hidden-focus",
+      "aria-prohibited-attr",
+      "aria-required-attr",
+      "aria-roles",
+      "aria-valid-attr-value",
+      "aria-valid-attr",
+      "button-name",
+      "color-contrast",
+      "duplicate-id-aria",
+      "form-field-multiple-labels",
+      "label-content-name-mismatch",
+      "label",
+      "link-name",
+      "nested-interactive",
+      "scrollable-region-focusable",
+      "target-size"
+    ],
+    "inapplicableRules": [
+      "area-alt",
+      "aria-braille-equivalent",
+      "aria-command-name",
+      "aria-hidden-body",
+      "aria-input-field-name",
+      "aria-meter-name",
+      "aria-progressbar-name",
+      "aria-required-children",
+      "aria-required-parent",
+      "aria-tab-name",
+      "aria-toggle-field-name",
+      "aria-tooltip-name",
+      "autocomplete-valid",
+      "avoid-inline-spacing",
+      "blink",
+      "definition-list",
+      "dlitem",
+      "document-title",
+      "frame-focusable-content",
+      "frame-title-unique",
+      "frame-title",
+      "html-has-lang",
+      "html-lang-valid",
+      "html-xml-lang-mismatch",
+      "image-alt",
+      "input-button-name",
+      "input-image-alt",
+      "link-in-text-block",
+      "list",
+      "listitem",
+      "marquee",
+      "meta-refresh",
+      "meta-viewport",
+      "object-alt",
+      "role-img-alt",
+      "select-name",
+      "server-side-image-map",
+      "summary-name",
+      "svg-img-alt",
+      "td-headers-attr",
+      "th-has-data-cells",
+      "valid-lang",
+      "video-caption",
+      "no-autoplay-audio"
+    ]
+  },
+  {
+    "artifact": "Dark-390-open.json",
+    "chrome": "158.0.8127.108",
+    "axeVersion": "4.14.1",
+    "theme": "Dark",
+    "width": 390,
+    "state": "open",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "tags": [
+          "cat.color",
+          "wcag2aa",
+          "wcag143",
+          "TTv5",
+          "TT13.c",
+          "EN-301-549",
+          "EN-9.1.4.3",
+          "ACT",
+          "RGAAv4",
+          "RGAA-3.2.1"
+        ],
+        "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+        "nodes": [
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "contrastRatio": 0,
+                  "fontSize": "10.5pt (14px)",
+                  "fontWeight": "normal",
+                  "messageKey": "bgOverlap",
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "relatedNodes": [],
+                "impact": "serious",
+                "message": "Element's background color could not be determined because it is overlapped by another element"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "serious",
+            "html": "<label class=\"WeEVDq_label\">",
+            "target": [
+              ".sm\\:grid-cols-2 > label:nth-child(2)"
+            ],
+            "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+          }
+        ]
+      }
+    ],
+    "labelInNamePasses": [],
+    "passedRules": [
+      "aria-allowed-attr",
+      "aria-conditional-attr",
+      "aria-deprecated-role",
+      "aria-hidden-focus",
+      "aria-prohibited-attr",
+      "aria-required-attr",
+      "aria-required-children",
+      "aria-required-parent",
+      "aria-roles",
+      "aria-toggle-field-name",
+      "aria-valid-attr-value",
+      "aria-valid-attr",
+      "avoid-inline-spacing",
+      "color-contrast",
+      "duplicate-id-aria",
+      "nested-interactive",
+      "target-size"
+    ],
+    "inapplicableRules": [
+      "area-alt",
+      "aria-braille-equivalent",
+      "aria-command-name",
+      "aria-hidden-body",
+      "aria-input-field-name",
+      "aria-meter-name",
+      "aria-progressbar-name",
+      "aria-tab-name",
+      "aria-tooltip-name",
+      "autocomplete-valid",
+      "blink",
+      "button-name",
+      "definition-list",
+      "dlitem",
+      "document-title",
+      "form-field-multiple-labels",
+      "frame-focusable-content",
+      "frame-title-unique",
+      "frame-title",
+      "html-has-lang",
+      "html-lang-valid",
+      "html-xml-lang-mismatch",
+      "image-alt",
+      "input-button-name",
+      "input-image-alt",
+      "label-content-name-mismatch",
+      "label",
+      "link-in-text-block",
+      "link-name",
+      "list",
+      "listitem",
+      "marquee",
+      "meta-refresh",
+      "meta-viewport",
+      "object-alt",
+      "role-img-alt",
+      "scrollable-region-focusable",
+      "select-name",
+      "server-side-image-map",
+      "summary-name",
+      "svg-img-alt",
+      "td-headers-attr",
+      "th-has-data-cells",
+      "valid-lang",
+      "video-caption",
+      "no-autoplay-audio"
+    ]
+  },
+  {
+    "artifact": "Dark-390-reset.json",
+    "chrome": "158.0.8127.108",
+    "axeVersion": "4.14.1",
+    "theme": "Dark",
+    "width": 390,
+    "state": "reset",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "tags": [
+          "cat.color",
+          "wcag2aa",
+          "wcag143",
+          "TTv5",
+          "TT13.c",
+          "EN-301-549",
+          "EN-9.1.4.3",
+          "ACT",
+          "RGAAv4",
+          "RGAA-3.2.1"
+        ],
+        "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+        "nodes": [
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "contrastRatio": 0,
+                  "fontSize": "10.5pt (14px)",
+                  "fontWeight": "normal",
+                  "messageKey": "bgOverlap",
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "relatedNodes": [],
+                "impact": "serious",
+                "message": "Element's background color could not be determined because it is overlapped by another element"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "serious",
+            "html": "<label class=\"WeEVDq_label\">",
+            "target": [
+              ".sm\\:grid-cols-2 > label:nth-child(2)"
+            ],
+            "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+          }
+        ]
+      }
+    ],
+    "labelInNamePasses": [
+      {
+        "target": [
+          "#radix-_R_haqaav5utb_"
+        ],
+        "html": "<button class=\"HjQxJG_button HjQxJG_outline HjQxJG_regular mt-2 w-full !justify-between\" type=\"button\" aria-label=\"Variant: default\" data-value=\"default\" id=\"radix-_R_haqaav5utb_\" aria-haspopup=\"menu\" aria-expanded=\"false\" data-state=\"closed\">"
+      },
+      {
+        "target": [
+          "#radix-_R_iaqaav5utb_"
+        ],
+        "html": "<button class=\"HjQxJG_button HjQxJG_outline HjQxJG_regular mt-2 w-full !justify-between\" type=\"button\" aria-label=\"Size: default\" data-value=\"default\" id=\"radix-_R_iaqaav5utb_\" aria-haspopup=\"menu\" aria-expanded=\"false\" data-state=\"closed\">"
+      },
+      {
+        "target": [
+          "#radix-_R_kaqaav5utb_"
+        ],
+        "html": "<button class=\"HjQxJG_button HjQxJG_outline HjQxJG_regular mt-2 w-full !justify-between\" type=\"button\" aria-label=\"Icon placement: None\" data-value=\"none\" id=\"radix-_R_kaqaav5utb_\" aria-haspopup=\"menu\" aria-expanded=\"false\" data-state=\"closed\">"
+      }
+    ],
+    "passedRules": [
+      "aria-allowed-attr",
+      "aria-conditional-attr",
+      "aria-deprecated-role",
+      "aria-hidden-focus",
+      "aria-prohibited-attr",
+      "aria-required-attr",
+      "aria-roles",
+      "aria-valid-attr-value",
+      "aria-valid-attr",
+      "button-name",
+      "color-contrast",
+      "duplicate-id-aria",
+      "form-field-multiple-labels",
+      "label-content-name-mismatch",
+      "label",
+      "link-name",
+      "nested-interactive",
+      "scrollable-region-focusable",
+      "target-size"
+    ],
+    "inapplicableRules": [
+      "area-alt",
+      "aria-braille-equivalent",
+      "aria-command-name",
+      "aria-hidden-body",
+      "aria-input-field-name",
+      "aria-meter-name",
+      "aria-progressbar-name",
+      "aria-required-children",
+      "aria-required-parent",
+      "aria-tab-name",
+      "aria-toggle-field-name",
+      "aria-tooltip-name",
+      "autocomplete-valid",
+      "avoid-inline-spacing",
+      "blink",
+      "definition-list",
+      "dlitem",
+      "document-title",
+      "frame-focusable-content",
+      "frame-title-unique",
+      "frame-title",
+      "html-has-lang",
+      "html-lang-valid",
+      "html-xml-lang-mismatch",
+      "image-alt",
+      "input-button-name",
+      "input-image-alt",
+      "link-in-text-block",
+      "list",
+      "listitem",
+      "marquee",
+      "meta-refresh",
+      "meta-viewport",
+      "object-alt",
+      "role-img-alt",
+      "select-name",
+      "server-side-image-map",
+      "summary-name",
+      "svg-img-alt",
+      "td-headers-attr",
+      "th-has-data-cells",
+      "valid-lang",
+      "video-caption",
+      "no-autoplay-audio"
+    ]
+  },
+  {
+    "artifact": "Light-1440-changed.json",
+    "chrome": "158.0.8127.108",
+    "axeVersion": "4.14.1",
+    "theme": "Light",
+    "width": 1440,
+    "state": "changed",
+    "violations": [],
+    "incomplete": [],
+    "labelInNamePasses": [
+      {
+        "target": [
+          "#radix-_R_haqaav5utb_"
+        ],
+        "html": "<button class=\"HjQxJG_button HjQxJG_outline HjQxJG_regular mt-2 w-full !justify-between\" type=\"button\" aria-label=\"Variant: outline\" data-value=\"outline\" id=\"radix-_R_haqaav5utb_\" aria-haspopup=\"menu\" aria-expanded=\"false\" data-state=\"closed\">"
+      },
+      {
+        "target": [
+          "#radix-_R_iaqaav5utb_"
+        ],
+        "html": "<button class=\"HjQxJG_button HjQxJG_outline HjQxJG_regular mt-2 w-full !justify-between\" type=\"button\" aria-label=\"Size: default\" data-value=\"default\" id=\"radix-_R_iaqaav5utb_\" aria-haspopup=\"menu\" aria-expanded=\"false\" data-state=\"closed\">"
+      },
+      {
+        "target": [
+          "#radix-_R_kaqaav5utb_"
+        ],
+        "html": "<button class=\"HjQxJG_button HjQxJG_outline HjQxJG_regular mt-2 w-full !justify-between\" type=\"button\" aria-label=\"Icon placement: Leading\" data-value=\"start\" id=\"radix-_R_kaqaav5utb_\" aria-haspopup=\"menu\" aria-expanded=\"false\" data-state=\"closed\">"
+      }
+    ],
+    "passedRules": [
+      "aria-allowed-attr",
+      "aria-conditional-attr",
+      "aria-deprecated-role",
+      "aria-hidden-focus",
+      "aria-prohibited-attr",
+      "aria-required-attr",
+      "aria-roles",
+      "aria-valid-attr-value",
+      "aria-valid-attr",
+      "button-name",
+      "color-contrast",
+      "duplicate-id-aria",
+      "form-field-multiple-labels",
+      "label-content-name-mismatch",
+      "label",
+      "link-name",
+      "nested-interactive",
+      "target-size"
+    ],
+    "inapplicableRules": [
+      "area-alt",
+      "aria-braille-equivalent",
+      "aria-command-name",
+      "aria-hidden-body",
+      "aria-input-field-name",
+      "aria-meter-name",
+      "aria-progressbar-name",
+      "aria-required-children",
+      "aria-required-parent",
+      "aria-tab-name",
+      "aria-toggle-field-name",
+      "aria-tooltip-name",
+      "autocomplete-valid",
+      "avoid-inline-spacing",
+      "blink",
+      "definition-list",
+      "dlitem",
+      "document-title",
+      "frame-focusable-content",
+      "frame-title-unique",
+      "frame-title",
+      "html-has-lang",
+      "html-lang-valid",
+      "html-xml-lang-mismatch",
+      "image-alt",
+      "input-button-name",
+      "input-image-alt",
+      "link-in-text-block",
+      "list",
+      "listitem",
+      "marquee",
+      "meta-refresh",
+      "meta-viewport",
+      "object-alt",
+      "role-img-alt",
+      "scrollable-region-focusable",
+      "select-name",
+      "server-side-image-map",
+      "summary-name",
+      "svg-img-alt",
+      "td-headers-attr",
+      "th-has-data-cells",
+      "valid-lang",
+      "video-caption",
+      "no-autoplay-audio"
+    ]
+  },
+  {
+    "artifact": "Light-1440-disabled.json",
+    "chrome": "158.0.8127.108",
+    "axeVersion": "4.14.1",
+    "theme": "Light",
+    "width": 1440,
+    "state": "disabled",
+    "violations": [],
+    "incomplete": [],
+    "labelInNamePasses": [
+      {
+        "target": [
+          "#radix-_R_haqaav5utb_"
+        ],
+        "html": "<button class=\"HjQxJG_button HjQxJG_outline HjQxJG_regular mt-2 w-full !justify-between\" type=\"button\" aria-label=\"Variant: outline\" data-value=\"outline\" id=\"radix-_R_haqaav5utb_\" aria-haspopup=\"menu\" aria-expanded=\"false\" data-state=\"closed\">"
+      },
+      {
+        "target": [
+          "#radix-_R_iaqaav5utb_"
+        ],
+        "html": "<button class=\"HjQxJG_button HjQxJG_outline HjQxJG_regular mt-2 w-full !justify-between\" type=\"button\" aria-label=\"Size: icon\" data-value=\"icon\" id=\"radix-_R_iaqaav5utb_\" aria-haspopup=\"menu\" aria-expanded=\"false\" data-state=\"closed\">"
+      },
+      {
+        "target": [
+          "#radix-_R_kaqaav5utb_"
+        ],
+        "html": "<button class=\"HjQxJG_button HjQxJG_outline HjQxJG_regular mt-2 w-full !justify-between\" type=\"button\" aria-label=\"Icon placement: Icon only\" data-value=\"only\" id=\"radix-_R_kaqaav5utb_\" aria-haspopup=\"menu\" aria-expanded=\"false\" data-state=\"closed\" disabled=\"\">"
+      }
+    ],
+    "passedRules": [
+      "aria-allowed-attr",
+      "aria-conditional-attr",
+      "aria-deprecated-role",
+      "aria-hidden-focus",
+      "aria-prohibited-attr",
+      "aria-required-attr",
+      "aria-roles",
+      "aria-valid-attr-value",
+      "aria-valid-attr",
+      "button-name",
+      "color-contrast",
+      "duplicate-id-aria",
+      "form-field-multiple-labels",
+      "label-content-name-mismatch",
+      "label",
+      "link-name",
+      "nested-interactive",
+      "target-size"
+    ],
+    "inapplicableRules": [
+      "area-alt",
+      "aria-braille-equivalent",
+      "aria-command-name",
+      "aria-hidden-body",
+      "aria-input-field-name",
+      "aria-meter-name",
+      "aria-progressbar-name",
+      "aria-required-children",
+      "aria-required-parent",
+      "aria-tab-name",
+      "aria-toggle-field-name",
+      "aria-tooltip-name",
+      "autocomplete-valid",
+      "avoid-inline-spacing",
+      "blink",
+      "definition-list",
+      "dlitem",
+      "document-title",
+      "frame-focusable-content",
+      "frame-title-unique",
+      "frame-title",
+      "html-has-lang",
+      "html-lang-valid",
+      "html-xml-lang-mismatch",
+      "image-alt",
+      "input-button-name",
+      "input-image-alt",
+      "link-in-text-block",
+      "list",
+      "listitem",
+      "marquee",
+      "meta-refresh",
+      "meta-viewport",
+      "object-alt",
+      "role-img-alt",
+      "scrollable-region-focusable",
+      "select-name",
+      "server-side-image-map",
+      "summary-name",
+      "svg-img-alt",
+      "td-headers-attr",
+      "th-has-data-cells",
+      "valid-lang",
+      "video-caption",
+      "no-autoplay-audio"
+    ]
+  },
+  {
+    "artifact": "Light-1440-initial.json",
+    "chrome": "158.0.8127.108",
+    "axeVersion": "4.14.1",
+    "theme": "Light",
+    "width": 1440,
+    "state": "initial",
+    "violations": [],
+    "incomplete": [],
+    "labelInNamePasses": [
+      {
+        "target": [
+          "#radix-_R_haqaav5utb_"
+        ],
+        "html": "<button class=\"HjQxJG_button HjQxJG_outline HjQxJG_regular mt-2 w-full !justify-between\" type=\"button\" aria-label=\"Variant: default\" data-value=\"default\" id=\"radix-_R_haqaav5utb_\" aria-haspopup=\"menu\" aria-expanded=\"false\" data-state=\"closed\">"
+      },
+      {
+        "target": [
+          "#radix-_R_iaqaav5utb_"
+        ],
+        "html": "<button class=\"HjQxJG_button HjQxJG_outline HjQxJG_regular mt-2 w-full !justify-between\" type=\"button\" aria-label=\"Size: default\" data-value=\"default\" id=\"radix-_R_iaqaav5utb_\" aria-haspopup=\"menu\" aria-expanded=\"false\" data-state=\"closed\">"
+      },
+      {
+        "target": [
+          "#radix-_R_kaqaav5utb_"
+        ],
+        "html": "<button class=\"HjQxJG_button HjQxJG_outline HjQxJG_regular mt-2 w-full !justify-between\" type=\"button\" aria-label=\"Icon placement: None\" data-value=\"none\" id=\"radix-_R_kaqaav5utb_\" aria-haspopup=\"menu\" aria-expanded=\"false\" data-state=\"closed\">"
+      }
+    ],
+    "passedRules": [
+      "aria-allowed-attr",
+      "aria-conditional-attr",
+      "aria-deprecated-role",
+      "aria-hidden-focus",
+      "aria-prohibited-attr",
+      "aria-required-attr",
+      "aria-roles",
+      "aria-valid-attr-value",
+      "aria-valid-attr",
+      "button-name",
+      "color-contrast",
+      "duplicate-id-aria",
+      "form-field-multiple-labels",
+      "label-content-name-mismatch",
+      "label",
+      "link-name",
+      "nested-interactive",
+      "target-size"
+    ],
+    "inapplicableRules": [
+      "area-alt",
+      "aria-braille-equivalent",
+      "aria-command-name",
+      "aria-hidden-body",
+      "aria-input-field-name",
+      "aria-meter-name",
+      "aria-progressbar-name",
+      "aria-required-children",
+      "aria-required-parent",
+      "aria-tab-name",
+      "aria-toggle-field-name",
+      "aria-tooltip-name",
+      "autocomplete-valid",
+      "avoid-inline-spacing",
+      "blink",
+      "definition-list",
+      "dlitem",
+      "document-title",
+      "frame-focusable-content",
+      "frame-title-unique",
+      "frame-title",
+      "html-has-lang",
+      "html-lang-valid",
+      "html-xml-lang-mismatch",
+      "image-alt",
+      "input-button-name",
+      "input-image-alt",
+      "link-in-text-block",
+      "list",
+      "listitem",
+      "marquee",
+      "meta-refresh",
+      "meta-viewport",
+      "object-alt",
+      "role-img-alt",
+      "scrollable-region-focusable",
+      "select-name",
+      "server-side-image-map",
+      "summary-name",
+      "svg-img-alt",
+      "td-headers-attr",
+      "th-has-data-cells",
+      "valid-lang",
+      "video-caption",
+      "no-autoplay-audio"
+    ]
+  },
+  {
+    "artifact": "Light-1440-open.json",
+    "chrome": "158.0.8127.108",
+    "axeVersion": "4.14.1",
+    "theme": "Light",
+    "width": 1440,
+    "state": "open",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "tags": [
+          "cat.color",
+          "wcag2aa",
+          "wcag143",
+          "TTv5",
+          "TT13.c",
+          "EN-301-549",
+          "EN-9.1.4.3",
+          "ACT",
+          "RGAAv4",
+          "RGAA-3.2.1"
+        ],
+        "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+        "nodes": [
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "contrastRatio": 0,
+                  "fontSize": "10.5pt (14px)",
+                  "fontWeight": "normal",
+                  "messageKey": "bgOverlap",
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "relatedNodes": [],
+                "impact": "serious",
+                "message": "Element's background color could not be determined because it is overlapped by another element"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "serious",
+            "html": "<button class=\"HjQxJG_button HjQxJG_default HjQxJG_regular\">Add item</button>",
+            "target": [
+              "#button-playground > .U60b7W_frame > .U60b7W_preview[aria-label=\"Live preview\"][role=\"region\"] > .HjQxJG_default.HjQxJG_regular.HjQxJG_button"
+            ],
+            "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+          }
+        ]
+      }
+    ],
+    "labelInNamePasses": [],
+    "passedRules": [
+      "aria-allowed-attr",
+      "aria-conditional-attr",
+      "aria-deprecated-role",
+      "aria-hidden-focus",
+      "aria-prohibited-attr",
+      "aria-required-attr",
+      "aria-required-children",
+      "aria-required-parent",
+      "aria-roles",
+      "aria-toggle-field-name",
+      "aria-valid-attr-value",
+      "aria-valid-attr",
+      "avoid-inline-spacing",
+      "color-contrast",
+      "duplicate-id-aria",
+      "nested-interactive",
+      "target-size"
+    ],
+    "inapplicableRules": [
+      "area-alt",
+      "aria-braille-equivalent",
+      "aria-command-name",
+      "aria-hidden-body",
+      "aria-input-field-name",
+      "aria-meter-name",
+      "aria-progressbar-name",
+      "aria-tab-name",
+      "aria-tooltip-name",
+      "autocomplete-valid",
+      "blink",
+      "button-name",
+      "definition-list",
+      "dlitem",
+      "document-title",
+      "form-field-multiple-labels",
+      "frame-focusable-content",
+      "frame-title-unique",
+      "frame-title",
+      "html-has-lang",
+      "html-lang-valid",
+      "html-xml-lang-mismatch",
+      "image-alt",
+      "input-button-name",
+      "input-image-alt",
+      "label-content-name-mismatch",
+      "label",
+      "link-in-text-block",
+      "link-name",
+      "list",
+      "listitem",
+      "marquee",
+      "meta-refresh",
+      "meta-viewport",
+      "object-alt",
+      "role-img-alt",
+      "scrollable-region-focusable",
+      "select-name",
+      "server-side-image-map",
+      "summary-name",
+      "svg-img-alt",
+      "td-headers-attr",
+      "th-has-data-cells",
+      "valid-lang",
+      "video-caption",
+      "no-autoplay-audio"
+    ]
+  },
+  {
+    "artifact": "Light-1440-reset.json",
+    "chrome": "158.0.8127.108",
+    "axeVersion": "4.14.1",
+    "theme": "Light",
+    "width": 1440,
+    "state": "reset",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "tags": [
+          "cat.color",
+          "wcag2aa",
+          "wcag143",
+          "TTv5",
+          "TT13.c",
+          "EN-301-549",
+          "EN-9.1.4.3",
+          "ACT",
+          "RGAAv4",
+          "RGAA-3.2.1"
+        ],
+        "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+        "nodes": [
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "contrastRatio": 0,
+                  "fontSize": "10.5pt (14px)",
+                  "fontWeight": "normal",
+                  "messageKey": "bgOverlap",
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "relatedNodes": [],
+                "impact": "serious",
+                "message": "Element's background color could not be determined because it is overlapped by another element"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "serious",
+            "html": "<button class=\"HjQxJG_button HjQxJG_default HjQxJG_regular\">Add item</button>",
+            "target": [
+              "#button-playground > .U60b7W_frame > .U60b7W_preview[aria-label=\"Live preview\"][role=\"region\"] > .HjQxJG_default.HjQxJG_regular.HjQxJG_button"
+            ],
+            "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+          }
+        ]
+      }
+    ],
+    "labelInNamePasses": [
+      {
+        "target": [
+          "#radix-_R_haqaav5utb_"
+        ],
+        "html": "<button class=\"HjQxJG_button HjQxJG_outline HjQxJG_regular mt-2 w-full !justify-between\" type=\"button\" aria-label=\"Variant: default\" data-value=\"default\" id=\"radix-_R_haqaav5utb_\" aria-haspopup=\"menu\" aria-expanded=\"false\" data-state=\"closed\">"
+      },
+      {
+        "target": [
+          "#radix-_R_iaqaav5utb_"
+        ],
+        "html": "<button class=\"HjQxJG_button HjQxJG_outline HjQxJG_regular mt-2 w-full !justify-between\" type=\"button\" aria-label=\"Size: default\" data-value=\"default\" id=\"radix-_R_iaqaav5utb_\" aria-haspopup=\"menu\" aria-expanded=\"false\" data-state=\"closed\">"
+      },
+      {
+        "target": [
+          "#radix-_R_kaqaav5utb_"
+        ],
+        "html": "<button class=\"HjQxJG_button HjQxJG_outline HjQxJG_regular mt-2 w-full !justify-between\" type=\"button\" aria-label=\"Icon placement: None\" data-value=\"none\" id=\"radix-_R_kaqaav5utb_\" aria-haspopup=\"menu\" aria-expanded=\"false\" data-state=\"closed\">"
+      }
+    ],
+    "passedRules": [
+      "aria-allowed-attr",
+      "aria-conditional-attr",
+      "aria-deprecated-role",
+      "aria-hidden-focus",
+      "aria-prohibited-attr",
+      "aria-required-attr",
+      "aria-roles",
+      "aria-valid-attr-value",
+      "aria-valid-attr",
+      "button-name",
+      "color-contrast",
+      "duplicate-id-aria",
+      "form-field-multiple-labels",
+      "label-content-name-mismatch",
+      "label",
+      "link-name",
+      "nested-interactive",
+      "target-size"
+    ],
+    "inapplicableRules": [
+      "area-alt",
+      "aria-braille-equivalent",
+      "aria-command-name",
+      "aria-hidden-body",
+      "aria-input-field-name",
+      "aria-meter-name",
+      "aria-progressbar-name",
+      "aria-required-children",
+      "aria-required-parent",
+      "aria-tab-name",
+      "aria-toggle-field-name",
+      "aria-tooltip-name",
+      "autocomplete-valid",
+      "avoid-inline-spacing",
+      "blink",
+      "definition-list",
+      "dlitem",
+      "document-title",
+      "frame-focusable-content",
+      "frame-title-unique",
+      "frame-title",
+      "html-has-lang",
+      "html-lang-valid",
+      "html-xml-lang-mismatch",
+      "image-alt",
+      "input-button-name",
+      "input-image-alt",
+      "link-in-text-block",
+      "list",
+      "listitem",
+      "marquee",
+      "meta-refresh",
+      "meta-viewport",
+      "object-alt",
+      "role-img-alt",
+      "scrollable-region-focusable",
+      "select-name",
+      "server-side-image-map",
+      "summary-name",
+      "svg-img-alt",
+      "td-headers-attr",
+      "th-has-data-cells",
+      "valid-lang",
+      "video-caption",
+      "no-autoplay-audio"
+    ]
+  },
+  {
+    "artifact": "Light-390-changed.json",
+    "chrome": "158.0.8127.108",
+    "axeVersion": "4.14.1",
+    "theme": "Light",
+    "width": 390,
+    "state": "changed",
+    "violations": [],
+    "incomplete": [],
+    "labelInNamePasses": [
+      {
+        "target": [
+          "#radix-_R_haqaav5utb_"
+        ],
+        "html": "<button class=\"HjQxJG_button HjQxJG_outline HjQxJG_regular mt-2 w-full !justify-between\" type=\"button\" aria-label=\"Variant: outline\" data-value=\"outline\" id=\"radix-_R_haqaav5utb_\" aria-haspopup=\"menu\" aria-expanded=\"false\" data-state=\"closed\">"
+      },
+      {
+        "target": [
+          "#radix-_R_iaqaav5utb_"
+        ],
+        "html": "<button class=\"HjQxJG_button HjQxJG_outline HjQxJG_regular mt-2 w-full !justify-between\" type=\"button\" aria-label=\"Size: default\" data-value=\"default\" id=\"radix-_R_iaqaav5utb_\" aria-haspopup=\"menu\" aria-expanded=\"false\" data-state=\"closed\">"
+      },
+      {
+        "target": [
+          "#radix-_R_kaqaav5utb_"
+        ],
+        "html": "<button class=\"HjQxJG_button HjQxJG_outline HjQxJG_regular mt-2 w-full !justify-between\" type=\"button\" aria-label=\"Icon placement: Leading\" data-value=\"start\" id=\"radix-_R_kaqaav5utb_\" aria-haspopup=\"menu\" aria-expanded=\"false\" data-state=\"closed\">"
+      }
+    ],
+    "passedRules": [
+      "aria-allowed-attr",
+      "aria-conditional-attr",
+      "aria-deprecated-role",
+      "aria-hidden-focus",
+      "aria-prohibited-attr",
+      "aria-required-attr",
+      "aria-roles",
+      "aria-valid-attr-value",
+      "aria-valid-attr",
+      "button-name",
+      "color-contrast",
+      "duplicate-id-aria",
+      "form-field-multiple-labels",
+      "label-content-name-mismatch",
+      "label",
+      "link-name",
+      "nested-interactive",
+      "scrollable-region-focusable",
+      "target-size"
+    ],
+    "inapplicableRules": [
+      "area-alt",
+      "aria-braille-equivalent",
+      "aria-command-name",
+      "aria-hidden-body",
+      "aria-input-field-name",
+      "aria-meter-name",
+      "aria-progressbar-name",
+      "aria-required-children",
+      "aria-required-parent",
+      "aria-tab-name",
+      "aria-toggle-field-name",
+      "aria-tooltip-name",
+      "autocomplete-valid",
+      "avoid-inline-spacing",
+      "blink",
+      "definition-list",
+      "dlitem",
+      "document-title",
+      "frame-focusable-content",
+      "frame-title-unique",
+      "frame-title",
+      "html-has-lang",
+      "html-lang-valid",
+      "html-xml-lang-mismatch",
+      "image-alt",
+      "input-button-name",
+      "input-image-alt",
+      "link-in-text-block",
+      "list",
+      "listitem",
+      "marquee",
+      "meta-refresh",
+      "meta-viewport",
+      "object-alt",
+      "role-img-alt",
+      "select-name",
+      "server-side-image-map",
+      "summary-name",
+      "svg-img-alt",
+      "td-headers-attr",
+      "th-has-data-cells",
+      "valid-lang",
+      "video-caption",
+      "no-autoplay-audio"
+    ]
+  },
+  {
+    "artifact": "Light-390-disabled.json",
+    "chrome": "158.0.8127.108",
+    "axeVersion": "4.14.1",
+    "theme": "Light",
+    "width": 390,
+    "state": "disabled",
+    "violations": [],
+    "incomplete": [],
+    "labelInNamePasses": [
+      {
+        "target": [
+          "#radix-_R_haqaav5utb_"
+        ],
+        "html": "<button class=\"HjQxJG_button HjQxJG_outline HjQxJG_regular mt-2 w-full !justify-between\" type=\"button\" aria-label=\"Variant: outline\" data-value=\"outline\" id=\"radix-_R_haqaav5utb_\" aria-haspopup=\"menu\" aria-expanded=\"false\" data-state=\"closed\">"
+      },
+      {
+        "target": [
+          "#radix-_R_iaqaav5utb_"
+        ],
+        "html": "<button class=\"HjQxJG_button HjQxJG_outline HjQxJG_regular mt-2 w-full !justify-between\" type=\"button\" aria-label=\"Size: icon\" data-value=\"icon\" id=\"radix-_R_iaqaav5utb_\" aria-haspopup=\"menu\" aria-expanded=\"false\" data-state=\"closed\">"
+      },
+      {
+        "target": [
+          "#radix-_R_kaqaav5utb_"
+        ],
+        "html": "<button class=\"HjQxJG_button HjQxJG_outline HjQxJG_regular mt-2 w-full !justify-between\" type=\"button\" aria-label=\"Icon placement: Icon only\" data-value=\"only\" id=\"radix-_R_kaqaav5utb_\" aria-haspopup=\"menu\" aria-expanded=\"false\" data-state=\"closed\" disabled=\"\">"
+      }
+    ],
+    "passedRules": [
+      "aria-allowed-attr",
+      "aria-conditional-attr",
+      "aria-deprecated-role",
+      "aria-hidden-focus",
+      "aria-prohibited-attr",
+      "aria-required-attr",
+      "aria-roles",
+      "aria-valid-attr-value",
+      "aria-valid-attr",
+      "button-name",
+      "color-contrast",
+      "duplicate-id-aria",
+      "form-field-multiple-labels",
+      "label-content-name-mismatch",
+      "label",
+      "link-name",
+      "nested-interactive",
+      "scrollable-region-focusable",
+      "target-size"
+    ],
+    "inapplicableRules": [
+      "area-alt",
+      "aria-braille-equivalent",
+      "aria-command-name",
+      "aria-hidden-body",
+      "aria-input-field-name",
+      "aria-meter-name",
+      "aria-progressbar-name",
+      "aria-required-children",
+      "aria-required-parent",
+      "aria-tab-name",
+      "aria-toggle-field-name",
+      "aria-tooltip-name",
+      "autocomplete-valid",
+      "avoid-inline-spacing",
+      "blink",
+      "definition-list",
+      "dlitem",
+      "document-title",
+      "frame-focusable-content",
+      "frame-title-unique",
+      "frame-title",
+      "html-has-lang",
+      "html-lang-valid",
+      "html-xml-lang-mismatch",
+      "image-alt",
+      "input-button-name",
+      "input-image-alt",
+      "link-in-text-block",
+      "list",
+      "listitem",
+      "marquee",
+      "meta-refresh",
+      "meta-viewport",
+      "object-alt",
+      "role-img-alt",
+      "select-name",
+      "server-side-image-map",
+      "summary-name",
+      "svg-img-alt",
+      "td-headers-attr",
+      "th-has-data-cells",
+      "valid-lang",
+      "video-caption",
+      "no-autoplay-audio"
+    ]
+  },
+  {
+    "artifact": "Light-390-initial.json",
+    "chrome": "158.0.8127.108",
+    "axeVersion": "4.14.1",
+    "theme": "Light",
+    "width": 390,
+    "state": "initial",
+    "violations": [],
+    "incomplete": [],
+    "labelInNamePasses": [
+      {
+        "target": [
+          "#radix-_R_haqaav5utb_"
+        ],
+        "html": "<button class=\"HjQxJG_button HjQxJG_outline HjQxJG_regular mt-2 w-full !justify-between\" type=\"button\" aria-label=\"Variant: default\" data-value=\"default\" id=\"radix-_R_haqaav5utb_\" aria-haspopup=\"menu\" aria-expanded=\"false\" data-state=\"closed\">"
+      },
+      {
+        "target": [
+          "#radix-_R_iaqaav5utb_"
+        ],
+        "html": "<button class=\"HjQxJG_button HjQxJG_outline HjQxJG_regular mt-2 w-full !justify-between\" type=\"button\" aria-label=\"Size: default\" data-value=\"default\" id=\"radix-_R_iaqaav5utb_\" aria-haspopup=\"menu\" aria-expanded=\"false\" data-state=\"closed\">"
+      },
+      {
+        "target": [
+          "#radix-_R_kaqaav5utb_"
+        ],
+        "html": "<button class=\"HjQxJG_button HjQxJG_outline HjQxJG_regular mt-2 w-full !justify-between\" type=\"button\" aria-label=\"Icon placement: None\" data-value=\"none\" id=\"radix-_R_kaqaav5utb_\" aria-haspopup=\"menu\" aria-expanded=\"false\" data-state=\"closed\">"
+      }
+    ],
+    "passedRules": [
+      "aria-allowed-attr",
+      "aria-conditional-attr",
+      "aria-deprecated-role",
+      "aria-hidden-focus",
+      "aria-prohibited-attr",
+      "aria-required-attr",
+      "aria-roles",
+      "aria-valid-attr-value",
+      "aria-valid-attr",
+      "button-name",
+      "color-contrast",
+      "duplicate-id-aria",
+      "form-field-multiple-labels",
+      "label-content-name-mismatch",
+      "label",
+      "link-name",
+      "nested-interactive",
+      "scrollable-region-focusable",
+      "target-size"
+    ],
+    "inapplicableRules": [
+      "area-alt",
+      "aria-braille-equivalent",
+      "aria-command-name",
+      "aria-hidden-body",
+      "aria-input-field-name",
+      "aria-meter-name",
+      "aria-progressbar-name",
+      "aria-required-children",
+      "aria-required-parent",
+      "aria-tab-name",
+      "aria-toggle-field-name",
+      "aria-tooltip-name",
+      "autocomplete-valid",
+      "avoid-inline-spacing",
+      "blink",
+      "definition-list",
+      "dlitem",
+      "document-title",
+      "frame-focusable-content",
+      "frame-title-unique",
+      "frame-title",
+      "html-has-lang",
+      "html-lang-valid",
+      "html-xml-lang-mismatch",
+      "image-alt",
+      "input-button-name",
+      "input-image-alt",
+      "link-in-text-block",
+      "list",
+      "listitem",
+      "marquee",
+      "meta-refresh",
+      "meta-viewport",
+      "object-alt",
+      "role-img-alt",
+      "select-name",
+      "server-side-image-map",
+      "summary-name",
+      "svg-img-alt",
+      "td-headers-attr",
+      "th-has-data-cells",
+      "valid-lang",
+      "video-caption",
+      "no-autoplay-audio"
+    ]
+  },
+  {
+    "artifact": "Light-390-open.json",
+    "chrome": "158.0.8127.108",
+    "axeVersion": "4.14.1",
+    "theme": "Light",
+    "width": 390,
+    "state": "open",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "tags": [
+          "cat.color",
+          "wcag2aa",
+          "wcag143",
+          "TTv5",
+          "TT13.c",
+          "EN-301-549",
+          "EN-9.1.4.3",
+          "ACT",
+          "RGAAv4",
+          "RGAA-3.2.1"
+        ],
+        "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+        "nodes": [
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "contrastRatio": 0,
+                  "fontSize": "10.5pt (14px)",
+                  "fontWeight": "normal",
+                  "messageKey": "bgOverlap",
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "relatedNodes": [],
+                "impact": "serious",
+                "message": "Element's background color could not be determined because it is overlapped by another element"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "serious",
+            "html": "<label class=\"WeEVDq_label\">",
+            "target": [
+              ".sm\\:grid-cols-2 > label:nth-child(2)"
+            ],
+            "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+          }
+        ]
+      }
+    ],
+    "labelInNamePasses": [],
+    "passedRules": [
+      "aria-allowed-attr",
+      "aria-conditional-attr",
+      "aria-deprecated-role",
+      "aria-hidden-focus",
+      "aria-prohibited-attr",
+      "aria-required-attr",
+      "aria-required-children",
+      "aria-required-parent",
+      "aria-roles",
+      "aria-toggle-field-name",
+      "aria-valid-attr-value",
+      "aria-valid-attr",
+      "avoid-inline-spacing",
+      "color-contrast",
+      "duplicate-id-aria",
+      "nested-interactive",
+      "target-size"
+    ],
+    "inapplicableRules": [
+      "area-alt",
+      "aria-braille-equivalent",
+      "aria-command-name",
+      "aria-hidden-body",
+      "aria-input-field-name",
+      "aria-meter-name",
+      "aria-progressbar-name",
+      "aria-tab-name",
+      "aria-tooltip-name",
+      "autocomplete-valid",
+      "blink",
+      "button-name",
+      "definition-list",
+      "dlitem",
+      "document-title",
+      "form-field-multiple-labels",
+      "frame-focusable-content",
+      "frame-title-unique",
+      "frame-title",
+      "html-has-lang",
+      "html-lang-valid",
+      "html-xml-lang-mismatch",
+      "image-alt",
+      "input-button-name",
+      "input-image-alt",
+      "label-content-name-mismatch",
+      "label",
+      "link-in-text-block",
+      "link-name",
+      "list",
+      "listitem",
+      "marquee",
+      "meta-refresh",
+      "meta-viewport",
+      "object-alt",
+      "role-img-alt",
+      "scrollable-region-focusable",
+      "select-name",
+      "server-side-image-map",
+      "summary-name",
+      "svg-img-alt",
+      "td-headers-attr",
+      "th-has-data-cells",
+      "valid-lang",
+      "video-caption",
+      "no-autoplay-audio"
+    ]
+  },
+  {
+    "artifact": "Light-390-reset.json",
+    "chrome": "158.0.8127.108",
+    "axeVersion": "4.14.1",
+    "theme": "Light",
+    "width": 390,
+    "state": "reset",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "tags": [
+          "cat.color",
+          "wcag2aa",
+          "wcag143",
+          "TTv5",
+          "TT13.c",
+          "EN-301-549",
+          "EN-9.1.4.3",
+          "ACT",
+          "RGAAv4",
+          "RGAA-3.2.1"
+        ],
+        "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+        "help": "Elements must meet minimum color contrast ratio thresholds",
+        "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+        "nodes": [
+          {
+            "any": [
+              {
+                "id": "color-contrast",
+                "data": {
+                  "contrastRatio": 0,
+                  "fontSize": "10.5pt (14px)",
+                  "fontWeight": "normal",
+                  "messageKey": "bgOverlap",
+                  "expectedContrastRatio": "4.5:1"
+                },
+                "relatedNodes": [],
+                "impact": "serious",
+                "message": "Element's background color could not be determined because it is overlapped by another element"
+              }
+            ],
+            "all": [],
+            "none": [],
+            "impact": "serious",
+            "html": "<label class=\"WeEVDq_label\">",
+            "target": [
+              ".sm\\:grid-cols-2 > label:nth-child(2)"
+            ],
+            "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+          }
+        ]
+      }
+    ],
+    "labelInNamePasses": [
+      {
+        "target": [
+          "#radix-_R_haqaav5utb_"
+        ],
+        "html": "<button class=\"HjQxJG_button HjQxJG_outline HjQxJG_regular mt-2 w-full !justify-between\" type=\"button\" aria-label=\"Variant: default\" data-value=\"default\" id=\"radix-_R_haqaav5utb_\" aria-haspopup=\"menu\" aria-expanded=\"false\" data-state=\"closed\">"
+      },
+      {
+        "target": [
+          "#radix-_R_iaqaav5utb_"
+        ],
+        "html": "<button class=\"HjQxJG_button HjQxJG_outline HjQxJG_regular mt-2 w-full !justify-between\" type=\"button\" aria-label=\"Size: default\" data-value=\"default\" id=\"radix-_R_iaqaav5utb_\" aria-haspopup=\"menu\" aria-expanded=\"false\" data-state=\"closed\">"
+      },
+      {
+        "target": [
+          "#radix-_R_kaqaav5utb_"
+        ],
+        "html": "<button class=\"HjQxJG_button HjQxJG_outline HjQxJG_regular mt-2 w-full !justify-between\" type=\"button\" aria-label=\"Icon placement: None\" data-value=\"none\" id=\"radix-_R_kaqaav5utb_\" aria-haspopup=\"menu\" aria-expanded=\"false\" data-state=\"closed\">"
+      }
+    ],
+    "passedRules": [
+      "aria-allowed-attr",
+      "aria-conditional-attr",
+      "aria-deprecated-role",
+      "aria-hidden-focus",
+      "aria-prohibited-attr",
+      "aria-required-attr",
+      "aria-roles",
+      "aria-valid-attr-value",
+      "aria-valid-attr",
+      "button-name",
+      "color-contrast",
+      "duplicate-id-aria",
+      "form-field-multiple-labels",
+      "label-content-name-mismatch",
+      "label",
+      "link-name",
+      "nested-interactive",
+      "scrollable-region-focusable",
+      "target-size"
+    ],
+    "inapplicableRules": [
+      "area-alt",
+      "aria-braille-equivalent",
+      "aria-command-name",
+      "aria-hidden-body",
+      "aria-input-field-name",
+      "aria-meter-name",
+      "aria-progressbar-name",
+      "aria-required-children",
+      "aria-required-parent",
+      "aria-tab-name",
+      "aria-toggle-field-name",
+      "aria-tooltip-name",
+      "autocomplete-valid",
+      "avoid-inline-spacing",
+      "blink",
+      "definition-list",
+      "dlitem",
+      "document-title",
+      "frame-focusable-content",
+      "frame-title-unique",
+      "frame-title",
+      "html-has-lang",
+      "html-lang-valid",
+      "html-xml-lang-mismatch",
+      "image-alt",
+      "input-button-name",
+      "input-image-alt",
+      "link-in-text-block",
+      "list",
+      "listitem",
+      "marquee",
+      "meta-refresh",
+      "meta-viewport",
+      "object-alt",
+      "role-img-alt",
+      "select-name",
+      "server-side-image-map",
+      "summary-name",
+      "svg-img-alt",
+      "td-headers-attr",
+      "th-has-data-cells",
+      "valid-lang",
+      "video-caption",
+      "no-autoplay-audio"
+    ]
+  }
+]

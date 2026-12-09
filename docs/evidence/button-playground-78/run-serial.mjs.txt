@@ -1,0 +1,25 @@
+import { spawn } from 'node:child_process';
+import { appendFile, writeFile } from 'node:fs/promises';
+import { pathToFileURL } from 'node:url';
+import { resolve } from 'node:path';
+const root=process.cwd();
+const { serveInputArtifact }=await import(pathToFileURL(resolve('tests/helpers/input-static-server.mjs')));
+for (const entry of process.argv.slice(2)) {
+  const [script, kind] = entry.split(':');
+  const site = kind ? await serveInputArtifact(kind === 'story' ? 'storybook-static' : 'out') : null;
+  const args=[`tests/${script}.mjs`, ...(site ? [site.url] : [])];
+  const command = `node ${args.join(' ')}`;
+  console.log(`\n> ${command}`);
+  const child=spawn('node', args, {cwd: root, detached:true, stdio:['ignore','pipe','pipe']});
+  let log='';
+  for(const stream of [child.stdout,child.stderr]) stream.on('data', data=>{log+=data;process.stdout.write(data)});
+  let code;
+  try { code=await new Promise(resolve=>child.once('exit',resolve)); }
+  finally {
+    try {process.kill(-child.pid,'SIGTERM')} catch(e) {if(e.code!=='ESRCH')throw e;}
+    await site?.close();
+    await writeFile(`/tmp/yads-a11y-ticket-78/${script}.log`, `> ${command}\n${log}`);
+    await appendFile('/tmp/yads-a11y-ticket-78/results.jsonl', JSON.stringify({command,code})+'\n');
+  }
+  if(code!==0){process.exitCode=code;break;}
+}

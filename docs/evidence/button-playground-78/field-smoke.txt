@@ -1,0 +1,3 @@
+> node tests/field-smoke.mjs
+Field built documentation: http://127.0.0.1:63422
+Passed Field source/registry isolation, discovery/resources, pinned command and complete clipboard samples, native labels/helper/errors/fieldset/legend, keyboard/focus/checkbox, form constraints/submit/reset, responsive layouts and navigation at light/dark 1440/1024/768/390/320.

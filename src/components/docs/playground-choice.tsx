@@ -19,11 +19,12 @@ export function PlaygroundChoice<T extends string>({
 }) {
   const choices = options.map(option => typeof option === 'string'
     ? { value: option, label: option } : option);
+  const selectedLabel = choices.find(option => option.value === value)?.label ?? value;
   return <DropdownMenu>
     <DropdownMenuTrigger asChild>
       <Button type="button" variant="outline" disabled={disabled}
-        aria-label={label} data-value={value} className="mt-2 w-full !justify-between">
-        {choices.find(option => option.value === value)?.label ?? value}
+        aria-label={`${label}: ${selectedLabel}`} data-value={value} className="mt-2 w-full !justify-between">
+        {selectedLabel}
         <ChevronDown size={16} aria-hidden="true" />
       </Button>
     </DropdownMenuTrigger>

@@ -59,7 +59,7 @@ export const Default: Story = {
     );
     await expect(toggle).toHaveAccessibleName('Account updates');
     await expect(toggle).toHaveAccessibleDescription('Only important updates.');
-    await userEvent.click(playground.getByRole('button', { name: 'Label position' }));
+    await userEvent.click(playground.getByRole('button', { name: /(?=.*\bLabel position\b)(?=.*\bAfter switch\b)/ }));
     await userEvent.click(within(canvasElement.ownerDocument.body).getByRole('menuitemradio', { name: 'Before switch' }));
     await userEvent.click(
       playground.getByRole('button', { name: 'Expand sample' }),
@@ -80,7 +80,7 @@ export const Default: Story = {
     await expect(checked).not.toBeChecked();
     await expect(disabled).not.toBeChecked();
     await expect(
-      playground.getByRole('button', { name: 'Label position' }),
+      playground.getByRole('button', { name: /(?=.*\bLabel position\b)(?=.*\bAfter switch\b)/ }),
     ).toHaveAttribute('data-value', 'end');
     await userEvent.click(
       playground.getByRole('button', { name: 'Collapse sample' }),

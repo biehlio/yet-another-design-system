@@ -1,0 +1,3 @@
+> node tests/alert-smoke.mjs
+Alert built showcase: http://127.0.0.1:63550
+Passed Alert isolation/discovery, pinned install/resources/copy, all variant/role/content/icon controls, escaped/long titles, form constraints/Enter/reset, customization, navigation/API/fragments and light/dark 1440/1024/768/390/320px layouts. DOM semantics only; no screen-reader announcement claims.

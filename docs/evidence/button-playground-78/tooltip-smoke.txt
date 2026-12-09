@@ -1,0 +1,3 @@
+> node tests/tooltip-smoke.mjs
+Tooltip built showcase: http://127.0.0.1:63514
+Passed Tooltip isolated manifest, discovery/resources/pinned clipboard, all source frames, hover delay/keyboard/description/Escape/blur/click/pointer transit, controlled/provider timing, four sides, touch limitation, navigation/fragments/API and reduced-motion light/dark 1440/1024/768/390/320 layouts.

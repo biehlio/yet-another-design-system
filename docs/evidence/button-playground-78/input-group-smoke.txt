@@ -1,0 +1,3 @@
+> node tests/input-group-smoke.mjs
+Input Group docs: http://127.0.0.1:63415
+Passed Input Group registry/source audit, discovery, pinned clipboard command, complete samples, editing/actions/focus/states/native form/reset, navigation/API and light/dark 1440/1024/768/390/320 layouts.

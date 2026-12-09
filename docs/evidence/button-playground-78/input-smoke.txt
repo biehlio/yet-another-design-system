@@ -1,0 +1,3 @@
+> node tests/input-smoke.mjs
+Input built showcase: http://127.0.0.1:63378
+Passed Input manifest/source isolation, discovery, pinned command/complete clipboard examples, native label/focus/controlled states, validation and uncontrolled form submit/reset, resources/API/navigation/fragments and light/dark 1440/1024/768/390/320 layouts.

@@ -1,4 +1,4 @@
-import { choosePlaygroundOption } from './helpers/playground-choice.mjs';
+import { choosePlaygroundOption, playgroundChoice } from './helpers/playground-choice.mjs';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
@@ -64,7 +64,7 @@ try {
     assert.equal(await email.inputValue(), 'controlled@example.com');
     await choosePlaygroundOption(playground, 'Field state', 'disabled');
     assert.ok(await email.isDisabled());
-    await playground.getByRole('button', { name: 'Field state' }).focus();
+    await playgroundChoice(playground, 'Field state').focus();
     await page.keyboard.press('Shift+Tab');
     assert.equal(await email.evaluate(el => el === document.activeElement), false);
     await choosePlaygroundOption(playground, 'Field state', 'readOnly');

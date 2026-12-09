@@ -1,0 +1,26 @@
+Captured test output from the first helper adaptation (the helper-green.log filename was subsequently overwritten by the successful rerun). Product source already included the shared naming fix.
+
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for getByRole('menu', { name: 'Variant', exact: true }).getByRole('menuitemradio').and(locator('[data-value="outline"]'))
+
+    at choosePlaygroundOption (tests/helpers/playground-choice.mjs:19:92)
+    at async tests/button-docs-smoke.mjs:21:3
+
+Node.js v24.10.0
+
+The opened menu's rendered accessibility snapshot was:
+- 'menu "Variant: default"':
+  - group:
+    - menuitemradio "default" [checked]
+    - menuitemradio "secondary"
+    - menuitemradio "outline"
+    - menuitemradio "ghost"
+    - menuitemradio "link"
+    - menuitemradio "destructive"
+
+The menu's generated aria-labelledby references its trigger, taking precedence over its aria-label="Variant". The helper was corrected to use the field-specific computed-name pattern for the menu too. Subsequent full Button and consumer suites pass.

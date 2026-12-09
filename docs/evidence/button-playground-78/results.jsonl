@@ -1,0 +1,78 @@
+{"command":"node tests/playground-choice-smoke.mjs","code":0}
+{"command":"node tests/button-docs-smoke.mjs http://127.0.0.1:61197","code":0}
+{"command":"node tests/button-page-smoke.mjs http://127.0.0.1:61220","code":0}
+{"command":"node tests/button-gallery-smoke.mjs http://127.0.0.1:61236","code":0}
+{"command":"node tests/button-links-smoke.mjs http://127.0.0.1:61243","code":0}
+{"command":"node tests/button-registry-consumer.mjs http://127.0.0.1:61252","code":0}
+{"command":"node tests/button-gallery-registry-consumer.mjs http://127.0.0.1:61366","code":0}
+{"command":"node tests/button-links-registry-consumer.mjs http://127.0.0.1:61441","code":0}
+{"command":"node tests/switch-docs-smoke.mjs http://127.0.0.1:61634","code":0}
+{"command":"node tests/switch-page-smoke.mjs http://127.0.0.1:61650","code":0}
+{"command":"node tests/switch-smoke.mjs http://127.0.0.1:61729","code":0}
+{"command":"node tests/checkbox-smoke.mjs http://127.0.0.1:61737","code":0}
+{"command":"node tests/input-smoke.mjs","code":0}
+{"command":"node tests/textarea-docs-smoke.mjs","code":0}
+{"command":"node tests/native-select-smoke.mjs","code":0}
+{"command":"node tests/input-group-smoke.mjs","code":0}
+{"command":"node tests/field-smoke.mjs","code":0}
+{"command":"node tests/radio-group-smoke.mjs","code":0}
+{"command":"node tests/select-smoke.mjs","code":0}
+{"command":"node tests/slider-smoke.mjs","code":0}
+{"command":"node tests/accordion-smoke.mjs","code":0}
+{"command":"node tests/tabs-smoke.mjs","code":0}
+{"command":"node tests/popover-smoke.mjs","code":0}
+{"command":"node tests/tooltip-smoke.mjs","code":0}
+{"command":"node tests/badge-smoke.mjs","code":0}
+{"command":"node tests/alert-smoke.mjs","code":0}
+{"command":"node tests/progress-smoke.mjs","code":0}
+{"command":"node tests/table-smoke.mjs","code":0}
+{"command":"node tests/avatar-smoke.mjs","code":0}
+{"command":"node tests/skeleton-smoke.mjs","code":0}
+{"command":"node tests/separator-smoke.mjs","code":0}
+{"command":"node tests/breadcrumb-smoke.mjs","code":0}
+{"command":"node tests/collapsible-smoke.mjs","code":0}
+{"command":"node tests/toggle-smoke.mjs","code":0}
+{"command":"node tests/toggle-group-smoke.mjs","code":0}
+{"command":"node tests/aspect-ratio-smoke.mjs","code":0}
+{"command":"node tests/storybook-smoke.mjs http://127.0.0.1:62540","code":0}
+{"command":"node tests/textarea-storybook.mjs","code":0}
+{"command":"node tests/playground-choice-smoke.mjs","code":1}
+{"command":"node tests/playground-choice-smoke.mjs","code":0}
+{"command":"node tests/playground-choice-smoke.mjs","code":0}
+{"command":"node tests/button-docs-smoke.mjs http://127.0.0.1:62981","code":0}
+{"command":"node tests/button-page-smoke.mjs http://127.0.0.1:62995","code":0}
+{"command":"node tests/button-gallery-smoke.mjs http://127.0.0.1:63004","code":0}
+{"command":"node tests/button-links-smoke.mjs http://127.0.0.1:63013","code":0}
+{"command":"node tests/button-registry-consumer.mjs http://127.0.0.1:63022","code":0}
+{"command":"node tests/button-gallery-registry-consumer.mjs http://127.0.0.1:63060","code":0}
+{"command":"node tests/button-links-registry-consumer.mjs http://127.0.0.1:63117","code":0}
+{"command":"node tests/switch-docs-smoke.mjs http://127.0.0.1:63258","code":0}
+{"command":"node tests/switch-page-smoke.mjs http://127.0.0.1:63267","code":0}
+{"command":"node tests/switch-smoke.mjs http://127.0.0.1:63359","code":0}
+{"command":"node tests/checkbox-smoke.mjs http://127.0.0.1:63366","code":0}
+{"command":"node tests/input-smoke.mjs","code":0}
+{"command":"node tests/textarea-docs-smoke.mjs","code":0}
+{"command":"node tests/native-select-smoke.mjs","code":0}
+{"command":"node tests/input-group-smoke.mjs","code":0}
+{"command":"node tests/field-smoke.mjs","code":0}
+{"command":"node tests/radio-group-smoke.mjs","code":0}
+{"command":"node tests/select-smoke.mjs","code":0}
+{"command":"node tests/slider-smoke.mjs","code":0}
+{"command":"node tests/accordion-smoke.mjs","code":0}
+{"command":"node tests/tabs-smoke.mjs","code":0}
+{"command":"node tests/popover-smoke.mjs","code":0}
+{"command":"node tests/tooltip-smoke.mjs","code":0}
+{"command":"node tests/badge-smoke.mjs","code":0}
+{"command":"node tests/alert-smoke.mjs","code":0}
+{"command":"node tests/progress-smoke.mjs","code":0}
+{"command":"node tests/table-smoke.mjs","code":0}
+{"command":"node tests/avatar-smoke.mjs","code":0}
+{"command":"node tests/skeleton-smoke.mjs","code":0}
+{"command":"node tests/separator-smoke.mjs","code":0}
+{"command":"node tests/breadcrumb-smoke.mjs","code":0}
+{"command":"node tests/collapsible-smoke.mjs","code":0}
+{"command":"node tests/toggle-smoke.mjs","code":0}
+{"command":"node tests/toggle-group-smoke.mjs","code":0}
+{"command":"node tests/aspect-ratio-smoke.mjs","code":0}
+{"command":"node tests/storybook-smoke.mjs http://127.0.0.1:63700","code":0}
+{"command":"node tests/textarea-storybook.mjs","code":0}

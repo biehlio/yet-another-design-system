@@ -1,0 +1,2 @@
+> node tests/switch-smoke.mjs http://127.0.0.1:63359
+Passed: Switch manifest, pinned copy, snippet, label, keyboard, focus, disabled states, scoped styles and light/dark previews at 1440/390.

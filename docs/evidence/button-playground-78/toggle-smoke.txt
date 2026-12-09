@@ -1,0 +1,3 @@
+> node tests/toggle-smoke.mjs
+Toggle built showcase: http://127.0.0.1:63660
+Passed Toggle isolated registry/discovery, pinned command/resources/clipboard, controlled/uncontrolled/disabled/Enter/Space/aria-pressed/focus/reduced motion, customization, navigation/fragments/API and light/dark 1440/1024/768/390/320px layouts.

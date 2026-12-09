@@ -1,0 +1,3 @@
+> node tests/accordion-smoke.mjs
+Accordion built showcase: http://127.0.0.1:63467
+Passed Accordion registry closure/isolation, discovery, pinned command/clipboard, all modes/disabled/keyboard/focus/associations/reduced motion, complete examples, API/navigation/fragments and light/dark 1440/1024/768/390/320 layouts.

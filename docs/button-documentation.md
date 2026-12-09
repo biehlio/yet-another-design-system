@@ -24,7 +24,10 @@ the actual Button implementation and stylesheet. Public resource availability fo
 an unpublished candidate must be rechecked after publication.
 
 See `button-gallery.md` and `button-links.md` for the installed-example contracts,
-and `button-parity-verification.md` for the durable acceptance record.
+and `button-parity-verification.md` for the durable documentation-parity acceptance record.
+The separate [shared playground naming correction evidence](button-playground-accessibility.md)
+tracks #78's provisional accessibility results; documentation parity does not establish
+accessibility acceptance or complete the bounded Chrome audit.
 
 ## Reproduce verification
 

@@ -1,0 +1,2 @@
+> node tests/storybook-smoke.mjs http://127.0.0.1:63700
+Passed: 34 stories in both themes, play functions, props/controls, theme toolbar, autodocs isolation and desktop/mobile previews.

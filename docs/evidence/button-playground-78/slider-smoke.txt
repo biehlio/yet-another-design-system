@@ -1,0 +1,3 @@
+> node tests/slider-smoke.mjs
+Slider built documentation: http://127.0.0.1:63455
+Passed Slider registry isolation, docs discovery/pinned commands/resources/clipboard, controlled state/range/vertical, help/error associations, form/reset and both-theme desktop/mobile navigation/layout.

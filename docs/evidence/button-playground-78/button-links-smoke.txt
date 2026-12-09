@@ -1,0 +1,2 @@
+> node tests/button-links-smoke.mjs http://127.0.0.1:63013
+Passed: copied/highlighted link modules, fragments, enabled/disabled/pending pointer and keyboard behavior, focus/name/dimensions and themes/layouts

@@ -1,0 +1,20 @@
+{
+  "base": "e6a2d9f94ef391e0a2e4675c33dff35c66d1a4a7",
+  "branch": "fix/button-accessibility-audit",
+  "diffSha256": "be334b6d5618395d94b746761682e607c16486fdceee89a6cd349d4c273b9d8a",
+  "files": {
+    "package.json": "a5c4f86f2dce9ed746c3a468a4e24b85b0ed9e80c27d7d8153ee339fc9c2bd07",
+    "pnpm-lock.yaml": "de86c669fde3893d350f9ccbca96cf4247c01a9e6096dc7cd57982c95306ff2c",
+    "src/components/docs/playground-choice.tsx": "80ab773940ef352ec4761f9654f86d0405a738d51c1d15d2fe1f63e3868d97e4",
+    "src/components/switch-playground.stories.tsx": "d78555ca2a8e06a73a4ccb3d55dbe0b386a33e93b5e5df5c512c5c9c6ba396e6",
+    "src/components/ui/stories/button.stories.tsx": "dfa5ae2d208297e14f3fbe70c6315a68f6d46a55ec7b7e201538dfa08a356860",
+    "src/components/ui/stories/textarea.stories.tsx": "84b392ce195e333d93ddece186bc359e47be77731d5a25667b1d4732a98fe354",
+    "tests/button-docs-smoke.mjs": "f60c5119dde943427991ba939724177da974caf32b6dadcbb7e0e569904cdbef",
+    "tests/helpers/playground-choice.mjs": "1677b3f15834ccaebcc4874d71d42945fb0942a84d0302a93e955ec7f5b736f2",
+    "tests/input-smoke.mjs": "a291675aab82ac003ff74b8b6353c72ac3dc2a397d6a67db95030e4665d27284",
+    "tests/native-select-smoke.mjs": "21e2e233232e61a2971840b5e73637fd6fd135234864d8a8e8e5b8b29ed965b6",
+    "tests/playground-choice-a11y.mjs": "53c1e9401a7cec5e5b1389c9d2014e02c1c036cf27698efbd58ed1ae2d6d31f8",
+    "tests/playground-choice-smoke.mjs": "e31f8a444a0197539b670df296cca891b47dc401cc21653802b022cde4c4c01e",
+    "tests/switch-docs-smoke.mjs": "5bd71aa64d2f3c7212575fe435f5fc52e488ecc5b42ea6261f2cc2fd9f2114e9"
+  }
+}

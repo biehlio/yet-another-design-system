@@ -1,0 +1,2 @@
+> node tests/checkbox-smoke.mjs http://127.0.0.1:63366
+Passed: Checkbox manifest, clipboard modules, playground, native labels/Space/Enter, all states, form validation/submission/reset, scoped light/dark styles, resources and responsive navigation at 1440/1024/768/390/320.

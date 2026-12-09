@@ -1,0 +1,32 @@
+(node:28286) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/mattbiehl/Documents/Mappings/yads-component-worktrees/button-accessibility-audit/src/lib/homepage-components.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/mattbiehl/Documents/Mappings/yads-component-worktrees/button-accessibility-audit/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ homepage components cover every catalog and registry product once, excluding tokens (1.047375ms)
+✔ homepage coverage rejects new or missing products rather than silently whitelisting (0.207625ms)
+✔ homepage search matches every name and purpose case-insensitively, without hidden keywords or fuzzy matching (0.445625ms)
+✔ homepage search combines each category with names and purposes, retaining A–Z and selective overlaps once (0.170625ms)
+✔ homepage Layout & content includes Breadcrumb with a distinct searchable purpose (0.067333ms)
+✔ homepage whitespace search preserves each full category and fixed membership counts (0.117959ms)
+✔ homepage URL state round-trips categories and encoded query text, preserving unrelated parameters and fragments (0.92025ms)
+✔ homepage URL parsing falls back independently for missing, unknown, duplicate or malformed owned parameters (0.139667ms)
+✔ homepage anchor priority resets only excluded component targets and safely decodes fragments (0.129875ms)
+✔ homepage coverage rejects invalid slugs, duplicate entries and incomplete metadata (0.274ms)
+✔ Collapsible is a single disclosure in Tabs & accordions, distinct from Accordion (0.055208ms)
+✔ Pagination is discoverable only in Layout & content with an exact purpose (0.046584ms)
+✔ Toggle is discoverable in Actions only with a distinct searchable purpose (0.060959ms)
+✔ Toggle Group is Actions only without changing other category membership (0.061625ms)
+✔ Aspect Ratio is Layout & content only with a distinct searchable purpose (0.052917ms)
+✔ homepage smoke accepts only explicit HTTP(S) targets and full optional revisions (1.283417ms)
+✔ homepage preview pins accept any full SHA unless an exact revision is supplied (0.21125ms)
+{"revision":"e6a2d9f94ef391e0a2e4675c33dff35c66d1a4a7","fixture":"/var/folders/7g/zxgzrjpn70j3_lw4jz1t9mhc0000gn/T/yads-homepage-preview-target-Z2hdV6/checkout-without-out","localOutAbsent":true,"previewUrl":"http://127.0.0.1:62155","previewHash":"2ad81217b010019bc23b01944269cda84e335088f7f59967451e2a1c9e22cf67","localHash":"40461eda1cf062a0b55c3a5e71a8c432177516ef56b8380d3f4511c9573eb321"}
+Passed isolated no-out preview forwarding, distinct artifact hash, exact SHA match/mismatch and invalid/404 target rejection without fallback.
+✔ homepage package command tests the supplied preview without local out, forwards SHA to both browser suites and fails closed (44737.780333ms)
+ℹ tests 18
+ℹ suites 0
+ℹ pass 18
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 44865.939792

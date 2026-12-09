@@ -1,0 +1,3 @@
+> node tests/breadcrumb-smoke.mjs
+Breadcrumb built showcase: http://127.0.0.1:63646
+Passed Breadcrumb registry isolation, discovery, pinned install/resources, four complete clipboard modules, nav/ordered-list/current-page/decorative semantics, native link keyboard/focus, long content, customization, navigation/fragments/API and light/dark 1440/1024/768/390/320px layouts.
