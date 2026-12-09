@@ -1,0 +1,3 @@
+{
+  "output": "Chrome 158.0.8127.108\nsetting 1\nmetrics {\n  dpr: 1,\n  innerWidth: 1280,\n  outerWidth: 1280,\n  innerHeight: 913,\n  scale: 1,\n  font: '48px'\n}\nsetting 2\nmetrics {\n  dpr: 2,\n  innerWidth: 640,\n  outerWidth: 1280,\n  innerHeight: 456,\n  scale: 1,\n  font: '48px'\n}\nsetting 3.9999999999999996\nmetrics {\n  dpr: 4,\n  innerWidth: 320,\n  outerWidth: 1280,\n  innerHeight: 228,\n  scale: 1,\n  font: '48px'\n}\nfont { key: 'webkit.webprefs.default_font_size', type: 'NUMBER', value: 16 }\n"
+}

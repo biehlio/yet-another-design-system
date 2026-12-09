@@ -1,0 +1,10 @@
+import sys,subprocess,time,json,pathlib,os,hashlib
+name,*args=sys.argv[1:]
+root=pathlib.Path('/tmp/yads-a11y-ticket-79')
+start=time.time()
+with (root/'final'/f'{name}.txt').open('w') as log:
+ result=subprocess.run(args,stdout=log,stderr=subprocess.STDOUT)
+record={'name':name,'command':args,'exitCode':result.returncode,'seconds':round(time.time()-start,2),'head':subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip(),'provenance':'provisional HEAD plus tested-code-manifest.json; not a clean-commit pass','codeManifestSha256':hashlib.sha256((root/'tested-code-manifest.json').read_bytes()).hexdigest(),'environment':{k:os.environ[k] for k in ['YADS_KEEP_CONSUMER','YADS_BUTTON_LAYOUT_EVIDENCE'] if k in os.environ}}
+with (root/'final/commands.jsonl').open('a') as output:output.write(json.dumps(record)+'\n')
+print(json.dumps(record));print((root/'final'/f'{name}.txt').read_text()[-2000:])
+sys.exit(result.returncode)

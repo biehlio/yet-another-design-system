@@ -1,0 +1,30 @@
+Baseline b777cbd6b8fa0994fc03a6779dd88415bfd45ba0
+AGENTS.md
+CONTEXT.md
+docs/agents/domain.md
+docs/agents/issue-tracker.md
+docs/agents/triage-labels.md
+README.md
+docs/button-documentation.md
+docs/button-parity-verification.md
+docs/cloudflare-release.md
+.prettierrc
+eslint.config.mjs
+tsconfig.json
+No docs/adr/ directory.
+
+Skills (copies under skill-standards/; user serial/no-spawn/no-commit instructions override orchestration defaults):
+implement/SKILL.md
+tdd/SKILL.md
+tdd/tests.md
+tdd/mocking.md
+accessibility/SKILL.md
+accessibility/references/WCAG.md
+code-review/SKILL.md
+design-taste-frontend/SKILL.md
+
+External sources:
+https://www.w3.org/WAI/WCAG22/Understanding/resize-text.html
+https://www.w3.org/WAI/WCAG22/Understanding/reflow.html
+https://www.w3.org/WAI/WCAG22/Understanding/text-spacing.html
+https://chromium.googlesource.com/chromium/src/+/main/chrome/common/extensions/api/settings_private.idl

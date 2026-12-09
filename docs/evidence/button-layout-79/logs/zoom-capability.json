@@ -1,0 +1,3 @@
+{
+  "output": "node:internal/modules/run_main:107\n    triggerUncaughtException(\n    ^\n\npage.goto: Cannot navigate to \"chrome://settings/appearance\": this page is not available in an isolated browser context, and opening it crashes the browser. Use browserType.launchPersistentContext() instead.\nCall log:\n\u001b[2m  - navigating to \"chrome://settings/appearance\", waiting until \"load\"\u001b[22m\n\n    at /Users/mattbiehl/Documents/Mappings/yads-component-worktrees/button-accessibility-audit/[eval1]:5:13 {\n  log: [\n    '  - navigating to \"chrome://settings/appearance\", waiting until \"load\"'\n  ],\n  name: 'Error'\n}\n\nNode.js v24.10.0\n"
+}

@@ -24,6 +24,7 @@
     "test:docs:choices:a11y": "node tests/playground-choice-a11y.mjs",
     "test:button": "node tests/button-docs-smoke.mjs",
     "test:button:page": "node tests/button-page-smoke.mjs",
+    "test:button:layout": "node tests/button-layout-smoke.mjs",
     "test:button:registry": "node tests/button-registry-consumer.mjs",
     "test:switch": "node tests/switch-smoke.mjs",
     "test:dropdown-menu": "node tests/dropdown-menu-smoke.mjs",

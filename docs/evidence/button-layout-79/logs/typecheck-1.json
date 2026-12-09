@@ -1,0 +1,3 @@
+{
+  "output": "\n> yet-another-design-system@0.1.0 typecheck /Users/mattbiehl/Documents/Mappings/yads-component-worktrees/button-accessibility-audit\n> next typegen && tsc --noEmit\n\nGenerating route types...\n\u2713 Types generated successfully\n"
+}

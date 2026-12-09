@@ -1,0 +1,3 @@
+{
+  "output": "158.0.8127.108\n[\n  'onPrefsChanged',\n  'getAllPrefs',\n  'getDefaultZoom',\n  'getPref',\n  'setDefaultZoom',\n  'setPref',\n  'ControlledBy',\n  'Enforcement',\n  'PrefType'\n]\n{ set: 'function', get: 'function' }\n"
+}

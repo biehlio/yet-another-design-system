@@ -1,0 +1,23 @@
+import assert from 'node:assert/strict';
+import { chromium } from '/Users/mattbiehl/Documents/Mappings/yads-component-worktrees/button-accessibility-audit/node_modules/playwright-core/index.mjs';
+import { setChromeTextSettings, captureButtonLayout, buttonLayoutCases } from '/Users/mattbiehl/Documents/Mappings/yads-component-worktrees/button-accessibility-audit/tests/helpers/button-layout.mjs';
+import {mkdtemp,rm,writeFile,mkdir} from 'node:fs/promises';
+const profile=await mkdtemp('/tmp/yads-79-settings-');let context;
+try{
+context=await chromium.launchPersistentContext(profile,{channel:'chrome',viewport:null,args:['--window-size=1280,1000']});
+const settings=context.pages()[0];await settings.goto('chrome://settings/appearance');
+console.log(await settings.locator('body').ariaSnapshot());
+for(const testCase of buttonLayoutCases){
+ const actual=await setChromeTextSettings(settings,testCase);
+ await settings.reload();
+ const combo=settings.getByRole('combobox',{name:'Page zoom',exact:true});
+ await combo.scrollIntoViewIfNeeded();
+ const selected=await combo.locator('option:checked').innerText();
+ assert.equal(selected.trim(), `${testCase.zoom * 100}%`);
+ const font=settings.getByRole('combobox',{name:'Font size',exact:true});
+ const fontLabel=(await font.locator('option:checked').innerText()).trim();
+ console.log(JSON.stringify({testCase,actual,selectedZoom:selected.trim(),fontLabel}));
+ await captureButtonLayout(settings,`/tmp/yads-a11y-ticket-79/final/settings-${testCase.name}-zoom-control.png`);
+ if(testCase.font===32){await font.scrollIntoViewIfNeeded();await captureButtonLayout(settings,'/tmp/yads-a11y-ticket-79/final/settings-text-200-font-control.png');}
+}
+}finally{await context?.close();await rm(profile,{recursive:true,force:true});}
