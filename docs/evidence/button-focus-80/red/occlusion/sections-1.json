@@ -1,0 +1,176 @@
+{
+  "html": "<a href=\"#button-playground\">Usage playground</a>",
+  "section": "button",
+  "box": {
+    "x": 33,
+    "y": 192,
+    "width": 324,
+    "height": 34,
+    "top": 192,
+    "right": 357,
+    "bottom": 226,
+    "left": 33
+  },
+  "scrollY": 0,
+  "innerWidth": 390,
+  "innerHeight": 900,
+  "dpr": 1,
+  "focusVisible": true,
+  "outline": "rgb(18, 18, 18) solid 2px",
+  "outlineOffset": "3px",
+  "boxShadow": "none",
+  "points": [
+    {
+      "x": 65.4,
+      "y": 195.4,
+      "visible": true,
+      "top": "<a href=\"#button-playground\">Usage playground</a>"
+    },
+    {
+      "x": 65.4,
+      "y": 202.2,
+      "visible": true,
+      "top": "<a href=\"#button-playground\">Usage playground</a>"
+    },
+    {
+      "x": 65.4,
+      "y": 209,
+      "visible": true,
+      "top": "<a href=\"#button-playground\">Usage playground</a>"
+    },
+    {
+      "x": 65.4,
+      "y": 215.8,
+      "visible": true,
+      "top": "<a href=\"#button-playground\">Usage playground</a>"
+    },
+    {
+      "x": 65.4,
+      "y": 222.6,
+      "visible": true,
+      "top": "<a href=\"#button-playground\">Usage playground</a>"
+    },
+    {
+      "x": 130.2,
+      "y": 195.4,
+      "visible": true,
+      "top": "<a href=\"#button-playground\">Usage playground</a>"
+    },
+    {
+      "x": 130.2,
+      "y": 202.2,
+      "visible": true,
+      "top": "<a href=\"#button-playground\">Usage playground</a>"
+    },
+    {
+      "x": 130.2,
+      "y": 209,
+      "visible": true,
+      "top": "<a href=\"#button-playground\">Usage playground</a>"
+    },
+    {
+      "x": 130.2,
+      "y": 215.8,
+      "visible": true,
+      "top": "<a href=\"#button-playground\">Usage playground</a>"
+    },
+    {
+      "x": 130.2,
+      "y": 222.6,
+      "visible": true,
+      "top": "<a href=\"#button-playground\">Usage playground</a>"
+    },
+    {
+      "x": 195,
+      "y": 195.4,
+      "visible": true,
+      "top": "<a href=\"#button-playground\">Usage playground</a>"
+    },
+    {
+      "x": 195,
+      "y": 202.2,
+      "visible": true,
+      "top": "<a href=\"#button-playground\">Usage playground</a>"
+    },
+    {
+      "x": 195,
+      "y": 209,
+      "visible": true,
+      "top": "<a href=\"#button-playground\">Usage playground</a>"
+    },
+    {
+      "x": 195,
+      "y": 215.8,
+      "visible": true,
+      "top": "<a href=\"#button-playground\">Usage playground</a>"
+    },
+    {
+      "x": 195,
+      "y": 222.6,
+      "visible": true,
+      "top": "<a href=\"#button-playground\">Usage playground</a>"
+    },
+    {
+      "x": 259.79999999999995,
+      "y": 195.4,
+      "visible": true,
+      "top": "<a href=\"#button-playground\">Usage playground</a>"
+    },
+    {
+      "x": 259.79999999999995,
+      "y": 202.2,
+      "visible": true,
+      "top": "<a href=\"#button-playground\">Usage playground</a>"
+    },
+    {
+      "x": 259.79999999999995,
+      "y": 209,
+      "visible": true,
+      "top": "<a href=\"#button-playground\">Usage playground</a>"
+    },
+    {
+      "x": 259.79999999999995,
+      "y": 215.8,
+      "visible": true,
+      "top": "<a href=\"#button-playground\">Usage playground</a>"
+    },
+    {
+      "x": 259.79999999999995,
+      "y": 222.6,
+      "visible": true,
+      "top": "<a href=\"#button-playground\">Usage playground</a>"
+    },
+    {
+      "x": 324.6,
+      "y": 195.4,
+      "visible": true,
+      "top": "<a href=\"#button-playground\">Usage playground</a>"
+    },
+    {
+      "x": 324.6,
+      "y": 202.2,
+      "visible": true,
+      "top": "<a href=\"#button-playground\">Usage playground</a>"
+    },
+    {
+      "x": 324.6,
+      "y": 209,
+      "visible": true,
+      "top": "<a href=\"#button-playground\">Usage playground</a>"
+    },
+    {
+      "x": 324.6,
+      "y": 215.8,
+      "visible": true,
+      "top": "<a href=\"#button-playground\">Usage playground</a>"
+    },
+    {
+      "x": 324.6,
+      "y": 222.6,
+      "visible": true,
+      "top": "<a href=\"#button-playground\">Usage playground</a>"
+    }
+  ],
+  "visiblePoints": 25,
+  "tree": "- link \"Usage playground\":\n  - /url: \"#button-playground\""
+}

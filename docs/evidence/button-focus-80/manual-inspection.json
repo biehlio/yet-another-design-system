@@ -1,0 +1,19 @@
+{
+  "method": "Direct visual inspection of retained screenshots, supplementary to sequential hit tests and actual screenshot-pixel checks. No speech/assistive-technology session.",
+  "inspected": [
+    "red/occlusion/sections-tab-exit.png",
+    "showcase/Light-narrow/sections-tab-exit.png",
+    "red/destination/sections-destination.png",
+    "showcase/Dark-zoom-400/sections-destination.png",
+    "consumer-focus/light-zoom-400/tab-000.png",
+    "contrast/Light/api-variant-2.png",
+    "contrast/Dark/installation-export-code.png"
+  ],
+  "observations": [
+    "Red popup entirely covers the focused Button heading link; external blue ring edge remains but is not the component.",
+    "Corrected narrow flow closes the popup and exposes the focused heading link.",
+    "Keyboard destination heading gains a visible ring; actual 400% image is physical 1280px wide, not screenshot scaling.",
+    "Installed matrix ring remains visible at actual 400%; adjacent controls reflow.",
+    "API type content is exposed through local table scrolling; installation inline code and paragraphs are visible against their measured real backgrounds."
+  ]
+}

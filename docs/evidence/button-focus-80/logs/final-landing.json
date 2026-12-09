@@ -1,0 +1,48 @@
+{
+  "label": "final-landing",
+  "command": [
+    "pnpm",
+    "test:landing"
+  ],
+  "root": "/Users/mattbiehl/Documents/Mappings/yads-component-worktrees/button-accessibility-audit",
+  "base": "3af9c00df1e9e8244614ea4b539bc41aebabbfd3",
+  "head": "3af9c00df1e9e8244614ea4b539bc41aebabbfd3",
+  "status": " M package.json\n M src/components/docs/page-navigation.tsx\n M tests/button-registry-consumer.mjs\n?? tests/button-contrast-smoke.mjs\n?? tests/button-focus-smoke.mjs\n?? tests/helpers/button-contrast.mjs\n?? tests/helpers/button-focus.mjs\n",
+  "manifest": [
+    {
+      "path": "tests/button-contrast-smoke.mjs",
+      "sha256": "77cd2a614f971207ab9e7636a858cf680449c551c3f4b7e683d98990a525ff47"
+    },
+    {
+      "path": "tests/button-focus-smoke.mjs",
+      "sha256": "f96c73804c9d3d1e141dd0d443f52b659184ee568cf87bfec19bc33b33bfc681"
+    },
+    {
+      "path": "tests/helpers/button-contrast.mjs",
+      "sha256": "53ab64c8d7a9d06ecac16d156b5124a0a57229ed6602e6244c4fe308ec18a303"
+    },
+    {
+      "path": "tests/helpers/button-focus.mjs",
+      "sha256": "5124e68640dbcc84b03443e99a06c9307812744ea7acc10fdf12aed5ef755501"
+    },
+    {
+      "path": "package.json",
+      "sha256": "e2414c31c5308886f67b207f60923d22694c58f06f1a472377804933ae4c232c"
+    },
+    {
+      "path": "src/components/docs/page-navigation.tsx",
+      "sha256": "431657b305de587d00898ee1f2a2d66c7931d3db9881da9ee62a33489a6030bb"
+    },
+    {
+      "path": "tests/button-registry-consumer.mjs",
+      "sha256": "48dfcdd1a7c4fa6d0ccc30da8aee1e161ddaf1814277b75aee0f905beb438f38"
+    }
+  ],
+  "identity": "8f32a5c146b7595336fe49d02a2e037f6856741a39209c7f8db465570f10421e",
+  "start": "2026-12-09T01:50:23.461Z",
+  "end": "2026-12-09T01:50:58.605Z",
+  "exitCode": 0,
+  "signal": null,
+  "stdout": "\n> yet-another-design-system@0.1.0 test:landing /Users/mattbiehl/Documents/Mappings/yads-component-worktrees/button-accessibility-audit\n> node scripts/test-landing.mjs\n\n(node:38067) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/mattbiehl/Documents/Mappings/yads-component-worktrees/button-accessibility-audit/src/lib/homepage-components.ts is not specified and it doesn't parse as CommonJS.\nReparsing as ES module because module syntax was detected. This incurs a performance overhead.\nTo eliminate this warning, add \"type\": \"module\" to /Users/mattbiehl/Documents/Mappings/yads-component-worktrees/button-accessibility-audit/package.json.\n(Use `node --trace-warnings ...` to show where the warning was created)\n✔ homepage components cover every catalog and registry product once, excluding tokens (1.05ms)\n✔ homepage coverage rejects new or missing products rather than silently whitelisting (0.211209ms)\n✔ homepage search matches every name and purpose case-insensitively, without hidden keywords or fuzzy matching (0.453667ms)\n✔ homepage search combines each category with names and purposes, retaining A–Z and selective overlaps once (0.174291ms)\n✔ homepage Layout & content includes Breadcrumb with a distinct searchable purpose (0.064ms)\n✔ homepage whitespace search preserves each full category and fixed membership counts (0.113708ms)\n✔ homepage URL state round-trips categories and encoded query text, preserving unrelated parameters and fragments (0.947417ms)\n✔ homepage URL parsing falls back independently for missing, unknown, duplicate or malformed owned parameters (0.13325ms)\n✔ homepage anchor priority resets only excluded component targets and safely decodes fragments (0.127333ms)\n✔ homepage coverage rejects invalid slugs, duplicate entries and incomplete metadata (0.28075ms)\n✔ Collapsible is a single disclosure in Tabs & accordions, distinct from Accordion (0.056958ms)\n✔ Pagination is discoverable only in Layout & content with an exact purpose (0.046417ms)\n✔ Toggle is discoverable in Actions only with a distinct searchable purpose (0.062458ms)\n✔ Toggle Group is Actions only without changing other category membership (0.061208ms)\n✔ Aspect Ratio is Layout & content only with a distinct searchable purpose (0.052333ms)\nℹ tests 15\nℹ suites 0\nℹ pass 15\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 76.971875\n{\"mode\":\"local\",\"checkoutRevision\":\"3af9c00df1e9e8244614ea4b539bc41aebabbfd3\",\"expectedRevision\":\"3af9c00df1e9e8244614ea4b539bc41aebabbfd3\",\"url\":\"http://127.0.0.1:52551\",\"artifact\":\"/Users/mattbiehl/Documents/Mappings/yads-component-worktrees/button-accessibility-audit/out\",\"homepageSha256\":\"cb9ed40e05922b71486df07c0a967453b81bdfcc1b70966808921102a0647064\",\"evidence\":\"/tmp/yads-homepage-discovery-evidence\"}\nPassed at 3af9c00df1e9e8244614ea4b539bc41aebabbfd3: static All inventory, all 33 destination reloads/pins (3af9c00df1e9e8244614ea4b539bc41aebabbfd3), exact category memberships/counts/overlaps/A–Z, case-insensitive name/purpose search, whitespace, fixed/matching counts, All/query retention, reset/empty state, polite nonredundant status, keyboard/focus/fragment-only resets, hero/demo, separate Colors, mobile navigation and light/dark 1440/1024/768/390/320 layouts.\n{\"mode\":\"local\",\"checkoutRevision\":\"3af9c00df1e9e8244614ea4b539bc41aebabbfd3\",\"expectedRevision\":\"3af9c00df1e9e8244614ea4b539bc41aebabbfd3\",\"url\":\"http://127.0.0.1:52814\",\"artifact\":\"/Users/mattbiehl/Documents/Mappings/yads-component-worktrees/button-accessibility-audit/out\",\"homepageSha256\":\"cb9ed40e05922b71486df07c0a967453b81bdfcc1b70966808921102a0647064\",\"evidence\":\"/tmp/yads-homepage-discovery-evidence\"}\nPassed light/1440: share/reload, encoded/invalid/duplicate state, push/replace/no-op history lengths, same-document Back/Forward/focus, unrelated parameters, compatible/excluded/changed/same/unknown fragments.\nPassed light/320: share/reload, encoded/invalid/duplicate state, push/replace/no-op history lengths, same-document Back/Forward/focus, unrelated parameters, compatible/excluded/changed/same/unknown fragments.\nPassed dark/1440: share/reload, encoded/invalid/duplicate state, push/replace/no-op history lengths, same-document Back/Forward/focus, unrelated parameters, compatible/excluded/changed/same/unknown fragments.\nPassed dark/320: share/reload, encoded/invalid/duplicate state, push/replace/no-op history lengths, same-document Back/Forward/focus, unrelated parameters, compatible/excluded/changed/same/unknown fragments.\nPassed homepage URL/history production acceptance at 3af9c00df1e9e8244614ea4b539bc41aebabbfd3.\n",
+  "stderr": "(node:42085) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/mattbiehl/Documents/Mappings/yads-component-worktrees/button-accessibility-audit/src/lib/homepage-components.ts is not specified and it doesn't parse as CommonJS.\nReparsing as ES module because module syntax was detected. This incurs a performance overhead.\nTo eliminate this warning, add \"type\": \"module\" to /Users/mattbiehl/Documents/Mappings/yads-component-worktrees/button-accessibility-audit/package.json.\n(Use `node --trace-warnings ...` to show where the warning was created)\n"
+}

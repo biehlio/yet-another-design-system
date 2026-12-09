@@ -1,0 +1,150 @@
+{
+  "html": "<div role=\"menuitemradio\" aria-checked=\"false\" class=\"YOnR4G_item YOnR4G_inset\" data-value=\"secondary\" data-state=\"unchecked\" tabindex=\"0\" data-orientation=\"vertical\" data-radix-collection-item=\"\" data-highlighted=\"\"><span class=\"YOnR4G_indicator\" aria-hidden=\"true\"></span>secondary</div>",
+  "box": {
+    "x": 46,
+    "y": 556,
+    "width": 150,
+    "height": 33,
+    "top": 556,
+    "right": 196,
+    "bottom": 589,
+    "left": 46
+  },
+  "scrollY": 453,
+  "innerWidth": 390,
+  "innerHeight": 900,
+  "dpr": 1,
+  "focusVisible": true,
+  "outline": "rgb(18, 18, 18) solid 1px",
+  "outlineOffset": "-1px",
+  "boxShadow": "none",
+  "points": [
+    {
+      "x": 61,
+      "y": 559.3,
+      "visible": true
+    },
+    {
+      "x": 61,
+      "y": 565.9,
+      "visible": true
+    },
+    {
+      "x": 61,
+      "y": 572.5,
+      "visible": true
+    },
+    {
+      "x": 61,
+      "y": 579.1,
+      "visible": true
+    },
+    {
+      "x": 61,
+      "y": 585.7,
+      "visible": true
+    },
+    {
+      "x": 91,
+      "y": 559.3,
+      "visible": true
+    },
+    {
+      "x": 91,
+      "y": 565.9,
+      "visible": true
+    },
+    {
+      "x": 91,
+      "y": 572.5,
+      "visible": true
+    },
+    {
+      "x": 91,
+      "y": 579.1,
+      "visible": true
+    },
+    {
+      "x": 91,
+      "y": 585.7,
+      "visible": true
+    },
+    {
+      "x": 121,
+      "y": 559.3,
+      "visible": true
+    },
+    {
+      "x": 121,
+      "y": 565.9,
+      "visible": true
+    },
+    {
+      "x": 121,
+      "y": 572.5,
+      "visible": true
+    },
+    {
+      "x": 121,
+      "y": 579.1,
+      "visible": true
+    },
+    {
+      "x": 121,
+      "y": 585.7,
+      "visible": true
+    },
+    {
+      "x": 151,
+      "y": 559.3,
+      "visible": true
+    },
+    {
+      "x": 151,
+      "y": 565.9,
+      "visible": true
+    },
+    {
+      "x": 151,
+      "y": 572.5,
+      "visible": true
+    },
+    {
+      "x": 151,
+      "y": 579.1,
+      "visible": true
+    },
+    {
+      "x": 151,
+      "y": 585.7,
+      "visible": true
+    },
+    {
+      "x": 181,
+      "y": 559.3,
+      "visible": true
+    },
+    {
+      "x": 181,
+      "y": 565.9,
+      "visible": true
+    },
+    {
+      "x": 181,
+      "y": 572.5,
+      "visible": true
+    },
+    {
+      "x": 181,
+      "y": 579.1,
+      "visible": true
+    },
+    {
+      "x": 181,
+      "y": 585.7,
+      "visible": true
+    }
+  ],
+  "visiblePoints": 25,
+  "tree": "- menuitemradio \"secondary\""
+}

@@ -1,0 +1,35 @@
+{
+  "chrome": "158.0.8127.108",
+  "testCase": {
+    "name": "zoom-400",
+    "zoom": 4,
+    "font": 16
+  },
+  "preferences": {
+    "zoom": 3.9999999999999996,
+    "font": 16
+  },
+  "metrics": {
+    "outerWidth": 1280,
+    "innerWidth": 320,
+    "innerHeight": 228,
+    "dpr": 4,
+    "visualViewportScale": 1,
+    "rootFont": "16px",
+    "buttonFont": "14px",
+    "scrollWidth": 320
+  },
+  "theme": "dark",
+  "spacing": null,
+  "matrix": "six variants × four sizes",
+  "checks": [
+    "readable labels",
+    "all matrix buttons Enter/Space",
+    "explicit action versus submit counts",
+    "loading duplicate suppression/name/focus",
+    "disabled native Tab skip",
+    "disabled/pending anchor contract",
+    "enabled anchor navigation",
+    "loading lifecycle completion"
+  ]
+}

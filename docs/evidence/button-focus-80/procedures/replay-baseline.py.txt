@@ -1,0 +1,17 @@
+import pathlib,subprocess,json,hashlib,datetime
+root=pathlib.Path.cwd();out=pathlib.Path('/tmp/yads-a11y-ticket-80');base=(out/'base-sha.txt').read_text().strip()
+paths=['src/components/docs/page-navigation.tsx','src/components/docs/documentation-page.module.css']
+saved={p:(root/p).read_bytes() for p in paths}
+record={'base':base,'start':datetime.datetime.now(datetime.timezone.utc).isoformat(),'saved':{p:hashlib.sha256(c).hexdigest() for p,c in saved.items()},'purpose':'Read-only rendered inspection of original user-opened disclosure reveal; temporary baseline source replay, no new fix or acceptance claim'}
+try:
+ for p in paths:(root/p).write_bytes(subprocess.check_output(['git','show',f'{base}:{p}']))
+ assert subprocess.check_output(['git','diff',base,'--','src/','registry.json'])==b''
+ record['productSourceMatchesBase']=True
+ subprocess.run(['node',str(out/'run.mjs'),'reveal-baseline-build','pnpm','build'],check=True)
+ subprocess.run(['node',str(out/'run.mjs'),'reveal-baseline-probe','node',str(out/'reveal-probe.mjs')],check=True)
+finally:
+ for p,c in saved.items():(root/p).write_bytes(c)
+ record['restored']={p:hashlib.sha256((root/p).read_bytes()).hexdigest() for p in paths}
+ assert record['saved']==record['restored']
+ record['end']=datetime.datetime.now(datetime.timezone.utc).isoformat()
+ (out/'replay-baseline.json').write_text(json.dumps(record,indent=2)+'\n')

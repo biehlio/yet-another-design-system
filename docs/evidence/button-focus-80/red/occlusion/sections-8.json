@@ -1,0 +1,176 @@
+{
+  "html": "<a href=\"#button-disabled\">Disabled</a>",
+  "section": "button",
+  "box": {
+    "x": 33,
+    "y": 430,
+    "width": 324,
+    "height": 34,
+    "top": 430,
+    "right": 357,
+    "bottom": 464,
+    "left": 33
+  },
+  "scrollY": 0,
+  "innerWidth": 390,
+  "innerHeight": 900,
+  "dpr": 1,
+  "focusVisible": true,
+  "outline": "rgb(18, 18, 18) solid 2px",
+  "outlineOffset": "3px",
+  "boxShadow": "none",
+  "points": [
+    {
+      "x": 65.4,
+      "y": 433.4,
+      "visible": true,
+      "top": "<a href=\"#button-disabled\">Disabled</a>"
+    },
+    {
+      "x": 65.4,
+      "y": 440.2,
+      "visible": true,
+      "top": "<a href=\"#button-disabled\">Disabled</a>"
+    },
+    {
+      "x": 65.4,
+      "y": 447,
+      "visible": true,
+      "top": "<a href=\"#button-disabled\">Disabled</a>"
+    },
+    {
+      "x": 65.4,
+      "y": 453.8,
+      "visible": true,
+      "top": "<a href=\"#button-disabled\">Disabled</a>"
+    },
+    {
+      "x": 65.4,
+      "y": 460.6,
+      "visible": true,
+      "top": "<a href=\"#button-disabled\">Disabled</a>"
+    },
+    {
+      "x": 130.2,
+      "y": 433.4,
+      "visible": true,
+      "top": "<a href=\"#button-disabled\">Disabled</a>"
+    },
+    {
+      "x": 130.2,
+      "y": 440.2,
+      "visible": true,
+      "top": "<a href=\"#button-disabled\">Disabled</a>"
+    },
+    {
+      "x": 130.2,
+      "y": 447,
+      "visible": true,
+      "top": "<a href=\"#button-disabled\">Disabled</a>"
+    },
+    {
+      "x": 130.2,
+      "y": 453.8,
+      "visible": true,
+      "top": "<a href=\"#button-disabled\">Disabled</a>"
+    },
+    {
+      "x": 130.2,
+      "y": 460.6,
+      "visible": true,
+      "top": "<a href=\"#button-disabled\">Disabled</a>"
+    },
+    {
+      "x": 195,
+      "y": 433.4,
+      "visible": true,
+      "top": "<a href=\"#button-disabled\">Disabled</a>"
+    },
+    {
+      "x": 195,
+      "y": 440.2,
+      "visible": true,
+      "top": "<a href=\"#button-disabled\">Disabled</a>"
+    },
+    {
+      "x": 195,
+      "y": 447,
+      "visible": true,
+      "top": "<a href=\"#button-disabled\">Disabled</a>"
+    },
+    {
+      "x": 195,
+      "y": 453.8,
+      "visible": true,
+      "top": "<a href=\"#button-disabled\">Disabled</a>"
+    },
+    {
+      "x": 195,
+      "y": 460.6,
+      "visible": true,
+      "top": "<a href=\"#button-disabled\">Disabled</a>"
+    },
+    {
+      "x": 259.79999999999995,
+      "y": 433.4,
+      "visible": true,
+      "top": "<a href=\"#button-disabled\">Disabled</a>"
+    },
+    {
+      "x": 259.79999999999995,
+      "y": 440.2,
+      "visible": true,
+      "top": "<a href=\"#button-disabled\">Disabled</a>"
+    },
+    {
+      "x": 259.79999999999995,
+      "y": 447,
+      "visible": true,
+      "top": "<a href=\"#button-disabled\">Disabled</a>"
+    },
+    {
+      "x": 259.79999999999995,
+      "y": 453.8,
+      "visible": true,
+      "top": "<a href=\"#button-disabled\">Disabled</a>"
+    },
+    {
+      "x": 259.79999999999995,
+      "y": 460.6,
+      "visible": true,
+      "top": "<a href=\"#button-disabled\">Disabled</a>"
+    },
+    {
+      "x": 324.6,
+      "y": 433.4,
+      "visible": true,
+      "top": "<a href=\"#button-disabled\">Disabled</a>"
+    },
+    {
+      "x": 324.6,
+      "y": 440.2,
+      "visible": true,
+      "top": "<a href=\"#button-disabled\">Disabled</a>"
+    },
+    {
+      "x": 324.6,
+      "y": 447,
+      "visible": true,
+      "top": "<a href=\"#button-disabled\">Disabled</a>"
+    },
+    {
+      "x": 324.6,
+      "y": 453.8,
+      "visible": true,
+      "top": "<a href=\"#button-disabled\">Disabled</a>"
+    },
+    {
+      "x": 324.6,
+      "y": 460.6,
+      "visible": true,
+      "top": "<a href=\"#button-disabled\">Disabled</a>"
+    }
+  ],
+  "visiblePoints": 25,
+  "tree": "- link \"Disabled\":\n  - /url: \"#button-disabled\""
+}

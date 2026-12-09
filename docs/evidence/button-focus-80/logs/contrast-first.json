@@ -1,0 +1,37 @@
+{
+  "label": "contrast-first",
+  "command": [
+    "node",
+    "tests/button-contrast-smoke.mjs",
+    "/tmp/yads-a11y-ticket-80/contrast-first"
+  ],
+  "root": "/Users/mattbiehl/Documents/Mappings/yads-component-worktrees/button-accessibility-audit",
+  "base": "3af9c00df1e9e8244614ea4b539bc41aebabbfd3",
+  "head": "3af9c00df1e9e8244614ea4b539bc41aebabbfd3",
+  "status": "?? tests/button-contrast-smoke.mjs\n?? tests/button-focus-smoke.mjs\n?? tests/helpers/button-contrast.mjs\n?? tests/helpers/button-focus.mjs\n",
+  "manifest": [
+    {
+      "path": "tests/button-contrast-smoke.mjs",
+      "sha256": "5b05446ff75b4b3fbcc1c53a92917188fd4b0401371febca9acd182da127103f"
+    },
+    {
+      "path": "tests/button-focus-smoke.mjs",
+      "sha256": "9cfe8d04413ff3eab9f6778c896f74ef2640c524c1614500829282376981183f"
+    },
+    {
+      "path": "tests/helpers/button-contrast.mjs",
+      "sha256": "6b6997ce0b8f11a7e68817b3938dd079f57fdd31d3c006ba3e5cb019964d20ae"
+    },
+    {
+      "path": "tests/helpers/button-focus.mjs",
+      "sha256": "3f7ce31351e36f08769c6cf5710c20eeb9fd09f02f950d202cd528a915a9efec"
+    }
+  ],
+  "identity": "7256e8cd06bab3f6bdfa7d5d24ee3a56c53749b03daf58ed6e186b50c0232ae4",
+  "start": "2026-12-09T01:31:36.710Z",
+  "end": "2026-12-09T01:32:10.033Z",
+  "exitCode": 1,
+  "signal": null,
+  "stdout": "",
+  "stderr": "node:internal/modules/run_main:107\n    triggerUncaughtException(\n    ^\n\nlocator.scrollIntoViewIfNeeded: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#button-variants').getByRole('button', { name: 'default', exact: true })\u001b[22m\n\n    at inspectButtonVariants (/Users/mattbiehl/Documents/Mappings/yads-component-worktrees/button-accessibility-audit/tests/helpers/button-contrast.mjs:92:18)\n    at async file:///Users/mattbiehl/Documents/Mappings/yads-component-worktrees/button-accessibility-audit/tests/button-contrast-smoke.mjs:59:5 {\n  log: [\n    \"  - waiting for locator('#button-variants').getByRole('button', { name: 'default', exact: true })\"\n  ],\n  name: 'TimeoutError'\n}\n\nNode.js v24.10.0\n"
+}

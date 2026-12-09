@@ -1,0 +1,151 @@
+{
+  "html": "<a href=\"#button-loading-links\">Pending links</a>",
+  "section": "button",
+  "box": {
+    "x": 33,
+    "y": 566,
+    "width": 324,
+    "height": 34,
+    "top": 566,
+    "right": 357,
+    "bottom": 600,
+    "left": 33
+  },
+  "scrollY": 0,
+  "innerWidth": 390,
+  "innerHeight": 900,
+  "dpr": 1,
+  "focusVisible": true,
+  "outline": "rgb(18, 18, 18) solid 2px",
+  "outlineOffset": "3px",
+  "boxShadow": "none",
+  "points": [
+    {
+      "x": 65.4,
+      "y": 569.4,
+      "visible": true
+    },
+    {
+      "x": 65.4,
+      "y": 576.2,
+      "visible": true
+    },
+    {
+      "x": 65.4,
+      "y": 583,
+      "visible": true
+    },
+    {
+      "x": 65.4,
+      "y": 589.8,
+      "visible": true
+    },
+    {
+      "x": 65.4,
+      "y": 596.6,
+      "visible": true
+    },
+    {
+      "x": 130.2,
+      "y": 569.4,
+      "visible": true
+    },
+    {
+      "x": 130.2,
+      "y": 576.2,
+      "visible": true
+    },
+    {
+      "x": 130.2,
+      "y": 583,
+      "visible": true
+    },
+    {
+      "x": 130.2,
+      "y": 589.8,
+      "visible": true
+    },
+    {
+      "x": 130.2,
+      "y": 596.6,
+      "visible": true
+    },
+    {
+      "x": 195,
+      "y": 569.4,
+      "visible": true
+    },
+    {
+      "x": 195,
+      "y": 576.2,
+      "visible": true
+    },
+    {
+      "x": 195,
+      "y": 583,
+      "visible": true
+    },
+    {
+      "x": 195,
+      "y": 589.8,
+      "visible": true
+    },
+    {
+      "x": 195,
+      "y": 596.6,
+      "visible": true
+    },
+    {
+      "x": 259.79999999999995,
+      "y": 569.4,
+      "visible": true
+    },
+    {
+      "x": 259.79999999999995,
+      "y": 576.2,
+      "visible": true
+    },
+    {
+      "x": 259.79999999999995,
+      "y": 583,
+      "visible": true
+    },
+    {
+      "x": 259.79999999999995,
+      "y": 589.8,
+      "visible": true
+    },
+    {
+      "x": 259.79999999999995,
+      "y": 596.6,
+      "visible": true
+    },
+    {
+      "x": 324.6,
+      "y": 569.4,
+      "visible": true
+    },
+    {
+      "x": 324.6,
+      "y": 576.2,
+      "visible": true
+    },
+    {
+      "x": 324.6,
+      "y": 583,
+      "visible": true
+    },
+    {
+      "x": 324.6,
+      "y": 589.8,
+      "visible": true
+    },
+    {
+      "x": 324.6,
+      "y": 596.6,
+      "visible": true
+    }
+  ],
+  "visiblePoints": 25,
+  "tree": "- link \"Pending links\":\n  - /url: \"#button-loading-links\""
+}

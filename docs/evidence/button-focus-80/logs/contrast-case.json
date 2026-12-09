@@ -1,0 +1,37 @@
+{
+  "label": "contrast-case",
+  "command": [
+    "node",
+    "tests/button-contrast-smoke.mjs",
+    "/tmp/yads-a11y-ticket-80/contrast-case"
+  ],
+  "root": "/Users/mattbiehl/Documents/Mappings/yads-component-worktrees/button-accessibility-audit",
+  "base": "3af9c00df1e9e8244614ea4b539bc41aebabbfd3",
+  "head": "3af9c00df1e9e8244614ea4b539bc41aebabbfd3",
+  "status": "?? tests/button-contrast-smoke.mjs\n?? tests/button-focus-smoke.mjs\n?? tests/helpers/button-contrast.mjs\n?? tests/helpers/button-focus.mjs\n",
+  "manifest": [
+    {
+      "path": "tests/button-contrast-smoke.mjs",
+      "sha256": "765ef1c230d5e3c99d816ab3a5f1530e26eb019a704ddf5998600df7a609c474"
+    },
+    {
+      "path": "tests/button-focus-smoke.mjs",
+      "sha256": "9cfe8d04413ff3eab9f6778c896f74ef2640c524c1614500829282376981183f"
+    },
+    {
+      "path": "tests/helpers/button-contrast.mjs",
+      "sha256": "6b6997ce0b8f11a7e68817b3938dd079f57fdd31d3c006ba3e5cb019964d20ae"
+    },
+    {
+      "path": "tests/helpers/button-focus.mjs",
+      "sha256": "3f7ce31351e36f08769c6cf5710c20eeb9fd09f02f950d202cd528a915a9efec"
+    }
+  ],
+  "identity": "46ff195ad0d319c8045ae8c8303e6b68aa54bf8a69f044d3026ab022622dbdfa",
+  "start": "2026-12-09T01:32:22.070Z",
+  "end": "2026-12-09T01:32:28.704Z",
+  "exitCode": 0,
+  "signal": null,
+  "stdout": "Measured 18 variant/state text and focus colors\nLight: resolved 25 original incomplete content nodes through scrolling and rendered measurement\nMeasured 18 variant/state text and focus colors\nDark: resolved 25 original incomplete content nodes through scrolling and rendered measurement\n",
+  "stderr": ""
+}

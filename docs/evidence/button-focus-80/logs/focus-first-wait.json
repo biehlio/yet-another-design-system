@@ -1,0 +1,30 @@
+{
+  "label": "focus-first-wait",
+  "command": [
+    "node",
+    "tests/button-focus-smoke.mjs",
+    "/tmp/yads-a11y-ticket-80/focus-first-wait",
+    "--first-slice"
+  ],
+  "root": "/Users/mattbiehl/Documents/Mappings/yads-component-worktrees/button-accessibility-audit",
+  "base": "3af9c00df1e9e8244614ea4b539bc41aebabbfd3",
+  "head": "3af9c00df1e9e8244614ea4b539bc41aebabbfd3",
+  "status": "?? tests/button-focus-smoke.mjs\n?? tests/helpers/button-focus.mjs\n",
+  "manifest": [
+    {
+      "path": "tests/button-focus-smoke.mjs",
+      "sha256": "9cfe8d04413ff3eab9f6778c896f74ef2640c524c1614500829282376981183f"
+    },
+    {
+      "path": "tests/helpers/button-focus.mjs",
+      "sha256": "3f7ce31351e36f08769c6cf5710c20eeb9fd09f02f950d202cd528a915a9efec"
+    }
+  ],
+  "identity": "095317c21847ba582e7592ba496a65426e3ccc5df4c17ae51b2492e58eed3b8d",
+  "start": "2026-12-09T01:29:22.885Z",
+  "end": "2026-12-09T01:29:33.476Z",
+  "exitCode": 0,
+  "signal": null,
+  "stdout": "Sequential traversal: 148 focused controls; loading, menu selection/dismissal; returned to first control\nSequential traversal: 148 focused controls; loading, menu selection/dismissal; returned to first control\n",
+  "stderr": ""
+}

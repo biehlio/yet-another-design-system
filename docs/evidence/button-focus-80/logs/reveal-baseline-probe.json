@@ -1,0 +1,44 @@
+{
+  "label": "reveal-baseline-probe",
+  "command": [
+    "node",
+    "/tmp/yads-a11y-ticket-80/reveal-probe.mjs"
+  ],
+  "root": "/Users/mattbiehl/Documents/Mappings/yads-component-worktrees/button-accessibility-audit",
+  "base": "3af9c00df1e9e8244614ea4b539bc41aebabbfd3",
+  "head": "3af9c00df1e9e8244614ea4b539bc41aebabbfd3",
+  "status": " M package.json\n M tests/button-registry-consumer.mjs\n?? tests/button-contrast-smoke.mjs\n?? tests/button-focus-smoke.mjs\n?? tests/helpers/button-contrast.mjs\n?? tests/helpers/button-focus.mjs\n",
+  "manifest": [
+    {
+      "path": "tests/button-contrast-smoke.mjs",
+      "sha256": "77cd2a614f971207ab9e7636a858cf680449c551c3f4b7e683d98990a525ff47"
+    },
+    {
+      "path": "tests/button-focus-smoke.mjs",
+      "sha256": "f96c73804c9d3d1e141dd0d443f52b659184ee568cf87bfec19bc33b33bfc681"
+    },
+    {
+      "path": "tests/helpers/button-contrast.mjs",
+      "sha256": "53ab64c8d7a9d06ecac16d156b5124a0a57229ed6602e6244c4fe308ec18a303"
+    },
+    {
+      "path": "tests/helpers/button-focus.mjs",
+      "sha256": "aa904d67147e50b00fe6c108f584ce84aa25a3aa86cf11222fd60000e9ebf9a9"
+    },
+    {
+      "path": "package.json",
+      "sha256": "e2414c31c5308886f67b207f60923d22694c58f06f1a472377804933ae4c232c"
+    },
+    {
+      "path": "tests/button-registry-consumer.mjs",
+      "sha256": "48dfcdd1a7c4fa6d0ccc30da8aee1e161ddaf1814277b75aee0f905beb438f38"
+    }
+  ],
+  "identity": "cf1d0f80c606ce2ede14eb2ede93dd31504604af1e803720f4bfe3ae7b00ce67",
+  "start": "2026-12-09T02:04:48.180Z",
+  "end": "2026-12-09T02:04:53.000Z",
+  "exitCode": 0,
+  "signal": null,
+  "stdout": "[\n  {\n    key: 'Tab exit',\n    scrollY: 0,\n    visiblePoints: 0,\n    focus: '- link \"Button\":\\n  - /url: \"#button-introduction\"',\n    open: true\n  },\n  {\n    key: 'Escape',\n    scrollY: 0,\n    visiblePoints: 0,\n    focus: '- link \"Button\":\\n  - /url: \"#button-introduction\"',\n    open: true\n  },\n  {\n    key: 'ArrowUp',\n    scrollY: 0,\n    visiblePoints: 0,\n    focus: '- link \"Button\":\\n  - /url: \"#button-introduction\"',\n    open: true\n  },\n  {\n    key: 'ArrowUp',\n    scrollY: 0,\n    visiblePoints: 0,\n    focus: '- link \"Button\":\\n  - /url: \"#button-introduction\"',\n    open: true\n  },\n  {\n    key: 'ArrowDown',\n    scrollY: 40,\n    visiblePoints: 0,\n    focus: '- link \"Button\":\\n  - /url: \"#button-introduction\"',\n    open: true\n  },\n  {\n    key: 'ArrowDown',\n    scrollY: 80,\n    visiblePoints: 0,\n    focus: '- link \"Button\":\\n  - /url: \"#button-introduction\"',\n    open: true\n  },\n  {\n    key: 'ArrowDown',\n    scrollY: 120,\n    visiblePoints: 0,\n    focus: '- link \"Button\":\\n  - /url: \"#button-introduction\"',\n    open: true\n  },\n  {\n    key: 'ArrowDown',\n    scrollY: 160,\n    visiblePoints: 0,\n    focus: '- link \"Button\":\\n  - /url: \"#button-introduction\"',\n    open: true\n  },\n  {\n    key: 'ArrowDown',\n    scrollY: 200,\n    visiblePoints: 0,\n    focus: '- link \"Button\":\\n  - /url: \"#button-introduction\"',\n    open: true\n  },\n  {\n    key: 'ArrowDown',\n    scrollY: 240,\n    visiblePoints: 0,\n    focus: '- link \"Button\":\\n  - /url: \"#button-introduction\"',\n    open: true\n  },\n  {\n    key: 'ArrowDown',\n    scrollY: 280,\n    visiblePoints: 0,\n    focus: '- link \"Button\":\\n  - /url: \"#button-introduction\"',\n    open: true\n  },\n  {\n    key: 'ArrowDown',\n    scrollY: 320,\n    visiblePoints: 0,\n    focus: '- link \"Button\":\\n  - /url: \"#button-introduction\"',\n    open: true\n  },\n  {\n    key: 'PageDown',\n    scrollY: 1180,\n    visiblePoints: 0,\n    focus: '- link \"Button\":\\n  - /url: \"#button-introduction\"',\n    open: true\n  },\n  {\n    key: 'Home',\n    scrollY: 0,\n    visiblePoints: 0,\n    focus: '- link \"Button\":\\n  - /url: \"#button-introduction\"',\n    open: true\n  },\n  {\n    key: 'PageUp',\n    scrollY: 0,\n    visiblePoints: 0,\n    focus: '- link \"Button\":\\n  - /url: \"#button-introduction\"',\n    open: true\n  }\n]\n",
+  "stderr": ""
+}

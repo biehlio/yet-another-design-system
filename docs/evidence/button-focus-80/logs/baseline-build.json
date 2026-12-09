@@ -1,0 +1,19 @@
+{
+  "label": "baseline-build",
+  "command": [
+    "pnpm",
+    "build"
+  ],
+  "root": "/Users/mattbiehl/Documents/Mappings/yads-component-worktrees/button-accessibility-audit",
+  "base": "3af9c00df1e9e8244614ea4b539bc41aebabbfd3",
+  "head": "3af9c00df1e9e8244614ea4b539bc41aebabbfd3",
+  "status": "",
+  "manifest": [],
+  "identity": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "start": "2026-12-09T01:27:27.605Z",
+  "end": "2026-12-09T01:27:31.302Z",
+  "exitCode": 0,
+  "signal": null,
+  "stdout": "\n> yet-another-design-system@0.1.0 build /Users/mattbiehl/Documents/Mappings/yads-component-worktrees/button-accessibility-audit\n> next build\n\n▲ Next.js 16.4.6 (Turbopack)\n✓ Running next.config.mjs took 19ms\n\n  Creating an optimized production build ...\n✓ Compiled successfully in 545ms\n  Running TypeScript ...\n  Finished TypeScript in 1288ms ...\n  Collecting page data using 5 workers ...\n  Generating static pages using 5 workers (0/38) ...\n  Generating static pages using 5 workers (9/38) \r\n  Generating static pages using 5 workers (18/38) \r\n  Generating static pages using 5 workers (28/38) \r\n✓ Generating static pages using 5 workers (38/38) in 466ms\n  Finalizing page optimization ...\n\nRoute (app)\n┌ ○ /_not-found\n└   /[[...slug]]\n  ├ ● /\n  ├ ● /colors\n  ├ ● /accordion\n  └ ● [+32 more paths]\n\n\n○  (Static)  prerendered as static content\n●  (SSG)     prerendered as static HTML (uses generateStaticParams)\n\n",
+  "stderr": ""
+}

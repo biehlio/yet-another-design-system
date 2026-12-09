@@ -1,0 +1,40 @@
+import pathlib,subprocess,json,hashlib,datetime,shutil
+root=pathlib.Path.cwd();tmp=pathlib.Path('/tmp/yads-a11y-ticket-80');review=tmp/'review';review.mkdir(exist_ok=True)
+base=(tmp/'base-sha.txt').read_text().strip();head=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip();assert base==head
+assert subprocess.check_output(['git','branch','--show-current'],text=True).strip()=='fix/button-accessibility-audit'
+assert subprocess.run(['git','diff','--cached','--quiet']).returncode==0
+tracked=subprocess.check_output(['git','diff','--name-only',base],text=True).splitlines();new=subprocess.check_output(['git','ls-files','--others','--exclude-standard'],text=True).splitlines()
+allowed={'package.json','src/components/docs/page-navigation.tsx','src/components/docs/documentation-page.module.css','tests/button-registry-consumer.mjs','docs/button-documentation.md'}
+assert set(tracked)==allowed
+assert all(p.startswith('docs/evidence/button-focus-80/') or p in ['docs/button-focus-accessibility.md','tests/button-focus-smoke.mjs','tests/button-contrast-smoke.mjs','tests/helpers/button-focus.mjs','tests/helpers/button-contrast.mjs'] for p in new)
+checks=[]
+r=subprocess.run(['git','diff','--check',base],capture_output=True,text=True);assert r.returncode==0 and not r.stdout and not r.stderr
+for path in new:
+ r=subprocess.run(['git','diff','--no-index','--check','--','/dev/null',path],capture_output=True,text=True)
+ checks.append({'path':path,'exitCode':r.returncode,'stdout':r.stdout,'stderr':r.stderr})
+ assert r.returncode in (0,1) and not r.stdout and not r.stderr,(path,r.stdout,r.stderr)
+manifest=json.loads((root/'docs/evidence/button-focus-80/tested-code-manifest.json').read_text())
+for p in manifest['files']:assert hashlib.sha256((root/p['path']).read_bytes()).hexdigest()==p['sha256']
+validation={'time':datetime.datetime.now(datetime.timezone.utc).isoformat(),'head':head,'base':base,'branch':'fix/button-accessibility-audit','testedCodeManifestMatches':True,'workingTreeIdentity':manifest['workingTreeIdentity'],'noStagedFiles':True,'trackedWhitespaceCheck':'passed','untrackedWhitespaceCheck':'passed, no exemptions','newFilesChecked':len(new),'note':'git diff --no-index --check may return 1 for a difference; every checked output is empty and every status is 0 or 1. No whitespace-error output is waived. This JSON metadata is written with clean whitespace after the checks. No source/test changes follow the candidate checks.'}
+(root/'docs/evidence/button-focus-80/source-validation.json').write_text(json.dumps(validation,indent=2)+'\n')
+new=subprocess.check_output(['git','ls-files','--others','--exclude-standard'],text=True).splitlines();files=sorted(tracked+new)
+(review/'files.txt').write_text('\n'.join(files)+'\n');(review/'base-sha.txt').write_text(base+'\n');(review/'head-sha.txt').write_text(head+'\n');(review/'commits.txt').write_bytes(subprocess.check_output(['git','log','--oneline',f'{base}..{head}']))
+for name in ['issue.json','parent.json','blockers.json','dependencies.json','standards-sources.txt','environment.json']:
+ shutil.copy2(root/'docs/evidence/button-focus-80'/name,review/name)
+shutil.copy2(root/'docs/evidence/button-focus-80/standards/baseline-project.json',review/'baseline-standards.json')
+sources=[]
+for p in manifest['files']:
+ old=subprocess.run(['git','show',f"{base}:{p['path']}"],capture_output=True,text=True)
+ sources.append({'path':p['path'],'absoluteSourceHandle':str(root/p['path']),'baselineContent':old.stdout if old.returncode==0 else None,'candidateContent':(root/p['path']).read_text(),'sha256':p['sha256']})
+(review/'source-handles.json').write_text(json.dumps({'base':base,'head':head,'workingTreeIdentity':manifest['workingTreeIdentity'],'sources':sources},indent=2)+'\n')
+with (review/'changes.diff').open('wb') as out:
+ out.write(subprocess.check_output(['git','diff','--binary',base]))
+ for p in new:
+  r=subprocess.run(['git','diff','--no-index','--binary','--','/dev/null',p],capture_output=True);assert r.returncode==1 and not r.stderr
+  out.write(r.stdout)
+paths=[str(root/'docs/button-focus-accessibility.md'),str(root/'docs/evidence/button-focus-80/README.md'),str(root/'docs/evidence/button-focus-80/commands.jsonl'),str(root/'docs/evidence/button-focus-80/summary.json'),str(root/'docs/evidence/button-focus-80/source-validation.json')]
+paths += [str(root/'docs/evidence/button-focus-80'/p) for p in ['showcase','contrast','consumer-focus','red','baseline-reveal','standards','logs','installed','scope-decision.json']]
+paths += [str(tmp/'legacy-supplementary')+' (supplementary only; not the sole durable evidence)']
+(review/'evidence-paths.txt').write_text('\n'.join(paths)+'\n')
+(review/'bundle.json').write_text(json.dumps({'base':base,'head':head,'commits':[],'changedFiles':len(files),'diffBytes':(review/'changes.diff').stat().st_size,'diffSha256':hashlib.sha256((review/'changes.diff').read_bytes()).hexdigest(),'noStagedFiles':True,'readOnly':True},indent=2)+'\n')
+print((review/'bundle.json').read_text())

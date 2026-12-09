@@ -1,0 +1,178 @@
+{
+  "html": "<a href=\"#button-introduction\">Button</a>",
+  "section": "button-introduction",
+  "box": {
+    "x": 24,
+    "y": -2,
+    "width": 165.609375,
+    "height": 63,
+    "top": -2,
+    "right": 189.609375,
+    "bottom": 61,
+    "left": 24
+  },
+  "scrollY": 200,
+  "innerWidth": 390,
+  "innerHeight": 900,
+  "dpr": 1,
+  "focusVisible": true,
+  "outline": "rgb(0, 95, 204) auto 1px",
+  "outlineOffset": "1px",
+  "outlineStyle": "auto",
+  "outlineWidth": "1px",
+  "boxShadow": "none",
+  "points": [
+    {
+      "x": 40.5609375,
+      "y": 4.300000000000001,
+      "visible": false,
+      "top": "<summary>On this page <span>Introduction</span></summary>"
+    },
+    {
+      "x": 40.5609375,
+      "y": 16.9,
+      "visible": false,
+      "top": "<summary>On this page <span>Introduction</span></summary>"
+    },
+    {
+      "x": 40.5609375,
+      "y": 29.5,
+      "visible": false,
+      "top": "<summary>On this page <span>Introduction</span></summary>"
+    },
+    {
+      "x": 40.5609375,
+      "y": 42.099999999999994,
+      "visible": false,
+      "top": "<a href=\"#button-installation\">Installation</a>"
+    },
+    {
+      "x": 40.5609375,
+      "y": 54.7,
+      "visible": false,
+      "top": "<a href=\"#button-installation\">Installation</a>"
+    },
+    {
+      "x": 73.6828125,
+      "y": 4.300000000000001,
+      "visible": false,
+      "top": "<summary>On this page <span>Introduction</span></summary>"
+    },
+    {
+      "x": 73.6828125,
+      "y": 16.9,
+      "visible": false,
+      "top": "<summary>On this page <span>Introduction</span></summary>"
+    },
+    {
+      "x": 73.6828125,
+      "y": 29.5,
+      "visible": false,
+      "top": "<summary>On this page <span>Introduction</span></summary>"
+    },
+    {
+      "x": 73.6828125,
+      "y": 42.099999999999994,
+      "visible": false,
+      "top": "<a href=\"#button-installation\">Installation</a>"
+    },
+    {
+      "x": 73.6828125,
+      "y": 54.7,
+      "visible": false,
+      "top": "<a href=\"#button-installation\">Installation</a>"
+    },
+    {
+      "x": 106.8046875,
+      "y": 4.300000000000001,
+      "visible": false,
+      "top": "<summary>On this page <span>Introduction</span></summary>"
+    },
+    {
+      "x": 106.8046875,
+      "y": 16.9,
+      "visible": false,
+      "top": "<summary>On this page <span>Introduction</span></summary>"
+    },
+    {
+      "x": 106.8046875,
+      "y": 29.5,
+      "visible": false,
+      "top": "<summary>On this page <span>Introduction</span></summary>"
+    },
+    {
+      "x": 106.8046875,
+      "y": 42.099999999999994,
+      "visible": false,
+      "top": "<a href=\"#button-installation\">Installation</a>"
+    },
+    {
+      "x": 106.8046875,
+      "y": 54.7,
+      "visible": false,
+      "top": "<a href=\"#button-installation\">Installation</a>"
+    },
+    {
+      "x": 139.9265625,
+      "y": 4.300000000000001,
+      "visible": false,
+      "top": "<summary>On this page <span>Introduction</span></summary>"
+    },
+    {
+      "x": 139.9265625,
+      "y": 16.9,
+      "visible": false,
+      "top": "<summary>On this page <span>Introduction</span></summary>"
+    },
+    {
+      "x": 139.9265625,
+      "y": 29.5,
+      "visible": false,
+      "top": "<summary>On this page <span>Introduction</span></summary>"
+    },
+    {
+      "x": 139.9265625,
+      "y": 42.099999999999994,
+      "visible": false,
+      "top": "<a href=\"#button-installation\">Installation</a>"
+    },
+    {
+      "x": 139.9265625,
+      "y": 54.7,
+      "visible": false,
+      "top": "<a href=\"#button-installation\">Installation</a>"
+    },
+    {
+      "x": 173.0484375,
+      "y": 4.300000000000001,
+      "visible": false,
+      "top": "<summary>On this page <span>Introduction</span></summary>"
+    },
+    {
+      "x": 173.0484375,
+      "y": 16.9,
+      "visible": false,
+      "top": "<span>Introduction</span>"
+    },
+    {
+      "x": 173.0484375,
+      "y": 29.5,
+      "visible": false,
+      "top": "<span>Introduction</span>"
+    },
+    {
+      "x": 173.0484375,
+      "y": 42.099999999999994,
+      "visible": false,
+      "top": "<a href=\"#button-installation\">Installation</a>"
+    },
+    {
+      "x": 173.0484375,
+      "y": 54.7,
+      "visible": false,
+      "top": "<a href=\"#button-installation\">Installation</a>"
+    }
+  ],
+  "visiblePoints": 0,
+  "tree": "- link \"Button\":\n  - /url: \"#button-introduction\""
+}

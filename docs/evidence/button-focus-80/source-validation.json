@@ -1,0 +1,13 @@
+{
+  "time": "2026-12-09T02:19:13.200155+00:00",
+  "head": "3af9c00df1e9e8244614ea4b539bc41aebabbfd3",
+  "base": "3af9c00df1e9e8244614ea4b539bc41aebabbfd3",
+  "branch": "fix/button-accessibility-audit",
+  "testedCodeManifestMatches": true,
+  "workingTreeIdentity": "48bd4c547929917253410d49742435aec7ee3ba7c436d3920132191113649925",
+  "noStagedFiles": true,
+  "trackedWhitespaceCheck": "passed",
+  "untrackedWhitespaceCheck": "passed, no exemptions",
+  "newFilesChecked": 1134,
+  "note": "git diff --no-index --check may return 1 for a difference; every checked output is empty and every status is 0 or 1. No whitespace-error output is waived. This JSON metadata is written with clean whitespace after the checks. No source/test changes follow the candidate checks."
+}

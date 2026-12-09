@@ -1,0 +1,26 @@
+import assert from 'node:assert/strict';
+import { chromium } from '/Users/mattbiehl/Documents/Mappings/yads-component-worktrees/button-accessibility-audit/node_modules/playwright-core/index.mjs';
+import { serveInputArtifact } from '/Users/mattbiehl/Documents/Mappings/yads-component-worktrees/button-accessibility-audit/tests/helpers/input-static-server.mjs';
+import { recordButtonFocus } from '/Users/mattbiehl/Documents/Mappings/yads-component-worktrees/button-accessibility-audit/tests/helpers/button-focus.mjs';
+import { captureButtonLayout } from '/Users/mattbiehl/Documents/Mappings/yads-component-worktrees/button-accessibility-audit/tests/helpers/button-layout.mjs';
+import { mkdir, writeFile } from 'node:fs/promises';
+const output='/tmp/yads-a11y-ticket-80/reveal-probe';
+await mkdir(output,{recursive:true});
+const site=await serveInputArtifact('out');let browser;
+try {
+ browser=await chromium.launch({channel:'chrome'});
+ const page=await browser.newPage({viewport:{width:390,height:900},reducedMotion:'reduce'});
+ await page.goto(`${site.url}/button/`);await page.evaluate(()=>document.fonts.ready);
+ await page.getByRole('button',{name:'Toggle theme',exact:true}).click();await page.getByRole('menuitem',{name:'Light',exact:true}).click();await page.reload();
+ for(let n=0;n<20;n++){await page.keyboard.press('Tab');if(await page.locator(':focus').count()&&await page.locator(':focus').evaluate(e=>e.tagName==='SUMMARY'))break;}
+ assert.equal(await page.locator(':focus').evaluate(e=>e.tagName),'SUMMARY');
+ await page.keyboard.press('Enter');
+ for(let n=0;n<18;n++)await page.keyboard.press('Tab');
+ assert.match(await page.locator(':focus').ariaSnapshot(),/link "Button"/);
+ const results=[];
+ async function record(key){const focus=await recordButtonFocus(page,output,`step-${results.length}`);const open=await page.getByRole('navigation',{name:'Page sections',exact:true}).locator('details').getAttribute('open');const popup=await page.getByRole('navigation',{name:'Page sections',exact:true}).locator('ol').boundingBox();results.push({key,open:open!==null,popup,...focus});await captureButtonLayout(page,`${output}/step-${results.length-1}.png`);}
+ await record('Tab exit');
+ for(const key of ['Escape','ArrowUp','ArrowUp','ArrowDown','ArrowDown','ArrowDown','ArrowDown','ArrowDown','ArrowDown','ArrowDown','ArrowDown','PageDown','Home','PageUp']){await page.keyboard.press(key);await page.waitForTimeout(150);await record(key);}
+ await writeFile(`${output}/results.json`,JSON.stringify({chrome:browser.version(),theme:'Light',width:390,productSource:'All src/ files match fixed starting HEAD; candidate tests/helpers are observers only',results},null,2)+'\n');
+ console.log(results.map(r=>({key:r.key,scrollY:r.scrollY,visiblePoints:r.visiblePoints,focus:r.tree,open:r.open})));
+}finally{await browser?.close();await site.close();}

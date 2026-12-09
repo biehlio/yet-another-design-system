@@ -1,0 +1,175 @@
+{
+  "html": "<a href=\"#main-content\" class=\"sr-only z-50 bg-background p-3 focus:not-sr-only focus:absolute focus:left-4 focus:top-4\">Skip to content</a>",
+  "box": {
+    "x": 16,
+    "y": 16,
+    "width": 144,
+    "height": 24,
+    "top": 16,
+    "right": 160,
+    "bottom": 40,
+    "left": 16
+  },
+  "scrollY": 0,
+  "innerWidth": 390,
+  "innerHeight": 900,
+  "dpr": 1,
+  "focusVisible": true,
+  "outline": "rgb(0, 95, 204) auto 1px",
+  "outlineOffset": "1px",
+  "boxShadow": "none",
+  "points": [
+    {
+      "x": 30.4,
+      "y": 18.4,
+      "visible": true,
+      "top": "<a href=\"#main-content\" class=\"sr-only z-50 bg-background p-3 focus:not-sr-only focus:absolute focus:left-4 focus:top-4\">Skip to content</a>"
+    },
+    {
+      "x": 30.4,
+      "y": 23.2,
+      "visible": true,
+      "top": "<a href=\"#main-content\" class=\"sr-only z-50 bg-background p-3 focus:not-sr-only focus:absolute focus:left-4 focus:top-4\">Skip to content</a>"
+    },
+    {
+      "x": 30.4,
+      "y": 28,
+      "visible": true,
+      "top": "<a href=\"#main-content\" class=\"sr-only z-50 bg-background p-3 focus:not-sr-only focus:absolute focus:left-4 focus:top-4\">Skip to content</a>"
+    },
+    {
+      "x": 30.4,
+      "y": 32.8,
+      "visible": true,
+      "top": "<a href=\"#main-content\" class=\"sr-only z-50 bg-background p-3 focus:not-sr-only focus:absolute focus:left-4 focus:top-4\">Skip to content</a>"
+    },
+    {
+      "x": 30.4,
+      "y": 37.6,
+      "visible": true,
+      "top": "<a href=\"#main-content\" class=\"sr-only z-50 bg-background p-3 focus:not-sr-only focus:absolute focus:left-4 focus:top-4\">Skip to content</a>"
+    },
+    {
+      "x": 59.199999999999996,
+      "y": 18.4,
+      "visible": true,
+      "top": "<a href=\"#main-content\" class=\"sr-only z-50 bg-background p-3 focus:not-sr-only focus:absolute focus:left-4 focus:top-4\">Skip to content</a>"
+    },
+    {
+      "x": 59.199999999999996,
+      "y": 23.2,
+      "visible": true,
+      "top": "<a href=\"#main-content\" class=\"sr-only z-50 bg-background p-3 focus:not-sr-only focus:absolute focus:left-4 focus:top-4\">Skip to content</a>"
+    },
+    {
+      "x": 59.199999999999996,
+      "y": 28,
+      "visible": true,
+      "top": "<a href=\"#main-content\" class=\"sr-only z-50 bg-background p-3 focus:not-sr-only focus:absolute focus:left-4 focus:top-4\">Skip to content</a>"
+    },
+    {
+      "x": 59.199999999999996,
+      "y": 32.8,
+      "visible": true,
+      "top": "<a href=\"#main-content\" class=\"sr-only z-50 bg-background p-3 focus:not-sr-only focus:absolute focus:left-4 focus:top-4\">Skip to content</a>"
+    },
+    {
+      "x": 59.199999999999996,
+      "y": 37.6,
+      "visible": true,
+      "top": "<a href=\"#main-content\" class=\"sr-only z-50 bg-background p-3 focus:not-sr-only focus:absolute focus:left-4 focus:top-4\">Skip to content</a>"
+    },
+    {
+      "x": 88,
+      "y": 18.4,
+      "visible": true,
+      "top": "<a href=\"#main-content\" class=\"sr-only z-50 bg-background p-3 focus:not-sr-only focus:absolute focus:left-4 focus:top-4\">Skip to content</a>"
+    },
+    {
+      "x": 88,
+      "y": 23.2,
+      "visible": true,
+      "top": "<a href=\"#main-content\" class=\"sr-only z-50 bg-background p-3 focus:not-sr-only focus:absolute focus:left-4 focus:top-4\">Skip to content</a>"
+    },
+    {
+      "x": 88,
+      "y": 28,
+      "visible": true,
+      "top": "<a href=\"#main-content\" class=\"sr-only z-50 bg-background p-3 focus:not-sr-only focus:absolute focus:left-4 focus:top-4\">Skip to content</a>"
+    },
+    {
+      "x": 88,
+      "y": 32.8,
+      "visible": true,
+      "top": "<a href=\"#main-content\" class=\"sr-only z-50 bg-background p-3 focus:not-sr-only focus:absolute focus:left-4 focus:top-4\">Skip to content</a>"
+    },
+    {
+      "x": 88,
+      "y": 37.6,
+      "visible": true,
+      "top": "<a href=\"#main-content\" class=\"sr-only z-50 bg-background p-3 focus:not-sr-only focus:absolute focus:left-4 focus:top-4\">Skip to content</a>"
+    },
+    {
+      "x": 116.8,
+      "y": 18.4,
+      "visible": true,
+      "top": "<a href=\"#main-content\" class=\"sr-only z-50 bg-background p-3 focus:not-sr-only focus:absolute focus:left-4 focus:top-4\">Skip to content</a>"
+    },
+    {
+      "x": 116.8,
+      "y": 23.2,
+      "visible": true,
+      "top": "<a href=\"#main-content\" class=\"sr-only z-50 bg-background p-3 focus:not-sr-only focus:absolute focus:left-4 focus:top-4\">Skip to content</a>"
+    },
+    {
+      "x": 116.8,
+      "y": 28,
+      "visible": true,
+      "top": "<a href=\"#main-content\" class=\"sr-only z-50 bg-background p-3 focus:not-sr-only focus:absolute focus:left-4 focus:top-4\">Skip to content</a>"
+    },
+    {
+      "x": 116.8,
+      "y": 32.8,
+      "visible": true,
+      "top": "<a href=\"#main-content\" class=\"sr-only z-50 bg-background p-3 focus:not-sr-only focus:absolute focus:left-4 focus:top-4\">Skip to content</a>"
+    },
+    {
+      "x": 116.8,
+      "y": 37.6,
+      "visible": true,
+      "top": "<a href=\"#main-content\" class=\"sr-only z-50 bg-background p-3 focus:not-sr-only focus:absolute focus:left-4 focus:top-4\">Skip to content</a>"
+    },
+    {
+      "x": 145.6,
+      "y": 18.4,
+      "visible": true,
+      "top": "<a href=\"#main-content\" class=\"sr-only z-50 bg-background p-3 focus:not-sr-only focus:absolute focus:left-4 focus:top-4\">Skip to content</a>"
+    },
+    {
+      "x": 145.6,
+      "y": 23.2,
+      "visible": true,
+      "top": "<a href=\"#main-content\" class=\"sr-only z-50 bg-background p-3 focus:not-sr-only focus:absolute focus:left-4 focus:top-4\">Skip to content</a>"
+    },
+    {
+      "x": 145.6,
+      "y": 28,
+      "visible": true,
+      "top": "<a href=\"#main-content\" class=\"sr-only z-50 bg-background p-3 focus:not-sr-only focus:absolute focus:left-4 focus:top-4\">Skip to content</a>"
+    },
+    {
+      "x": 145.6,
+      "y": 32.8,
+      "visible": true,
+      "top": "<a href=\"#main-content\" class=\"sr-only z-50 bg-background p-3 focus:not-sr-only focus:absolute focus:left-4 focus:top-4\">Skip to content</a>"
+    },
+    {
+      "x": 145.6,
+      "y": 37.6,
+      "visible": true,
+      "top": "<a href=\"#main-content\" class=\"sr-only z-50 bg-background p-3 focus:not-sr-only focus:absolute focus:left-4 focus:top-4\">Skip to content</a>"
+    }
+  ],
+  "visiblePoints": 25,
+  "tree": "- link \"Skip to content\":\n  - /url: \"#main-content\""
+}

@@ -1,0 +1,43 @@
+Fixed baseline: 3af9c00df1e9e8244614ea4b539bc41aebabbfd3
+Baseline project contents: standards/baseline-project.json
+AGENTS.md
+CONTEXT.md (documentation parity is coverage/usability, not visual/API equivalence or accessibility acceptance)
+docs/agents/domain.md
+docs/agents/issue-tracker.md
+docs/agents/triage-labels.md
+README.md (verification and revision-pin limitations)
+docs/button-documentation.md
+docs/button-parity-verification.md
+docs/cloudflare-release.md (local versus published delivery; no uncommitted changes mislabeled clean HEAD)
+.prettierrc
+eslint.config.mjs
+tsconfig.json (strict TypeScript)
+No docs/adr/ directory.
+
+Skill contents: standards/skills.json
+implement/SKILL.md
+tdd/SKILL.md
+tdd/tests.md
+tdd/mocking.md
+accessibility/SKILL.md
+accessibility/references/WCAG.md
+code-review/SKILL.md
+design-taste-frontend/SKILL.md (existing UI correction only; no redesign)
+User serial/no-spawn/no-commit/no-closure instructions override skill defaults.
+No available LSP provider/tool; TypeScript AST/source inspection plus strict typecheck used (source-discovery.json).
+
+Primary W3C sources, retained in standards/*.json with URL/content/hash:
+https://www.w3.org/WAI/WCAG22/Understanding/focus-not-obscured-minimum.html
+https://www.w3.org/WAI/WCAG22/Understanding/focus-visible.html
+https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html
+https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html
+2.4.11 Note 2 and non-persistent versus persistent disclosures must be considered; observed occlusion is not an unconditional normative failure claim.
+
+Accepted #79 zoom/spacing procedures and retained primary sources:
+docs/button-layout-accessibility.md
+docs/evidence/button-layout-79/chromium-settings-private.idl.txt
+docs/evidence/button-layout-79/reflow.txt
+docs/evidence/button-layout-79/committed-final/README.md
+https://www.w3.org/WAI/WCAG22/Understanding/resize-text.html
+https://www.w3.org/WAI/WCAG22/Understanding/reflow.html
+https://www.w3.org/WAI/WCAG22/Understanding/text-spacing.html

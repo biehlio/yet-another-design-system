@@ -1,0 +1,151 @@
+{
+  "html": "<a href=\"#button-icon-only\">Icon only</a>",
+  "section": "button",
+  "box": {
+    "x": 33,
+    "y": 362,
+    "width": 324,
+    "height": 34,
+    "top": 362,
+    "right": 357,
+    "bottom": 396,
+    "left": 33
+  },
+  "scrollY": 0,
+  "innerWidth": 390,
+  "innerHeight": 900,
+  "dpr": 1,
+  "focusVisible": true,
+  "outline": "rgb(18, 18, 18) solid 2px",
+  "outlineOffset": "3px",
+  "boxShadow": "none",
+  "points": [
+    {
+      "x": 65.4,
+      "y": 365.4,
+      "visible": true
+    },
+    {
+      "x": 65.4,
+      "y": 372.2,
+      "visible": true
+    },
+    {
+      "x": 65.4,
+      "y": 379,
+      "visible": true
+    },
+    {
+      "x": 65.4,
+      "y": 385.8,
+      "visible": true
+    },
+    {
+      "x": 65.4,
+      "y": 392.6,
+      "visible": true
+    },
+    {
+      "x": 130.2,
+      "y": 365.4,
+      "visible": true
+    },
+    {
+      "x": 130.2,
+      "y": 372.2,
+      "visible": true
+    },
+    {
+      "x": 130.2,
+      "y": 379,
+      "visible": true
+    },
+    {
+      "x": 130.2,
+      "y": 385.8,
+      "visible": true
+    },
+    {
+      "x": 130.2,
+      "y": 392.6,
+      "visible": true
+    },
+    {
+      "x": 195,
+      "y": 365.4,
+      "visible": true
+    },
+    {
+      "x": 195,
+      "y": 372.2,
+      "visible": true
+    },
+    {
+      "x": 195,
+      "y": 379,
+      "visible": true
+    },
+    {
+      "x": 195,
+      "y": 385.8,
+      "visible": true
+    },
+    {
+      "x": 195,
+      "y": 392.6,
+      "visible": true
+    },
+    {
+      "x": 259.79999999999995,
+      "y": 365.4,
+      "visible": true
+    },
+    {
+      "x": 259.79999999999995,
+      "y": 372.2,
+      "visible": true
+    },
+    {
+      "x": 259.79999999999995,
+      "y": 379,
+      "visible": true
+    },
+    {
+      "x": 259.79999999999995,
+      "y": 385.8,
+      "visible": true
+    },
+    {
+      "x": 259.79999999999995,
+      "y": 392.6,
+      "visible": true
+    },
+    {
+      "x": 324.6,
+      "y": 365.4,
+      "visible": true
+    },
+    {
+      "x": 324.6,
+      "y": 372.2,
+      "visible": true
+    },
+    {
+      "x": 324.6,
+      "y": 379,
+      "visible": true
+    },
+    {
+      "x": 324.6,
+      "y": 385.8,
+      "visible": true
+    },
+    {
+      "x": 324.6,
+      "y": 392.6,
+      "visible": true
+    }
+  ],
+  "visiblePoints": 25,
+  "tree": "- link \"Icon only\":\n  - /url: \"#button-icon-only\""
+}
