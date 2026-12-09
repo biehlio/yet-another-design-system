@@ -1,0 +1,21 @@
+{
+  "chrome": "158.0.8127.108",
+  "axe": {
+    "name": "axe-core",
+    "version": "4.14.1"
+  },
+  "theme": "dark",
+  "width": 1440,
+  "state": "changed",
+  "tags": [
+    "wcag2a",
+    "wcag2aa",
+    "wcag21a",
+    "wcag21aa",
+    "wcag22aa"
+  ],
+  "violations": [],
+  "incomplete": [],
+  "outcomes": [],
+  "unresolved": []
+}

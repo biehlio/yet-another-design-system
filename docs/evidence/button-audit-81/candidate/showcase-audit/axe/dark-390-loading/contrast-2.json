@@ -1,0 +1,156 @@
+{
+  "text": "\"default\" | \"sm\" | \"lg\" | \"icon\" | null",
+  "foreground": [
+    238,
+    238,
+    226,
+    255
+  ],
+  "background": [
+    24,
+    25,
+    22,
+    255
+  ],
+  "outline": [
+    238,
+    238,
+    226,
+    255
+  ],
+  "border": [
+    85,
+    91,
+    72,
+    255
+  ],
+  "layers": [
+    {
+      "tag": "HTML",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "BODY",
+      "background": "rgb(24, 25, 22)"
+    },
+    {
+      "tag": "DIV",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "MAIN",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "SECTION",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "DIV",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "SECTION",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "DIV",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "TABLE",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "TBODY",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "TR",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "TD",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "CODE",
+      "background": "rgba(0, 0, 0, 0)"
+    }
+  ],
+  "outside": [
+    24,
+    25,
+    22,
+    255
+  ],
+  "fontSize": 12,
+  "fontWeight": 400,
+  "outlineWidth": "3px",
+  "outlineOffset": "0px",
+  "focusVisible": false,
+  "box": {
+    "x": 40.03125,
+    "y": 199.6875,
+    "width": 180.625,
+    "height": 35,
+    "top": 199.6875,
+    "right": 220.65625,
+    "bottom": 234.6875,
+    "left": 40.03125
+  },
+  "ratio": 15.101980392286523,
+  "required": 4.5,
+  "fragment": {
+    "box": {
+      "x": 40.03125,
+      "y": 199.6875,
+      "width": 43.359375,
+      "height": 14,
+      "top": 199.6875,
+      "right": 83.390625,
+      "bottom": 213.6875,
+      "left": 40.03125
+    },
+    "visible": true,
+    "top": "<code>\"default\" | \"sm\" | \"lg\" | \"icon\" | null</code>",
+    "scrollY": 13582
+  },
+  "screenshot": "contrast-2.png",
+  "raster": {
+    "scale": 1,
+    "fragment": {
+      "x": 40.03125,
+      "y": 199.6875,
+      "width": 43.359375,
+      "height": 14,
+      "top": 199.6875,
+      "right": 83.390625,
+      "bottom": 213.6875,
+      "left": 40.03125
+    },
+    "foregroundDifference": 0,
+    "backgroundDifference": 0,
+    "foregroundPixel": {
+      "x": 52,
+      "y": 205,
+      "pixel": [
+        238,
+        238,
+        226,
+        255
+      ]
+    },
+    "backgroundPixel": {
+      "x": 41,
+      "y": 200,
+      "pixel": [
+        24,
+        25,
+        22,
+        255
+      ]
+    },
+    "outlineSamples": []
+  }
+}

@@ -1,0 +1,3965 @@
+[
+  {
+    "prop": "variant",
+    "column": 2,
+    "text": "\"default\" | \"secondary\" | \"outline\" | \"ghost\" | \"link\" | \"destructive\" | null",
+    "foreground": [
+      238,
+      238,
+      226,
+      255
+    ],
+    "background": [
+      24,
+      25,
+      22,
+      255
+    ],
+    "outline": [
+      238,
+      238,
+      226,
+      255
+    ],
+    "border": [
+      85,
+      91,
+      72,
+      255
+    ],
+    "layers": [
+      {
+        "tag": "HTML",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "BODY",
+        "background": "rgb(24, 25, 22)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "MAIN",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "TABLE",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "TBODY",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "TR",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "TD",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "CODE",
+        "background": "rgba(0, 0, 0, 0)"
+      }
+    ],
+    "outside": [
+      24,
+      25,
+      22,
+      255
+    ],
+    "fontSize": 12,
+    "fontWeight": 400,
+    "outlineWidth": "3px",
+    "outlineOffset": "0px",
+    "focusVisible": false,
+    "box": {
+      "x": 40.03125,
+      "y": 199.625,
+      "width": 202.296875,
+      "height": 56,
+      "top": 199.625,
+      "right": 242.328125,
+      "bottom": 255.625,
+      "left": 40.03125
+    },
+    "ratio": 15.101980392286523,
+    "required": 4.5,
+    "fragment": {
+      "box": {
+        "x": 40.03125,
+        "y": 199.625,
+        "width": 43.359375,
+        "height": 14,
+        "top": 199.625,
+        "right": 83.390625,
+        "bottom": 213.625,
+        "left": 40.03125
+      },
+      "visible": true,
+      "top": "<code>\"default\" | \"secondary\" | \"outline\" | \"ghost\" | \"link\" | \"destructive\" | null</code>",
+      "scrollY": 14861
+    },
+    "screenshot": "api-variant-2.png",
+    "raster": {
+      "scale": 1,
+      "fragment": {
+        "x": 40.03125,
+        "y": 199.625,
+        "width": 43.359375,
+        "height": 14,
+        "top": 199.625,
+        "right": 83.390625,
+        "bottom": 213.625,
+        "left": 40.03125
+      },
+      "foregroundDifference": 0,
+      "backgroundDifference": 0,
+      "foregroundPixel": {
+        "x": 52,
+        "y": 205,
+        "pixel": [
+          238,
+          238,
+          226,
+          255
+        ]
+      },
+      "backgroundPixel": {
+        "x": 41,
+        "y": 200,
+        "pixel": [
+          24,
+          25,
+          22,
+          255
+        ]
+      },
+      "outlineSamples": []
+    },
+    "scan": "initial",
+    "axeTargets": [
+      "tr:nth-child(1) > td:nth-child(2) > code"
+    ],
+    "outcome": "pass"
+  },
+  {
+    "prop": "variant",
+    "column": 3,
+    "text": "\"default\"",
+    "foreground": [
+      238,
+      238,
+      226,
+      255
+    ],
+    "background": [
+      24,
+      25,
+      22,
+      255
+    ],
+    "outline": [
+      238,
+      238,
+      226,
+      255
+    ],
+    "border": [
+      85,
+      91,
+      72,
+      255
+    ],
+    "layers": [
+      {
+        "tag": "HTML",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "BODY",
+        "background": "rgb(24, 25, 22)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "MAIN",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "TABLE",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "TBODY",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "TR",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "TD",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "CODE",
+        "background": "rgba(0, 0, 0, 0)"
+      }
+    ],
+    "outside": [
+      24,
+      25,
+      22,
+      255
+    ],
+    "fontSize": 12,
+    "fontWeight": 400,
+    "outlineWidth": "3px",
+    "outlineOffset": "0px",
+    "focusVisible": false,
+    "box": {
+      "x": 39.515625,
+      "y": 199.625,
+      "width": 65.03125,
+      "height": 14,
+      "top": 199.625,
+      "right": 104.546875,
+      "bottom": 213.625,
+      "left": 39.515625
+    },
+    "ratio": 15.101980392286523,
+    "required": 4.5,
+    "fragment": {
+      "box": {
+        "x": 39.515625,
+        "y": 199.625,
+        "width": 43.359375,
+        "height": 14,
+        "top": 199.625,
+        "right": 82.875,
+        "bottom": 213.625,
+        "left": 39.515625
+      },
+      "visible": true,
+      "top": "<code>\"default\"</code>",
+      "scrollY": 14861
+    },
+    "screenshot": "api-variant-3.png",
+    "raster": {
+      "scale": 1,
+      "fragment": {
+        "x": 39.515625,
+        "y": 199.625,
+        "width": 43.359375,
+        "height": 14,
+        "top": 199.625,
+        "right": 82.875,
+        "bottom": 213.625,
+        "left": 39.515625
+      },
+      "foregroundDifference": 0,
+      "backgroundDifference": 0,
+      "foregroundPixel": {
+        "x": 44,
+        "y": 202,
+        "pixel": [
+          238,
+          238,
+          226,
+          255
+        ]
+      },
+      "backgroundPixel": {
+        "x": 40,
+        "y": 200,
+        "pixel": [
+          24,
+          25,
+          22,
+          255
+        ]
+      },
+      "outlineSamples": []
+    },
+    "scan": "initial",
+    "axeTargets": [
+      "tr:nth-child(1) > td:nth-child(3) > code"
+    ],
+    "outcome": "pass"
+  },
+  {
+    "prop": "variant",
+    "column": 4,
+    "text": "Visual hierarchy. Both the playground and component start with default.",
+    "foreground": [
+      238,
+      238,
+      226,
+      255
+    ],
+    "background": [
+      24,
+      25,
+      22,
+      255
+    ],
+    "outline": [
+      238,
+      238,
+      226,
+      255
+    ],
+    "border": [
+      85,
+      91,
+      72,
+      255
+    ],
+    "layers": [
+      {
+        "tag": "HTML",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "BODY",
+        "background": "rgb(24, 25, 22)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "MAIN",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "TABLE",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "TBODY",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "TR",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "TD",
+        "background": "rgba(0, 0, 0, 0)"
+      }
+    ],
+    "outside": [
+      24,
+      25,
+      22,
+      255
+    ],
+    "fontSize": 12,
+    "fontWeight": 400,
+    "outlineWidth": "3px",
+    "outlineOffset": "0px",
+    "focusVisible": false,
+    "box": {
+      "x": 105.546875,
+      "y": 185.625,
+      "width": 189.453125,
+      "height": 108.5,
+      "top": 185.625,
+      "right": 295,
+      "bottom": 294.125,
+      "left": 105.546875
+    },
+    "ratio": 15.101980392286523,
+    "required": 4.5,
+    "fragment": {
+      "box": {
+        "x": 117.546875,
+        "y": 199.625,
+        "width": 43.203125,
+        "height": 16,
+        "top": 199.625,
+        "right": 160.75,
+        "bottom": 215.625,
+        "left": 117.546875
+      },
+      "visible": true,
+      "top": "<td>Visual hierarchy. Both the playground and component start with default.</td>",
+      "scrollY": 14860
+    },
+    "screenshot": "api-variant-4.png",
+    "raster": {
+      "scale": 1,
+      "fragment": {
+        "x": 117.546875,
+        "y": 199.625,
+        "width": 43.203125,
+        "height": 16,
+        "top": 199.625,
+        "right": 160.75,
+        "bottom": 215.625,
+        "left": 117.546875
+      },
+      "foregroundDifference": 0,
+      "backgroundDifference": 0,
+      "foregroundPixel": {
+        "x": 156,
+        "y": 203,
+        "pixel": [
+          238,
+          238,
+          226,
+          255
+        ]
+      },
+      "backgroundPixel": {
+        "x": 118,
+        "y": 200,
+        "pixel": [
+          24,
+          25,
+          22,
+          255
+        ]
+      },
+      "outlineSamples": []
+    },
+    "scan": "initial",
+    "axeTargets": [
+      "tr:nth-child(1) > td:nth-child(4)"
+    ],
+    "outcome": "pass"
+  },
+  {
+    "prop": "size",
+    "column": 3,
+    "text": "\"default\"",
+    "foreground": [
+      238,
+      238,
+      226,
+      255
+    ],
+    "background": [
+      24,
+      25,
+      22,
+      255
+    ],
+    "outline": [
+      238,
+      238,
+      226,
+      255
+    ],
+    "border": [
+      85,
+      91,
+      72,
+      255
+    ],
+    "layers": [
+      {
+        "tag": "HTML",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "BODY",
+        "background": "rgb(24, 25, 22)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "MAIN",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "TABLE",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "TBODY",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "TR",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "TD",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "CODE",
+        "background": "rgba(0, 0, 0, 0)"
+      }
+    ],
+    "outside": [
+      24,
+      25,
+      22,
+      255
+    ],
+    "fontSize": 12,
+    "fontWeight": 400,
+    "outlineWidth": "3px",
+    "outlineOffset": "0px",
+    "focusVisible": false,
+    "box": {
+      "x": 39.515625,
+      "y": 199.625,
+      "width": 65.03125,
+      "height": 14,
+      "top": 199.625,
+      "right": 104.546875,
+      "bottom": 213.625,
+      "left": 39.515625
+    },
+    "ratio": 15.101980392286523,
+    "required": 4.5,
+    "fragment": {
+      "box": {
+        "x": 39.515625,
+        "y": 199.625,
+        "width": 43.359375,
+        "height": 14,
+        "top": 199.625,
+        "right": 82.875,
+        "bottom": 213.625,
+        "left": 39.515625
+      },
+      "visible": true,
+      "top": "<code>\"default\"</code>",
+      "scrollY": 14970
+    },
+    "screenshot": "api-size-3.png",
+    "raster": {
+      "scale": 1,
+      "fragment": {
+        "x": 39.515625,
+        "y": 199.625,
+        "width": 43.359375,
+        "height": 14,
+        "top": 199.625,
+        "right": 82.875,
+        "bottom": 213.625,
+        "left": 39.515625
+      },
+      "foregroundDifference": 0,
+      "backgroundDifference": 0,
+      "foregroundPixel": {
+        "x": 44,
+        "y": 202,
+        "pixel": [
+          238,
+          238,
+          226,
+          255
+        ]
+      },
+      "backgroundPixel": {
+        "x": 40,
+        "y": 200,
+        "pixel": [
+          24,
+          25,
+          22,
+          255
+        ]
+      },
+      "outlineSamples": []
+    },
+    "scan": "initial",
+    "axeTargets": [
+      "tr:nth-child(2) > td:nth-child(3) > code"
+    ],
+    "outcome": "pass"
+  },
+  {
+    "prop": "size",
+    "column": 4,
+    "text": "Height and padding; icon is square and needs an accessible name.",
+    "foreground": [
+      238,
+      238,
+      226,
+      255
+    ],
+    "background": [
+      24,
+      25,
+      22,
+      255
+    ],
+    "outline": [
+      238,
+      238,
+      226,
+      255
+    ],
+    "border": [
+      85,
+      91,
+      72,
+      255
+    ],
+    "layers": [
+      {
+        "tag": "HTML",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "BODY",
+        "background": "rgb(24, 25, 22)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "MAIN",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "TABLE",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "TBODY",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "TR",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "TD",
+        "background": "rgba(0, 0, 0, 0)"
+      }
+    ],
+    "outside": [
+      24,
+      25,
+      22,
+      255
+    ],
+    "fontSize": 12,
+    "fontWeight": 400,
+    "outlineWidth": "3px",
+    "outlineOffset": "0px",
+    "focusVisible": false,
+    "box": {
+      "x": 105.546875,
+      "y": 185.125,
+      "width": 189.453125,
+      "height": 109,
+      "top": 185.125,
+      "right": 295,
+      "bottom": 294.125,
+      "left": 105.546875
+    },
+    "ratio": 15.101980392286523,
+    "required": 4.5,
+    "fragment": {
+      "box": {
+        "x": 117.546875,
+        "y": 199.625,
+        "width": 43.203125,
+        "height": 16,
+        "top": 199.625,
+        "right": 160.75,
+        "bottom": 215.625,
+        "left": 117.546875
+      },
+      "visible": true,
+      "top": "<td>Height and padding; icon is square and needs an accessible name.</td>",
+      "scrollY": 14969
+    },
+    "screenshot": "api-size-4.png",
+    "raster": {
+      "scale": 1,
+      "fragment": {
+        "x": 117.546875,
+        "y": 199.625,
+        "width": 43.203125,
+        "height": 16,
+        "top": 199.625,
+        "right": 160.75,
+        "bottom": 215.625,
+        "left": 117.546875
+      },
+      "foregroundDifference": 0,
+      "backgroundDifference": 0,
+      "foregroundPixel": {
+        "x": 156,
+        "y": 205,
+        "pixel": [
+          238,
+          238,
+          226,
+          255
+        ]
+      },
+      "backgroundPixel": {
+        "x": 118,
+        "y": 200,
+        "pixel": [
+          24,
+          25,
+          22,
+          255
+        ]
+      },
+      "outlineSamples": []
+    },
+    "scan": "initial",
+    "axeTargets": [
+      "tr:nth-child(2) > td:nth-child(4)"
+    ],
+    "outcome": "pass"
+  },
+  {
+    "prop": "loading",
+    "column": 3,
+    "text": "false",
+    "foreground": [
+      238,
+      238,
+      226,
+      255
+    ],
+    "background": [
+      24,
+      25,
+      22,
+      255
+    ],
+    "outline": [
+      238,
+      238,
+      226,
+      255
+    ],
+    "border": [
+      85,
+      91,
+      72,
+      255
+    ],
+    "layers": [
+      {
+        "tag": "HTML",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "BODY",
+        "background": "rgb(24, 25, 22)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "MAIN",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "TABLE",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "TBODY",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "TR",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "TD",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "CODE",
+        "background": "rgba(0, 0, 0, 0)"
+      }
+    ],
+    "outside": [
+      24,
+      25,
+      22,
+      255
+    ],
+    "fontSize": 12,
+    "fontWeight": 400,
+    "outlineWidth": "3px",
+    "outlineOffset": "0px",
+    "focusVisible": false,
+    "box": {
+      "x": 39.515625,
+      "y": 199.625,
+      "width": 36.125,
+      "height": 14,
+      "top": 199.625,
+      "right": 75.640625,
+      "bottom": 213.625,
+      "left": 39.515625
+    },
+    "ratio": 15.101980392286523,
+    "required": 4.5,
+    "fragment": {
+      "box": {
+        "x": 39.515625,
+        "y": 199.625,
+        "width": 36.125,
+        "height": 14,
+        "top": 199.625,
+        "right": 75.640625,
+        "bottom": 213.625,
+        "left": 39.515625
+      },
+      "visible": true,
+      "top": "<code>false</code>",
+      "scrollY": 15079
+    },
+    "screenshot": "api-loading-3.png",
+    "raster": {
+      "scale": 1,
+      "fragment": {
+        "x": 39.515625,
+        "y": 199.625,
+        "width": 36.125,
+        "height": 14,
+        "top": 199.625,
+        "right": 75.640625,
+        "bottom": 213.625,
+        "left": 39.515625
+      },
+      "foregroundDifference": 5,
+      "backgroundDifference": 0,
+      "foregroundPixel": {
+        "x": 66,
+        "y": 208,
+        "pixel": [
+          233,
+          233,
+          222,
+          255
+        ]
+      },
+      "backgroundPixel": {
+        "x": 40,
+        "y": 200,
+        "pixel": [
+          24,
+          25,
+          22,
+          255
+        ]
+      },
+      "outlineSamples": []
+    },
+    "scan": "initial",
+    "axeTargets": [
+      "tr:nth-child(3) > td:nth-child(3) > code"
+    ],
+    "outcome": "pass"
+  },
+  {
+    "prop": "loading",
+    "column": 4,
+    "text": "Shows a decorative spinner; sets aria-busy and aria-disabled, retains focus, name and layout, and suppresses activation. Keep children stable.",
+    "foreground": [
+      238,
+      238,
+      226,
+      255
+    ],
+    "background": [
+      24,
+      25,
+      22,
+      255
+    ],
+    "outline": [
+      238,
+      238,
+      226,
+      255
+    ],
+    "border": [
+      85,
+      91,
+      72,
+      255
+    ],
+    "layers": [
+      {
+        "tag": "HTML",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "BODY",
+        "background": "rgb(24, 25, 22)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "MAIN",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "TABLE",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "TBODY",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "TR",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "TD",
+        "background": "rgba(0, 0, 0, 0)"
+      }
+    ],
+    "outside": [
+      24,
+      25,
+      22,
+      255
+    ],
+    "fontSize": 12,
+    "fontWeight": 400,
+    "outlineWidth": "3px",
+    "outlineOffset": "0px",
+    "focusVisible": false,
+    "box": {
+      "x": 105.546875,
+      "y": 185.125,
+      "width": 189.453125,
+      "height": 193,
+      "top": 185.125,
+      "right": 295,
+      "bottom": 378.125,
+      "left": 105.546875
+    },
+    "ratio": 15.101980392286523,
+    "required": 4.5,
+    "fragment": {
+      "box": {
+        "x": 117.546875,
+        "y": 199.625,
+        "width": 43.203125,
+        "height": 16,
+        "top": 199.625,
+        "right": 160.75,
+        "bottom": 215.625,
+        "left": 117.546875
+      },
+      "visible": true,
+      "top": "<td>Shows a decorative spinner; sets aria-busy and aria-disabled, retains focus, name and layout, and suppresses activation. Keep children stable.</td>",
+      "scrollY": 15078
+    },
+    "screenshot": "api-loading-4.png",
+    "raster": {
+      "scale": 1,
+      "fragment": {
+        "x": 117.546875,
+        "y": 199.625,
+        "width": 43.203125,
+        "height": 16,
+        "top": 199.625,
+        "right": 160.75,
+        "bottom": 215.625,
+        "left": 117.546875
+      },
+      "foregroundDifference": 4,
+      "backgroundDifference": 0,
+      "foregroundPixel": {
+        "x": 121,
+        "y": 207,
+        "pixel": [
+          234,
+          234,
+          222,
+          255
+        ]
+      },
+      "backgroundPixel": {
+        "x": 118,
+        "y": 200,
+        "pixel": [
+          24,
+          25,
+          22,
+          255
+        ]
+      },
+      "outlineSamples": []
+    },
+    "scan": "initial",
+    "axeTargets": [
+      "tr:nth-child(3) > td:nth-child(4)"
+    ],
+    "outcome": "pass"
+  },
+  {
+    "prop": "asChild",
+    "column": 3,
+    "text": "false",
+    "foreground": [
+      238,
+      238,
+      226,
+      255
+    ],
+    "background": [
+      24,
+      25,
+      22,
+      255
+    ],
+    "outline": [
+      238,
+      238,
+      226,
+      255
+    ],
+    "border": [
+      85,
+      91,
+      72,
+      255
+    ],
+    "layers": [
+      {
+        "tag": "HTML",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "BODY",
+        "background": "rgb(24, 25, 22)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "MAIN",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "TABLE",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "TBODY",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "TR",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "TD",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "CODE",
+        "background": "rgba(0, 0, 0, 0)"
+      }
+    ],
+    "outside": [
+      24,
+      25,
+      22,
+      255
+    ],
+    "fontSize": 12,
+    "fontWeight": 400,
+    "outlineWidth": "3px",
+    "outlineOffset": "0px",
+    "focusVisible": false,
+    "box": {
+      "x": 39.515625,
+      "y": 199.625,
+      "width": 36.125,
+      "height": 14,
+      "top": 199.625,
+      "right": 75.640625,
+      "bottom": 213.625,
+      "left": 39.515625
+    },
+    "ratio": 15.101980392286523,
+    "required": 4.5,
+    "fragment": {
+      "box": {
+        "x": 39.515625,
+        "y": 199.625,
+        "width": 36.125,
+        "height": 14,
+        "top": 199.625,
+        "right": 75.640625,
+        "bottom": 213.625,
+        "left": 39.515625
+      },
+      "visible": true,
+      "top": "<code>false</code>",
+      "scrollY": 15272
+    },
+    "screenshot": "api-asChild-3.png",
+    "raster": {
+      "scale": 1,
+      "fragment": {
+        "x": 39.515625,
+        "y": 199.625,
+        "width": 36.125,
+        "height": 14,
+        "top": 199.625,
+        "right": 75.640625,
+        "bottom": 213.625,
+        "left": 39.515625
+      },
+      "foregroundDifference": 5,
+      "backgroundDifference": 0,
+      "foregroundPixel": {
+        "x": 66,
+        "y": 208,
+        "pixel": [
+          233,
+          233,
+          222,
+          255
+        ]
+      },
+      "backgroundPixel": {
+        "x": 40,
+        "y": 200,
+        "pixel": [
+          24,
+          25,
+          22,
+          255
+        ]
+      },
+      "outlineSamples": []
+    },
+    "scan": "initial",
+    "axeTargets": [
+      "tr:nth-child(4) > td:nth-child(3) > code"
+    ],
+    "outcome": "pass"
+  },
+  {
+    "prop": "asChild",
+    "column": 4,
+    "text": "Uses Radix Slot to merge onto one child rather than render a button. Disabled/loading composition requires one direct <a> child; nested Slot and custom children are unsupported for blocking.",
+    "foreground": [
+      238,
+      238,
+      226,
+      255
+    ],
+    "background": [
+      24,
+      25,
+      22,
+      255
+    ],
+    "outline": [
+      238,
+      238,
+      226,
+      255
+    ],
+    "border": [
+      85,
+      91,
+      72,
+      255
+    ],
+    "layers": [
+      {
+        "tag": "HTML",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "BODY",
+        "background": "rgb(24, 25, 22)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "MAIN",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "TABLE",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "TBODY",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "TR",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "TD",
+        "background": "rgba(0, 0, 0, 0)"
+      }
+    ],
+    "outside": [
+      24,
+      25,
+      22,
+      255
+    ],
+    "fontSize": 12,
+    "fontWeight": 400,
+    "outlineWidth": "3px",
+    "outlineOffset": "0px",
+    "focusVisible": false,
+    "box": {
+      "x": 105.546875,
+      "y": 185.125,
+      "width": 189.453125,
+      "height": 256,
+      "top": 185.125,
+      "right": 295,
+      "bottom": 441.125,
+      "left": 105.546875
+    },
+    "ratio": 15.101980392286523,
+    "required": 4.5,
+    "fragment": {
+      "box": {
+        "x": 117.546875,
+        "y": 199.625,
+        "width": 43.203125,
+        "height": 16,
+        "top": 199.625,
+        "right": 160.75,
+        "bottom": 215.625,
+        "left": 117.546875
+      },
+      "visible": true,
+      "top": "<td>Uses Radix Slot to merge onto one child rather than render a button. Disabled/loading composition requires one direct &lt;a&gt; child; nested Slot and custom children are unsupported for blocking.</td>",
+      "scrollY": 15271
+    },
+    "screenshot": "api-asChild-4.png",
+    "raster": {
+      "scale": 1,
+      "fragment": {
+        "x": 117.546875,
+        "y": 199.625,
+        "width": 43.203125,
+        "height": 16,
+        "top": 199.625,
+        "right": 160.75,
+        "bottom": 215.625,
+        "left": 117.546875
+      },
+      "foregroundDifference": 2,
+      "backgroundDifference": 0,
+      "foregroundPixel": {
+        "x": 155,
+        "y": 203,
+        "pixel": [
+          236,
+          236,
+          224,
+          255
+        ]
+      },
+      "backgroundPixel": {
+        "x": 118,
+        "y": 200,
+        "pixel": [
+          24,
+          25,
+          22,
+          255
+        ]
+      },
+      "outlineSamples": []
+    },
+    "scan": "initial",
+    "axeTargets": [
+      "tr:nth-child(4) > td:nth-child(4)"
+    ],
+    "outcome": "pass"
+  },
+  {
+    "prop": "disabled",
+    "column": 3,
+    "text": "false",
+    "foreground": [
+      238,
+      238,
+      226,
+      255
+    ],
+    "background": [
+      24,
+      25,
+      22,
+      255
+    ],
+    "outline": [
+      238,
+      238,
+      226,
+      255
+    ],
+    "border": [
+      85,
+      91,
+      72,
+      255
+    ],
+    "layers": [
+      {
+        "tag": "HTML",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "BODY",
+        "background": "rgb(24, 25, 22)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "MAIN",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "TABLE",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "TBODY",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "TR",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "TD",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "CODE",
+        "background": "rgba(0, 0, 0, 0)"
+      }
+    ],
+    "outside": [
+      24,
+      25,
+      22,
+      255
+    ],
+    "fontSize": 12,
+    "fontWeight": 400,
+    "outlineWidth": "3px",
+    "outlineOffset": "0px",
+    "focusVisible": false,
+    "box": {
+      "x": 39.515625,
+      "y": 199.625,
+      "width": 36.125,
+      "height": 14,
+      "top": 199.625,
+      "right": 75.640625,
+      "bottom": 213.625,
+      "left": 39.515625
+    },
+    "ratio": 15.101980392286523,
+    "required": 4.5,
+    "fragment": {
+      "box": {
+        "x": 39.515625,
+        "y": 199.625,
+        "width": 36.125,
+        "height": 14,
+        "top": 199.625,
+        "right": 75.640625,
+        "bottom": 213.625,
+        "left": 39.515625
+      },
+      "visible": true,
+      "top": "<code>false</code>",
+      "scrollY": 15528
+    },
+    "screenshot": "api-disabled-3.png",
+    "raster": {
+      "scale": 1,
+      "fragment": {
+        "x": 39.515625,
+        "y": 199.625,
+        "width": 36.125,
+        "height": 14,
+        "top": 199.625,
+        "right": 75.640625,
+        "bottom": 213.625,
+        "left": 39.515625
+      },
+      "foregroundDifference": 5,
+      "backgroundDifference": 0,
+      "foregroundPixel": {
+        "x": 66,
+        "y": 208,
+        "pixel": [
+          233,
+          233,
+          222,
+          255
+        ]
+      },
+      "backgroundPixel": {
+        "x": 40,
+        "y": 200,
+        "pixel": [
+          24,
+          25,
+          22,
+          255
+        ]
+      },
+      "outlineSamples": []
+    },
+    "scan": "initial",
+    "axeTargets": [
+      "tr:nth-child(5) > td:nth-child(3) > code"
+    ],
+    "outcome": "pass"
+  },
+  {
+    "prop": "disabled",
+    "column": 4,
+    "text": "Native disabled on buttons. Direct anchors omit href, expose aria-disabled and use tabIndex=-1; disabled wins over loading for tab order.",
+    "foreground": [
+      238,
+      238,
+      226,
+      255
+    ],
+    "background": [
+      24,
+      25,
+      22,
+      255
+    ],
+    "outline": [
+      238,
+      238,
+      226,
+      255
+    ],
+    "border": [
+      85,
+      91,
+      72,
+      255
+    ],
+    "layers": [
+      {
+        "tag": "HTML",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "BODY",
+        "background": "rgb(24, 25, 22)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "MAIN",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "TABLE",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "TBODY",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "TR",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "TD",
+        "background": "rgba(0, 0, 0, 0)"
+      }
+    ],
+    "outside": [
+      24,
+      25,
+      22,
+      255
+    ],
+    "fontSize": 12,
+    "fontWeight": 400,
+    "outlineWidth": "3px",
+    "outlineOffset": "0px",
+    "focusVisible": false,
+    "box": {
+      "x": 105.546875,
+      "y": 185.125,
+      "width": 189.453125,
+      "height": 172,
+      "top": 185.125,
+      "right": 295,
+      "bottom": 357.125,
+      "left": 105.546875
+    },
+    "ratio": 15.101980392286523,
+    "required": 4.5,
+    "fragment": {
+      "box": {
+        "x": 117.546875,
+        "y": 199.625,
+        "width": 43.203125,
+        "height": 16,
+        "top": 199.625,
+        "right": 160.75,
+        "bottom": 215.625,
+        "left": 117.546875
+      },
+      "visible": true,
+      "top": "<td>Native disabled on buttons. Direct anchors omit href, expose aria-disabled and use tabIndex=-1; disabled wins over loading for tab order.</td>",
+      "scrollY": 15527
+    },
+    "screenshot": "api-disabled-4.png",
+    "raster": {
+      "scale": 1,
+      "fragment": {
+        "x": 117.546875,
+        "y": 199.625,
+        "width": 43.203125,
+        "height": 16,
+        "top": 199.625,
+        "right": 160.75,
+        "bottom": 215.625,
+        "left": 117.546875
+      },
+      "foregroundDifference": 0,
+      "backgroundDifference": 0,
+      "foregroundPixel": {
+        "x": 119,
+        "y": 203,
+        "pixel": [
+          238,
+          238,
+          226,
+          255
+        ]
+      },
+      "backgroundPixel": {
+        "x": 118,
+        "y": 200,
+        "pixel": [
+          24,
+          25,
+          22,
+          255
+        ]
+      },
+      "outlineSamples": []
+    },
+    "scan": "initial",
+    "axeTargets": [
+      "tr:nth-child(5) > td:nth-child(4)"
+    ],
+    "outcome": "pass"
+  },
+  {
+    "prop": "type",
+    "column": 2,
+    "text": "\"button\" | \"submit\" | \"reset\"",
+    "foreground": [
+      238,
+      238,
+      226,
+      255
+    ],
+    "background": [
+      24,
+      25,
+      22,
+      255
+    ],
+    "outline": [
+      238,
+      238,
+      226,
+      255
+    ],
+    "border": [
+      85,
+      91,
+      72,
+      255
+    ],
+    "layers": [
+      {
+        "tag": "HTML",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "BODY",
+        "background": "rgb(24, 25, 22)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "MAIN",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "TABLE",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "TBODY",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "TR",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "TD",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "CODE",
+        "background": "rgba(0, 0, 0, 0)"
+      }
+    ],
+    "outside": [
+      24,
+      25,
+      22,
+      255
+    ],
+    "fontSize": 12,
+    "fontWeight": 400,
+    "outlineWidth": "3px",
+    "outlineOffset": "0px",
+    "focusVisible": false,
+    "box": {
+      "x": 40.03125,
+      "y": 199.625,
+      "width": 209.515625,
+      "height": 14,
+      "top": 199.625,
+      "right": 249.546875,
+      "bottom": 213.625,
+      "left": 40.03125
+    },
+    "ratio": 15.101980392286523,
+    "required": 4.5,
+    "fragment": {
+      "box": {
+        "x": 40.03125,
+        "y": 199.625,
+        "width": 43.359375,
+        "height": 14,
+        "top": 199.625,
+        "right": 83.390625,
+        "bottom": 213.625,
+        "left": 40.03125
+      },
+      "visible": true,
+      "top": "<code>\"button\" | \"submit\" | \"reset\"</code>",
+      "scrollY": 15700
+    },
+    "screenshot": "api-type-2.png",
+    "raster": {
+      "scale": 1,
+      "fragment": {
+        "x": 40.03125,
+        "y": 199.625,
+        "width": 43.359375,
+        "height": 14,
+        "top": 199.625,
+        "right": 83.390625,
+        "bottom": 213.625,
+        "left": 40.03125
+      },
+      "foregroundDifference": 6,
+      "backgroundDifference": 0,
+      "foregroundPixel": {
+        "x": 80,
+        "y": 210,
+        "pixel": [
+          232,
+          232,
+          221,
+          255
+        ]
+      },
+      "backgroundPixel": {
+        "x": 41,
+        "y": 200,
+        "pixel": [
+          24,
+          25,
+          22,
+          255
+        ]
+      },
+      "outlineSamples": []
+    },
+    "scan": "initial",
+    "axeTargets": [
+      "tr:nth-child(6) > td:nth-child(2) > code"
+    ],
+    "outcome": "pass"
+  },
+  {
+    "prop": "type",
+    "column": 3,
+    "text": "Not set",
+    "foreground": [
+      238,
+      238,
+      226,
+      255
+    ],
+    "background": [
+      24,
+      25,
+      22,
+      255
+    ],
+    "outline": [
+      238,
+      238,
+      226,
+      255
+    ],
+    "border": [
+      85,
+      91,
+      72,
+      255
+    ],
+    "layers": [
+      {
+        "tag": "HTML",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "BODY",
+        "background": "rgb(24, 25, 22)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "MAIN",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "TABLE",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "TBODY",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "TR",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "TD",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "CODE",
+        "background": "rgba(0, 0, 0, 0)"
+      }
+    ],
+    "outside": [
+      24,
+      25,
+      22,
+      255
+    ],
+    "fontSize": 12,
+    "fontWeight": 400,
+    "outlineWidth": "3px",
+    "outlineOffset": "0px",
+    "focusVisible": false,
+    "box": {
+      "x": 39.515625,
+      "y": 199.625,
+      "width": 50.578125,
+      "height": 14,
+      "top": 199.625,
+      "right": 90.09375,
+      "bottom": 213.625,
+      "left": 39.515625
+    },
+    "ratio": 15.101980392286523,
+    "required": 4.5,
+    "fragment": {
+      "box": {
+        "x": 39.515625,
+        "y": 199.625,
+        "width": 43.359375,
+        "height": 14,
+        "top": 199.625,
+        "right": 82.875,
+        "bottom": 213.625,
+        "left": 39.515625
+      },
+      "visible": true,
+      "top": "<code>Not set</code>",
+      "scrollY": 15700
+    },
+    "screenshot": "api-type-3.png",
+    "raster": {
+      "scale": 1,
+      "fragment": {
+        "x": 39.515625,
+        "y": 199.625,
+        "width": 43.359375,
+        "height": 14,
+        "top": 199.625,
+        "right": 82.875,
+        "bottom": 213.625,
+        "left": 39.515625
+      },
+      "foregroundDifference": 0,
+      "backgroundDifference": 0,
+      "foregroundPixel": {
+        "x": 52,
+        "y": 206,
+        "pixel": [
+          238,
+          238,
+          226,
+          255
+        ]
+      },
+      "backgroundPixel": {
+        "x": 40,
+        "y": 200,
+        "pixel": [
+          24,
+          25,
+          22,
+          255
+        ]
+      },
+      "outlineSamples": []
+    },
+    "scan": "initial",
+    "axeTargets": [
+      "tr:nth-child(6) > td:nth-child(3) > code"
+    ],
+    "outcome": "pass"
+  },
+  {
+    "prop": "type",
+    "column": 4,
+    "text": "Native browser default applies (normally submit inside a form). Set type=\"button\" for non-submit actions. Put navigation attributes on the direct anchor child.",
+    "foreground": [
+      238,
+      238,
+      226,
+      255
+    ],
+    "background": [
+      24,
+      25,
+      22,
+      255
+    ],
+    "outline": [
+      238,
+      238,
+      226,
+      255
+    ],
+    "border": [
+      85,
+      91,
+      72,
+      255
+    ],
+    "layers": [
+      {
+        "tag": "HTML",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "BODY",
+        "background": "rgb(24, 25, 22)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "MAIN",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "TABLE",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "TBODY",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "TR",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "TD",
+        "background": "rgba(0, 0, 0, 0)"
+      }
+    ],
+    "outside": [
+      24,
+      25,
+      22,
+      255
+    ],
+    "fontSize": 12,
+    "fontWeight": 400,
+    "outlineWidth": "3px",
+    "outlineOffset": "0px",
+    "focusVisible": false,
+    "box": {
+      "x": 105.546875,
+      "y": 185.125,
+      "width": 189.453125,
+      "height": 193,
+      "top": 185.125,
+      "right": 295,
+      "bottom": 378.125,
+      "left": 105.546875
+    },
+    "ratio": 15.101980392286523,
+    "required": 4.5,
+    "fragment": {
+      "box": {
+        "x": 117.546875,
+        "y": 199.625,
+        "width": 43.203125,
+        "height": 16,
+        "top": 199.625,
+        "right": 160.75,
+        "bottom": 215.625,
+        "left": 117.546875
+      },
+      "visible": true,
+      "top": "<td>Native browser default applies (normally submit inside a form). Set type=\"button\" for non-submit actions. Put navigation attributes on the direct anchor child.</td>",
+      "scrollY": 15699
+    },
+    "screenshot": "api-type-4.png",
+    "raster": {
+      "scale": 1,
+      "fragment": {
+        "x": 117.546875,
+        "y": 199.625,
+        "width": 43.203125,
+        "height": 16,
+        "top": 199.625,
+        "right": 160.75,
+        "bottom": 215.625,
+        "left": 117.546875
+      },
+      "foregroundDifference": 0,
+      "backgroundDifference": 0,
+      "foregroundPixel": {
+        "x": 119,
+        "y": 203,
+        "pixel": [
+          238,
+          238,
+          226,
+          255
+        ]
+      },
+      "backgroundPixel": {
+        "x": 118,
+        "y": 200,
+        "pixel": [
+          24,
+          25,
+          22,
+          255
+        ]
+      },
+      "outlineSamples": []
+    },
+    "scan": "initial",
+    "axeTargets": [
+      "tr:nth-child(6) > td:nth-child(4)"
+    ],
+    "outcome": "pass"
+  },
+  {
+    "prop": "className",
+    "column": 3,
+    "text": "Not set",
+    "foreground": [
+      238,
+      238,
+      226,
+      255
+    ],
+    "background": [
+      24,
+      25,
+      22,
+      255
+    ],
+    "outline": [
+      238,
+      238,
+      226,
+      255
+    ],
+    "border": [
+      85,
+      91,
+      72,
+      255
+    ],
+    "layers": [
+      {
+        "tag": "HTML",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "BODY",
+        "background": "rgb(24, 25, 22)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "MAIN",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "TABLE",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "TBODY",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "TR",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "TD",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "CODE",
+        "background": "rgba(0, 0, 0, 0)"
+      }
+    ],
+    "outside": [
+      24,
+      25,
+      22,
+      255
+    ],
+    "fontSize": 12,
+    "fontWeight": 400,
+    "outlineWidth": "3px",
+    "outlineOffset": "0px",
+    "focusVisible": false,
+    "box": {
+      "x": 39.515625,
+      "y": 199.625,
+      "width": 50.578125,
+      "height": 14,
+      "top": 199.625,
+      "right": 90.09375,
+      "bottom": 213.625,
+      "left": 39.515625
+    },
+    "ratio": 15.101980392286523,
+    "required": 4.5,
+    "fragment": {
+      "box": {
+        "x": 39.515625,
+        "y": 199.625,
+        "width": 43.359375,
+        "height": 14,
+        "top": 199.625,
+        "right": 82.875,
+        "bottom": 213.625,
+        "left": 39.515625
+      },
+      "visible": true,
+      "top": "<code>Not set</code>",
+      "scrollY": 15893
+    },
+    "screenshot": "api-className-3.png",
+    "raster": {
+      "scale": 1,
+      "fragment": {
+        "x": 39.515625,
+        "y": 199.625,
+        "width": 43.359375,
+        "height": 14,
+        "top": 199.625,
+        "right": 82.875,
+        "bottom": 213.625,
+        "left": 39.515625
+      },
+      "foregroundDifference": 0,
+      "backgroundDifference": 0,
+      "foregroundPixel": {
+        "x": 52,
+        "y": 206,
+        "pixel": [
+          238,
+          238,
+          226,
+          255
+        ]
+      },
+      "backgroundPixel": {
+        "x": 40,
+        "y": 200,
+        "pixel": [
+          24,
+          25,
+          22,
+          255
+        ]
+      },
+      "outlineSamples": []
+    },
+    "scan": "initial",
+    "axeTargets": [
+      "tr:nth-child(7) > td:nth-child(3) > code"
+    ],
+    "outcome": "pass"
+  },
+  {
+    "prop": "className",
+    "column": 4,
+    "text": "Adds classes to the variant and size classes. Use ordinary CSS with sufficient specificity, as in the customization recipes.",
+    "foreground": [
+      238,
+      238,
+      226,
+      255
+    ],
+    "background": [
+      24,
+      25,
+      22,
+      255
+    ],
+    "outline": [
+      238,
+      238,
+      226,
+      255
+    ],
+    "border": [
+      85,
+      91,
+      72,
+      255
+    ],
+    "layers": [
+      {
+        "tag": "HTML",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "BODY",
+        "background": "rgb(24, 25, 22)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "MAIN",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "TABLE",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "TBODY",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "TR",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "TD",
+        "background": "rgba(0, 0, 0, 0)"
+      }
+    ],
+    "outside": [
+      24,
+      25,
+      22,
+      255
+    ],
+    "fontSize": 12,
+    "fontWeight": 400,
+    "outlineWidth": "3px",
+    "outlineOffset": "0px",
+    "focusVisible": false,
+    "box": {
+      "x": 105.546875,
+      "y": 185.125,
+      "width": 189.453125,
+      "height": 151,
+      "top": 185.125,
+      "right": 295,
+      "bottom": 336.125,
+      "left": 105.546875
+    },
+    "ratio": 15.101980392286523,
+    "required": 4.5,
+    "fragment": {
+      "box": {
+        "x": 117.546875,
+        "y": 199.625,
+        "width": 43.203125,
+        "height": 16,
+        "top": 199.625,
+        "right": 160.75,
+        "bottom": 215.625,
+        "left": 117.546875
+      },
+      "visible": true,
+      "top": "<td>Adds classes to the variant and size classes. Use ordinary CSS with sufficient specificity, as in the customization recipes.</td>",
+      "scrollY": 15892
+    },
+    "screenshot": "api-className-4.png",
+    "raster": {
+      "scale": 1,
+      "fragment": {
+        "x": 117.546875,
+        "y": 199.625,
+        "width": 43.203125,
+        "height": 16,
+        "top": 199.625,
+        "right": 160.75,
+        "bottom": 215.625,
+        "left": 117.546875
+      },
+      "foregroundDifference": 0,
+      "backgroundDifference": 0,
+      "foregroundPixel": {
+        "x": 137,
+        "y": 210,
+        "pixel": [
+          238,
+          238,
+          226,
+          255
+        ]
+      },
+      "backgroundPixel": {
+        "x": 118,
+        "y": 200,
+        "pixel": [
+          24,
+          25,
+          22,
+          255
+        ]
+      },
+      "outlineSamples": []
+    },
+    "scan": "initial",
+    "axeTargets": [
+      "tr:nth-child(7) > td:nth-child(4)"
+    ],
+    "outcome": "pass"
+  },
+  {
+    "prop": "children",
+    "column": 3,
+    "text": "Not set",
+    "foreground": [
+      238,
+      238,
+      226,
+      255
+    ],
+    "background": [
+      24,
+      25,
+      22,
+      255
+    ],
+    "outline": [
+      238,
+      238,
+      226,
+      255
+    ],
+    "border": [
+      85,
+      91,
+      72,
+      255
+    ],
+    "layers": [
+      {
+        "tag": "HTML",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "BODY",
+        "background": "rgb(24, 25, 22)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "MAIN",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "TABLE",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "TBODY",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "TR",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "TD",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "CODE",
+        "background": "rgba(0, 0, 0, 0)"
+      }
+    ],
+    "outside": [
+      24,
+      25,
+      22,
+      255
+    ],
+    "fontSize": 12,
+    "fontWeight": 400,
+    "outlineWidth": "3px",
+    "outlineOffset": "0px",
+    "focusVisible": false,
+    "box": {
+      "x": 39.515625,
+      "y": 199.625,
+      "width": 50.578125,
+      "height": 14,
+      "top": 199.625,
+      "right": 90.09375,
+      "bottom": 213.625,
+      "left": 39.515625
+    },
+    "ratio": 15.101980392286523,
+    "required": 4.5,
+    "fragment": {
+      "box": {
+        "x": 39.515625,
+        "y": 199.625,
+        "width": 43.359375,
+        "height": 14,
+        "top": 199.625,
+        "right": 82.875,
+        "bottom": 213.625,
+        "left": 39.515625
+      },
+      "visible": true,
+      "top": "<code>Not set</code>",
+      "scrollY": 16044
+    },
+    "screenshot": "api-children-3.png",
+    "raster": {
+      "scale": 1,
+      "fragment": {
+        "x": 39.515625,
+        "y": 199.625,
+        "width": 43.359375,
+        "height": 14,
+        "top": 199.625,
+        "right": 82.875,
+        "bottom": 213.625,
+        "left": 39.515625
+      },
+      "foregroundDifference": 0,
+      "backgroundDifference": 0,
+      "foregroundPixel": {
+        "x": 52,
+        "y": 206,
+        "pixel": [
+          238,
+          238,
+          226,
+          255
+        ]
+      },
+      "backgroundPixel": {
+        "x": 40,
+        "y": 200,
+        "pixel": [
+          24,
+          25,
+          22,
+          255
+        ]
+      },
+      "outlineSamples": []
+    },
+    "scan": "initial",
+    "axeTargets": [
+      "tr:nth-child(8) > td:nth-child(3) > code"
+    ],
+    "outcome": "pass"
+  },
+  {
+    "prop": "children",
+    "column": 4,
+    "text": "Button content, or one child with asChild. Provide a visible label or aria-label for icon-only actions.",
+    "foreground": [
+      238,
+      238,
+      226,
+      255
+    ],
+    "background": [
+      24,
+      25,
+      22,
+      255
+    ],
+    "outline": [
+      238,
+      238,
+      226,
+      255
+    ],
+    "border": [
+      85,
+      91,
+      72,
+      255
+    ],
+    "layers": [
+      {
+        "tag": "HTML",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "BODY",
+        "background": "rgb(24, 25, 22)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "MAIN",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "TABLE",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "TBODY",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "TR",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "TD",
+        "background": "rgba(0, 0, 0, 0)"
+      }
+    ],
+    "outside": [
+      24,
+      25,
+      22,
+      255
+    ],
+    "fontSize": 12,
+    "fontWeight": 400,
+    "outlineWidth": "3px",
+    "outlineOffset": "0px",
+    "focusVisible": false,
+    "box": {
+      "x": 105.546875,
+      "y": 185.125,
+      "width": 189.453125,
+      "height": 130,
+      "top": 185.125,
+      "right": 295,
+      "bottom": 315.125,
+      "left": 105.546875
+    },
+    "ratio": 15.101980392286523,
+    "required": 4.5,
+    "fragment": {
+      "box": {
+        "x": 117.546875,
+        "y": 199.625,
+        "width": 43.203125,
+        "height": 16,
+        "top": 199.625,
+        "right": 160.75,
+        "bottom": 215.625,
+        "left": 117.546875
+      },
+      "visible": true,
+      "top": "<td>Button content, or one child with asChild. Provide a visible label or aria-label for icon-only actions.</td>",
+      "scrollY": 16043
+    },
+    "screenshot": "api-children-4.png",
+    "raster": {
+      "scale": 1,
+      "fragment": {
+        "x": 117.546875,
+        "y": 199.625,
+        "width": 43.203125,
+        "height": 16,
+        "top": 199.625,
+        "right": 160.75,
+        "bottom": 215.625,
+        "left": 117.546875
+      },
+      "foregroundDifference": 2,
+      "backgroundDifference": 0,
+      "foregroundPixel": {
+        "x": 119,
+        "y": 203,
+        "pixel": [
+          236,
+          236,
+          224,
+          255
+        ]
+      },
+      "backgroundPixel": {
+        "x": 118,
+        "y": 200,
+        "pixel": [
+          24,
+          25,
+          22,
+          255
+        ]
+      },
+      "outlineSamples": []
+    },
+    "scan": "initial",
+    "axeTargets": [
+      "tr:nth-child(8) > td:nth-child(4)"
+    ],
+    "outcome": "pass"
+  },
+  {
+    "prop": "ref",
+    "column": 2,
+    "text": "React.Ref<HTMLButtonElement>",
+    "foreground": [
+      238,
+      238,
+      226,
+      255
+    ],
+    "background": [
+      24,
+      25,
+      22,
+      255
+    ],
+    "outline": [
+      238,
+      238,
+      226,
+      255
+    ],
+    "border": [
+      85,
+      91,
+      72,
+      255
+    ],
+    "layers": [
+      {
+        "tag": "HTML",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "BODY",
+        "background": "rgb(24, 25, 22)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "MAIN",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "TABLE",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "TBODY",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "TR",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "TD",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "CODE",
+        "background": "rgba(0, 0, 0, 0)"
+      }
+    ],
+    "outside": [
+      24,
+      25,
+      22,
+      255
+    ],
+    "fontSize": 12,
+    "fontWeight": 400,
+    "outlineWidth": "3px",
+    "outlineOffset": "0px",
+    "focusVisible": false,
+    "box": {
+      "x": 40.03125,
+      "y": 199.625,
+      "width": 202.296875,
+      "height": 14,
+      "top": 199.625,
+      "right": 242.328125,
+      "bottom": 213.625,
+      "left": 40.03125
+    },
+    "ratio": 15.101980392286523,
+    "required": 4.5,
+    "fragment": {
+      "box": {
+        "x": 40.03125,
+        "y": 199.625,
+        "width": 43.359375,
+        "height": 14,
+        "top": 199.625,
+        "right": 83.390625,
+        "bottom": 213.625,
+        "left": 40.03125
+      },
+      "visible": true,
+      "top": "<code>React.Ref&lt;HTMLButtonElement&gt;</code>",
+      "scrollY": 16174
+    },
+    "screenshot": "api-ref-2.png",
+    "raster": {
+      "scale": 1,
+      "fragment": {
+        "x": 40.03125,
+        "y": 199.625,
+        "width": 43.359375,
+        "height": 14,
+        "top": 199.625,
+        "right": 83.390625,
+        "bottom": 213.625,
+        "left": 40.03125
+      },
+      "foregroundDifference": 0,
+      "backgroundDifference": 0,
+      "foregroundPixel": {
+        "x": 41,
+        "y": 202,
+        "pixel": [
+          238,
+          238,
+          226,
+          255
+        ]
+      },
+      "backgroundPixel": {
+        "x": 41,
+        "y": 200,
+        "pixel": [
+          24,
+          25,
+          22,
+          255
+        ]
+      },
+      "outlineSamples": []
+    },
+    "scan": "initial",
+    "axeTargets": [
+      "tr:nth-child(9) > td:nth-child(2) > code"
+    ],
+    "outcome": "pass"
+  },
+  {
+    "prop": "ref",
+    "column": 3,
+    "text": "Not set",
+    "foreground": [
+      238,
+      238,
+      226,
+      255
+    ],
+    "background": [
+      24,
+      25,
+      22,
+      255
+    ],
+    "outline": [
+      238,
+      238,
+      226,
+      255
+    ],
+    "border": [
+      85,
+      91,
+      72,
+      255
+    ],
+    "layers": [
+      {
+        "tag": "HTML",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "BODY",
+        "background": "rgb(24, 25, 22)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "MAIN",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "TABLE",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "TBODY",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "TR",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "TD",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "CODE",
+        "background": "rgba(0, 0, 0, 0)"
+      }
+    ],
+    "outside": [
+      24,
+      25,
+      22,
+      255
+    ],
+    "fontSize": 12,
+    "fontWeight": 400,
+    "outlineWidth": "3px",
+    "outlineOffset": "0px",
+    "focusVisible": false,
+    "box": {
+      "x": 39.515625,
+      "y": 199.625,
+      "width": 50.578125,
+      "height": 14,
+      "top": 199.625,
+      "right": 90.09375,
+      "bottom": 213.625,
+      "left": 39.515625
+    },
+    "ratio": 15.101980392286523,
+    "required": 4.5,
+    "fragment": {
+      "box": {
+        "x": 39.515625,
+        "y": 199.625,
+        "width": 43.359375,
+        "height": 14,
+        "top": 199.625,
+        "right": 82.875,
+        "bottom": 213.625,
+        "left": 39.515625
+      },
+      "visible": true,
+      "top": "<code>Not set</code>",
+      "scrollY": 16174
+    },
+    "screenshot": "api-ref-3.png",
+    "raster": {
+      "scale": 1,
+      "fragment": {
+        "x": 39.515625,
+        "y": 199.625,
+        "width": 43.359375,
+        "height": 14,
+        "top": 199.625,
+        "right": 82.875,
+        "bottom": 213.625,
+        "left": 39.515625
+      },
+      "foregroundDifference": 0,
+      "backgroundDifference": 0,
+      "foregroundPixel": {
+        "x": 52,
+        "y": 206,
+        "pixel": [
+          238,
+          238,
+          226,
+          255
+        ]
+      },
+      "backgroundPixel": {
+        "x": 40,
+        "y": 200,
+        "pixel": [
+          24,
+          25,
+          22,
+          255
+        ]
+      },
+      "outlineSamples": []
+    },
+    "scan": "initial",
+    "axeTargets": [
+      "tr:nth-child(9) > td:nth-child(3) > code"
+    ],
+    "outcome": "pass"
+  },
+  {
+    "prop": "ref",
+    "column": 4,
+    "text": "Forwarded to the rendered element. The public ref type is button-oriented; asChild does not provide arbitrary element/ref typing.",
+    "foreground": [
+      238,
+      238,
+      226,
+      255
+    ],
+    "background": [
+      24,
+      25,
+      22,
+      255
+    ],
+    "outline": [
+      238,
+      238,
+      226,
+      255
+    ],
+    "border": [
+      85,
+      91,
+      72,
+      255
+    ],
+    "layers": [
+      {
+        "tag": "HTML",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "BODY",
+        "background": "rgb(24, 25, 22)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "MAIN",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "TABLE",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "TBODY",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "TR",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "TD",
+        "background": "rgba(0, 0, 0, 0)"
+      }
+    ],
+    "outside": [
+      24,
+      25,
+      22,
+      255
+    ],
+    "fontSize": 12,
+    "fontWeight": 400,
+    "outlineWidth": "3px",
+    "outlineOffset": "0px",
+    "focusVisible": false,
+    "box": {
+      "x": 105.546875,
+      "y": 185.125,
+      "width": 189.453125,
+      "height": 171.5,
+      "top": 185.125,
+      "right": 295,
+      "bottom": 356.625,
+      "left": 105.546875
+    },
+    "ratio": 15.101980392286523,
+    "required": 4.5,
+    "fragment": {
+      "box": {
+        "x": 117.546875,
+        "y": 199.625,
+        "width": 43.203125,
+        "height": 16,
+        "top": 199.625,
+        "right": 160.75,
+        "bottom": 215.625,
+        "left": 117.546875
+      },
+      "visible": true,
+      "top": "<td>Forwarded to the rendered element. The public ref type is button-oriented; asChild does not provide arbitrary element/ref typing.</td>",
+      "scrollY": 16173
+    },
+    "screenshot": "api-ref-4.png",
+    "raster": {
+      "scale": 1,
+      "fragment": {
+        "x": 117.546875,
+        "y": 199.625,
+        "width": 43.203125,
+        "height": 16,
+        "top": 199.625,
+        "right": 160.75,
+        "bottom": 215.625,
+        "left": 117.546875
+      },
+      "foregroundDifference": 2,
+      "backgroundDifference": 0,
+      "foregroundPixel": {
+        "x": 119,
+        "y": 203,
+        "pixel": [
+          236,
+          236,
+          224,
+          255
+        ]
+      },
+      "backgroundPixel": {
+        "x": 118,
+        "y": 200,
+        "pixel": [
+          24,
+          25,
+          22,
+          255
+        ]
+      },
+      "outlineSamples": []
+    },
+    "scan": "initial",
+    "axeTargets": [
+      "tr:nth-child(9) > td:nth-child(4)"
+    ],
+    "outcome": "pass"
+  },
+  {
+    "name": "installation-import-paragraph",
+    "text": "Run this revision-pinned GitHub command in a project configured for shadcn. It installs yads-button, its internal modules and scoped stylesheet, Radix Slot, class-variance-authority and JetBrains Mono. Import { Button, buttonVariants } from @/components/ui/yads-button (adjust the alias to your project). No separate theme install is needed.",
+    "foreground": [
+      238,
+      238,
+      226,
+      255
+    ],
+    "background": [
+      24,
+      25,
+      22,
+      255
+    ],
+    "outline": [
+      238,
+      238,
+      226,
+      255
+    ],
+    "border": [
+      85,
+      91,
+      72,
+      255
+    ],
+    "layers": [
+      {
+        "tag": "HTML",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "BODY",
+        "background": "rgb(24, 25, 22)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "MAIN",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "P",
+        "background": "rgba(0, 0, 0, 0)"
+      }
+    ],
+    "outside": [
+      24,
+      25,
+      22,
+      255
+    ],
+    "fontSize": 14,
+    "fontWeight": 400,
+    "outlineWidth": "3px",
+    "outlineOffset": "0px",
+    "focusVisible": false,
+    "box": {
+      "x": 288,
+      "y": 198.1875,
+      "width": 571.1875,
+      "height": 136.5,
+      "top": 198.1875,
+      "right": 859.1875,
+      "bottom": 334.6875,
+      "left": 288
+    },
+    "ratio": 15.101980392286523,
+    "required": 4.5,
+    "fragment": {
+      "box": {
+        "x": 288,
+        "y": 200.1875,
+        "width": 50.40625,
+        "height": 18,
+        "top": 200.1875,
+        "right": 338.40625,
+        "bottom": 218.1875,
+        "left": 288
+      },
+      "visible": true,
+      "top": "<p class=\"text-sm leading-relaxed\">Run this revision-pinned GitHub command in a project configured for shadcn. It installs <code>yads-button</code>, its internal modules and scoped stylesheet, Radix Slot, class-variance-authority and JetBrains Mono. Import <code>{ Button, buttonVariants }</code> fro",
+      "scrollY": 1480
+    },
+    "screenshot": "installation-import-paragraph.png",
+    "raster": {
+      "scale": 1,
+      "fragment": {
+        "x": 288,
+        "y": 200.1875,
+        "width": 50.40625,
+        "height": 18,
+        "top": 200.1875,
+        "right": 338.40625,
+        "bottom": 218.1875,
+        "left": 288
+      },
+      "foregroundDifference": 0,
+      "backgroundDifference": 0,
+      "foregroundPixel": {
+        "x": 294,
+        "y": 205,
+        "pixel": [
+          238,
+          238,
+          226,
+          255
+        ]
+      },
+      "backgroundPixel": {
+        "x": 288,
+        "y": 201,
+        "pixel": [
+          24,
+          25,
+          22,
+          255
+        ]
+      },
+      "outlineSamples": []
+    },
+    "scan": "after-interaction",
+    "axeTargets": [
+      ".leading-relaxed:nth-child(4)"
+    ],
+    "outcome": "pass"
+  },
+  {
+    "name": "installation-export-code",
+    "text": "{ Button, buttonVariants }",
+    "foreground": [
+      238,
+      238,
+      226,
+      255
+    ],
+    "background": [
+      24,
+      25,
+      22,
+      255
+    ],
+    "outline": [
+      238,
+      238,
+      226,
+      255
+    ],
+    "border": [
+      85,
+      91,
+      72,
+      255
+    ],
+    "layers": [
+      {
+        "tag": "HTML",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "BODY",
+        "background": "rgb(24, 25, 22)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "MAIN",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "P",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "CODE",
+        "background": "rgba(0, 0, 0, 0)"
+      }
+    ],
+    "outside": [
+      24,
+      25,
+      22,
+      255
+    ],
+    "fontSize": 14,
+    "fontWeight": 400,
+    "outlineWidth": "3px",
+    "outlineOffset": "0px",
+    "focusVisible": false,
+    "box": {
+      "x": 346.8125,
+      "y": 200.4375,
+      "width": 219.15625,
+      "height": 16,
+      "top": 200.4375,
+      "right": 565.96875,
+      "bottom": 216.4375,
+      "left": 346.8125
+    },
+    "ratio": 15.101980392286523,
+    "required": 4.5,
+    "fragment": {
+      "box": {
+        "x": 346.8125,
+        "y": 200.4375,
+        "width": 50.578125,
+        "height": 16,
+        "top": 200.4375,
+        "right": 397.390625,
+        "bottom": 216.4375,
+        "left": 346.8125
+      },
+      "visible": true,
+      "top": "<code>{ Button, buttonVariants }</code>",
+      "scrollY": 1549
+    },
+    "screenshot": "installation-export-code.png",
+    "raster": {
+      "scale": 1,
+      "fragment": {
+        "x": 346.8125,
+        "y": 200.4375,
+        "width": 50.578125,
+        "height": 16,
+        "top": 200.4375,
+        "right": 397.390625,
+        "bottom": 216.4375,
+        "left": 346.8125
+      },
+      "foregroundDifference": 0,
+      "backgroundDifference": 0,
+      "foregroundPixel": {
+        "x": 365,
+        "y": 203,
+        "pixel": [
+          238,
+          238,
+          226,
+          255
+        ]
+      },
+      "backgroundPixel": {
+        "x": 347,
+        "y": 201,
+        "pixel": [
+          24,
+          25,
+          22,
+          255
+        ]
+      },
+      "outlineSamples": []
+    },
+    "scan": "after-interaction",
+    "axeTargets": [
+      ".leading-relaxed:nth-child(4) > code:nth-child(2)"
+    ],
+    "outcome": "pass"
+  },
+  {
+    "name": "installation-module-code",
+    "text": "@/components/ui/yads-button",
+    "foreground": [
+      238,
+      238,
+      226,
+      255
+    ],
+    "background": [
+      24,
+      25,
+      22,
+      255
+    ],
+    "outline": [
+      238,
+      238,
+      226,
+      255
+    ],
+    "border": [
+      85,
+      91,
+      72,
+      255
+    ],
+    "layers": [
+      {
+        "tag": "HTML",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "BODY",
+        "background": "rgb(24, 25, 22)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "MAIN",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "P",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "CODE",
+        "background": "rgba(0, 0, 0, 0)"
+      }
+    ],
+    "outside": [
+      24,
+      25,
+      22,
+      255
+    ],
+    "fontSize": 14,
+    "fontWeight": 400,
+    "outlineWidth": "3px",
+    "outlineOffset": "0px",
+    "focusVisible": false,
+    "box": {
+      "x": 616.375,
+      "y": 200.4375,
+      "width": 227.578125,
+      "height": 16,
+      "top": 200.4375,
+      "right": 843.953125,
+      "bottom": 216.4375,
+      "left": 616.375
+    },
+    "ratio": 15.101980392286523,
+    "required": 4.5,
+    "fragment": {
+      "box": {
+        "x": 616.375,
+        "y": 200.4375,
+        "width": 50.578125,
+        "height": 16,
+        "top": 200.4375,
+        "right": 666.953125,
+        "bottom": 216.4375,
+        "left": 616.375
+      },
+      "visible": true,
+      "top": "<code>@/components/ui/yads-button</code>",
+      "scrollY": 1549
+    },
+    "screenshot": "installation-module-code.png",
+    "raster": {
+      "scale": 1,
+      "fragment": {
+        "x": 616.375,
+        "y": 200.4375,
+        "width": 50.578125,
+        "height": 16,
+        "top": 200.4375,
+        "right": 666.953125,
+        "bottom": 216.4375,
+        "left": 616.375
+      },
+      "foregroundDifference": 0,
+      "backgroundDifference": 0,
+      "foregroundPixel": {
+        "x": 651,
+        "y": 206,
+        "pixel": [
+          238,
+          238,
+          226,
+          255
+        ]
+      },
+      "backgroundPixel": {
+        "x": 617,
+        "y": 201,
+        "pixel": [
+          24,
+          25,
+          22,
+          255
+        ]
+      },
+      "outlineSamples": []
+    },
+    "scan": "after-interaction",
+    "axeTargets": [
+      ".leading-relaxed:nth-child(4) > code:nth-child(3)"
+    ],
+    "outcome": "pass"
+  },
+  {
+    "name": "installation-copy-paragraph",
+    "text": "Each example’s Copy sample includes the complete React module, even when collapsed. Inline SVG icons and recipe CSS are included: no icon package or Tailwind utilities required. Use a client boundary for interactive examples in React Server Component apps; buttonVariants() also works on the server.",
+    "foreground": [
+      238,
+      238,
+      226,
+      255
+    ],
+    "background": [
+      24,
+      25,
+      22,
+      255
+    ],
+    "outline": [
+      238,
+      238,
+      226,
+      255
+    ],
+    "border": [
+      85,
+      91,
+      72,
+      255
+    ],
+    "layers": [
+      {
+        "tag": "HTML",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "BODY",
+        "background": "rgb(24, 25, 22)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "MAIN",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "P",
+        "background": "rgba(0, 0, 0, 0)"
+      }
+    ],
+    "outside": [
+      24,
+      25,
+      22,
+      255
+    ],
+    "fontSize": 14,
+    "fontWeight": 400,
+    "outlineWidth": "3px",
+    "outlineOffset": "0px",
+    "focusVisible": false,
+    "box": {
+      "x": 288,
+      "y": 197.6875,
+      "width": 571.1875,
+      "height": 113.75,
+      "top": 197.6875,
+      "right": 859.1875,
+      "bottom": 311.4375,
+      "left": 288
+    },
+    "ratio": 15.101980392286523,
+    "required": 4.5,
+    "fragment": {
+      "box": {
+        "x": 288,
+        "y": 199.6875,
+        "width": 50.40625,
+        "height": 18,
+        "top": 199.6875,
+        "right": 338.40625,
+        "bottom": 217.6875,
+        "left": 288
+      },
+      "visible": true,
+      "top": "<p class=\"text-sm leading-relaxed\">Each example’s Copy sample includes the complete React module, even when collapsed. Inline SVG icons and recipe CSS are included: no icon package or Tailwind utilities required. Use a client boundary for interactive examples in React Server Component apps;<code> bu",
+      "scrollY": 1633
+    },
+    "screenshot": "installation-copy-paragraph.png",
+    "raster": {
+      "scale": 1,
+      "fragment": {
+        "x": 288,
+        "y": 199.6875,
+        "width": 50.40625,
+        "height": 18,
+        "top": 199.6875,
+        "right": 338.40625,
+        "bottom": 217.6875,
+        "left": 288
+      },
+      "foregroundDifference": 0,
+      "backgroundDifference": 0,
+      "foregroundPixel": {
+        "x": 290,
+        "y": 208,
+        "pixel": [
+          238,
+          238,
+          226,
+          255
+        ]
+      },
+      "backgroundPixel": {
+        "x": 288,
+        "y": 200,
+        "pixel": [
+          24,
+          25,
+          22,
+          255
+        ]
+      },
+      "outlineSamples": []
+    },
+    "scan": "after-interaction",
+    "axeTargets": [
+      "#button-installation > .leading-relaxed:nth-child(5)"
+    ],
+    "outcome": "pass"
+  }
+]

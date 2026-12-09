@@ -1,0 +1,261 @@
+{
+  "status": "Implementation ready for independent review; audit incomplete pending qualified finding dispositions and parent acceptance",
+  "criteriaScope": "Relevant WCAG2.2A/AA on bounded Chrome matrix, not general conformance",
+  "checks": [
+    {
+      "id": "accepted-prerequisites",
+      "criteria": [
+        "2.5.3",
+        "1.4.4",
+        "2.4.7"
+      ],
+      "proceduresAndEvidence": [
+        "blockers.json",
+        "integrated-source.json"
+      ],
+      "outcome": "Accepted #78/#79/#80 closure comments read; src equals accepted80 implementation; current rendered regressions verify integration."
+    },
+    {
+      "id": "shared-choice-names",
+      "criteria": [
+        "2.5.3",
+        "4.1.2"
+      ],
+      "proceduresAndEvidence": [
+        "logs/corrected-final-shared-choices.json",
+        "candidate/naming-axe/"
+      ],
+      "outcome": "27 pages50choices, both themes, object labels/change/reset/disabled/menu/deferred focus;20scoped scans zero violations/incompletes."
+    },
+    {
+      "id": "fresh-install-and-build",
+      "criteria": [
+        "4.1.2"
+      ],
+      "proceduresAndEvidence": [
+        "logs/corrected-final-consumer.json",
+        "installed/",
+        "target-revision/summary.json"
+      ],
+      "outcome": "Real pinned CLI local payload; isolated deps/TypeScript/Vite/Next-RSC; no site stylesheet or Tailwind. Not published GitHub delivery. Review correction reruns affected checks at separately pinned current test identity; earlier identity retained, product unchanged."
+    },
+    {
+      "id": "variants-sizes-icons",
+      "criteria": [
+        "4.1.2",
+        "2.5.8"
+      ],
+      "proceduresAndEvidence": [
+        "candidate/consumer-layout/",
+        "candidate/consumer-focus/"
+      ],
+      "outcome": "Six variants \u00d7 four sizes, both themes; meaningful icon names/decorative SVG; actual targets minimum40\u00d736 in recorded matrix."
+    },
+    {
+      "id": "native-form-keyboard",
+      "criteria": [
+        "2.1.1",
+        "2.1.2",
+        "4.1.2"
+      ],
+      "proceduresAndEvidence": [
+        "candidate/consumer-focus/",
+        "candidate/consumer-layout/",
+        "logs/corrected-final-escaping-consumer.json"
+      ],
+      "outcome": "Single Enter/Space counts; action vs explicit submit; native disabled skip; unchanged escaping contract separately installed."
+    },
+    {
+      "id": "loading-status-motion",
+      "criteria": [
+        "4.1.2",
+        "4.1.3"
+      ],
+      "proceduresAndEvidence": [
+        "candidate/showcase-focus/",
+        "candidate/consumer-focus/",
+        "logs/corrected-final-consumer.json"
+      ],
+      "outcome": "Busy/disabled/name/focus/width retention, duplicate suppression, status completion, reduced-motion animation absent; not spoken announcements."
+    },
+    {
+      "id": "composed-links",
+      "criteria": [
+        "2.1.1",
+        "4.1.2"
+      ],
+      "proceduresAndEvidence": [
+        "logs/corrected-final-links-consumer.json",
+        "logs/corrected-final-button-links.json",
+        "logs/corrected-final-links-storybook.json"
+      ],
+      "outcome": "Native link role/navigation, disabled/pending tab/activation, handler composition and restoration."
+    },
+    {
+      "id": "actual-browser-zoom",
+      "criteria": [
+        "1.4.4",
+        "1.4.10"
+      ],
+      "proceduresAndEvidence": [
+        "candidate/capture/",
+        "candidate/showcase-layout/",
+        "candidate/consumer-layout/"
+      ],
+      "outcome": "Chrome preference200/400 verified by visible Settings, readback, fixed outer dimensions, inner/DPR/fonts; not page-scale/viewport substitution."
+    },
+    {
+      "id": "text-resize",
+      "criteria": [
+        "1.4.4"
+      ],
+      "proceduresAndEvidence": [
+        "candidate/showcase-layout/Light-text-200/",
+        "candidate/consumer-layout/light-text-200/"
+      ],
+      "outcome": "Separate Chrome font16\u219232 at100% zoom in both themes; root32/Button28, readable and operable."
+    },
+    {
+      "id": "spacing-and-reflow",
+      "criteria": [
+        "1.4.10",
+        "1.4.12"
+      ],
+      "proceduresAndEvidence": [
+        "candidate/showcase-layout/",
+        "candidate/consumer-layout/"
+      ],
+      "outcome": "24layouts include exact four-property overrides; actual400 spacing supplementary; real local API/code keyboard scrolling with specific exceptions."
+    },
+    {
+      "id": "sequential-focus",
+      "criteria": [
+        "2.4.7",
+        "2.4.11",
+        "2.1.2"
+      ],
+      "proceduresAndEvidence": [
+        "candidate/showcase-focus/",
+        "candidate/consumer-focus/"
+      ],
+      "outcome": "16layouts, actual order/hit-tests/painted screenshots, menus/disclosure/destination/loading/native transitions; no sampled entirely hidden control or trap. AA distinct from AAA."
+    },
+    {
+      "id": "original-contrast-unknowns",
+      "criteria": [
+        "1.4.3"
+      ],
+      "proceduresAndEvidence": [
+        "candidate/contrast/"
+      ],
+      "outcome": "25mapped content nodes/theme measured with actual backgrounds and corrected glyph mapping; light16.02 dark15.10; raw axe incompletes preserved, unresolved lists empty."
+    },
+    {
+      "id": "variant-and-ring-contrast",
+      "criteria": [
+        "1.4.3",
+        "1.4.11"
+      ],
+      "proceduresAndEvidence": [
+        "candidate/contrast/Light/variants/",
+        "candidate/contrast/Dark/variants/",
+        "candidate/consumer-focus/light-normal/variants/",
+        "candidate/consumer-focus/dark-normal/variants/"
+      ],
+      "outcome": "Six variants \u00d7 normal/hover/focus \u00d7 both themes/seams; painted text/icon/ring and background layers; disabled exemption not generalized to active loading."
+    },
+    {
+      "id": "whole-page-axe",
+      "criteria": [
+        "WCAG2 A/AA",
+        "WCAG2.1 A/AA",
+        "WCAG2.2 AA"
+      ],
+      "proceduresAndEvidence": [
+        "candidate/showcase-audit/axe/",
+        "candidate/consumer-audit/axe/",
+        "summary.json",
+        "target-revision/summary.json"
+      ],
+      "outcome": "28showcase+20consumer explicit light/dark1440/390 dynamic-state scans. Consumer0/0. Showcase raw6rule instances12violation nodes146incomplete nodes;138contrast nodes measured8guard nodes ACT-qualified. Classification review required. Review correction reruns affected checks at separately pinned current test identity; earlier identity retained, product unchanged."
+    },
+    {
+      "id": "lighthouse",
+      "criteria": [
+        "supporting automated evidence"
+      ],
+      "proceduresAndEvidence": [
+        "candidate/showcase-audit/lighthouse/",
+        "candidate/consumer-audit/lighthouse/",
+        "target-revision/summary.json"
+      ],
+      "outcome": "Eight serial snapshots, no individual failed/error audits, label/name pass, score100; ten manual prompts not automated passes or acceptance gate. Review correction reruns affected checks at separately pinned current test identity; earlier identity retained, product unchanged."
+    },
+    {
+      "id": "menu-hidden-focus-classification",
+      "criteria": [
+        "4.1.2",
+        "ACT6cfa84"
+      ],
+      "proceduresAndEvidence": [
+        "candidate/showcase-audit/axe/light-1440-menu-open/menu-focus.json",
+        "candidate/showcase-audit/axe/dark-390-menu-open/menu-focus.json",
+        "standards/external/aria-hidden-focus.html.json"
+      ],
+      "outcome": "All flagged nodes probed175desktop/172narrow pertheme; synchronous auto-redirect, timing/events, keyboard and cleanup prove ACT exception procedure. Independent Spec disposition pending."
+    },
+    {
+      "id": "sticky-target-classification",
+      "criteria": [
+        "2.5.8",
+        "2.4.11"
+      ],
+      "proceduresAndEvidence": [
+        "target-revision/summary.json",
+        "target-revision/showcase-audit/axe/light-390-completed/target-investigation.json",
+        "target-revision/showcase-audit/axe/dark-390-completed/target-investigation.json",
+        "target-revision/standards/"
+      ],
+      "outcome": "Synchronized original-state replay matches raw40x15.8/16.8 at7227; 1040viewport-clipped samples hit summary, zeroCopy. Offscreen strip not pointer target; no size pass/overlay waiver. Real sequential arrival/painted focus and independent restored-state wheel/coordinateCopy preserve status/loading/fragment. Definite node-specific disposition pending explicit Spec acceptance."
+    },
+    {
+      "id": "capture-reliability",
+      "criteria": [
+        "evidence validity"
+      ],
+      "proceduresAndEvidence": [
+        "candidate/capture/",
+        "investigation/failed-unbounded-contrast/",
+        "investigation/failed-css-coordinate-capture/",
+        "logs/capture-dip-coordinate-correction.json"
+      ],
+      "outcome": "Old width-only mapping invalidated; explicit CSS\u2192DIP bounds, actual browser zoom/device scale, PNG dimensions and known-position fill/glyph now independently verified. Natural old failure not deterministically reproduced; no fake red/green."
+    },
+    {
+      "id": "regressions-release",
+      "criteria": [
+        "revision-specific verification"
+      ],
+      "proceduresAndEvidence": [
+        "commands.jsonl",
+        "logs/",
+        "tested-code-manifest.json",
+        "build-artifacts.json",
+        "target-revision/summary.json"
+      ],
+      "outcome": "23corrected-final commands pass once serially at one provisional identity. Full lint/types/build/local/release/docs/native/registry/Storybook/landing results retained; no clean finalcommit result. Review correction reruns affected checks at separately pinned current test identity; earlier identity retained, product unchanged."
+    },
+    {
+      "id": "cleanup-and-limitations",
+      "criteria": [
+        "bounded scope"
+      ],
+      "proceduresAndEvidence": [
+        "cleanup.json",
+        "environment.json",
+        "../../button-accessibility-audit.md"
+      ],
+      "outcome": "Only owned resources closed. Real speech/screen readers, other platforms, OS high contrast/magnification, arbitrary integrations, exhaustive permutations, production and published delivery excluded. Documentation parity distinct from accessibility acceptance."
+    }
+  ]
+}

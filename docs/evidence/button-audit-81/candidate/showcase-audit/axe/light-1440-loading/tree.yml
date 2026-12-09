@@ -1,0 +1,601 @@
+- link "Skip to content":
+  - /url: "#main-content"
+- navigation:
+  - link "yet-another design system":
+    - /url: /
+    - paragraph: yet-another design system
+  - button "Toggle theme":
+    - img
+    - img
+    - text: Toggle theme
+- navigation "Design Tokens":
+  - paragraph: Design Tokens
+  - link "Colors":
+    - /url: /colors/
+- navigation "Components":
+  - paragraph: Components
+  - link "Accordion":
+    - /url: /accordion/
+  - link "Alert":
+    - /url: /alert/
+  - link "Alert Dialog":
+    - /url: /alert-dialog/
+  - link "Aspect Ratio":
+    - /url: /aspect-ratio/
+  - link "Avatar":
+    - /url: /avatar/
+  - link "Badge":
+    - /url: /badge/
+  - link "Breadcrumb":
+    - /url: /breadcrumb/
+  - link "Button":
+    - /url: /button/
+  - link "Card":
+    - /url: /card/
+  - link "Collapsible":
+    - /url: /collapsible/
+  - link "Switch":
+    - /url: /switch/
+  - link "Dialog":
+    - /url: /dialog/
+  - link "Checkbox":
+    - /url: /checkbox/
+  - link "Field":
+    - /url: /field/
+  - link "Input Group":
+    - /url: /input-group/
+  - link "Input":
+    - /url: /input/
+  - link "Separator":
+    - /url: /separator/
+  - link "Skeleton":
+    - /url: /skeleton/
+  - link "Progress":
+    - /url: /progress/
+  - link "Radio Group":
+    - /url: /radio-group/
+  - link "Textarea":
+    - /url: /textarea/
+  - link "Label":
+    - /url: /label/
+  - link "Dropdown Menu":
+    - /url: /dropdown-menu/
+  - link "Select":
+    - /url: /select/
+  - link "Native Select":
+    - /url: /native-select/
+  - link "Slider":
+    - /url: /slider/
+  - link "Table":
+    - /url: /table/
+  - link "Tabs":
+    - /url: /tabs/
+  - link "Popover":
+    - /url: /popover/
+  - link "Toggle":
+    - /url: /toggle/
+  - link "Tooltip":
+    - /url: /tooltip/
+  - link "Pagination":
+    - /url: /pagination/
+  - link "Toggle Group":
+    - /url: /toggle-group/
+- main:
+  - region "Button":
+    - navigation "On this page":
+      - paragraph: On this page
+      - list:
+        - listitem:
+          - link "Introduction":
+            - /url: "#button-introduction"
+        - listitem:
+          - link "Usage playground":
+            - /url: "#button-playground"
+        - listitem:
+          - link "Installation":
+            - /url: "#button-installation"
+        - listitem:
+          - link "Variants":
+            - /url: "#button-variants"
+        - listitem:
+          - link "Sizes":
+            - /url: "#button-sizes"
+        - listitem:
+          - link "Leading and trailing icons":
+            - /url: "#button-icons"
+        - listitem:
+          - link "Icon only":
+            - /url: "#button-icon-only"
+        - listitem:
+          - link "Full width":
+            - /url: "#button-full-width"
+        - listitem:
+          - link "Disabled":
+            - /url: "#button-disabled"
+        - listitem:
+          - link "Static loading":
+            - /url: "#loading"
+        - listitem:
+          - link "Interactive loading":
+            - /url: "#loading-action"
+        - listitem:
+          - link "Link composition":
+            - /url: "#button-links"
+        - listitem:
+          - link "Pending links":
+            - /url: "#button-loading-links"
+        - listitem:
+          - link "className customization":
+            - /url: "#button-customization"
+        - listitem:
+          - link "buttonVariants composition":
+            - /url: "#button-composition"
+        - listitem:
+          - link "Accessibility":
+            - /url: "#button-accessibility"
+        - listitem:
+          - link "API reference":
+            - /url: "#button-api"
+    - paragraph: Components / Button
+    - heading "Button" [level=1]:
+      - link "Button":
+        - /url: "#button-introduction"
+    - paragraph: One action, six variants. A square, monospaced button for the things you want people to do next. Use a button for actions and a link for navigation.
+    - navigation "Button resources":
+      - link "Storybook setup":
+        - /url: https://github.com/biehlio/yet-another-design-system/blob/6d5573f3ab6ecace0f4b89abd899d677a8e9c72a/README.md#storybook-reference
+      - link "Component source":
+        - /url: https://github.com/biehlio/yet-another-design-system/blob/6d5573f3ab6ecace0f4b89abd899d677a8e9c72a/src/components/ui/yads-button-client.tsx
+      - link "Style source":
+        - /url: https://github.com/biehlio/yet-another-design-system/blob/6d5573f3ab6ecace0f4b89abd899d677a8e9c72a/src/components/ui/button.module.css
+    - paragraph: Storybook runs locally or as a separately hosted build; no hosted Storybook is configured. Source and setup links match the install revision.
+    - region "Usage playground":
+      - heading "Usage playground" [level=2]:
+        - link "Usage playground":
+          - /url: "#button-playground"
+      - text: Configure. Preview. Copy.
+      - region "Live preview":
+        - button "Add item" [disabled]
+      - text: Variant
+      - 'button "Variant: outline"': outline
+      - text: Size
+      - 'button "Size: default"': default
+      - text: Label
+      - textbox "Label": Add item
+      - text: Icon placement
+      - 'button "Icon placement: Leading"': Leading
+      - paragraph: Icon-only buttons use the label as their accessible name (or “Add item” when blank). Empty or whitespace-only labels always fall back to “Add item”, including leading/trailing icons and no icon. The icon size always displays only an icon.
+      - checkbox "Disabled"
+      - text: Disabled
+      - checkbox "Loading" [checked]
+      - text: Loading
+      - checkbox "Full width"
+      - text: Full width
+      - button "Reset playground"
+      - text: React / TSX
+      - button "Copy sample"
+      - region "React sample":
+        - code: "import { Button } from \"@/components/ui/yads-button\"; export default function Example() { return ( <Button variant=\"outline\""
+      - button "Expand sample"
+      - status
+    - region "Installation":
+      - heading "Installation" [level=2]:
+        - link "Installation":
+          - /url: "#button-installation"
+      - code: pnpm dlx shadcn@4.23.1 add biehlio/yet-another-design-system/button#6d5573f3ab6ecace0f4b89abd899d677a8e9c72a
+      - button "Copy command"
+      - status
+      - paragraph: Documentation samples use basic Tailwind utilities for layout. Install each YADS component imported by the sample.
+      - paragraph:
+        - text: Run this revision-pinned GitHub command in a project configured for shadcn. It installs
+        - code: yads-button
+        - text: ", its internal modules and scoped stylesheet, Radix Slot, class-variance-authority and JetBrains Mono. Import"
+        - code: "{ Button, buttonVariants }"
+        - text: from
+        - code: "@/components/ui/yads-button"
+        - text: (adjust the alias to your project). No separate theme install is needed.
+      - paragraph:
+        - text: "Each example’s Copy sample includes the complete React module, even when collapsed. Inline SVG icons and recipe CSS are included: no icon package or Tailwind utilities required. Use a client boundary for interactive examples in React Server Component apps;"
+        - code: buttonVariants()
+        - text: also works on the server.
+    - region "Variants":
+      - heading "Variants" [level=2]:
+        - link "Variants":
+          - /url: "#button-variants"
+      - paragraph: Compare all six variants. Default is the primary action; secondary, outline, ghost and link offer quieter choices. Reserve destructive for risky actions.
+      - region "Live preview":
+        - button "Default"
+        - button "Secondary"
+        - button "Outline"
+        - button "Ghost"
+        - button "Link"
+        - button "Destructive"
+      - text: React / TSX
+      - button "Copy sample"
+      - region "React sample":
+        - code: "import { Button } from \"@/components/ui/yads-button\"; export default function Example() { return ( <div className=\"flex flex-wrap items-center gap-4 w-full\"> <Button variant=\"default\">Default</Button>"
+      - button "Expand sample"
+      - status
+    - region "Sizes":
+      - heading "Sizes" [level=2]:
+        - link "Sizes":
+          - /url: "#button-sizes"
+      - paragraph: Small (sm), default and large (lg) adjust height and padding. The square icon size is for a single icon and needs an accessible name.
+      - region "Live preview":
+        - button "Small"
+        - button "Default"
+        - button "Large"
+        - button "Add item"
+      - text: React / TSX
+      - button "Copy sample"
+      - region "React sample":
+        - code: "import { Button } from \"@/components/ui/yads-button\"; function AddIcon() { return ( <svg aria-hidden=\"true\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" strokeWidth=\"2\"> <path d=\"M12 5v14M5 12h14\" />"
+      - button "Expand sample"
+      - status
+    - region "Leading and trailing icons":
+      - heading "Leading and trailing icons" [level=2]:
+        - link "Leading and trailing icons":
+          - /url: "#button-icons"
+      - paragraph: Place an icon before or after the visible label. These decorative inline SVGs are hidden from assistive technology and require no icon package.
+      - region "Live preview":
+        - button "Add item"
+        - button "Continue"
+      - text: React / TSX
+      - button "Copy sample"
+      - region "React sample":
+        - code: "import { Button } from \"@/components/ui/yads-button\"; function AddIcon() { return ( <svg aria-hidden=\"true\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" strokeWidth=\"2\"> <path d=\"M12 5v14M5 12h14\" />"
+      - button "Expand sample"
+      - status
+    - region "Icon only":
+      - heading "Icon only" [level=2]:
+        - link "Icon only":
+          - /url: "#button-icon-only"
+      - paragraph: Give an icon-only action a meaningful aria-label. The icon itself is decorative; its shape is not an accessible name.
+      - region "Live preview":
+        - button "Add item"
+      - text: React / TSX
+      - button "Copy sample"
+      - region "React sample":
+        - code: "import { Button } from \"@/components/ui/yads-button\"; function AddIcon() { return ( <svg aria-hidden=\"true\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" strokeWidth=\"2\"> <path d=\"M12 5v14M5 12h14\" />"
+      - button "Expand sample"
+      - status
+    - region "Full width":
+      - heading "Full width" [level=2]:
+        - link "Full width":
+          - /url: "#button-full-width"
+      - paragraph: Fill the available container with Tailwind’s w-full utility.
+      - region "Live preview":
+        - button "Create account"
+      - text: React / TSX
+      - button "Copy sample"
+      - region "React sample":
+        - code: "import { Button } from \"@/components/ui/yads-button\"; export default function Example() { return ( <Button variant=\"secondary\" className=\"w-full\"> Create account"
+      - button "Expand sample"
+      - status
+    - region "Disabled":
+      - heading "Disabled" [level=2]:
+        - link "Disabled":
+          - /url: "#button-disabled"
+      - paragraph: Native disabled buttons cannot be activated or reached with Tab. Explain why an action is unavailable in nearby text rather than only in a tooltip.
+      - region "Live preview":
+        - button "Unavailable" [disabled]
+        - button "Add item" [disabled]
+      - text: React / TSX
+      - button "Copy sample"
+      - region "React sample":
+        - code: "import { Button } from \"@/components/ui/yads-button\"; function AddIcon() { return ( <svg aria-hidden=\"true\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" strokeWidth=\"2\"> <path d=\"M12 5v14M5 12h14\" />"
+      - button "Expand sample"
+      - status
+    - region "Static loading":
+      - heading "Static loading" [level=2]:
+        - link "Static loading":
+          - /url: "#loading"
+      - paragraph:
+        - code: loading
+        - text: is a boolean, defaulting to
+        - code: "false"
+        - text: . Native buttons retain focus, their accessible name and their width while busy. Repeated clicks, Enter and Space are suppressed. Keep children and labels unchanged during the request; announce progress and completion in a separate status region. Spinner motion stops when reduced motion is preferred.
+      - paragraph:
+        - text: Native
+        - code: disabled
+        - text: "still takes precedence, including when combined with loading: it removes the button from the tab order. Composed anchors also support loading: they keep focus and link semantics while navigation is blocked. See"
+        - link "Pending links":
+          - /url: "#button-loading-links"
+        - text: . Use an ordinary button for async actions, not an anchor.
+      - region "Live preview":
+        - button "Save changes" [disabled]
+      - text: React / TSX
+      - button "Copy sample"
+      - region "React sample":
+        - code: "import { Button } from \"@/components/ui/yads-button\"; export default function Example() { return <Button loading>Save changes</Button>; }"
+      - status
+    - region "Interactive loading":
+      - heading "Interactive loading" [level=2]:
+        - link "Interactive loading":
+          - /url: "#loading-action"
+      - paragraph: Try Save changes. This simulated request completes after 1.5 seconds; the status below reports its outcome. In your app, clear loading on success and failure and report the real result.
+      - region "Live preview":
+        - button "Save changes"
+        - status: Ready to save.
+      - text: React / TSX
+      - button "Copy sample"
+      - region "React sample":
+        - code: "'use client'; import { useState } from \"react\"; import { Button } from \"@/components/ui/yads-button\"; export default function Example() {"
+      - button "Expand sample"
+      - status
+    - region "Link composition":
+      - heading "Link composition" [level=2]:
+        - link "Link composition":
+          - /url: "#button-links"
+      - paragraph:
+        - text: Use
+        - code: asChild
+        - text: with one direct semantic
+        - code: a
+        - text: child for navigation, and a native button for an action. Enabled anchors keep their href, link semantics, child handlers and normal browser navigation. Disabled anchors expose
+        - code: aria-disabled
+        - text: ", omit href and leave the tab order ("
+        - code: tabIndex=-1
+        - text: ); they remain programmatically focusable, unlike natively disabled buttons. Clicks (including child handlers), Enter and Space cannot activate them. No native
+        - code: disabled
+        - text: attribute is sent to the anchor. The disabled and loading guarantees require the direct anchor shown here, not a nested Slot or custom component that could override the blocking props.
+      - region "Live preview":
+        - link "Visit destination":
+          - /url: "#button-link-destination"
+        - link "Unavailable destination" [disabled]
+        - paragraph: Link destination
+      - text: React / TSX
+      - button "Copy sample"
+      - region "React sample":
+        - code: "import { Button } from \"@/components/ui/yads-button\"; export default function Example() { return ( <div className=\"flex flex-wrap gap-4 w-full\"> <Button asChild><a href=\"#button-link-destination\">Visit destination</a></Button>"
+      - button "Expand sample"
+      - status
+    - region "Pending links":
+      - heading "Pending links" [level=2]:
+        - link "Pending links":
+          - /url: "#button-loading-links"
+      - paragraph:
+        - text: A pending anchor retains focus, its accessible name and dimensions, exposes
+        - code: aria-busy
+        - text: and
+        - code: aria-disabled
+        - text: ", and stays in the tab order by default (an explicit author tabIndex is respected). Its href is temporarily omitted so pointer, keyboard, auxiliary clicks and context-menu navigation cannot follow it. Child click and activation-key handlers are suppressed too. Clear loading on success and failure to restore the original link. Keep children and labels stable and announce results separately. Explicit disabled wins over loading for tab order. This checkbox simulates external pending state; Button does not start requests or perform routing for you."
+      - region "Live preview":
+        - checkbox "Navigation pending" [checked]
+        - text: Navigation pending
+        - link "Continue to destination" [disabled]
+        - status: Navigation pending.
+        - paragraph: Pending link destination
+      - text: React / TSX
+      - button "Copy sample"
+      - region "React sample":
+        - code: "'use client'; import { useState } from \"react\"; import { Button } from \"@/components/ui/yads-button\"; import { Label } from \"@/components/ui/yads-label\"; import { Checkbox } from \"@/components/ui/yads-checkbox\";"
+      - button "Expand sample"
+      - status
+    - region "className customization":
+      - heading "className customization" [level=2]:
+        - link "className customization":
+          - /url: "#button-customization"
+      - paragraph: "Pass a className and your own CSS to override height, padding, border and letter spacing while keeping YADS colors, square corners and focus styles. The repeated class selector deliberately outranks the component’s base and size classes: stylesheet order alone is not a reliable override. Include the recipe CSS wherever you use the class; no Tailwind or private component variables are needed."
+      - region "Live preview":
+        - button "Custom action"
+      - text: React / TSX
+      - button "Copy sample"
+      - region "React sample":
+        - code: "import { Button } from \"@/components/ui/yads-button\"; export default function Example() { return ( <> <style>{`"
+      - button "Expand sample"
+      - status
+    - region "buttonVariants composition":
+      - heading "buttonVariants composition" [level=2]:
+        - link "buttonVariants composition":
+          - /url: "#button-composition"
+      - paragraph: "buttonVariants returns the supported variant and size classes for your own element. Its className option adds recipe styles with the same deliberate specificity. It supplies styling only, not Button behavior: use a native button for actions, set its type, and provide an accessible name."
+      - region "Live preview":
+        - button "Compose styles"
+      - text: React / TSX
+      - button "Copy sample"
+      - region "React sample":
+        - code: "import { buttonVariants } from \"@/components/ui/yads-button\"; export default function Example() { return ( <> <style>{`"
+      - button "Expand sample"
+      - status
+    - region "Accessibility":
+      - heading "Accessibility" [level=2]:
+        - link "Accessibility":
+          - /url: "#button-accessibility"
+      - list:
+        - listitem:
+          - strong: Name the action.
+          - text: Prefer a clear visible label. Icon-only buttons need
+          - code: aria-label
+          - text: (or
+          - code: aria-labelledby
+          - text: ); hide decorative SVGs with
+          - code: aria-hidden
+          - text: . The playground’s blank-label fallback is an example convenience, not automatic Button behavior.
+        - listitem:
+          - strong: Keep native semantics.
+          - text: Use buttons for actions and links for navigation. Enter and Space activate native buttons; Enter follows enabled links. Set
+          - code: type="button"
+          - text: for non-submit actions inside forms. Keep the visible keyboard focus ring.
+        - listitem:
+          - strong: Explain unavailable actions.
+          - text: Native
+          - code: disabled
+          - text: buttons cannot activate, submit or receive focus. Disabled direct links omit href, expose
+          - code: aria-disabled
+          - text: and use
+          - code: tabIndex=-1
+          - text: ": skipped by Tab, but still programmatically focusable. Explain the reason in nearby text, not only a tooltip."
+        - listitem:
+          - strong: Announce progress without renaming.
+          - text: Loading sets
+          - code: aria-busy
+          - text: and
+          - code: aria-disabled
+          - text: ", keeps focus, accessible content and dimensions, and suppresses clicks and Enter/Space activation, including native form submission. Keep children/labels stable; announce progress and results in a separate"
+          - code: role="status"
+          - text: region. Clear pending on success and failure. The decorative spinner stops with reduced motion.
+        - listitem:
+          - strong: Compose only supported pending links.
+          - text: Use one direct
+          - code: <a>
+          - text: child with
+          - code: asChild
+          - text: . While loading, href is omitted and child/parent activation handlers are suppressed, blocking pointer, auxiliary and keyboard navigation. The link keeps focus and its name, exposes busy/disabled state, and defaults to
+          - code: tabIndex=0
+          - text: (an explicit author tabIndex is respected). Explicit disabled takes precedence. Restore loading to false to restore href and handlers. These guarantees do not cover nested Slot or custom component children that replace props or run their own logic.
+      - paragraph:
+        - text: Button does not manage requests or routing. Use a native button for asynchronous actions. See
+        - link "Interactive loading":
+          - /url: "#loading-action"
+        - text: and
+        - link "Pending links":
+          - /url: "#button-loading-links"
+        - text: for complete examples.
+    - region "API reference":
+      - heading "API reference" [level=2]:
+        - link "API reference":
+          - /url: "#button-api"
+      - paragraph:
+        - code: ButtonProps
+        - text: extends
+        - code: React.ButtonHTMLAttributes<HTMLButtonElement>
+        - text: and the CVA variant props. It does not implement a generic polymorphic API. Imports and exports are available from
+        - code: "@/components/ui/yads-button"
+        - text: .
+      - paragraph: Omit variant/size for their defaults; CVA also accepts null to omit the respective classes. On narrow screens, scroll the focused table horizontally to read all columns.
+      - region "Button props":
+        - table "Button props, types, defaults and behavior":
+          - caption: Button props, types, defaults and behavior
+          - rowgroup:
+            - row "Prop Type Default Description":
+              - columnheader "Prop"
+              - columnheader "Type"
+              - columnheader "Default"
+              - columnheader "Description"
+          - rowgroup:
+            - row "variant \"default\" | \"secondary\" | \"outline\" | \"ghost\" | \"link\" | \"destructive\" | null \"default\" Visual hierarchy. Both the playground and component start with default.":
+              - rowheader "variant":
+                - code: variant
+              - cell "\"default\" | \"secondary\" | \"outline\" | \"ghost\" | \"link\" | \"destructive\" | null":
+                - code: "\"default\" | \"secondary\" | \"outline\" | \"ghost\" | \"link\" | \"destructive\" | null"
+              - cell "\"default\"":
+                - code: "\"default\""
+              - cell "Visual hierarchy. Both the playground and component start with default."
+            - row "size \"default\" | \"sm\" | \"lg\" | \"icon\" | null \"default\" Height and padding; icon is square and needs an accessible name.":
+              - rowheader "size":
+                - code: size
+              - cell "\"default\" | \"sm\" | \"lg\" | \"icon\" | null":
+                - code: "\"default\" | \"sm\" | \"lg\" | \"icon\" | null"
+              - cell "\"default\"":
+                - code: "\"default\""
+              - cell "Height and padding; icon is square and needs an accessible name."
+            - row "loading boolean false Shows a decorative spinner; sets aria-busy and aria-disabled, retains focus, name and layout, and suppresses activation. Keep children stable.":
+              - rowheader "loading":
+                - code: loading
+              - cell "boolean":
+                - code: boolean
+              - cell "false":
+                - code: "false"
+              - cell "Shows a decorative spinner; sets aria-busy and aria-disabled, retains focus, name and layout, and suppresses activation. Keep children stable."
+            - row "asChild boolean false Uses Radix Slot to merge onto one child rather than render a button. Disabled/loading composition requires one direct <a> child; nested Slot and custom children are unsupported for blocking.":
+              - rowheader "asChild":
+                - code: asChild
+              - cell "boolean":
+                - code: boolean
+              - cell "false":
+                - code: "false"
+              - cell "Uses Radix Slot to merge onto one child rather than render a button. Disabled/loading composition requires one direct <a> child; nested Slot and custom children are unsupported for blocking."
+            - row "disabled boolean false Native disabled on buttons. Direct anchors omit href, expose aria-disabled and use tabIndex=-1; disabled wins over loading for tab order.":
+              - rowheader "disabled":
+                - code: disabled
+              - cell "boolean":
+                - code: boolean
+              - cell "false":
+                - code: "false"
+              - cell "Native disabled on buttons. Direct anchors omit href, expose aria-disabled and use tabIndex=-1; disabled wins over loading for tab order."
+            - row "type \"button\" | \"submit\" | \"reset\" Not set Native browser default applies (normally submit inside a form). Set type=\"button\" for non-submit actions. Put navigation attributes on the direct anchor child.":
+              - rowheader "type":
+                - code: type
+              - cell "\"button\" | \"submit\" | \"reset\"":
+                - code: "\"button\" | \"submit\" | \"reset\""
+              - cell "Not set":
+                - code: Not set
+              - cell "Native browser default applies (normally submit inside a form). Set type=\"button\" for non-submit actions. Put navigation attributes on the direct anchor child."
+            - row "className string Not set Adds classes to the variant and size classes. Use ordinary CSS with sufficient specificity, as in the customization recipes.":
+              - rowheader "className":
+                - code: className
+              - cell "string":
+                - code: string
+              - cell "Not set":
+                - code: Not set
+              - cell "Adds classes to the variant and size classes. Use ordinary CSS with sufficient specificity, as in the customization recipes."
+            - row "children React.ReactNode Not set Button content, or one child with asChild. Provide a visible label or aria-label for icon-only actions.":
+              - rowheader "children":
+                - code: children
+              - cell "React.ReactNode":
+                - code: React.ReactNode
+              - cell "Not set":
+                - code: Not set
+              - cell "Button content, or one child with asChild. Provide a visible label or aria-label for icon-only actions."
+            - row "ref React.Ref<HTMLButtonElement> Not set Forwarded to the rendered element. The public ref type is button-oriented; asChild does not provide arbitrary element/ref typing.":
+              - rowheader "ref":
+                - code: ref
+              - cell "React.Ref<HTMLButtonElement>":
+                - code: React.Ref<HTMLButtonElement>
+              - cell "Not set":
+                - code: Not set
+              - cell "Forwarded to the rendered element. The public ref type is button-oriented; asChild does not provide arbitrary element/ref typing."
+      - heading "Native button attributes" [level=3]
+      - paragraph:
+        - text: Native button attributes such as
+        - code: id
+        - text: ","
+        - code: name
+        - text: ","
+        - code: value
+        - text: ","
+        - code: form
+        - text: ","
+        - code: formAction
+        - text: ","
+        - code: title
+        - text: ","
+        - code: aria-*
+        - text: ","
+        - code: data-*
+        - text: ","
+        - code: style
+        - text: and event handlers are forwarded. No
+        - code: type
+        - text: is supplied automatically. Native submit/reset behavior remains the browser’s responsibility; loading blocks activation, not application-driven form submission.
+      - paragraph:
+        - text: With
+        - code: asChild
+        - text: ", put"
+        - code: href
+        - text: ","
+        - code: target
+        - text: and
+        - code: rel
+        - text: on the direct anchor. Do not pass button-only attributes such as type, form or value to links. Disabled/loading direct anchors receive no native disabled attribute. The blocked state owns href, role, busy/disabled ARIA and activation handlers as described above.
+      - heading "buttonVariants(options)" [level=3]
+      - paragraph:
+        - text: Returns a class string for
+        - code: variant
+        - text: ","
+        - code: size
+        - text: and optional
+        - code: className
+        - text: ", with the same default variant/size as Button. It supplies styling only: no loading, disabled, keyboard or link behavior. The public module is server-neutral, so server components can call"
+        - code: buttonVariants()
+        - text: ; interactive Button behavior stays in its client module. See
+        - link "buttonVariants composition":
+          - /url: "#button-composition"
+        - text: .
+      - heading "Playground defaults" [level=3]
+      - paragraph:
+        - text: Reset restores default / default, “Add item”, no icon, enabled, not loading and intrinsic width. Full width uses Tailwind’s
+        - code: w-full
+        - text: utility, not a Button prop. Icon placement and label are also playground controls, not public props.
+- alert

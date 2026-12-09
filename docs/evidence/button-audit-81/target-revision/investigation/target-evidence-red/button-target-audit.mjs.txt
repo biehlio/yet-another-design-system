@@ -1,0 +1,65 @@
+import assert from 'node:assert/strict';
+import { writeFile } from 'node:fs/promises';
+import { join } from 'node:path';
+
+async function targetGeometry(locator) {
+  return locator.evaluate(element => {
+    const box = element.getBoundingClientRect(), points = [];
+    for (let y = box.top + .5; y < box.bottom; y++) for (let x = box.left + .5; x < box.right; x++) {
+      const top = document.elementFromPoint(x, y);
+      if (top && (top === element || element.contains(top))) points.push({ x, y });
+    }
+    const cover = document.elementFromPoint(box.left + box.width / 2, Math.max(.5, box.top + .5));
+    const ancestors = []; for (let node = cover; node; node = node.parentElement) {
+      const style = getComputedStyle(node);
+      if (style.position === 'sticky' || style.position === 'fixed') ancestors.push({ html: node.outerHTML.slice(0, 500), position: style.position, box: node.getBoundingClientRect().toJSON() });
+    }
+    return { html: element.outerHTML, box: box.toJSON(), scrollY, innerWidth, innerHeight,
+      visiblePixels: points.length, exposedWidth: points.length ? Math.max(...points.map(p => p.x)) - Math.min(...points.map(p => p.x)) + 1 : 0,
+      exposedHeight: points.length ? Math.max(...points.map(p => p.y)) - Math.min(...points.map(p => p.y)) + 1 : 0,
+      cover: cover?.outerHTML.slice(0, 500), stickyAncestors: ancestors };
+  });
+}
+
+// A specific incidental scroll-occlusion result, not a blanket target-size waiver.
+// Preserve the failed scan; prove dimensions, sticky overlap, sequential keyboard
+// reachability and pointer operation after ordinary scrolling without state loss.
+export async function inspectObscuredCopyTarget(page, rule, directory) {
+  assert.equal(rule.nodes.length, 1, 'Additional target findings need their own investigation');
+  const node = rule.nodes[0];
+  assert.ok(node.any.some(check => check.data?.messageKey === 'partiallyObscured'));
+  const target = page.locator('#loading').getByRole('button', { name: 'Copy sample', exact: true });
+  assert.ok(await target.evaluate((element, selector) => element === document.querySelector(selector), node.target[0]));
+  const result = { raw: node, before: await targetGeometry(target), keyboard: [] };
+  const save = page.getByRole('region', { name: 'Interactive loading', exact: true }).getByRole('button', { name: 'Save changes', exact: true });
+  assert.ok(await save.evaluate(element => element === document.activeElement), 'Start from actual completed-save keyboard focus');
+  let reached = false;
+  for (let index = 0; index < 12; index++) {
+    await page.keyboard.press('Shift+Tab');
+    result.keyboard.push(await page.locator(':focus').ariaSnapshot());
+    if (await target.evaluate(element => element === document.activeElement)) { reached = true; break; }
+  }
+  result.keyboardArrival = await targetGeometry(target);
+  await page.screenshot({ path: join(directory, 'target-keyboard.png') });
+  const priorScroll = await page.evaluate(() => scrollY);
+  await page.mouse.wheel(0, -240);
+  await page.waitForFunction(previous => scrollY < previous - 100, priorScroll);
+  result.revealed = await targetGeometry(target);
+  await page.screenshot({ path: join(directory, 'target-revealed.png') });
+  await target.click();
+  result.copiedSource = await page.evaluate(() => navigator.clipboard.readText());
+  result.completedStatus = await page.getByRole('region', { name: 'Interactive loading', exact: true }).getByRole('status').filter({ hasText: 'Changes saved. Completed saves: 1.' }).innerText();
+  await writeFile(join(directory, 'target-investigation.json'), JSON.stringify(result, null, 2) + '\n');
+  assert.ok(result.before.exposedWidth >= 24 && result.before.exposedHeight >= 24,
+    'Required original-state target evidence is not established by later keyboard/scroll recovery');
+  assert.ok(result.before.box.width >= 24 && result.before.box.height >= 24);
+  assert.ok(result.before.stickyAncestors.length, 'The recorded occluder must actually be sticky author content');
+  assert.ok(reached && result.keyboardArrival.visiblePixels > 0, 'Sequential keyboard arrival is not entirely obscured');
+  assert.ok(result.revealed.exposedWidth >= 24 && result.revealed.exposedHeight >= 24, 'Scrolling exposes a full-sized pointer target');
+  assert.match(result.copiedSource, /<Button loading>Save changes<\/Button>/);
+  assert.match(result.completedStatus, /Completed saves: 1/);
+  return { rule: rule.id, target: node.target, outcome: 'Qualified transient sticky-scroll occlusion; full-sized target revealed and operated',
+    source: 'https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html',
+    limitation: 'Not a claim of minimum exposed target area at every scroll position; independent Spec review must assess applicability',
+    evidence: 'target-investigation.json' };
+}

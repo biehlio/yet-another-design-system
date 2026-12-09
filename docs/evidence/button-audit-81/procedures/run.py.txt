@@ -1,0 +1,17 @@
+import subprocess,pathlib,json,hashlib,datetime,sys,os
+root=pathlib.Path('/Users/mattbiehl/Documents/Mappings/yads-component-worktrees/button-accessibility-audit'); out=pathlib.Path('/tmp/yads-a11y-ticket-81'); label=sys.argv[1];cmd=sys.argv[2:]
+def git(*a):return subprocess.check_output(['git',*a],cwd=root,text=True)
+assert pathlib.Path.cwd()==root
+base=(out/'base-sha.txt').read_text().strip(); assert git('rev-parse','HEAD').strip()==base; assert git('branch','--show-current').strip()=='fix/button-accessibility-audit'
+files=set(git('ls-files').splitlines()) | set(git('ls-files','--others','--exclude-standard').splitlines()); files=sorted(p for p in files if not p.startswith('docs/') and (root/p).is_file())
+manifest=[{'path':p,'sha256':hashlib.sha256((root/p).read_bytes()).hexdigest()} for p in files]; identity=hashlib.sha256(json.dumps(manifest,sort_keys=True).encode()).hexdigest()
+path=out/'logs'/f'{label}.json';path.parent.mkdir(exist_ok=True);assert not path.exists(),path
+r={'label':label,'command':cmd,'cwd':str(root),'base':base,'head':base,'workingTreeIdentity':identity,'manifest':manifest,'provenance':'provisional working tree; release pins HEAD, not uncommitted test edits','start':datetime.datetime.now(datetime.timezone.utc).isoformat(),'before':git('status','--porcelain')}
+print('START',label,identity,flush=True)
+try:
+ p=subprocess.run(cmd,cwd=root,capture_output=True,text=True,timeout=1800);r.update(exitCode=p.returncode,stdout=p.stdout,stderr=p.stderr)
+except Exception as e:r.update(exitCode=None,error=repr(e))
+r.update(end=datetime.datetime.now(datetime.timezone.utc).isoformat(),after=git('status','--porcelain'))
+path.write_text(json.dumps(r,indent=2)+'\n')
+with (out/'commands.jsonl').open('a') as f:f.write(json.dumps({k:v for k,v in r.items() if k not in ['stdout','stderr','manifest']})+'\n')
+print('END',label,r['exitCode'],flush=True);print(r.get('stdout','')[-6000:]);print(r.get('stderr','')[-6000:]);sys.exit(0 if r['exitCode']==0 else 1)

@@ -1,0 +1,129 @@
+{
+  "testCase": {
+    "name": "viewport-320",
+    "zoom": 1,
+    "font": 16,
+    "width": 320
+  },
+  "capture": {
+    "metrics": {
+      "layoutViewport": {
+        "pageX": 0,
+        "pageY": 2842,
+        "clientWidth": 320,
+        "clientHeight": 1000
+      },
+      "visualViewport": {
+        "offsetX": 0,
+        "offsetY": 0,
+        "pageX": 0,
+        "pageY": 2842,
+        "clientWidth": 320,
+        "clientHeight": 1000,
+        "scale": 1,
+        "zoom": 1
+      },
+      "contentSize": {
+        "x": 0,
+        "y": 0,
+        "width": 320,
+        "height": 17822
+      },
+      "cssLayoutViewport": {
+        "pageX": 0,
+        "pageY": 2842,
+        "clientWidth": 320,
+        "clientHeight": 1000
+      },
+      "cssVisualViewport": {
+        "offsetX": 0,
+        "offsetY": 0,
+        "pageX": 0,
+        "pageY": 2842,
+        "clientWidth": 320,
+        "clientHeight": 1000,
+        "scale": 1,
+        "zoom": 1
+      },
+      "cssContentSize": {
+        "x": 0,
+        "y": 0,
+        "width": 320,
+        "height": 17822
+      }
+    },
+    "environment": {
+      "innerWidth": 320,
+      "innerHeight": 1000,
+      "devicePixelRatio": 1,
+      "scrollX": 0,
+      "scrollY": 2842,
+      "visualViewportScale": 1
+    },
+    "cssBounds": {
+      "x": 0,
+      "y": 2842,
+      "width": 320,
+      "height": 1000
+    },
+    "browserZoom": 1,
+    "clip": {
+      "x": 0,
+      "y": 2842,
+      "width": 320,
+      "height": 1000,
+      "scale": 1
+    },
+    "raster": {
+      "width": 320,
+      "height": 1000,
+      "scale": 1
+    }
+  },
+  "fill": {
+    "x": 45,
+    "y": 193,
+    "pixel": [
+      18,
+      18,
+      18,
+      255
+    ]
+  },
+  "glyph": {
+    "scale": 1,
+    "fragment": {
+      "x": 58,
+      "y": 199.9375,
+      "width": 50.40625,
+      "height": 18,
+      "top": 199.9375,
+      "right": 108.40625,
+      "bottom": 217.9375,
+      "left": 58
+    },
+    "foregroundDifference": 0,
+    "backgroundDifference": 0,
+    "foregroundPixel": {
+      "x": 60,
+      "y": 204,
+      "pixel": [
+        250,
+        250,
+        250,
+        255
+      ]
+    },
+    "backgroundPixel": {
+      "x": 58,
+      "y": 200,
+      "pixel": [
+        18,
+        18,
+        18,
+        255
+      ]
+    },
+    "outlineSamples": []
+  }
+}

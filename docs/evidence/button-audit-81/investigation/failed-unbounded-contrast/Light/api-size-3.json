@@ -1,0 +1,156 @@
+{
+  "text": "\"default\"",
+  "foreground": [
+    18,
+    18,
+    18,
+    255
+  ],
+  "background": [
+    238,
+    238,
+    226,
+    255
+  ],
+  "outline": [
+    18,
+    18,
+    18,
+    255
+  ],
+  "border": [
+    167,
+    173,
+    153,
+    255
+  ],
+  "layers": [
+    {
+      "tag": "HTML",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "BODY",
+      "background": "rgb(238, 238, 226)"
+    },
+    {
+      "tag": "DIV",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "MAIN",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "SECTION",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "DIV",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "SECTION",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "DIV",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "TABLE",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "TBODY",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "TR",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "TD",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "CODE",
+      "background": "rgba(0, 0, 0, 0)"
+    }
+  ],
+  "outside": [
+    238,
+    238,
+    226,
+    255
+  ],
+  "fontSize": 12,
+  "fontWeight": 400,
+  "outlineWidth": "3px",
+  "outlineOffset": "0px",
+  "focusVisible": false,
+  "box": {
+    "x": 39.515625,
+    "y": 199.625,
+    "width": 65.03125,
+    "height": 14,
+    "top": 199.625,
+    "right": 104.546875,
+    "bottom": 213.625,
+    "left": 39.515625
+  },
+  "ratio": 16.024811982953157,
+  "required": 4.5,
+  "fragment": {
+    "box": {
+      "x": 39.515625,
+      "y": 199.625,
+      "width": 43.359375,
+      "height": 14,
+      "top": 199.625,
+      "right": 82.875,
+      "bottom": 213.625,
+      "left": 39.515625
+    },
+    "visible": true,
+    "top": "<code>\"default\"</code>",
+    "scrollY": 14970
+  },
+  "screenshot": "api-size-3.png",
+  "raster": {
+    "scale": 1.5625,
+    "fragment": {
+      "x": 39.515625,
+      "y": 199.625,
+      "width": 43.359375,
+      "height": 14,
+      "top": 199.625,
+      "right": 82.875,
+      "bottom": 213.625,
+      "left": 39.515625
+    },
+    "foregroundDifference": 5,
+    "backgroundDifference": 0,
+    "foregroundPixel": {
+      "x": 66,
+      "y": 317,
+      "pixel": [
+        23,
+        23,
+        22,
+        255
+      ]
+    },
+    "backgroundPixel": {
+      "x": 62,
+      "y": 312,
+      "pixel": [
+        238,
+        238,
+        226,
+        255
+      ]
+    },
+    "outlineSamples": []
+  }
+}

@@ -1,0 +1,2180 @@
+{
+  "base": "6d5573f3ab6ecace0f4b89abd899d677a8e9c72a",
+  "workingTreeIdentity": "b6b020335e2d9ec5e546489f38dd9465a296fa5cb2a4e1b93523568ca8b66ac4",
+  "commands": [
+    {
+      "label": "corrected-final-release-build",
+      "exitCode": 0,
+      "start": "2026-12-09T03:04:26.467401+00:00",
+      "end": "2026-12-09T03:04:39.911150+00:00"
+    },
+    {
+      "label": "corrected-final-capture",
+      "exitCode": 0,
+      "start": "2026-12-09T03:04:40.038370+00:00",
+      "end": "2026-12-09T03:04:42.924102+00:00"
+    },
+    {
+      "label": "corrected-final-showcase-audit",
+      "exitCode": 0,
+      "start": "2026-12-09T03:04:43.033176+00:00",
+      "end": "2026-12-09T03:05:50.425573+00:00"
+    },
+    {
+      "label": "corrected-final-focus",
+      "exitCode": 0,
+      "start": "2026-12-09T03:05:50.607477+00:00",
+      "end": "2026-12-09T03:06:58.394129+00:00"
+    },
+    {
+      "label": "corrected-final-contrast",
+      "exitCode": 0,
+      "start": "2026-12-09T03:06:58.565108+00:00",
+      "end": "2026-12-09T03:07:14.547986+00:00"
+    },
+    {
+      "label": "corrected-final-layout",
+      "exitCode": 0,
+      "start": "2026-12-09T03:07:14.684617+00:00",
+      "end": "2026-12-09T03:07:49.352970+00:00"
+    },
+    {
+      "label": "corrected-final-consumer",
+      "exitCode": 0,
+      "start": "2026-12-09T03:07:49.486081+00:00",
+      "end": "2026-12-09T03:09:44.437446+00:00"
+    },
+    {
+      "label": "corrected-final-escaping-consumer",
+      "exitCode": 0,
+      "start": "2026-12-09T03:09:44.604457+00:00",
+      "end": "2026-12-09T03:10:00.915400+00:00"
+    },
+    {
+      "label": "corrected-final-shared-choices",
+      "exitCode": 0,
+      "start": "2026-12-09T03:10:01.049333+00:00",
+      "end": "2026-12-09T03:10:34.251031+00:00"
+    },
+    {
+      "label": "corrected-final-naming-axe",
+      "exitCode": 0,
+      "start": "2026-12-09T03:10:34.385046+00:00",
+      "end": "2026-12-09T03:10:39.401866+00:00"
+    },
+    {
+      "label": "corrected-final-button-docs",
+      "exitCode": 0,
+      "start": "2026-12-09T03:10:39.506816+00:00",
+      "end": "2026-12-09T03:10:50.675093+00:00"
+    },
+    {
+      "label": "corrected-final-button-page",
+      "exitCode": 0,
+      "start": "2026-12-09T03:10:50.846122+00:00",
+      "end": "2026-12-09T03:11:21.268283+00:00"
+    },
+    {
+      "label": "corrected-final-button-gallery",
+      "exitCode": 0,
+      "start": "2026-12-09T03:11:21.406260+00:00",
+      "end": "2026-12-09T03:11:25.245499+00:00"
+    },
+    {
+      "label": "corrected-final-button-links",
+      "exitCode": 0,
+      "start": "2026-12-09T03:11:25.351782+00:00",
+      "end": "2026-12-09T03:11:29.107111+00:00"
+    },
+    {
+      "label": "corrected-final-switch-page",
+      "exitCode": 0,
+      "start": "2026-12-09T03:11:29.220736+00:00",
+      "end": "2026-12-09T03:12:10.593360+00:00"
+    },
+    {
+      "label": "corrected-final-gallery-consumer",
+      "exitCode": 0,
+      "start": "2026-12-09T03:12:10.737288+00:00",
+      "end": "2026-12-09T03:12:21.634737+00:00"
+    },
+    {
+      "label": "corrected-final-links-consumer",
+      "exitCode": 0,
+      "start": "2026-12-09T03:12:21.743551+00:00",
+      "end": "2026-12-09T03:12:33.995457+00:00"
+    },
+    {
+      "label": "corrected-final-landing",
+      "exitCode": 0,
+      "start": "2026-12-09T03:12:34.104896+00:00",
+      "end": "2026-12-09T03:13:08.382433+00:00"
+    },
+    {
+      "label": "corrected-final-storybook-build",
+      "exitCode": 0,
+      "start": "2026-12-09T03:13:08.539305+00:00",
+      "end": "2026-12-09T03:13:16.198792+00:00"
+    },
+    {
+      "label": "corrected-final-storybook",
+      "exitCode": 0,
+      "start": "2026-12-09T03:13:16.335420+00:00",
+      "end": "2026-12-09T03:13:43.168232+00:00"
+    },
+    {
+      "label": "corrected-final-gallery-storybook",
+      "exitCode": 0,
+      "start": "2026-12-09T03:13:43.304120+00:00",
+      "end": "2026-12-09T03:13:45.494275+00:00"
+    },
+    {
+      "label": "corrected-final-links-storybook",
+      "exitCode": 0,
+      "start": "2026-12-09T03:13:45.604289+00:00",
+      "end": "2026-12-09T03:13:47.612491+00:00"
+    },
+    {
+      "label": "corrected-final-release-check",
+      "exitCode": 0,
+      "start": "2026-12-09T03:13:47.724498+00:00",
+      "end": "2026-12-09T03:13:47.924111+00:00"
+    }
+  ],
+  "axe": {
+    "showcase-audit": [
+      {
+        "case": "dark-1440-changed",
+        "violations": [],
+        "incomplete": [],
+        "contrastMeasurements": 0,
+        "qualifiedDispositions": [],
+        "unresolved": []
+      },
+      {
+        "case": "dark-1440-completed",
+        "violations": [],
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "nodes": 1
+          }
+        ],
+        "contrastMeasurements": 1,
+        "qualifiedDispositions": [],
+        "unresolved": []
+      },
+      {
+        "case": "dark-1440-disabled",
+        "violations": [],
+        "incomplete": [],
+        "contrastMeasurements": 0,
+        "qualifiedDispositions": [],
+        "unresolved": []
+      },
+      {
+        "case": "dark-1440-initial",
+        "violations": [],
+        "incomplete": [],
+        "contrastMeasurements": 0,
+        "qualifiedDispositions": [],
+        "unresolved": []
+      },
+      {
+        "case": "dark-1440-loading",
+        "violations": [],
+        "incomplete": [],
+        "contrastMeasurements": 0,
+        "qualifiedDispositions": [],
+        "unresolved": []
+      },
+      {
+        "case": "dark-1440-menu-open",
+        "violations": [
+          {
+            "id": "aria-hidden-focus",
+            "nodes": 3
+          }
+        ],
+        "incomplete": [
+          {
+            "id": "aria-hidden-focus",
+            "nodes": 2
+          }
+        ],
+        "contrastMeasurements": 0,
+        "qualifiedDispositions": [
+          {
+            "rule": "aria-hidden-focus",
+            "outcome": "ACT focusable exception demonstrated in Chrome",
+            "source": "https://www.w3.org/WAI/standards-guidelines/act/rules/6cfa84/#focusable",
+            "evidence": "menu-focus.json",
+            "targets": [
+              ".z-50",
+              ".container",
+              "#radix-_R_2lb_",
+              ".gap-4.items-center.flex > .font-semibold.text-sm[href=\"/\"]",
+              ".mx-auto",
+              "#button-playground > .U60b7W_frame > .U60b7W_preview[aria-label=\"Live preview\"][role=\"region\"] > .HjQxJG_default.HjQxJG_regular.HjQxJG_button",
+              "#radix-_R_haqaav5utb_",
+              "#radix-_R_iaqaav5utb_",
+              "input",
+              "#radix-_R_kaqaav5utb_",
+              ".gap-x-6 > label:nth-child(1) > .qBMkKa_checkbox[role=\"checkbox\"][value=\"on\"]",
+              "label:nth-child(2) > .qBMkKa_checkbox[role=\"checkbox\"][value=\"on\"]",
+              "label:nth-child(3) > .qBMkKa_checkbox[role=\"checkbox\"][value=\"on\"]",
+              ".ml-auto",
+              "#button-playground > .U60b7W_frame > .U60b7W_toolbar > .HjQxJG_ghost[aria-label=\"Copy sample\"][title=\"Copy sample\"]",
+              "button[aria-controls=\"_R_aaav5utb_\"]",
+              ".space-y-2 > .HjQxJG_regular.HjQxJG_ghost[type=\"button\"]",
+              "#button-variants > .U60b7W_frame > .U60b7W_preview[aria-label=\"Live preview\"][role=\"region\"] > .flex-wrap.gap-4.w-full > .HjQxJG_default.HjQxJG_regular.HjQxJG_button",
+              "#button-variants > .U60b7W_frame > .U60b7W_preview[aria-label=\"Live preview\"][role=\"region\"] > .flex-wrap.gap-4.w-full > .HjQxJG_secondary.HjQxJG_regular.HjQxJG_button",
+              "#button-variants > .U60b7W_frame > .U60b7W_preview[aria-label=\"Live preview\"][role=\"region\"] > .flex-wrap.gap-4.w-full > .HjQxJG_outline.HjQxJG_regular.HjQxJG_button",
+              ".flex-wrap.gap-4.w-full > .HjQxJG_regular.HjQxJG_ghost.HjQxJG_button",
+              ".HjQxJG_link",
+              ".HjQxJG_destructive",
+              "#button-variants > .U60b7W_frame > .U60b7W_toolbar > .HjQxJG_ghost[aria-label=\"Copy sample\"][title=\"Copy sample\"]",
+              "button[aria-controls=\"_R_1iiav5utb_\"]",
+              ".HjQxJG_small",
+              "#button-sizes > .U60b7W_frame > .U60b7W_preview[aria-label=\"Live preview\"][role=\"region\"] > .flex-wrap.gap-4.w-full > .HjQxJG_default.HjQxJG_regular.HjQxJG_button",
+              ".HjQxJG_large.HjQxJG_default.HjQxJG_button",
+              ".HjQxJG_default.HjQxJG_icon[aria-label=\"Add item\"]",
+              "#button-sizes > .U60b7W_frame > .U60b7W_toolbar > .HjQxJG_ghost[aria-label=\"Copy sample\"][title=\"Copy sample\"]",
+              "button[aria-controls=\"_R_1kiav5utb_\"]",
+              "#button-icons > .U60b7W_frame > .U60b7W_preview[aria-label=\"Live preview\"][role=\"region\"] > .flex-wrap.gap-4.w-full > .HjQxJG_secondary.HjQxJG_regular.HjQxJG_button",
+              "#button-icons > .U60b7W_frame > .U60b7W_preview[aria-label=\"Live preview\"][role=\"region\"] > .flex-wrap.gap-4.w-full > .HjQxJG_outline.HjQxJG_regular.HjQxJG_button",
+              "#button-icons > .U60b7W_frame > .U60b7W_toolbar > .HjQxJG_ghost[aria-label=\"Copy sample\"][title=\"Copy sample\"]",
+              "button[aria-controls=\"_R_1miav5utb_\"]",
+              ".U60b7W_preview[aria-label=\"Live preview\"][role=\"region\"] > .HjQxJG_outline.HjQxJG_icon[aria-label=\"Add item\"]",
+              "#button-icon-only > .U60b7W_frame > .U60b7W_toolbar > .HjQxJG_ghost[aria-label=\"Copy sample\"][title=\"Copy sample\"]",
+              "button[aria-controls=\"_R_1oiav5utb_\"]",
+              ".HjQxJG_secondary.w-full.HjQxJG_regular",
+              "#button-full-width > .U60b7W_frame > .U60b7W_toolbar > .HjQxJG_ghost[aria-label=\"Copy sample\"][title=\"Copy sample\"]",
+              "button[aria-controls=\"_R_1qiav5utb_\"]",
+              "#button-disabled > .U60b7W_frame > .U60b7W_toolbar > .HjQxJG_ghost[aria-label=\"Copy sample\"][title=\"Copy sample\"]",
+              "button[aria-controls=\"_R_1siav5utb_\"]",
+              ".U60b7W_preview[aria-label=\"Live preview\"][role=\"region\"] > .HjQxJG_loading.HjQxJG_default.HjQxJG_regular",
+              "#loading > .U60b7W_frame > .U60b7W_toolbar > .HjQxJG_ghost[aria-label=\"Copy sample\"][title=\"Copy sample\"]",
+              ".HjQxJG_default.HjQxJG_regular[type=\"button\"]",
+              "#loading-action > .U60b7W_frame > .U60b7W_toolbar > .HjQxJG_ghost[aria-label=\"Copy sample\"][title=\"Copy sample\"]",
+              "button[aria-controls=\"_R_smav5utb_\"]",
+              "#button-links > .U60b7W_frame > .U60b7W_toolbar > .HjQxJG_ghost[aria-label=\"Copy sample\"][title=\"Copy sample\"]",
+              "button[aria-controls=\"_R_qqav5utb_\"]",
+              ".qBMkKa_checkbox[role=\"checkbox\"][data-state=\"checked\"]",
+              "#button-loading-links > .U60b7W_frame > .U60b7W_toolbar > .HjQxJG_ghost[aria-label=\"Copy sample\"][title=\"Copy sample\"]",
+              "button[aria-controls=\"_R_sqav5utb_\"]",
+              ".yads-custom-action",
+              "#button-customization > .U60b7W_frame > .U60b7W_toolbar > .HjQxJG_ghost[aria-label=\"Copy sample\"][title=\"Copy sample\"]",
+              "button[aria-controls=\"_R_quav5utb_\"]",
+              ".yads-composed-action",
+              "#button-composition > .U60b7W_frame > .U60b7W_toolbar > .HjQxJG_ghost[aria-label=\"Copy sample\"][title=\"Copy sample\"]",
+              "button[aria-controls=\"_R_suav5utb_\"]",
+              "a[href$=\"colors/\"]",
+              "a[href$=\"accordion/\"]",
+              "a[href$=\"alert/\"]",
+              "a[href$=\"alert-dialog/\"]",
+              "a[href$=\"aspect-ratio/\"]",
+              "a[href$=\"avatar/\"]",
+              "a[href$=\"badge/\"]",
+              "a[href$=\"breadcrumb/\"]",
+              ".bg-accent",
+              "a[href$=\"card/\"]",
+              "a[href$=\"collapsible/\"]",
+              "a[href$=\"switch/\"]",
+              "a[href$=\"dialog/\"]:nth-child(13)",
+              "a[href$=\"checkbox/\"]",
+              "a[href$=\"field/\"]",
+              "a[href$=\"input-group/\"]",
+              "a[href$=\"input/\"]",
+              "a[href$=\"separator/\"]",
+              "a[href$=\"skeleton/\"]",
+              "a[href$=\"progress/\"]",
+              "a[href$=\"radio-group/\"]",
+              "a[href$=\"textarea/\"]",
+              "a[href$=\"label/\"]",
+              "a[href$=\"dropdown-menu/\"]",
+              "a[href$=\"select/\"]:nth-child(25)",
+              "a[href$=\"native-select/\"]",
+              "a[href$=\"slider/\"]",
+              "a[href$=\"table/\"]",
+              "a[href$=\"tabs/\"]",
+              "a[href$=\"popover/\"]",
+              "a[href$=\"toggle/\"]",
+              "a[href$=\"tooltip/\"]",
+              "a[href$=\"pagination/\"]",
+              "a[href$=\"toggle-group/\"]",
+              ".d6ZTiW_desktopNavigation > ol > li:nth-child(1) > a[aria-current=\"location\"][href$=\"#button-introduction\"]",
+              ".d6ZTiW_desktopNavigation > ol > li:nth-child(2) > a[href$=\"#button-playground\"]",
+              ".d6ZTiW_desktopNavigation > ol > li:nth-child(3) > a[href$=\"#button-installation\"]",
+              ".d6ZTiW_desktopNavigation > ol > li:nth-child(4) > a[href$=\"#button-variants\"]",
+              ".d6ZTiW_desktopNavigation > ol > li:nth-child(5) > a[href$=\"#button-sizes\"]",
+              ".d6ZTiW_desktopNavigation > ol > li:nth-child(6) > a[href$=\"#button-icons\"]",
+              ".d6ZTiW_desktopNavigation > ol > li:nth-child(7) > a[href$=\"#button-icon-only\"]",
+              ".d6ZTiW_desktopNavigation > ol > li:nth-child(8) > a[href$=\"#button-full-width\"]",
+              ".d6ZTiW_desktopNavigation > ol > li:nth-child(9) > a[href$=\"#button-disabled\"]",
+              ".d6ZTiW_desktopNavigation > ol > li:nth-child(10) > a[href$=\"#loading\"]",
+              ".d6ZTiW_desktopNavigation > ol > li:nth-child(11) > a[href$=\"#loading-action\"]",
+              ".d6ZTiW_desktopNavigation > ol > li:nth-child(12) > a[href$=\"#button-links\"]",
+              ".d6ZTiW_desktopNavigation > ol > li:nth-child(13) > a[href$=\"#button-loading-links\"]",
+              ".d6ZTiW_desktopNavigation > ol > li:nth-child(14) > a[href$=\"#button-customization\"]",
+              ".d6ZTiW_desktopNavigation > ol > li:nth-child(15) > a[href$=\"#button-composition\"]",
+              ".d6ZTiW_desktopNavigation > ol > li:nth-child(16) > a[href$=\"#button-accessibility\"]",
+              ".d6ZTiW_desktopNavigation > ol > li:nth-child(17) > a[href$=\"#button-api\"]",
+              "#button-title > a[href$=\"#button-introduction\"]",
+              ".d6ZTiW_resources > a:nth-child(1)",
+              ".d6ZTiW_resources > a:nth-child(2)",
+              ".d6ZTiW_resources > a:nth-child(3)",
+              ".underline-offset-4.hover\\:underline[href$=\"#button-playground\"]",
+              "#_R_aaav5utb_",
+              ".underline-offset-4.hover\\:underline[href$=\"#button-installation\"]",
+              ".underline-offset-4.hover\\:underline[href$=\"#button-variants\"]",
+              "#_R_1iiav5utb_",
+              ".underline-offset-4.hover\\:underline[href$=\"#button-sizes\"]",
+              "#_R_1kiav5utb_",
+              ".underline-offset-4.hover\\:underline[href$=\"#button-icons\"]",
+              "#_R_1miav5utb_",
+              ".underline-offset-4.hover\\:underline[href$=\"#button-icon-only\"]",
+              "#_R_1oiav5utb_",
+              ".underline-offset-4.hover\\:underline[href$=\"#button-full-width\"]",
+              "#_R_1qiav5utb_",
+              ".underline-offset-4.hover\\:underline[href$=\"#button-disabled\"]",
+              "#_R_1siav5utb_",
+              ".underline-offset-4.hover\\:underline[href$=\"#loading\"]",
+              ".underline",
+              "#_R_12mav5utb_",
+              ".underline-offset-4.hover\\:underline[href$=\"#loading-action\"]",
+              "#_R_smav5utb_",
+              ".underline-offset-4.hover\\:underline[href$=\"#button-links\"]",
+              "a[href$=\"#button-link-destination\"]",
+              "#_R_qqav5utb_",
+              ".underline-offset-4.hover\\:underline[href$=\"#button-loading-links\"]",
+              ".HjQxJG_loading.HjQxJG_default[role=\"link\"]",
+              "#_R_sqav5utb_",
+              ".underline-offset-4.hover\\:underline[href$=\"#button-customization\"]",
+              "#_R_quav5utb_",
+              ".underline-offset-4.hover\\:underline[href$=\"#button-composition\"]",
+              "#_R_suav5utb_",
+              "#button-accessibility-title > a[href$=\"#button-accessibility\"]",
+              "p > a[href$=\"#loading-action\"]",
+              "#button-accessibility > p > a[href$=\"#button-loading-links\"]",
+              "#button-api-title > a[href$=\"#button-api\"]",
+              ".d6ZTiW_tableScroll",
+              "p:nth-child(9) > a[href$=\"#button-composition\"]",
+              "span[data-radix-focus-guard=\"\"][data-aria-hidden=\"true\"][aria-hidden=\"true\"]:nth-child(1)",
+              "span[data-radix-focus-guard=\"\"][data-aria-hidden=\"true\"][aria-hidden=\"true\"]:nth-child(13)"
+            ],
+            "probes": 175
+          }
+        ],
+        "unresolved": []
+      },
+      {
+        "case": "dark-1440-reset",
+        "violations": [],
+        "incomplete": [],
+        "contrastMeasurements": 0,
+        "qualifiedDispositions": [],
+        "unresolved": []
+      },
+      {
+        "case": "dark-390-changed",
+        "violations": [],
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "nodes": 6
+          }
+        ],
+        "contrastMeasurements": 6,
+        "qualifiedDispositions": [],
+        "unresolved": []
+      },
+      {
+        "case": "dark-390-completed",
+        "violations": [
+          {
+            "id": "target-size",
+            "nodes": 1
+          }
+        ],
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "nodes": 5
+          }
+        ],
+        "contrastMeasurements": 5,
+        "qualifiedDispositions": [
+          {
+            "rule": "target-size",
+            "target": [
+              "#loading > .U60b7W_frame > .U60b7W_toolbar > .HjQxJG_ghost[aria-label=\"Copy sample\"][title=\"Copy sample\"]"
+            ],
+            "outcome": "Qualified transient sticky-scroll occlusion; full-sized target revealed and operated",
+            "source": "https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html",
+            "limitation": "Not a claim of minimum exposed target area at every scroll position; independent Spec review must assess applicability",
+            "evidence": "target-investigation.json"
+          }
+        ],
+        "unresolved": []
+      },
+      {
+        "case": "dark-390-disabled",
+        "violations": [],
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "nodes": 16
+          }
+        ],
+        "contrastMeasurements": 16,
+        "qualifiedDispositions": [],
+        "unresolved": []
+      },
+      {
+        "case": "dark-390-initial",
+        "violations": [],
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "nodes": 18
+          }
+        ],
+        "contrastMeasurements": 18,
+        "qualifiedDispositions": [],
+        "unresolved": []
+      },
+      {
+        "case": "dark-390-loading",
+        "violations": [],
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "nodes": 5
+          }
+        ],
+        "contrastMeasurements": 5,
+        "qualifiedDispositions": [],
+        "unresolved": []
+      },
+      {
+        "case": "dark-390-menu-open",
+        "violations": [
+          {
+            "id": "aria-hidden-focus",
+            "nodes": 2
+          }
+        ],
+        "incomplete": [
+          {
+            "id": "aria-hidden-focus",
+            "nodes": 2
+          },
+          {
+            "id": "color-contrast",
+            "nodes": 2
+          }
+        ],
+        "contrastMeasurements": 2,
+        "qualifiedDispositions": [
+          {
+            "rule": "aria-hidden-focus",
+            "outcome": "ACT focusable exception demonstrated in Chrome",
+            "source": "https://www.w3.org/WAI/standards-guidelines/act/rules/6cfa84/#focusable",
+            "evidence": "menu-focus.json",
+            "targets": [
+              ".z-50",
+              ".mx-auto",
+              "#radix-_R_cptb_",
+              ".h-11",
+              "#button-playground > .U60b7W_frame > .U60b7W_preview[aria-label=\"Live preview\"][role=\"region\"] > .HjQxJG_default.HjQxJG_regular.HjQxJG_button",
+              "#radix-_R_haqaav5utb_",
+              "#radix-_R_iaqaav5utb_",
+              "input",
+              "#radix-_R_kaqaav5utb_",
+              ".gap-x-6 > label:nth-child(1) > .qBMkKa_checkbox[role=\"checkbox\"][value=\"on\"]",
+              "label:nth-child(2) > .qBMkKa_checkbox[role=\"checkbox\"][value=\"on\"]",
+              "label:nth-child(3) > .qBMkKa_checkbox[role=\"checkbox\"][value=\"on\"]",
+              ".ml-auto",
+              "#button-playground > .U60b7W_frame > .U60b7W_toolbar > .HjQxJG_ghost[aria-label=\"Copy sample\"][title=\"Copy sample\"]",
+              "button[aria-controls=\"_R_aaav5utb_\"]",
+              ".space-y-2 > .HjQxJG_regular.HjQxJG_ghost[type=\"button\"]",
+              "#button-variants > .U60b7W_frame > .U60b7W_preview[aria-label=\"Live preview\"][role=\"region\"] > .flex-wrap.gap-4.w-full > .HjQxJG_default.HjQxJG_regular.HjQxJG_button",
+              "#button-variants > .U60b7W_frame > .U60b7W_preview[aria-label=\"Live preview\"][role=\"region\"] > .flex-wrap.gap-4.w-full > .HjQxJG_secondary.HjQxJG_regular.HjQxJG_button",
+              "#button-variants > .U60b7W_frame > .U60b7W_preview[aria-label=\"Live preview\"][role=\"region\"] > .flex-wrap.gap-4.w-full > .HjQxJG_outline.HjQxJG_regular.HjQxJG_button",
+              ".flex-wrap.gap-4.w-full > .HjQxJG_regular.HjQxJG_ghost.HjQxJG_button",
+              ".HjQxJG_link",
+              ".HjQxJG_destructive",
+              "#button-variants > .U60b7W_frame > .U60b7W_toolbar > .HjQxJG_ghost[aria-label=\"Copy sample\"][title=\"Copy sample\"]",
+              "button[aria-controls=\"_R_1iiav5utb_\"]",
+              ".HjQxJG_small",
+              "#button-sizes > .U60b7W_frame > .U60b7W_preview[aria-label=\"Live preview\"][role=\"region\"] > .flex-wrap.gap-4.w-full > .HjQxJG_default.HjQxJG_regular.HjQxJG_button",
+              ".HjQxJG_large.HjQxJG_default.HjQxJG_button",
+              ".HjQxJG_default.HjQxJG_icon[aria-label=\"Add item\"]",
+              "#button-sizes > .U60b7W_frame > .U60b7W_toolbar > .HjQxJG_ghost[aria-label=\"Copy sample\"][title=\"Copy sample\"]",
+              "button[aria-controls=\"_R_1kiav5utb_\"]",
+              "#button-icons > .U60b7W_frame > .U60b7W_preview[aria-label=\"Live preview\"][role=\"region\"] > .flex-wrap.gap-4.w-full > .HjQxJG_secondary.HjQxJG_regular.HjQxJG_button",
+              "#button-icons > .U60b7W_frame > .U60b7W_preview[aria-label=\"Live preview\"][role=\"region\"] > .flex-wrap.gap-4.w-full > .HjQxJG_outline.HjQxJG_regular.HjQxJG_button",
+              "#button-icons > .U60b7W_frame > .U60b7W_toolbar > .HjQxJG_ghost[aria-label=\"Copy sample\"][title=\"Copy sample\"]",
+              "button[aria-controls=\"_R_1miav5utb_\"]",
+              ".U60b7W_preview[aria-label=\"Live preview\"][role=\"region\"] > .HjQxJG_outline.HjQxJG_icon[aria-label=\"Add item\"]",
+              "#button-icon-only > .U60b7W_frame > .U60b7W_toolbar > .HjQxJG_ghost[aria-label=\"Copy sample\"][title=\"Copy sample\"]",
+              "button[aria-controls=\"_R_1oiav5utb_\"]",
+              ".HjQxJG_secondary.w-full.HjQxJG_regular",
+              "#button-full-width > .U60b7W_frame > .U60b7W_toolbar > .HjQxJG_ghost[aria-label=\"Copy sample\"][title=\"Copy sample\"]",
+              "button[aria-controls=\"_R_1qiav5utb_\"]",
+              "#button-disabled > .U60b7W_frame > .U60b7W_toolbar > .HjQxJG_ghost[aria-label=\"Copy sample\"][title=\"Copy sample\"]",
+              "button[aria-controls=\"_R_1siav5utb_\"]",
+              ".U60b7W_preview[aria-label=\"Live preview\"][role=\"region\"] > .HjQxJG_loading.HjQxJG_default.HjQxJG_regular",
+              "#loading > .U60b7W_frame > .U60b7W_toolbar > .HjQxJG_ghost[aria-label=\"Copy sample\"][title=\"Copy sample\"]",
+              ".HjQxJG_default.HjQxJG_regular[type=\"button\"]",
+              "#loading-action > .U60b7W_frame > .U60b7W_toolbar > .HjQxJG_ghost[aria-label=\"Copy sample\"][title=\"Copy sample\"]",
+              "button[aria-controls=\"_R_smav5utb_\"]",
+              "#button-links > .U60b7W_frame > .U60b7W_toolbar > .HjQxJG_ghost[aria-label=\"Copy sample\"][title=\"Copy sample\"]",
+              "button[aria-controls=\"_R_qqav5utb_\"]",
+              ".qBMkKa_checkbox[role=\"checkbox\"][data-state=\"checked\"]",
+              "#button-loading-links > .U60b7W_frame > .U60b7W_toolbar > .HjQxJG_ghost[aria-label=\"Copy sample\"][title=\"Copy sample\"]",
+              "button[aria-controls=\"_R_sqav5utb_\"]",
+              ".yads-custom-action",
+              "#button-customization > .U60b7W_frame > .U60b7W_toolbar > .HjQxJG_ghost[aria-label=\"Copy sample\"][title=\"Copy sample\"]",
+              "button[aria-controls=\"_R_quav5utb_\"]",
+              ".yads-composed-action",
+              "#button-composition > .U60b7W_frame > .U60b7W_toolbar > .HjQxJG_ghost[aria-label=\"Copy sample\"][title=\"Copy sample\"]",
+              "button[aria-controls=\"_R_suav5utb_\"]",
+              ".z-20 > .font-semibold.text-sm[href=\"/\"]",
+              "summary",
+              "#button-title > a[href$=\"#button-introduction\"]",
+              ".d6ZTiW_resources > a:nth-child(1)",
+              ".d6ZTiW_resources > a:nth-child(2)",
+              ".d6ZTiW_resources > a:nth-child(3)",
+              ".underline-offset-4.hover\\:underline[href$=\"#button-playground\"]",
+              "#_R_aaav5utb_",
+              ".underline-offset-4.hover\\:underline[href$=\"#button-installation\"]",
+              ".underline-offset-4.hover\\:underline[href$=\"#button-variants\"]",
+              "#_R_1iiav5utb_",
+              ".underline-offset-4.hover\\:underline[href$=\"#button-sizes\"]",
+              "#_R_1kiav5utb_",
+              ".underline-offset-4.hover\\:underline[href$=\"#button-icons\"]",
+              "#_R_1miav5utb_",
+              ".underline-offset-4.hover\\:underline[href$=\"#button-icon-only\"]",
+              "#_R_1oiav5utb_",
+              ".underline-offset-4.hover\\:underline[href$=\"#button-full-width\"]",
+              "#_R_1qiav5utb_",
+              ".underline-offset-4.hover\\:underline[href$=\"#button-disabled\"]",
+              "#_R_1siav5utb_",
+              ".underline-offset-4.hover\\:underline[href$=\"#loading\"]",
+              ".underline",
+              "#_R_12mav5utb_",
+              ".underline-offset-4.hover\\:underline[href$=\"#loading-action\"]",
+              "#_R_smav5utb_",
+              ".underline-offset-4.hover\\:underline[href$=\"#button-links\"]",
+              "a[href$=\"#button-link-destination\"]",
+              "#_R_qqav5utb_",
+              ".underline-offset-4.hover\\:underline[href$=\"#button-loading-links\"]",
+              ".HjQxJG_loading.HjQxJG_default[role=\"link\"]",
+              "#_R_sqav5utb_",
+              ".underline-offset-4.hover\\:underline[href$=\"#button-customization\"]",
+              "#_R_quav5utb_",
+              ".underline-offset-4.hover\\:underline[href$=\"#button-composition\"]",
+              "#_R_suav5utb_",
+              "#button-accessibility-title > a[href$=\"#button-accessibility\"]",
+              "p > a[href$=\"#loading-action\"]",
+              "#button-accessibility > p > a[href$=\"#button-loading-links\"]",
+              "#button-api-title > a[href$=\"#button-api\"]",
+              ".d6ZTiW_tableScroll",
+              "p:nth-child(9) > a[href$=\"#button-composition\"]",
+              "span[data-radix-focus-guard=\"\"][data-aria-hidden=\"true\"][aria-hidden=\"true\"]:nth-child(1)",
+              "span[data-radix-focus-guard=\"\"][data-aria-hidden=\"true\"][aria-hidden=\"true\"]:nth-child(13)"
+            ],
+            "probes": 172
+          }
+        ],
+        "unresolved": []
+      },
+      {
+        "case": "dark-390-reset",
+        "violations": [],
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "nodes": 16
+          }
+        ],
+        "contrastMeasurements": 16,
+        "qualifiedDispositions": [],
+        "unresolved": []
+      },
+      {
+        "case": "light-1440-changed",
+        "violations": [],
+        "incomplete": [],
+        "contrastMeasurements": 0,
+        "qualifiedDispositions": [],
+        "unresolved": []
+      },
+      {
+        "case": "light-1440-completed",
+        "violations": [],
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "nodes": 1
+          }
+        ],
+        "contrastMeasurements": 1,
+        "qualifiedDispositions": [],
+        "unresolved": []
+      },
+      {
+        "case": "light-1440-disabled",
+        "violations": [],
+        "incomplete": [],
+        "contrastMeasurements": 0,
+        "qualifiedDispositions": [],
+        "unresolved": []
+      },
+      {
+        "case": "light-1440-initial",
+        "violations": [],
+        "incomplete": [],
+        "contrastMeasurements": 0,
+        "qualifiedDispositions": [],
+        "unresolved": []
+      },
+      {
+        "case": "light-1440-loading",
+        "violations": [],
+        "incomplete": [],
+        "contrastMeasurements": 0,
+        "qualifiedDispositions": [],
+        "unresolved": []
+      },
+      {
+        "case": "light-1440-menu-open",
+        "violations": [
+          {
+            "id": "aria-hidden-focus",
+            "nodes": 3
+          }
+        ],
+        "incomplete": [
+          {
+            "id": "aria-hidden-focus",
+            "nodes": 2
+          }
+        ],
+        "contrastMeasurements": 0,
+        "qualifiedDispositions": [
+          {
+            "rule": "aria-hidden-focus",
+            "outcome": "ACT focusable exception demonstrated in Chrome",
+            "source": "https://www.w3.org/WAI/standards-guidelines/act/rules/6cfa84/#focusable",
+            "evidence": "menu-focus.json",
+            "targets": [
+              ".z-50",
+              ".container",
+              "#radix-_R_2lb_",
+              ".gap-4.items-center.flex > .font-semibold.text-sm[href=\"/\"]",
+              ".mx-auto",
+              "#button-playground > .U60b7W_frame > .U60b7W_preview[aria-label=\"Live preview\"][role=\"region\"] > .HjQxJG_default.HjQxJG_regular.HjQxJG_button",
+              "#radix-_R_haqaav5utb_",
+              "#radix-_R_iaqaav5utb_",
+              "input",
+              "#radix-_R_kaqaav5utb_",
+              ".gap-x-6 > label:nth-child(1) > .qBMkKa_checkbox[role=\"checkbox\"][value=\"on\"]",
+              "label:nth-child(2) > .qBMkKa_checkbox[role=\"checkbox\"][value=\"on\"]",
+              "label:nth-child(3) > .qBMkKa_checkbox[role=\"checkbox\"][value=\"on\"]",
+              ".ml-auto",
+              "#button-playground > .U60b7W_frame > .U60b7W_toolbar > .HjQxJG_ghost[aria-label=\"Copy sample\"][title=\"Copy sample\"]",
+              "button[aria-controls=\"_R_aaav5utb_\"]",
+              ".space-y-2 > .HjQxJG_regular.HjQxJG_ghost[type=\"button\"]",
+              "#button-variants > .U60b7W_frame > .U60b7W_preview[aria-label=\"Live preview\"][role=\"region\"] > .flex-wrap.gap-4.w-full > .HjQxJG_default.HjQxJG_regular.HjQxJG_button",
+              "#button-variants > .U60b7W_frame > .U60b7W_preview[aria-label=\"Live preview\"][role=\"region\"] > .flex-wrap.gap-4.w-full > .HjQxJG_secondary.HjQxJG_regular.HjQxJG_button",
+              "#button-variants > .U60b7W_frame > .U60b7W_preview[aria-label=\"Live preview\"][role=\"region\"] > .flex-wrap.gap-4.w-full > .HjQxJG_outline.HjQxJG_regular.HjQxJG_button",
+              ".flex-wrap.gap-4.w-full > .HjQxJG_regular.HjQxJG_ghost.HjQxJG_button",
+              ".HjQxJG_link",
+              ".HjQxJG_destructive",
+              "#button-variants > .U60b7W_frame > .U60b7W_toolbar > .HjQxJG_ghost[aria-label=\"Copy sample\"][title=\"Copy sample\"]",
+              "button[aria-controls=\"_R_1iiav5utb_\"]",
+              ".HjQxJG_small",
+              "#button-sizes > .U60b7W_frame > .U60b7W_preview[aria-label=\"Live preview\"][role=\"region\"] > .flex-wrap.gap-4.w-full > .HjQxJG_default.HjQxJG_regular.HjQxJG_button",
+              ".HjQxJG_large.HjQxJG_default.HjQxJG_button",
+              ".HjQxJG_default.HjQxJG_icon[aria-label=\"Add item\"]",
+              "#button-sizes > .U60b7W_frame > .U60b7W_toolbar > .HjQxJG_ghost[aria-label=\"Copy sample\"][title=\"Copy sample\"]",
+              "button[aria-controls=\"_R_1kiav5utb_\"]",
+              "#button-icons > .U60b7W_frame > .U60b7W_preview[aria-label=\"Live preview\"][role=\"region\"] > .flex-wrap.gap-4.w-full > .HjQxJG_secondary.HjQxJG_regular.HjQxJG_button",
+              "#button-icons > .U60b7W_frame > .U60b7W_preview[aria-label=\"Live preview\"][role=\"region\"] > .flex-wrap.gap-4.w-full > .HjQxJG_outline.HjQxJG_regular.HjQxJG_button",
+              "#button-icons > .U60b7W_frame > .U60b7W_toolbar > .HjQxJG_ghost[aria-label=\"Copy sample\"][title=\"Copy sample\"]",
+              "button[aria-controls=\"_R_1miav5utb_\"]",
+              ".U60b7W_preview[aria-label=\"Live preview\"][role=\"region\"] > .HjQxJG_outline.HjQxJG_icon[aria-label=\"Add item\"]",
+              "#button-icon-only > .U60b7W_frame > .U60b7W_toolbar > .HjQxJG_ghost[aria-label=\"Copy sample\"][title=\"Copy sample\"]",
+              "button[aria-controls=\"_R_1oiav5utb_\"]",
+              ".HjQxJG_secondary.w-full.HjQxJG_regular",
+              "#button-full-width > .U60b7W_frame > .U60b7W_toolbar > .HjQxJG_ghost[aria-label=\"Copy sample\"][title=\"Copy sample\"]",
+              "button[aria-controls=\"_R_1qiav5utb_\"]",
+              "#button-disabled > .U60b7W_frame > .U60b7W_toolbar > .HjQxJG_ghost[aria-label=\"Copy sample\"][title=\"Copy sample\"]",
+              "button[aria-controls=\"_R_1siav5utb_\"]",
+              ".U60b7W_preview[aria-label=\"Live preview\"][role=\"region\"] > .HjQxJG_loading.HjQxJG_default.HjQxJG_regular",
+              "#loading > .U60b7W_frame > .U60b7W_toolbar > .HjQxJG_ghost[aria-label=\"Copy sample\"][title=\"Copy sample\"]",
+              ".HjQxJG_default.HjQxJG_regular[type=\"button\"]",
+              "#loading-action > .U60b7W_frame > .U60b7W_toolbar > .HjQxJG_ghost[aria-label=\"Copy sample\"][title=\"Copy sample\"]",
+              "button[aria-controls=\"_R_smav5utb_\"]",
+              "#button-links > .U60b7W_frame > .U60b7W_toolbar > .HjQxJG_ghost[aria-label=\"Copy sample\"][title=\"Copy sample\"]",
+              "button[aria-controls=\"_R_qqav5utb_\"]",
+              ".qBMkKa_checkbox[role=\"checkbox\"][data-state=\"checked\"]",
+              "#button-loading-links > .U60b7W_frame > .U60b7W_toolbar > .HjQxJG_ghost[aria-label=\"Copy sample\"][title=\"Copy sample\"]",
+              "button[aria-controls=\"_R_sqav5utb_\"]",
+              ".yads-custom-action",
+              "#button-customization > .U60b7W_frame > .U60b7W_toolbar > .HjQxJG_ghost[aria-label=\"Copy sample\"][title=\"Copy sample\"]",
+              "button[aria-controls=\"_R_quav5utb_\"]",
+              ".yads-composed-action",
+              "#button-composition > .U60b7W_frame > .U60b7W_toolbar > .HjQxJG_ghost[aria-label=\"Copy sample\"][title=\"Copy sample\"]",
+              "button[aria-controls=\"_R_suav5utb_\"]",
+              "a[href$=\"colors/\"]",
+              "a[href$=\"accordion/\"]",
+              "a[href$=\"alert/\"]",
+              "a[href$=\"alert-dialog/\"]",
+              "a[href$=\"aspect-ratio/\"]",
+              "a[href$=\"avatar/\"]",
+              "a[href$=\"badge/\"]",
+              "a[href$=\"breadcrumb/\"]",
+              ".bg-accent",
+              "a[href$=\"card/\"]",
+              "a[href$=\"collapsible/\"]",
+              "a[href$=\"switch/\"]",
+              "a[href$=\"dialog/\"]:nth-child(13)",
+              "a[href$=\"checkbox/\"]",
+              "a[href$=\"field/\"]",
+              "a[href$=\"input-group/\"]",
+              "a[href$=\"input/\"]",
+              "a[href$=\"separator/\"]",
+              "a[href$=\"skeleton/\"]",
+              "a[href$=\"progress/\"]",
+              "a[href$=\"radio-group/\"]",
+              "a[href$=\"textarea/\"]",
+              "a[href$=\"label/\"]",
+              "a[href$=\"dropdown-menu/\"]",
+              "a[href$=\"select/\"]:nth-child(25)",
+              "a[href$=\"native-select/\"]",
+              "a[href$=\"slider/\"]",
+              "a[href$=\"table/\"]",
+              "a[href$=\"tabs/\"]",
+              "a[href$=\"popover/\"]",
+              "a[href$=\"toggle/\"]",
+              "a[href$=\"tooltip/\"]",
+              "a[href$=\"pagination/\"]",
+              "a[href$=\"toggle-group/\"]",
+              ".d6ZTiW_desktopNavigation > ol > li:nth-child(1) > a[aria-current=\"location\"][href$=\"#button-introduction\"]",
+              ".d6ZTiW_desktopNavigation > ol > li:nth-child(2) > a[href$=\"#button-playground\"]",
+              ".d6ZTiW_desktopNavigation > ol > li:nth-child(3) > a[href$=\"#button-installation\"]",
+              ".d6ZTiW_desktopNavigation > ol > li:nth-child(4) > a[href$=\"#button-variants\"]",
+              ".d6ZTiW_desktopNavigation > ol > li:nth-child(5) > a[href$=\"#button-sizes\"]",
+              ".d6ZTiW_desktopNavigation > ol > li:nth-child(6) > a[href$=\"#button-icons\"]",
+              ".d6ZTiW_desktopNavigation > ol > li:nth-child(7) > a[href$=\"#button-icon-only\"]",
+              ".d6ZTiW_desktopNavigation > ol > li:nth-child(8) > a[href$=\"#button-full-width\"]",
+              ".d6ZTiW_desktopNavigation > ol > li:nth-child(9) > a[href$=\"#button-disabled\"]",
+              ".d6ZTiW_desktopNavigation > ol > li:nth-child(10) > a[href$=\"#loading\"]",
+              ".d6ZTiW_desktopNavigation > ol > li:nth-child(11) > a[href$=\"#loading-action\"]",
+              ".d6ZTiW_desktopNavigation > ol > li:nth-child(12) > a[href$=\"#button-links\"]",
+              ".d6ZTiW_desktopNavigation > ol > li:nth-child(13) > a[href$=\"#button-loading-links\"]",
+              ".d6ZTiW_desktopNavigation > ol > li:nth-child(14) > a[href$=\"#button-customization\"]",
+              ".d6ZTiW_desktopNavigation > ol > li:nth-child(15) > a[href$=\"#button-composition\"]",
+              ".d6ZTiW_desktopNavigation > ol > li:nth-child(16) > a[href$=\"#button-accessibility\"]",
+              ".d6ZTiW_desktopNavigation > ol > li:nth-child(17) > a[href$=\"#button-api\"]",
+              "#button-title > a[href$=\"#button-introduction\"]",
+              ".d6ZTiW_resources > a:nth-child(1)",
+              ".d6ZTiW_resources > a:nth-child(2)",
+              ".d6ZTiW_resources > a:nth-child(3)",
+              ".underline-offset-4.hover\\:underline[href$=\"#button-playground\"]",
+              "#_R_aaav5utb_",
+              ".underline-offset-4.hover\\:underline[href$=\"#button-installation\"]",
+              ".underline-offset-4.hover\\:underline[href$=\"#button-variants\"]",
+              "#_R_1iiav5utb_",
+              ".underline-offset-4.hover\\:underline[href$=\"#button-sizes\"]",
+              "#_R_1kiav5utb_",
+              ".underline-offset-4.hover\\:underline[href$=\"#button-icons\"]",
+              "#_R_1miav5utb_",
+              ".underline-offset-4.hover\\:underline[href$=\"#button-icon-only\"]",
+              "#_R_1oiav5utb_",
+              ".underline-offset-4.hover\\:underline[href$=\"#button-full-width\"]",
+              "#_R_1qiav5utb_",
+              ".underline-offset-4.hover\\:underline[href$=\"#button-disabled\"]",
+              "#_R_1siav5utb_",
+              ".underline-offset-4.hover\\:underline[href$=\"#loading\"]",
+              ".underline",
+              "#_R_12mav5utb_",
+              ".underline-offset-4.hover\\:underline[href$=\"#loading-action\"]",
+              "#_R_smav5utb_",
+              ".underline-offset-4.hover\\:underline[href$=\"#button-links\"]",
+              "a[href$=\"#button-link-destination\"]",
+              "#_R_qqav5utb_",
+              ".underline-offset-4.hover\\:underline[href$=\"#button-loading-links\"]",
+              ".HjQxJG_loading.HjQxJG_default[role=\"link\"]",
+              "#_R_sqav5utb_",
+              ".underline-offset-4.hover\\:underline[href$=\"#button-customization\"]",
+              "#_R_quav5utb_",
+              ".underline-offset-4.hover\\:underline[href$=\"#button-composition\"]",
+              "#_R_suav5utb_",
+              "#button-accessibility-title > a[href$=\"#button-accessibility\"]",
+              "p > a[href$=\"#loading-action\"]",
+              "#button-accessibility > p > a[href$=\"#button-loading-links\"]",
+              "#button-api-title > a[href$=\"#button-api\"]",
+              ".d6ZTiW_tableScroll",
+              "p:nth-child(9) > a[href$=\"#button-composition\"]",
+              "span[data-radix-focus-guard=\"\"][data-aria-hidden=\"true\"][aria-hidden=\"true\"]:nth-child(1)",
+              "span[data-radix-focus-guard=\"\"][data-aria-hidden=\"true\"][aria-hidden=\"true\"]:nth-child(13)"
+            ],
+            "probes": 175
+          }
+        ],
+        "unresolved": []
+      },
+      {
+        "case": "light-1440-reset",
+        "violations": [],
+        "incomplete": [],
+        "contrastMeasurements": 0,
+        "qualifiedDispositions": [],
+        "unresolved": []
+      },
+      {
+        "case": "light-390-changed",
+        "violations": [],
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "nodes": 6
+          }
+        ],
+        "contrastMeasurements": 6,
+        "qualifiedDispositions": [],
+        "unresolved": []
+      },
+      {
+        "case": "light-390-completed",
+        "violations": [
+          {
+            "id": "target-size",
+            "nodes": 1
+          }
+        ],
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "nodes": 5
+          }
+        ],
+        "contrastMeasurements": 5,
+        "qualifiedDispositions": [
+          {
+            "rule": "target-size",
+            "target": [
+              "#loading > .U60b7W_frame > .U60b7W_toolbar > .HjQxJG_ghost[aria-label=\"Copy sample\"][title=\"Copy sample\"]"
+            ],
+            "outcome": "Qualified transient sticky-scroll occlusion; full-sized target revealed and operated",
+            "source": "https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html",
+            "limitation": "Not a claim of minimum exposed target area at every scroll position; independent Spec review must assess applicability",
+            "evidence": "target-investigation.json"
+          }
+        ],
+        "unresolved": []
+      },
+      {
+        "case": "light-390-disabled",
+        "violations": [],
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "nodes": 16
+          }
+        ],
+        "contrastMeasurements": 16,
+        "qualifiedDispositions": [],
+        "unresolved": []
+      },
+      {
+        "case": "light-390-initial",
+        "violations": [],
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "nodes": 18
+          }
+        ],
+        "contrastMeasurements": 18,
+        "qualifiedDispositions": [],
+        "unresolved": []
+      },
+      {
+        "case": "light-390-loading",
+        "violations": [],
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "nodes": 5
+          }
+        ],
+        "contrastMeasurements": 5,
+        "qualifiedDispositions": [],
+        "unresolved": []
+      },
+      {
+        "case": "light-390-menu-open",
+        "violations": [
+          {
+            "id": "aria-hidden-focus",
+            "nodes": 2
+          }
+        ],
+        "incomplete": [
+          {
+            "id": "aria-hidden-focus",
+            "nodes": 2
+          },
+          {
+            "id": "color-contrast",
+            "nodes": 2
+          }
+        ],
+        "contrastMeasurements": 2,
+        "qualifiedDispositions": [
+          {
+            "rule": "aria-hidden-focus",
+            "outcome": "ACT focusable exception demonstrated in Chrome",
+            "source": "https://www.w3.org/WAI/standards-guidelines/act/rules/6cfa84/#focusable",
+            "evidence": "menu-focus.json",
+            "targets": [
+              ".z-50",
+              ".mx-auto",
+              "#radix-_R_cptb_",
+              ".h-11",
+              "#button-playground > .U60b7W_frame > .U60b7W_preview[aria-label=\"Live preview\"][role=\"region\"] > .HjQxJG_default.HjQxJG_regular.HjQxJG_button",
+              "#radix-_R_haqaav5utb_",
+              "#radix-_R_iaqaav5utb_",
+              "input",
+              "#radix-_R_kaqaav5utb_",
+              ".gap-x-6 > label:nth-child(1) > .qBMkKa_checkbox[role=\"checkbox\"][value=\"on\"]",
+              "label:nth-child(2) > .qBMkKa_checkbox[role=\"checkbox\"][value=\"on\"]",
+              "label:nth-child(3) > .qBMkKa_checkbox[role=\"checkbox\"][value=\"on\"]",
+              ".ml-auto",
+              "#button-playground > .U60b7W_frame > .U60b7W_toolbar > .HjQxJG_ghost[aria-label=\"Copy sample\"][title=\"Copy sample\"]",
+              "button[aria-controls=\"_R_aaav5utb_\"]",
+              ".space-y-2 > .HjQxJG_regular.HjQxJG_ghost[type=\"button\"]",
+              "#button-variants > .U60b7W_frame > .U60b7W_preview[aria-label=\"Live preview\"][role=\"region\"] > .flex-wrap.gap-4.w-full > .HjQxJG_default.HjQxJG_regular.HjQxJG_button",
+              "#button-variants > .U60b7W_frame > .U60b7W_preview[aria-label=\"Live preview\"][role=\"region\"] > .flex-wrap.gap-4.w-full > .HjQxJG_secondary.HjQxJG_regular.HjQxJG_button",
+              "#button-variants > .U60b7W_frame > .U60b7W_preview[aria-label=\"Live preview\"][role=\"region\"] > .flex-wrap.gap-4.w-full > .HjQxJG_outline.HjQxJG_regular.HjQxJG_button",
+              ".flex-wrap.gap-4.w-full > .HjQxJG_regular.HjQxJG_ghost.HjQxJG_button",
+              ".HjQxJG_link",
+              ".HjQxJG_destructive",
+              "#button-variants > .U60b7W_frame > .U60b7W_toolbar > .HjQxJG_ghost[aria-label=\"Copy sample\"][title=\"Copy sample\"]",
+              "button[aria-controls=\"_R_1iiav5utb_\"]",
+              ".HjQxJG_small",
+              "#button-sizes > .U60b7W_frame > .U60b7W_preview[aria-label=\"Live preview\"][role=\"region\"] > .flex-wrap.gap-4.w-full > .HjQxJG_default.HjQxJG_regular.HjQxJG_button",
+              ".HjQxJG_large.HjQxJG_default.HjQxJG_button",
+              ".HjQxJG_default.HjQxJG_icon[aria-label=\"Add item\"]",
+              "#button-sizes > .U60b7W_frame > .U60b7W_toolbar > .HjQxJG_ghost[aria-label=\"Copy sample\"][title=\"Copy sample\"]",
+              "button[aria-controls=\"_R_1kiav5utb_\"]",
+              "#button-icons > .U60b7W_frame > .U60b7W_preview[aria-label=\"Live preview\"][role=\"region\"] > .flex-wrap.gap-4.w-full > .HjQxJG_secondary.HjQxJG_regular.HjQxJG_button",
+              "#button-icons > .U60b7W_frame > .U60b7W_preview[aria-label=\"Live preview\"][role=\"region\"] > .flex-wrap.gap-4.w-full > .HjQxJG_outline.HjQxJG_regular.HjQxJG_button",
+              "#button-icons > .U60b7W_frame > .U60b7W_toolbar > .HjQxJG_ghost[aria-label=\"Copy sample\"][title=\"Copy sample\"]",
+              "button[aria-controls=\"_R_1miav5utb_\"]",
+              ".U60b7W_preview[aria-label=\"Live preview\"][role=\"region\"] > .HjQxJG_outline.HjQxJG_icon[aria-label=\"Add item\"]",
+              "#button-icon-only > .U60b7W_frame > .U60b7W_toolbar > .HjQxJG_ghost[aria-label=\"Copy sample\"][title=\"Copy sample\"]",
+              "button[aria-controls=\"_R_1oiav5utb_\"]",
+              ".HjQxJG_secondary.w-full.HjQxJG_regular",
+              "#button-full-width > .U60b7W_frame > .U60b7W_toolbar > .HjQxJG_ghost[aria-label=\"Copy sample\"][title=\"Copy sample\"]",
+              "button[aria-controls=\"_R_1qiav5utb_\"]",
+              "#button-disabled > .U60b7W_frame > .U60b7W_toolbar > .HjQxJG_ghost[aria-label=\"Copy sample\"][title=\"Copy sample\"]",
+              "button[aria-controls=\"_R_1siav5utb_\"]",
+              ".U60b7W_preview[aria-label=\"Live preview\"][role=\"region\"] > .HjQxJG_loading.HjQxJG_default.HjQxJG_regular",
+              "#loading > .U60b7W_frame > .U60b7W_toolbar > .HjQxJG_ghost[aria-label=\"Copy sample\"][title=\"Copy sample\"]",
+              ".HjQxJG_default.HjQxJG_regular[type=\"button\"]",
+              "#loading-action > .U60b7W_frame > .U60b7W_toolbar > .HjQxJG_ghost[aria-label=\"Copy sample\"][title=\"Copy sample\"]",
+              "button[aria-controls=\"_R_smav5utb_\"]",
+              "#button-links > .U60b7W_frame > .U60b7W_toolbar > .HjQxJG_ghost[aria-label=\"Copy sample\"][title=\"Copy sample\"]",
+              "button[aria-controls=\"_R_qqav5utb_\"]",
+              ".qBMkKa_checkbox[role=\"checkbox\"][data-state=\"checked\"]",
+              "#button-loading-links > .U60b7W_frame > .U60b7W_toolbar > .HjQxJG_ghost[aria-label=\"Copy sample\"][title=\"Copy sample\"]",
+              "button[aria-controls=\"_R_sqav5utb_\"]",
+              ".yads-custom-action",
+              "#button-customization > .U60b7W_frame > .U60b7W_toolbar > .HjQxJG_ghost[aria-label=\"Copy sample\"][title=\"Copy sample\"]",
+              "button[aria-controls=\"_R_quav5utb_\"]",
+              ".yads-composed-action",
+              "#button-composition > .U60b7W_frame > .U60b7W_toolbar > .HjQxJG_ghost[aria-label=\"Copy sample\"][title=\"Copy sample\"]",
+              "button[aria-controls=\"_R_suav5utb_\"]",
+              ".z-20 > .font-semibold.text-sm[href=\"/\"]",
+              "summary",
+              "#button-title > a[href$=\"#button-introduction\"]",
+              ".d6ZTiW_resources > a:nth-child(1)",
+              ".d6ZTiW_resources > a:nth-child(2)",
+              ".d6ZTiW_resources > a:nth-child(3)",
+              ".underline-offset-4.hover\\:underline[href$=\"#button-playground\"]",
+              "#_R_aaav5utb_",
+              ".underline-offset-4.hover\\:underline[href$=\"#button-installation\"]",
+              ".underline-offset-4.hover\\:underline[href$=\"#button-variants\"]",
+              "#_R_1iiav5utb_",
+              ".underline-offset-4.hover\\:underline[href$=\"#button-sizes\"]",
+              "#_R_1kiav5utb_",
+              ".underline-offset-4.hover\\:underline[href$=\"#button-icons\"]",
+              "#_R_1miav5utb_",
+              ".underline-offset-4.hover\\:underline[href$=\"#button-icon-only\"]",
+              "#_R_1oiav5utb_",
+              ".underline-offset-4.hover\\:underline[href$=\"#button-full-width\"]",
+              "#_R_1qiav5utb_",
+              ".underline-offset-4.hover\\:underline[href$=\"#button-disabled\"]",
+              "#_R_1siav5utb_",
+              ".underline-offset-4.hover\\:underline[href$=\"#loading\"]",
+              ".underline",
+              "#_R_12mav5utb_",
+              ".underline-offset-4.hover\\:underline[href$=\"#loading-action\"]",
+              "#_R_smav5utb_",
+              ".underline-offset-4.hover\\:underline[href$=\"#button-links\"]",
+              "a[href$=\"#button-link-destination\"]",
+              "#_R_qqav5utb_",
+              ".underline-offset-4.hover\\:underline[href$=\"#button-loading-links\"]",
+              ".HjQxJG_loading.HjQxJG_default[role=\"link\"]",
+              "#_R_sqav5utb_",
+              ".underline-offset-4.hover\\:underline[href$=\"#button-customization\"]",
+              "#_R_quav5utb_",
+              ".underline-offset-4.hover\\:underline[href$=\"#button-composition\"]",
+              "#_R_suav5utb_",
+              "#button-accessibility-title > a[href$=\"#button-accessibility\"]",
+              "p > a[href$=\"#loading-action\"]",
+              "#button-accessibility > p > a[href$=\"#button-loading-links\"]",
+              "#button-api-title > a[href$=\"#button-api\"]",
+              ".d6ZTiW_tableScroll",
+              "p:nth-child(9) > a[href$=\"#button-composition\"]",
+              "span[data-radix-focus-guard=\"\"][data-aria-hidden=\"true\"][aria-hidden=\"true\"]:nth-child(1)",
+              "span[data-radix-focus-guard=\"\"][data-aria-hidden=\"true\"][aria-hidden=\"true\"]:nth-child(13)"
+            ],
+            "probes": 172
+          }
+        ],
+        "unresolved": []
+      },
+      {
+        "case": "light-390-reset",
+        "violations": [],
+        "incomplete": [
+          {
+            "id": "color-contrast",
+            "nodes": 16
+          }
+        ],
+        "contrastMeasurements": 16,
+        "qualifiedDispositions": [],
+        "unresolved": []
+      }
+    ],
+    "consumer-audit": [
+      {
+        "case": "dark-1440-busy",
+        "violations": [],
+        "incomplete": [],
+        "contrastMeasurements": 0,
+        "qualifiedDispositions": [],
+        "unresolved": []
+      },
+      {
+        "case": "dark-1440-completed",
+        "violations": [],
+        "incomplete": [],
+        "contrastMeasurements": 0,
+        "qualifiedDispositions": [],
+        "unresolved": []
+      },
+      {
+        "case": "dark-1440-disabled",
+        "violations": [],
+        "incomplete": [],
+        "contrastMeasurements": 0,
+        "qualifiedDispositions": [],
+        "unresolved": []
+      },
+      {
+        "case": "dark-1440-initial",
+        "violations": [],
+        "incomplete": [],
+        "contrastMeasurements": 0,
+        "qualifiedDispositions": [],
+        "unresolved": []
+      },
+      {
+        "case": "dark-1440-reset",
+        "violations": [],
+        "incomplete": [],
+        "contrastMeasurements": 0,
+        "qualifiedDispositions": [],
+        "unresolved": []
+      },
+      {
+        "case": "dark-390-busy",
+        "violations": [],
+        "incomplete": [],
+        "contrastMeasurements": 0,
+        "qualifiedDispositions": [],
+        "unresolved": []
+      },
+      {
+        "case": "dark-390-completed",
+        "violations": [],
+        "incomplete": [],
+        "contrastMeasurements": 0,
+        "qualifiedDispositions": [],
+        "unresolved": []
+      },
+      {
+        "case": "dark-390-disabled",
+        "violations": [],
+        "incomplete": [],
+        "contrastMeasurements": 0,
+        "qualifiedDispositions": [],
+        "unresolved": []
+      },
+      {
+        "case": "dark-390-initial",
+        "violations": [],
+        "incomplete": [],
+        "contrastMeasurements": 0,
+        "qualifiedDispositions": [],
+        "unresolved": []
+      },
+      {
+        "case": "dark-390-reset",
+        "violations": [],
+        "incomplete": [],
+        "contrastMeasurements": 0,
+        "qualifiedDispositions": [],
+        "unresolved": []
+      },
+      {
+        "case": "light-1440-busy",
+        "violations": [],
+        "incomplete": [],
+        "contrastMeasurements": 0,
+        "qualifiedDispositions": [],
+        "unresolved": []
+      },
+      {
+        "case": "light-1440-completed",
+        "violations": [],
+        "incomplete": [],
+        "contrastMeasurements": 0,
+        "qualifiedDispositions": [],
+        "unresolved": []
+      },
+      {
+        "case": "light-1440-disabled",
+        "violations": [],
+        "incomplete": [],
+        "contrastMeasurements": 0,
+        "qualifiedDispositions": [],
+        "unresolved": []
+      },
+      {
+        "case": "light-1440-initial",
+        "violations": [],
+        "incomplete": [],
+        "contrastMeasurements": 0,
+        "qualifiedDispositions": [],
+        "unresolved": []
+      },
+      {
+        "case": "light-1440-reset",
+        "violations": [],
+        "incomplete": [],
+        "contrastMeasurements": 0,
+        "qualifiedDispositions": [],
+        "unresolved": []
+      },
+      {
+        "case": "light-390-busy",
+        "violations": [],
+        "incomplete": [],
+        "contrastMeasurements": 0,
+        "qualifiedDispositions": [],
+        "unresolved": []
+      },
+      {
+        "case": "light-390-completed",
+        "violations": [],
+        "incomplete": [],
+        "contrastMeasurements": 0,
+        "qualifiedDispositions": [],
+        "unresolved": []
+      },
+      {
+        "case": "light-390-disabled",
+        "violations": [],
+        "incomplete": [],
+        "contrastMeasurements": 0,
+        "qualifiedDispositions": [],
+        "unresolved": []
+      },
+      {
+        "case": "light-390-initial",
+        "violations": [],
+        "incomplete": [],
+        "contrastMeasurements": 0,
+        "qualifiedDispositions": [],
+        "unresolved": []
+      },
+      {
+        "case": "light-390-reset",
+        "violations": [],
+        "incomplete": [],
+        "contrastMeasurements": 0,
+        "qualifiedDispositions": [],
+        "unresolved": []
+      }
+    ]
+  },
+  "focus": {
+    "showcase-focus": {
+      "Dark-narrow": {
+        "controls": 99,
+        "entirelyObscured": 0,
+        "partialSamples": 3
+      },
+      "Dark-normal": {
+        "controls": 148,
+        "entirelyObscured": 0,
+        "partialSamples": 1
+      },
+      "Dark-zoom-200": {
+        "controls": 99,
+        "entirelyObscured": 0,
+        "partialSamples": 1
+      },
+      "Dark-zoom-400": {
+        "controls": 99,
+        "entirelyObscured": 0,
+        "partialSamples": 14
+      },
+      "Light-narrow": {
+        "controls": 99,
+        "entirelyObscured": 0,
+        "partialSamples": 3
+      },
+      "Light-normal": {
+        "controls": 148,
+        "entirelyObscured": 0,
+        "partialSamples": 1
+      },
+      "Light-zoom-200": {
+        "controls": 99,
+        "entirelyObscured": 0,
+        "partialSamples": 1
+      },
+      "Light-zoom-400": {
+        "controls": 99,
+        "entirelyObscured": 0,
+        "partialSamples": 14
+      }
+    },
+    "consumer-focus": {
+      "dark-narrow": {
+        "controls": 40,
+        "entirelyObscured": 0,
+        "partialSamples": 0
+      },
+      "dark-normal": {
+        "controls": 40,
+        "entirelyObscured": 0,
+        "partialSamples": 0
+      },
+      "dark-zoom-200": {
+        "controls": 40,
+        "entirelyObscured": 0,
+        "partialSamples": 0
+      },
+      "dark-zoom-400": {
+        "controls": 40,
+        "entirelyObscured": 0,
+        "partialSamples": 0
+      },
+      "light-narrow": {
+        "controls": 40,
+        "entirelyObscured": 0,
+        "partialSamples": 0
+      },
+      "light-normal": {
+        "controls": 40,
+        "entirelyObscured": 0,
+        "partialSamples": 0
+      },
+      "light-zoom-200": {
+        "controls": 40,
+        "entirelyObscured": 0,
+        "partialSamples": 0
+      },
+      "light-zoom-400": {
+        "controls": 40,
+        "entirelyObscured": 0,
+        "partialSamples": 0
+      }
+    }
+  },
+  "contrast": {
+    "Light": {
+      "nodes": 25,
+      "minimumRatio": 16.024811982953157,
+      "unresolved": []
+    },
+    "Dark": {
+      "nodes": 25,
+      "minimumRatio": 15.101980392286523,
+      "unresolved": []
+    }
+  },
+  "lighthouse": {
+    "showcase-audit": [
+      {
+        "version": "13.7.0",
+        "mode": "snapshot",
+        "theme": "dark",
+        "width": 1440,
+        "environment": {
+          "hostUserAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+          "benchmarkIndex": 3979.5,
+          "credits": {
+            "axe-core": "4.14.1"
+          }
+        },
+        "score": 1,
+        "failures": [],
+        "manual": [
+          {
+            "id": "custom-controls-labels",
+            "title": "Custom controls have associated labels",
+            "description": "Custom interactive controls have associated labels, provided by aria-label or aria-labelledby. [Learn more about custom controls and labels](https://developer.chrome.com/docs/lighthouse/accessibility/custom-controls-labels/).",
+            "score": null,
+            "scoreDisplayMode": "manual"
+          },
+          {
+            "id": "custom-controls-roles",
+            "title": "Custom controls have ARIA roles",
+            "description": "Custom interactive controls have appropriate ARIA roles. [Learn how to add roles to custom controls](https://developer.chrome.com/docs/lighthouse/accessibility/custom-control-roles/).",
+            "score": null,
+            "scoreDisplayMode": "manual"
+          },
+          {
+            "id": "focus-traps",
+            "title": "User focus is not accidentally trapped in a region",
+            "description": "A user can tab into and out of any control or region without accidentally trapping their focus. [Learn how to avoid focus traps](https://developer.chrome.com/docs/lighthouse/accessibility/focus-traps/).",
+            "score": null,
+            "scoreDisplayMode": "manual"
+          },
+          {
+            "id": "focusable-controls",
+            "title": "Interactive controls are keyboard focusable",
+            "description": "Custom interactive controls are keyboard focusable and display a focus indicator. [Learn how to make custom controls focusable](https://developer.chrome.com/docs/lighthouse/accessibility/focusable-controls/).",
+            "score": null,
+            "scoreDisplayMode": "manual"
+          },
+          {
+            "id": "interactive-element-affordance",
+            "title": "Interactive elements indicate their purpose and state",
+            "description": "Interactive elements, such as links and buttons, should indicate their state and be distinguishable from non-interactive elements. [Learn how to decorate interactive elements with affordance hints](https://developer.chrome.com/docs/lighthouse/accessibility/interactive-element-affordance/).",
+            "score": null,
+            "scoreDisplayMode": "manual"
+          },
+          {
+            "id": "logical-tab-order",
+            "title": "The page has a logical tab order",
+            "description": "Tabbing through the page follows the visual layout. Users cannot focus elements that are offscreen. [Learn more about logical tab ordering](https://developer.chrome.com/docs/lighthouse/accessibility/logical-tab-order/).",
+            "score": null,
+            "scoreDisplayMode": "manual"
+          },
+          {
+            "id": "managed-focus",
+            "title": "The user's focus is directed to new content added to the page",
+            "description": "If new content, such as a dialog, is added to the page, the user's focus is directed to it. [Learn how to direct focus to new content](https://developer.chrome.com/docs/lighthouse/accessibility/managed-focus/).",
+            "score": null,
+            "scoreDisplayMode": "manual"
+          },
+          {
+            "id": "offscreen-content-hidden",
+            "title": "Offscreen content is hidden from assistive technology",
+            "description": "Offscreen content is hidden with display: none or aria-hidden=true. [Learn how to properly hide offscreen content](https://developer.chrome.com/docs/lighthouse/accessibility/offscreen-content-hidden/).",
+            "score": null,
+            "scoreDisplayMode": "manual"
+          },
+          {
+            "id": "use-landmarks",
+            "title": "HTML5 landmark elements are used to improve navigation",
+            "description": "Landmark elements (`<main>`, `<nav>`, etc.) are used to improve the keyboard navigation of the page for assistive technology. [Learn more about landmark elements](https://developer.chrome.com/docs/lighthouse/accessibility/use-landmarks/).",
+            "score": null,
+            "scoreDisplayMode": "manual"
+          },
+          {
+            "id": "visual-order-follows-dom",
+            "title": "Visual order on the page follows DOM order",
+            "description": "DOM order matches the visual order, improving navigation for assistive technology. [Learn more about DOM and visual ordering](https://developer.chrome.com/docs/lighthouse/accessibility/visual-order-follows-dom/).",
+            "score": null,
+            "scoreDisplayMode": "manual"
+          }
+        ],
+        "labelInName": {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels have matching accessible names.",
+          "description": "Visible text labels that do not match the accessible name can result in a confusing experience for screen reader users. [Learn more about accessible names](https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch).",
+          "score": 1,
+          "scoreDisplayMode": "binary",
+          "details": {
+            "type": "table",
+            "headings": [
+              {
+                "key": "node",
+                "valueType": "node",
+                "subItemsHeading": {
+                  "key": "relatedNode",
+                  "valueType": "node"
+                },
+                "label": "Failing Elements"
+              }
+            ],
+            "items": []
+          }
+        }
+      },
+      {
+        "version": "13.7.0",
+        "mode": "snapshot",
+        "theme": "dark",
+        "width": 390,
+        "environment": {
+          "hostUserAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+          "benchmarkIndex": 3964,
+          "credits": {
+            "axe-core": "4.14.1"
+          }
+        },
+        "score": 1,
+        "failures": [],
+        "manual": [
+          {
+            "id": "custom-controls-labels",
+            "title": "Custom controls have associated labels",
+            "description": "Custom interactive controls have associated labels, provided by aria-label or aria-labelledby. [Learn more about custom controls and labels](https://developer.chrome.com/docs/lighthouse/accessibility/custom-controls-labels/).",
+            "score": null,
+            "scoreDisplayMode": "manual"
+          },
+          {
+            "id": "custom-controls-roles",
+            "title": "Custom controls have ARIA roles",
+            "description": "Custom interactive controls have appropriate ARIA roles. [Learn how to add roles to custom controls](https://developer.chrome.com/docs/lighthouse/accessibility/custom-control-roles/).",
+            "score": null,
+            "scoreDisplayMode": "manual"
+          },
+          {
+            "id": "focus-traps",
+            "title": "User focus is not accidentally trapped in a region",
+            "description": "A user can tab into and out of any control or region without accidentally trapping their focus. [Learn how to avoid focus traps](https://developer.chrome.com/docs/lighthouse/accessibility/focus-traps/).",
+            "score": null,
+            "scoreDisplayMode": "manual"
+          },
+          {
+            "id": "focusable-controls",
+            "title": "Interactive controls are keyboard focusable",
+            "description": "Custom interactive controls are keyboard focusable and display a focus indicator. [Learn how to make custom controls focusable](https://developer.chrome.com/docs/lighthouse/accessibility/focusable-controls/).",
+            "score": null,
+            "scoreDisplayMode": "manual"
+          },
+          {
+            "id": "interactive-element-affordance",
+            "title": "Interactive elements indicate their purpose and state",
+            "description": "Interactive elements, such as links and buttons, should indicate their state and be distinguishable from non-interactive elements. [Learn how to decorate interactive elements with affordance hints](https://developer.chrome.com/docs/lighthouse/accessibility/interactive-element-affordance/).",
+            "score": null,
+            "scoreDisplayMode": "manual"
+          },
+          {
+            "id": "logical-tab-order",
+            "title": "The page has a logical tab order",
+            "description": "Tabbing through the page follows the visual layout. Users cannot focus elements that are offscreen. [Learn more about logical tab ordering](https://developer.chrome.com/docs/lighthouse/accessibility/logical-tab-order/).",
+            "score": null,
+            "scoreDisplayMode": "manual"
+          },
+          {
+            "id": "managed-focus",
+            "title": "The user's focus is directed to new content added to the page",
+            "description": "If new content, such as a dialog, is added to the page, the user's focus is directed to it. [Learn how to direct focus to new content](https://developer.chrome.com/docs/lighthouse/accessibility/managed-focus/).",
+            "score": null,
+            "scoreDisplayMode": "manual"
+          },
+          {
+            "id": "offscreen-content-hidden",
+            "title": "Offscreen content is hidden from assistive technology",
+            "description": "Offscreen content is hidden with display: none or aria-hidden=true. [Learn how to properly hide offscreen content](https://developer.chrome.com/docs/lighthouse/accessibility/offscreen-content-hidden/).",
+            "score": null,
+            "scoreDisplayMode": "manual"
+          },
+          {
+            "id": "use-landmarks",
+            "title": "HTML5 landmark elements are used to improve navigation",
+            "description": "Landmark elements (`<main>`, `<nav>`, etc.) are used to improve the keyboard navigation of the page for assistive technology. [Learn more about landmark elements](https://developer.chrome.com/docs/lighthouse/accessibility/use-landmarks/).",
+            "score": null,
+            "scoreDisplayMode": "manual"
+          },
+          {
+            "id": "visual-order-follows-dom",
+            "title": "Visual order on the page follows DOM order",
+            "description": "DOM order matches the visual order, improving navigation for assistive technology. [Learn more about DOM and visual ordering](https://developer.chrome.com/docs/lighthouse/accessibility/visual-order-follows-dom/).",
+            "score": null,
+            "scoreDisplayMode": "manual"
+          }
+        ],
+        "labelInName": {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels have matching accessible names.",
+          "description": "Visible text labels that do not match the accessible name can result in a confusing experience for screen reader users. [Learn more about accessible names](https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch).",
+          "score": 1,
+          "scoreDisplayMode": "binary",
+          "details": {
+            "type": "table",
+            "headings": [
+              {
+                "key": "node",
+                "valueType": "node",
+                "subItemsHeading": {
+                  "key": "relatedNode",
+                  "valueType": "node"
+                },
+                "label": "Failing Elements"
+              }
+            ],
+            "items": []
+          }
+        }
+      },
+      {
+        "version": "13.7.0",
+        "mode": "snapshot",
+        "theme": "light",
+        "width": 1440,
+        "environment": {
+          "hostUserAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+          "benchmarkIndex": 3921,
+          "credits": {
+            "axe-core": "4.14.1"
+          }
+        },
+        "score": 1,
+        "failures": [],
+        "manual": [
+          {
+            "id": "custom-controls-labels",
+            "title": "Custom controls have associated labels",
+            "description": "Custom interactive controls have associated labels, provided by aria-label or aria-labelledby. [Learn more about custom controls and labels](https://developer.chrome.com/docs/lighthouse/accessibility/custom-controls-labels/).",
+            "score": null,
+            "scoreDisplayMode": "manual"
+          },
+          {
+            "id": "custom-controls-roles",
+            "title": "Custom controls have ARIA roles",
+            "description": "Custom interactive controls have appropriate ARIA roles. [Learn how to add roles to custom controls](https://developer.chrome.com/docs/lighthouse/accessibility/custom-control-roles/).",
+            "score": null,
+            "scoreDisplayMode": "manual"
+          },
+          {
+            "id": "focus-traps",
+            "title": "User focus is not accidentally trapped in a region",
+            "description": "A user can tab into and out of any control or region without accidentally trapping their focus. [Learn how to avoid focus traps](https://developer.chrome.com/docs/lighthouse/accessibility/focus-traps/).",
+            "score": null,
+            "scoreDisplayMode": "manual"
+          },
+          {
+            "id": "focusable-controls",
+            "title": "Interactive controls are keyboard focusable",
+            "description": "Custom interactive controls are keyboard focusable and display a focus indicator. [Learn how to make custom controls focusable](https://developer.chrome.com/docs/lighthouse/accessibility/focusable-controls/).",
+            "score": null,
+            "scoreDisplayMode": "manual"
+          },
+          {
+            "id": "interactive-element-affordance",
+            "title": "Interactive elements indicate their purpose and state",
+            "description": "Interactive elements, such as links and buttons, should indicate their state and be distinguishable from non-interactive elements. [Learn how to decorate interactive elements with affordance hints](https://developer.chrome.com/docs/lighthouse/accessibility/interactive-element-affordance/).",
+            "score": null,
+            "scoreDisplayMode": "manual"
+          },
+          {
+            "id": "logical-tab-order",
+            "title": "The page has a logical tab order",
+            "description": "Tabbing through the page follows the visual layout. Users cannot focus elements that are offscreen. [Learn more about logical tab ordering](https://developer.chrome.com/docs/lighthouse/accessibility/logical-tab-order/).",
+            "score": null,
+            "scoreDisplayMode": "manual"
+          },
+          {
+            "id": "managed-focus",
+            "title": "The user's focus is directed to new content added to the page",
+            "description": "If new content, such as a dialog, is added to the page, the user's focus is directed to it. [Learn how to direct focus to new content](https://developer.chrome.com/docs/lighthouse/accessibility/managed-focus/).",
+            "score": null,
+            "scoreDisplayMode": "manual"
+          },
+          {
+            "id": "offscreen-content-hidden",
+            "title": "Offscreen content is hidden from assistive technology",
+            "description": "Offscreen content is hidden with display: none or aria-hidden=true. [Learn how to properly hide offscreen content](https://developer.chrome.com/docs/lighthouse/accessibility/offscreen-content-hidden/).",
+            "score": null,
+            "scoreDisplayMode": "manual"
+          },
+          {
+            "id": "use-landmarks",
+            "title": "HTML5 landmark elements are used to improve navigation",
+            "description": "Landmark elements (`<main>`, `<nav>`, etc.) are used to improve the keyboard navigation of the page for assistive technology. [Learn more about landmark elements](https://developer.chrome.com/docs/lighthouse/accessibility/use-landmarks/).",
+            "score": null,
+            "scoreDisplayMode": "manual"
+          },
+          {
+            "id": "visual-order-follows-dom",
+            "title": "Visual order on the page follows DOM order",
+            "description": "DOM order matches the visual order, improving navigation for assistive technology. [Learn more about DOM and visual ordering](https://developer.chrome.com/docs/lighthouse/accessibility/visual-order-follows-dom/).",
+            "score": null,
+            "scoreDisplayMode": "manual"
+          }
+        ],
+        "labelInName": {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels have matching accessible names.",
+          "description": "Visible text labels that do not match the accessible name can result in a confusing experience for screen reader users. [Learn more about accessible names](https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch).",
+          "score": 1,
+          "scoreDisplayMode": "binary",
+          "details": {
+            "type": "table",
+            "headings": [
+              {
+                "key": "node",
+                "valueType": "node",
+                "subItemsHeading": {
+                  "key": "relatedNode",
+                  "valueType": "node"
+                },
+                "label": "Failing Elements"
+              }
+            ],
+            "items": []
+          }
+        }
+      },
+      {
+        "version": "13.7.0",
+        "mode": "snapshot",
+        "theme": "light",
+        "width": 390,
+        "environment": {
+          "hostUserAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+          "benchmarkIndex": 3986,
+          "credits": {
+            "axe-core": "4.14.1"
+          }
+        },
+        "score": 1,
+        "failures": [],
+        "manual": [
+          {
+            "id": "custom-controls-labels",
+            "title": "Custom controls have associated labels",
+            "description": "Custom interactive controls have associated labels, provided by aria-label or aria-labelledby. [Learn more about custom controls and labels](https://developer.chrome.com/docs/lighthouse/accessibility/custom-controls-labels/).",
+            "score": null,
+            "scoreDisplayMode": "manual"
+          },
+          {
+            "id": "custom-controls-roles",
+            "title": "Custom controls have ARIA roles",
+            "description": "Custom interactive controls have appropriate ARIA roles. [Learn how to add roles to custom controls](https://developer.chrome.com/docs/lighthouse/accessibility/custom-control-roles/).",
+            "score": null,
+            "scoreDisplayMode": "manual"
+          },
+          {
+            "id": "focus-traps",
+            "title": "User focus is not accidentally trapped in a region",
+            "description": "A user can tab into and out of any control or region without accidentally trapping their focus. [Learn how to avoid focus traps](https://developer.chrome.com/docs/lighthouse/accessibility/focus-traps/).",
+            "score": null,
+            "scoreDisplayMode": "manual"
+          },
+          {
+            "id": "focusable-controls",
+            "title": "Interactive controls are keyboard focusable",
+            "description": "Custom interactive controls are keyboard focusable and display a focus indicator. [Learn how to make custom controls focusable](https://developer.chrome.com/docs/lighthouse/accessibility/focusable-controls/).",
+            "score": null,
+            "scoreDisplayMode": "manual"
+          },
+          {
+            "id": "interactive-element-affordance",
+            "title": "Interactive elements indicate their purpose and state",
+            "description": "Interactive elements, such as links and buttons, should indicate their state and be distinguishable from non-interactive elements. [Learn how to decorate interactive elements with affordance hints](https://developer.chrome.com/docs/lighthouse/accessibility/interactive-element-affordance/).",
+            "score": null,
+            "scoreDisplayMode": "manual"
+          },
+          {
+            "id": "logical-tab-order",
+            "title": "The page has a logical tab order",
+            "description": "Tabbing through the page follows the visual layout. Users cannot focus elements that are offscreen. [Learn more about logical tab ordering](https://developer.chrome.com/docs/lighthouse/accessibility/logical-tab-order/).",
+            "score": null,
+            "scoreDisplayMode": "manual"
+          },
+          {
+            "id": "managed-focus",
+            "title": "The user's focus is directed to new content added to the page",
+            "description": "If new content, such as a dialog, is added to the page, the user's focus is directed to it. [Learn how to direct focus to new content](https://developer.chrome.com/docs/lighthouse/accessibility/managed-focus/).",
+            "score": null,
+            "scoreDisplayMode": "manual"
+          },
+          {
+            "id": "offscreen-content-hidden",
+            "title": "Offscreen content is hidden from assistive technology",
+            "description": "Offscreen content is hidden with display: none or aria-hidden=true. [Learn how to properly hide offscreen content](https://developer.chrome.com/docs/lighthouse/accessibility/offscreen-content-hidden/).",
+            "score": null,
+            "scoreDisplayMode": "manual"
+          },
+          {
+            "id": "use-landmarks",
+            "title": "HTML5 landmark elements are used to improve navigation",
+            "description": "Landmark elements (`<main>`, `<nav>`, etc.) are used to improve the keyboard navigation of the page for assistive technology. [Learn more about landmark elements](https://developer.chrome.com/docs/lighthouse/accessibility/use-landmarks/).",
+            "score": null,
+            "scoreDisplayMode": "manual"
+          },
+          {
+            "id": "visual-order-follows-dom",
+            "title": "Visual order on the page follows DOM order",
+            "description": "DOM order matches the visual order, improving navigation for assistive technology. [Learn more about DOM and visual ordering](https://developer.chrome.com/docs/lighthouse/accessibility/visual-order-follows-dom/).",
+            "score": null,
+            "scoreDisplayMode": "manual"
+          }
+        ],
+        "labelInName": {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels have matching accessible names.",
+          "description": "Visible text labels that do not match the accessible name can result in a confusing experience for screen reader users. [Learn more about accessible names](https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch).",
+          "score": 1,
+          "scoreDisplayMode": "binary",
+          "details": {
+            "type": "table",
+            "headings": [
+              {
+                "key": "node",
+                "valueType": "node",
+                "subItemsHeading": {
+                  "key": "relatedNode",
+                  "valueType": "node"
+                },
+                "label": "Failing Elements"
+              }
+            ],
+            "items": []
+          }
+        }
+      }
+    ],
+    "consumer-audit": [
+      {
+        "version": "13.7.0",
+        "mode": "snapshot",
+        "theme": "dark",
+        "width": 1440,
+        "environment": {
+          "hostUserAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+          "benchmarkIndex": 4006.5,
+          "credits": {
+            "axe-core": "4.14.1"
+          }
+        },
+        "score": 1,
+        "failures": [],
+        "manual": [
+          {
+            "id": "custom-controls-labels",
+            "title": "Custom controls have associated labels",
+            "description": "Custom interactive controls have associated labels, provided by aria-label or aria-labelledby. [Learn more about custom controls and labels](https://developer.chrome.com/docs/lighthouse/accessibility/custom-controls-labels/).",
+            "score": null,
+            "scoreDisplayMode": "manual"
+          },
+          {
+            "id": "custom-controls-roles",
+            "title": "Custom controls have ARIA roles",
+            "description": "Custom interactive controls have appropriate ARIA roles. [Learn how to add roles to custom controls](https://developer.chrome.com/docs/lighthouse/accessibility/custom-control-roles/).",
+            "score": null,
+            "scoreDisplayMode": "manual"
+          },
+          {
+            "id": "focus-traps",
+            "title": "User focus is not accidentally trapped in a region",
+            "description": "A user can tab into and out of any control or region without accidentally trapping their focus. [Learn how to avoid focus traps](https://developer.chrome.com/docs/lighthouse/accessibility/focus-traps/).",
+            "score": null,
+            "scoreDisplayMode": "manual"
+          },
+          {
+            "id": "focusable-controls",
+            "title": "Interactive controls are keyboard focusable",
+            "description": "Custom interactive controls are keyboard focusable and display a focus indicator. [Learn how to make custom controls focusable](https://developer.chrome.com/docs/lighthouse/accessibility/focusable-controls/).",
+            "score": null,
+            "scoreDisplayMode": "manual"
+          },
+          {
+            "id": "interactive-element-affordance",
+            "title": "Interactive elements indicate their purpose and state",
+            "description": "Interactive elements, such as links and buttons, should indicate their state and be distinguishable from non-interactive elements. [Learn how to decorate interactive elements with affordance hints](https://developer.chrome.com/docs/lighthouse/accessibility/interactive-element-affordance/).",
+            "score": null,
+            "scoreDisplayMode": "manual"
+          },
+          {
+            "id": "logical-tab-order",
+            "title": "The page has a logical tab order",
+            "description": "Tabbing through the page follows the visual layout. Users cannot focus elements that are offscreen. [Learn more about logical tab ordering](https://developer.chrome.com/docs/lighthouse/accessibility/logical-tab-order/).",
+            "score": null,
+            "scoreDisplayMode": "manual"
+          },
+          {
+            "id": "managed-focus",
+            "title": "The user's focus is directed to new content added to the page",
+            "description": "If new content, such as a dialog, is added to the page, the user's focus is directed to it. [Learn how to direct focus to new content](https://developer.chrome.com/docs/lighthouse/accessibility/managed-focus/).",
+            "score": null,
+            "scoreDisplayMode": "manual"
+          },
+          {
+            "id": "offscreen-content-hidden",
+            "title": "Offscreen content is hidden from assistive technology",
+            "description": "Offscreen content is hidden with display: none or aria-hidden=true. [Learn how to properly hide offscreen content](https://developer.chrome.com/docs/lighthouse/accessibility/offscreen-content-hidden/).",
+            "score": null,
+            "scoreDisplayMode": "manual"
+          },
+          {
+            "id": "use-landmarks",
+            "title": "HTML5 landmark elements are used to improve navigation",
+            "description": "Landmark elements (`<main>`, `<nav>`, etc.) are used to improve the keyboard navigation of the page for assistive technology. [Learn more about landmark elements](https://developer.chrome.com/docs/lighthouse/accessibility/use-landmarks/).",
+            "score": null,
+            "scoreDisplayMode": "manual"
+          },
+          {
+            "id": "visual-order-follows-dom",
+            "title": "Visual order on the page follows DOM order",
+            "description": "DOM order matches the visual order, improving navigation for assistive technology. [Learn more about DOM and visual ordering](https://developer.chrome.com/docs/lighthouse/accessibility/visual-order-follows-dom/).",
+            "score": null,
+            "scoreDisplayMode": "manual"
+          }
+        ],
+        "labelInName": {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels have matching accessible names.",
+          "description": "Visible text labels that do not match the accessible name can result in a confusing experience for screen reader users. [Learn more about accessible names](https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch).",
+          "score": null,
+          "scoreDisplayMode": "notApplicable"
+        }
+      },
+      {
+        "version": "13.7.0",
+        "mode": "snapshot",
+        "theme": "dark",
+        "width": 390,
+        "environment": {
+          "hostUserAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+          "benchmarkIndex": 3999.5,
+          "credits": {
+            "axe-core": "4.14.1"
+          }
+        },
+        "score": 1,
+        "failures": [],
+        "manual": [
+          {
+            "id": "custom-controls-labels",
+            "title": "Custom controls have associated labels",
+            "description": "Custom interactive controls have associated labels, provided by aria-label or aria-labelledby. [Learn more about custom controls and labels](https://developer.chrome.com/docs/lighthouse/accessibility/custom-controls-labels/).",
+            "score": null,
+            "scoreDisplayMode": "manual"
+          },
+          {
+            "id": "custom-controls-roles",
+            "title": "Custom controls have ARIA roles",
+            "description": "Custom interactive controls have appropriate ARIA roles. [Learn how to add roles to custom controls](https://developer.chrome.com/docs/lighthouse/accessibility/custom-control-roles/).",
+            "score": null,
+            "scoreDisplayMode": "manual"
+          },
+          {
+            "id": "focus-traps",
+            "title": "User focus is not accidentally trapped in a region",
+            "description": "A user can tab into and out of any control or region without accidentally trapping their focus. [Learn how to avoid focus traps](https://developer.chrome.com/docs/lighthouse/accessibility/focus-traps/).",
+            "score": null,
+            "scoreDisplayMode": "manual"
+          },
+          {
+            "id": "focusable-controls",
+            "title": "Interactive controls are keyboard focusable",
+            "description": "Custom interactive controls are keyboard focusable and display a focus indicator. [Learn how to make custom controls focusable](https://developer.chrome.com/docs/lighthouse/accessibility/focusable-controls/).",
+            "score": null,
+            "scoreDisplayMode": "manual"
+          },
+          {
+            "id": "interactive-element-affordance",
+            "title": "Interactive elements indicate their purpose and state",
+            "description": "Interactive elements, such as links and buttons, should indicate their state and be distinguishable from non-interactive elements. [Learn how to decorate interactive elements with affordance hints](https://developer.chrome.com/docs/lighthouse/accessibility/interactive-element-affordance/).",
+            "score": null,
+            "scoreDisplayMode": "manual"
+          },
+          {
+            "id": "logical-tab-order",
+            "title": "The page has a logical tab order",
+            "description": "Tabbing through the page follows the visual layout. Users cannot focus elements that are offscreen. [Learn more about logical tab ordering](https://developer.chrome.com/docs/lighthouse/accessibility/logical-tab-order/).",
+            "score": null,
+            "scoreDisplayMode": "manual"
+          },
+          {
+            "id": "managed-focus",
+            "title": "The user's focus is directed to new content added to the page",
+            "description": "If new content, such as a dialog, is added to the page, the user's focus is directed to it. [Learn how to direct focus to new content](https://developer.chrome.com/docs/lighthouse/accessibility/managed-focus/).",
+            "score": null,
+            "scoreDisplayMode": "manual"
+          },
+          {
+            "id": "offscreen-content-hidden",
+            "title": "Offscreen content is hidden from assistive technology",
+            "description": "Offscreen content is hidden with display: none or aria-hidden=true. [Learn how to properly hide offscreen content](https://developer.chrome.com/docs/lighthouse/accessibility/offscreen-content-hidden/).",
+            "score": null,
+            "scoreDisplayMode": "manual"
+          },
+          {
+            "id": "use-landmarks",
+            "title": "HTML5 landmark elements are used to improve navigation",
+            "description": "Landmark elements (`<main>`, `<nav>`, etc.) are used to improve the keyboard navigation of the page for assistive technology. [Learn more about landmark elements](https://developer.chrome.com/docs/lighthouse/accessibility/use-landmarks/).",
+            "score": null,
+            "scoreDisplayMode": "manual"
+          },
+          {
+            "id": "visual-order-follows-dom",
+            "title": "Visual order on the page follows DOM order",
+            "description": "DOM order matches the visual order, improving navigation for assistive technology. [Learn more about DOM and visual ordering](https://developer.chrome.com/docs/lighthouse/accessibility/visual-order-follows-dom/).",
+            "score": null,
+            "scoreDisplayMode": "manual"
+          }
+        ],
+        "labelInName": {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels have matching accessible names.",
+          "description": "Visible text labels that do not match the accessible name can result in a confusing experience for screen reader users. [Learn more about accessible names](https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch).",
+          "score": null,
+          "scoreDisplayMode": "notApplicable"
+        }
+      },
+      {
+        "version": "13.7.0",
+        "mode": "snapshot",
+        "theme": "light",
+        "width": 1440,
+        "environment": {
+          "hostUserAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+          "benchmarkIndex": 3937,
+          "credits": {
+            "axe-core": "4.14.1"
+          }
+        },
+        "score": 1,
+        "failures": [],
+        "manual": [
+          {
+            "id": "custom-controls-labels",
+            "title": "Custom controls have associated labels",
+            "description": "Custom interactive controls have associated labels, provided by aria-label or aria-labelledby. [Learn more about custom controls and labels](https://developer.chrome.com/docs/lighthouse/accessibility/custom-controls-labels/).",
+            "score": null,
+            "scoreDisplayMode": "manual"
+          },
+          {
+            "id": "custom-controls-roles",
+            "title": "Custom controls have ARIA roles",
+            "description": "Custom interactive controls have appropriate ARIA roles. [Learn how to add roles to custom controls](https://developer.chrome.com/docs/lighthouse/accessibility/custom-control-roles/).",
+            "score": null,
+            "scoreDisplayMode": "manual"
+          },
+          {
+            "id": "focus-traps",
+            "title": "User focus is not accidentally trapped in a region",
+            "description": "A user can tab into and out of any control or region without accidentally trapping their focus. [Learn how to avoid focus traps](https://developer.chrome.com/docs/lighthouse/accessibility/focus-traps/).",
+            "score": null,
+            "scoreDisplayMode": "manual"
+          },
+          {
+            "id": "focusable-controls",
+            "title": "Interactive controls are keyboard focusable",
+            "description": "Custom interactive controls are keyboard focusable and display a focus indicator. [Learn how to make custom controls focusable](https://developer.chrome.com/docs/lighthouse/accessibility/focusable-controls/).",
+            "score": null,
+            "scoreDisplayMode": "manual"
+          },
+          {
+            "id": "interactive-element-affordance",
+            "title": "Interactive elements indicate their purpose and state",
+            "description": "Interactive elements, such as links and buttons, should indicate their state and be distinguishable from non-interactive elements. [Learn how to decorate interactive elements with affordance hints](https://developer.chrome.com/docs/lighthouse/accessibility/interactive-element-affordance/).",
+            "score": null,
+            "scoreDisplayMode": "manual"
+          },
+          {
+            "id": "logical-tab-order",
+            "title": "The page has a logical tab order",
+            "description": "Tabbing through the page follows the visual layout. Users cannot focus elements that are offscreen. [Learn more about logical tab ordering](https://developer.chrome.com/docs/lighthouse/accessibility/logical-tab-order/).",
+            "score": null,
+            "scoreDisplayMode": "manual"
+          },
+          {
+            "id": "managed-focus",
+            "title": "The user's focus is directed to new content added to the page",
+            "description": "If new content, such as a dialog, is added to the page, the user's focus is directed to it. [Learn how to direct focus to new content](https://developer.chrome.com/docs/lighthouse/accessibility/managed-focus/).",
+            "score": null,
+            "scoreDisplayMode": "manual"
+          },
+          {
+            "id": "offscreen-content-hidden",
+            "title": "Offscreen content is hidden from assistive technology",
+            "description": "Offscreen content is hidden with display: none or aria-hidden=true. [Learn how to properly hide offscreen content](https://developer.chrome.com/docs/lighthouse/accessibility/offscreen-content-hidden/).",
+            "score": null,
+            "scoreDisplayMode": "manual"
+          },
+          {
+            "id": "use-landmarks",
+            "title": "HTML5 landmark elements are used to improve navigation",
+            "description": "Landmark elements (`<main>`, `<nav>`, etc.) are used to improve the keyboard navigation of the page for assistive technology. [Learn more about landmark elements](https://developer.chrome.com/docs/lighthouse/accessibility/use-landmarks/).",
+            "score": null,
+            "scoreDisplayMode": "manual"
+          },
+          {
+            "id": "visual-order-follows-dom",
+            "title": "Visual order on the page follows DOM order",
+            "description": "DOM order matches the visual order, improving navigation for assistive technology. [Learn more about DOM and visual ordering](https://developer.chrome.com/docs/lighthouse/accessibility/visual-order-follows-dom/).",
+            "score": null,
+            "scoreDisplayMode": "manual"
+          }
+        ],
+        "labelInName": {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels have matching accessible names.",
+          "description": "Visible text labels that do not match the accessible name can result in a confusing experience for screen reader users. [Learn more about accessible names](https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch).",
+          "score": null,
+          "scoreDisplayMode": "notApplicable"
+        }
+      },
+      {
+        "version": "13.7.0",
+        "mode": "snapshot",
+        "theme": "light",
+        "width": 390,
+        "environment": {
+          "hostUserAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+          "benchmarkIndex": 4009,
+          "credits": {
+            "axe-core": "4.14.1"
+          }
+        },
+        "score": 1,
+        "failures": [],
+        "manual": [
+          {
+            "id": "custom-controls-labels",
+            "title": "Custom controls have associated labels",
+            "description": "Custom interactive controls have associated labels, provided by aria-label or aria-labelledby. [Learn more about custom controls and labels](https://developer.chrome.com/docs/lighthouse/accessibility/custom-controls-labels/).",
+            "score": null,
+            "scoreDisplayMode": "manual"
+          },
+          {
+            "id": "custom-controls-roles",
+            "title": "Custom controls have ARIA roles",
+            "description": "Custom interactive controls have appropriate ARIA roles. [Learn how to add roles to custom controls](https://developer.chrome.com/docs/lighthouse/accessibility/custom-control-roles/).",
+            "score": null,
+            "scoreDisplayMode": "manual"
+          },
+          {
+            "id": "focus-traps",
+            "title": "User focus is not accidentally trapped in a region",
+            "description": "A user can tab into and out of any control or region without accidentally trapping their focus. [Learn how to avoid focus traps](https://developer.chrome.com/docs/lighthouse/accessibility/focus-traps/).",
+            "score": null,
+            "scoreDisplayMode": "manual"
+          },
+          {
+            "id": "focusable-controls",
+            "title": "Interactive controls are keyboard focusable",
+            "description": "Custom interactive controls are keyboard focusable and display a focus indicator. [Learn how to make custom controls focusable](https://developer.chrome.com/docs/lighthouse/accessibility/focusable-controls/).",
+            "score": null,
+            "scoreDisplayMode": "manual"
+          },
+          {
+            "id": "interactive-element-affordance",
+            "title": "Interactive elements indicate their purpose and state",
+            "description": "Interactive elements, such as links and buttons, should indicate their state and be distinguishable from non-interactive elements. [Learn how to decorate interactive elements with affordance hints](https://developer.chrome.com/docs/lighthouse/accessibility/interactive-element-affordance/).",
+            "score": null,
+            "scoreDisplayMode": "manual"
+          },
+          {
+            "id": "logical-tab-order",
+            "title": "The page has a logical tab order",
+            "description": "Tabbing through the page follows the visual layout. Users cannot focus elements that are offscreen. [Learn more about logical tab ordering](https://developer.chrome.com/docs/lighthouse/accessibility/logical-tab-order/).",
+            "score": null,
+            "scoreDisplayMode": "manual"
+          },
+          {
+            "id": "managed-focus",
+            "title": "The user's focus is directed to new content added to the page",
+            "description": "If new content, such as a dialog, is added to the page, the user's focus is directed to it. [Learn how to direct focus to new content](https://developer.chrome.com/docs/lighthouse/accessibility/managed-focus/).",
+            "score": null,
+            "scoreDisplayMode": "manual"
+          },
+          {
+            "id": "offscreen-content-hidden",
+            "title": "Offscreen content is hidden from assistive technology",
+            "description": "Offscreen content is hidden with display: none or aria-hidden=true. [Learn how to properly hide offscreen content](https://developer.chrome.com/docs/lighthouse/accessibility/offscreen-content-hidden/).",
+            "score": null,
+            "scoreDisplayMode": "manual"
+          },
+          {
+            "id": "use-landmarks",
+            "title": "HTML5 landmark elements are used to improve navigation",
+            "description": "Landmark elements (`<main>`, `<nav>`, etc.) are used to improve the keyboard navigation of the page for assistive technology. [Learn more about landmark elements](https://developer.chrome.com/docs/lighthouse/accessibility/use-landmarks/).",
+            "score": null,
+            "scoreDisplayMode": "manual"
+          },
+          {
+            "id": "visual-order-follows-dom",
+            "title": "Visual order on the page follows DOM order",
+            "description": "DOM order matches the visual order, improving navigation for assistive technology. [Learn more about DOM and visual ordering](https://developer.chrome.com/docs/lighthouse/accessibility/visual-order-follows-dom/).",
+            "score": null,
+            "scoreDisplayMode": "manual"
+          }
+        ],
+        "labelInName": {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels have matching accessible names.",
+          "description": "Visible text labels that do not match the accessible name can result in a confusing experience for screen reader users. [Learn more about accessible names](https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch).",
+          "score": null,
+          "scoreDisplayMode": "notApplicable"
+        }
+      }
+    ]
+  },
+  "variantContrast": {
+    "contrast/Light/variants": {
+      "measurements": 18,
+      "minimumTextRatio": 4.793287609787351,
+      "minimumFocusedRingRatio": 16.42860402642893
+    },
+    "contrast/Dark/variants": {
+      "measurements": 18,
+      "minimumTextRatio": 6.3523158540175535,
+      "minimumFocusedRingRatio": 13.575857959531538
+    },
+    "consumer-focus/light-normal/variants": {
+      "measurements": 18,
+      "minimumTextRatio": 4.734727366297491,
+      "minimumFocusedRingRatio": 16.894444207251517
+    },
+    "consumer-focus/dark-normal/variants": {
+      "measurements": 18,
+      "minimumTextRatio": 6.3523158540175535,
+      "minimumFocusedRingRatio": 16.169987081431486
+    }
+  },
+  "matrixTargetSize": {
+    "buttons": 24,
+    "minWidth": 40,
+    "minHeight": 36,
+    "scope": "representative installed matrix on recorded backgrounds; not arbitrary CSS or every documentation link"
+  },
+  "reviewCorrection": {
+    "latest": "target-revision/summary.json",
+    "note": "This root summary retains prior23-command identity. Target classification superseded; latest scans/fresh-consumer/release checks have their own exact manifest."
+  }
+}

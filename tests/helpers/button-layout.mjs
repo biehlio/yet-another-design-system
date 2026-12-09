@@ -43,13 +43,31 @@ export async function applyTextSpacing(page) {
   return spacing;
 }
 
-// Playwright's screenshot clipping uses its initial DPR. With real browser zoom
-// that crops the physical image. Unclipped CDP capture retains the actual viewport.
+// Explicit CSS bounds avoid Chrome occasionally returning its native surface
+// instead of an emulated viewport. Browser zoom and device scale are distinct:
+// CDP clip coordinates are DIPs (CSS coordinates × browser zoom); the
+// device scale is already applied by Chrome, so clip.scale stays one.
 export async function captureButtonLayout(page, path) {
   const cdp = await page.context().newCDPSession(page);
   try {
-    const shot = await cdp.send('Page.captureScreenshot', { format: 'png', captureBeyondViewport: false });
-    await writeFile(path, Buffer.from(shot.data, 'base64'));
+    await page.evaluate(() => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve))));
+    const metrics = await cdp.send('Page.getLayoutMetrics');
+    const viewport = metrics.cssVisualViewport;
+    const environment = await page.evaluate(() => ({ innerWidth, innerHeight, devicePixelRatio, scrollX, scrollY, visualViewportScale: visualViewport.scale }));
+    assert.equal(viewport.scale, 1, 'Pinch/page-scale capture needs a separate mapping');
+    const zoom = viewport.zoom;
+    const clip = { x: viewport.pageX * zoom, y: viewport.pageY * zoom,
+      width: viewport.clientWidth * zoom, height: viewport.clientHeight * zoom, scale: 1 };
+    const shot = await cdp.send('Page.captureScreenshot', { format: 'png', captureBeyondViewport: false, clip });
+    const image = Buffer.from(shot.data, 'base64');
+    const raster = { width: image.readUInt32BE(16), height: image.readUInt32BE(20), scale: environment.devicePixelRatio };
+    await writeFile(path, image);
+    const cssBounds = { x: viewport.pageX, y: viewport.pageY, width: viewport.clientWidth, height: viewport.clientHeight };
+    const metadata = { metrics, environment, cssBounds, browserZoom: zoom, clip, raster };
+    await writeFile(`${path}.capture.json`, JSON.stringify(metadata, null, 2) + '\n');
+    assert.equal(raster.width, Math.round(cssBounds.width * raster.scale), 'Capture width must match explicit CSS bounds × device pixel ratio');
+    assert.equal(raster.height, Math.round(cssBounds.height * raster.scale), 'Capture height must match explicit CSS bounds × device pixel ratio');
+    return metadata;
   } finally { await cdp.detach(); }
 }
 

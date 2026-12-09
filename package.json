@@ -27,6 +27,8 @@
     "test:button:layout": "node tests/button-layout-smoke.mjs",
     "test:button:focus": "node tests/button-focus-smoke.mjs",
     "test:button:contrast": "node tests/button-contrast-smoke.mjs",
+    "test:button:audit": "node tests/button-audit-smoke.mjs",
+    "test:button:capture": "node tests/button-capture-smoke.mjs",
     "test:button:registry": "node tests/button-registry-consumer.mjs",
     "test:switch": "node tests/switch-smoke.mjs",
     "test:dropdown-menu": "node tests/dropdown-menu-smoke.mjs",

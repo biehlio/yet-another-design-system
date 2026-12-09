@@ -1,0 +1,48 @@
+import pathlib,json,subprocess,os,hashlib,shutil,datetime
+root=pathlib.Path.cwd();tmp=pathlib.Path('/tmp/yads-a11y-ticket-81');dest=root/'docs/evidence/button-audit-81';review=tmp/'review';base=(tmp/'base-sha.txt').read_text().strip()
+def git(*a,env=None):return subprocess.check_output(['git',*a],text=True,env=env)
+assert git('rev-parse','HEAD').strip()==base and git('branch','--show-current').strip()=='fix/button-accessibility-audit'
+assert not git('diff','--cached','--name-only')
+manifest=json.loads((dest/'target-revision/tested-code-manifest.json').read_text());assert all(hashlib.sha256((root/x['path']).read_bytes()).hexdigest()==x['sha256'] for x in manifest['files'])
+assert not git('diff',base,'--','src')
+if review.exists():
+ archive=tmp/'review-before-target-correction';assert not archive.exists();review.rename(archive)
+review.mkdir()
+# Keep this packaging procedure in the durable archive too.
+shutil.copy2(tmp/'prepare-target-review.py',dest/'target-revision/procedures/prepare-target-review.py.txt')
+index=tmp/'target-review-index';assert not index.exists();env=dict(os.environ,GIT_INDEX_FILE=str(index))
+git('read-tree',base,env=env)
+paths=['package.json','tests/button-audit-smoke.mjs','tests/button-capture-smoke.mjs','tests/button-contrast-smoke.mjs','tests/button-registry-consumer.mjs','tests/helpers/button-audit.mjs','tests/helpers/button-menu-audit.mjs','tests/helpers/button-target-audit.mjs','tests/helpers/button-layout.mjs','tests/helpers/button-contrast.mjs','docs/button-accessibility-audit.md','docs/evidence/button-audit-81']
+git('add','--',*paths,env=env)
+r=subprocess.run(['git','diff','--cached','--check',base],env=env,capture_output=True,text=True)
+validation={'time':datetime.datetime.now(datetime.timezone.utc).isoformat(),'base':base,'head':git('rev-parse','HEAD').strip(),'branch':git('branch','--show-current').strip(),'testedWorkingTreeIdentity':manifest['workingTreeIdentity'],'manifestStillMatches':True,'previousManifestRetained':'tested-code-manifest.json','currentManifest':'target-revision/tested-code-manifest.json','noProductSourceDiff':not git('diff',base,'--','src'),'realIndexStagedFiles':git('diff','--cached','--name-only').splitlines(),'allNewAndTrackedFilesDiffCheck':{'command':'GIT_INDEX_FILE=<isolated temporary index> git diff --cached --check '+base,'exitCode':r.returncode,'stdout':r.stdout,'stderr':r.stderr},'note':'Complete owned diff includes all new files. Real index untouched. This correction started from preceding uncommitted/unstaged tests, not a clean checkout. No commits/closures/merge/push. All results provisional and node applicability pending independent Spec review.'}
+(dest/'source-validation.json').write_text(json.dumps(validation,indent=2)+'\n');assert r.returncode==0,(r.stdout,r.stderr)
+git('add','--','docs/evidence/button-audit-81/source-validation.json',env=env)
+with (review/'changes.diff').open('wb') as f:subprocess.run(['git','diff','--cached','--binary',base],env=env,stdout=f,check=True)
+files=git('diff','--cached','--name-only',base,env=env).splitlines();(review/'files.txt').write_text('\n'.join(files)+'\n')
+for name in ['base-sha.txt','issue.json','parent.json','blockers.json','standards-sources.txt']:shutil.copy2(dest/name,review/name)
+for name in ['issue-revision.json','parent-revision.json','blocker-78-revision.json','blocker-79-revision.json','blocker-80-revision.json']:shutil.copy2(tmp/name,review/name)
+(review/'head-sha.txt').write_text(git('rev-parse','HEAD'));(review/'commits.txt').write_text(git('log',f'{base}..HEAD','--oneline'))
+shutil.copytree(dest/'standards',review/'standards')
+for path in files:
+ if not path.startswith('docs/evidence/'):
+  p=review/'source'/path;p.parent.mkdir(parents=True,exist_ok=True);shutil.copy2(root/path,p)
+handles=[str(root/'docs/button-accessibility-audit.md'),str(dest/'README.md'),str(dest/'target-revision/README.md'),str(dest/'target-revision/summary.json'),str(dest/'target-revision/tested-code-manifest.json'),str(dest/'target-revision/tested-code.diff.json'),str(dest/'coverage.json'),str(dest/'summary.json'),str(dest/'commands.jsonl'),str(dest/'source-validation.json'),str(dest/'scope-decisions.json'),str(dest/'manual-inspection.json')]
+handles += [str(p) for p in sorted(dest.rglob('*')) if p.is_file() and p.suffix in ['.json','.jsonl','.png','.md']]
+(review/'evidence-paths.txt').write_text('\n'.join(dict.fromkeys(handles))+'\n')
+(review/'README.md').write_text('''# Updated read-only #81 review bundle
+
+Complete changes.diff includes every new owned file via isolated index; real index is unstaged. Baseline/HEAD remain6d5573f3ab6ecace0f4b89abd899d677a8e9c72a, no commits. Source snapshots and all evidence handles supplied. Original pre-correction bundle is ../review-before-target-correction/.
+
+First user-supplied Standards review APPROVED; first Spec review CHANGES_REQUIRED because recoverability did not resolve original target-size state. See durable target-revision/first-review.md. Menu ACT disposition accepted by that review. Only two test helpers changed since that reviewed non-doc manifest, plus report/evidence; product src remains accepted#80. Latest test identity822772e3f479926d3fb39eef0fa095cec9c39d03a1de2fc9bbeedef8ddefb6b7; previous23-command identity preserved, never relabeled current tests.
+
+Required independent Spec assessment: exact raw40x15.8/16.8 replay coexists with original full-scan geometry at7227 before/during/after. Target box309..349/-14.8125..25.1875; summary25..365/1..43; nav24..366/0..44. The15.8strip is outside viewport except1px covered by nav; all1040viewport-clipped cells hit summary, zeroCopy. Definite proposed disposition: no exposed pointer region in this state, not a zero-area size pass, not a sticky-overlay exception. Normative target definition, complete geometry/owner rows/raw replay/screenshot retained. Explicitly accept this node-specific applicability resolution or keep audit incomplete/request qualified assistance. Keyboard arrival/painted indicator and independent restored-state wheel/coordinateCopy with preserved loading/status/fragment are separate operability proof, not original-size evidence.
+
+Affected serial final checks: rebuilt release (lint/types11tests/export33items), full showcase28axe+4Lighthouse, fresh real CLI consumer builds/contracts12layout8focus20axe+4Lighthouse, releasecheck. Four passed once. New first-attempt focus assertion mistake and all prior failures/probes retained. No product edits, no quiet retry-to-green, no general WCAG/real speech/published delivery claim. Independent Standards review of new helper changes and explicit Spec disposition, then separate parent acceptance, remain required. Overall bounded audit not accepted by successful commands.
+''')
+result={'base':base,'head':git('rev-parse','HEAD').strip(),'changedFiles':len(files),'reviewDiffSha256':hashlib.sha256((review/'changes.diff').read_bytes()).hexdigest(),'reviewDiffBytes':(review/'changes.diff').stat().st_size,'noStagedFiles':not git('diff','--cached','--name-only'),'trackedAndNewDiffCheck':r.returncode,'currentWorkingTreeIdentity':manifest['workingTreeIdentity'],'reviewGate':'Independent review required; target applicability not yet accepted'}
+(review/'bundle.json').write_text(json.dumps(result,indent=2)+'\n')
+# Update the requested ticket-root copy without deleting prior archives.
+shutil.copytree(dest,tmp/'durable',dirs_exist_ok=True);shutil.copy2(root/'docs/button-accessibility-audit.md',tmp/'report.md')
+index.unlink();assert not pathlib.Path(str(index)+'.lock').exists();assert not git('diff','--cached','--name-only')
+print(json.dumps(result,indent=2))

@@ -1,0 +1,156 @@
+{
+  "text": "default",
+  "foreground": [
+    18,
+    18,
+    18,
+    255
+  ],
+  "background": [
+    247,
+    247,
+    239,
+    255
+  ],
+  "outline": [
+    18,
+    18,
+    18,
+    255
+  ],
+  "border": [
+    114,
+    122,
+    96,
+    255
+  ],
+  "layers": [
+    {
+      "tag": "HTML",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "BODY",
+      "background": "rgb(238, 238, 226)"
+    },
+    {
+      "tag": "DIV",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "MAIN",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "SECTION",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "DIV",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "SECTION",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "DIV",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "DIV",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "DIV",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "DIV",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "LABEL",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "BUTTON",
+      "background": "rgb(247, 247, 239)"
+    }
+  ],
+  "outside": [
+    238,
+    238,
+    226,
+    255
+  ],
+  "fontSize": 14,
+  "fontWeight": 500,
+  "outlineWidth": "3px",
+  "outlineOffset": "0px",
+  "focusVisible": false,
+  "box": {
+    "x": 41,
+    "y": 189,
+    "width": 308,
+    "height": 40,
+    "top": 189,
+    "right": 349,
+    "bottom": 229,
+    "left": 41
+  },
+  "ratio": 17.40048369632211,
+  "required": 4.5,
+  "fragment": {
+    "box": {
+      "x": 58,
+      "y": 200,
+      "width": 50.40625,
+      "height": 18,
+      "top": 200,
+      "right": 108.40625,
+      "bottom": 218,
+      "left": 58
+    },
+    "visible": true,
+    "top": "<button class=\"HjQxJG_button HjQxJG_outline HjQxJG_regular mt-2 w-full !justify-between\" type=\"button\" aria-label=\"Variant: default\" data-value=\"default\" id=\"radix-_R_haqaav5utb_\" aria-haspopup=\"menu\" aria-expanded=\"false\" data-state=\"closed\">default<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\"",
+    "scrollY": 738
+  },
+  "screenshot": "contrast-0.png",
+  "raster": {
+    "scale": 1,
+    "fragment": {
+      "x": 58,
+      "y": 200,
+      "width": 50.40625,
+      "height": 18,
+      "top": 200,
+      "right": 108.40625,
+      "bottom": 218,
+      "left": 58
+    },
+    "foregroundDifference": 0,
+    "backgroundDifference": 0,
+    "foregroundPixel": {
+      "x": 64,
+      "y": 204,
+      "pixel": [
+        18,
+        18,
+        18,
+        255
+      ]
+    },
+    "backgroundPixel": {
+      "x": 58,
+      "y": 200,
+      "pixel": [
+        247,
+        247,
+        239,
+        255
+      ]
+    },
+    "outlineSamples": []
+  }
+}

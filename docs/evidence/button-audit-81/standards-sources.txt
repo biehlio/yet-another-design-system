@@ -1,0 +1,61 @@
+Fixed baseline: 6d5573f3ab6ecace0f4b89abd899d677a8e9c72a (current branch HEAD at start, not moving master)
+Actual baseline contents: standards/baseline-project.json
+AGENTS.md
+CONTEXT.md (documentation parity = coverage/usability, not styling/API equivalence or accessibility acceptance)
+docs/agents/domain.md
+docs/agents/issue-tracker.md
+docs/agents/triage-labels.md
+README.md (verification/release instructions and local-vs-published revision limitations)
+docs/button-documentation.md
+docs/button-parity-verification.md
+docs/cloudflare-release.md (revision provenance, no uncommitted candidate mislabeled clean HEAD)
+docs/button-playground-accessibility.md
+docs/button-layout-accessibility.md
+docs/button-focus-accessibility.md
+.prettierrc
+eslint.config.mjs
+tsconfig.json (strict TypeScript)
+No docs/adr/ directory exists.
+
+Actual full skill contents: standards/skills.json
+implement/SKILL.md
+tdd/SKILL.md
+tdd/tests.md
+tdd/mocking.md
+accessibility/SKILL.md
+accessibility/references/WCAG.md
+code-review/SKILL.md (two axes and full heuristic Fowler smell baseline, not hard violations)
+design-taste-frontend/SKILL.md (read; no UI redesign in this ticket)
+User serial/no-spawn/no-early-commit/no-closure instructions override orchestration defaults.
+No available LSP provider/tool; targeted TypeScript AST/direct source inspection retained in source-discovery.json.
+
+New primary sources with actual content, URL and SHA-256:
+standards/external/aria-hidden-focus.html.json
+https://www.w3.org/WAI/standards-guidelines/act/rules/6cfa84/
+Focusability exception (automatic focus loss <=1 second), Passed Example4 sentinel, expectation/applicability; ACT timing is not a normative WCAG timing requirement.
+standards/external/target-size-minimum.html.json
+standards/external/target-size-minimum.txt.json
+https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html
+Normative24x24 definition and exceptions; overlap definition and interaction/script occlusion guidance. Sticky-scroll applicability explicitly qualified for independent Spec review.
+
+Accepted prior primary sources and procedures remain durable (not attributed to current candidate as old results):
+docs/button-layout-accessibility.md (Chrome Settings preference zoom/readback/visible controls)
+docs/evidence/button-layout-79/chromium-settings-private.idl.txt
+docs/evidence/button-layout-79/reflow.txt
+docs/evidence/button-layout-79/resize-text.txt
+docs/evidence/button-layout-79/text-spacing.txt
+docs/evidence/button-focus-80/standards/focus-not-obscured-minimum.json
+docs/evidence/button-focus-80/standards/focus-visible.json
+docs/evidence/button-focus-80/standards/contrast-minimum.json
+docs/evidence/button-focus-80/standards/non-text-contrast.json
+https://www.w3.org/WAI/WCAG22/Understanding/resize-text.html
+https://www.w3.org/WAI/WCAG22/Understanding/reflow.html
+https://www.w3.org/WAI/WCAG22/Understanding/text-spacing.html
+https://www.w3.org/WAI/WCAG22/Understanding/focus-not-obscured-minimum.html
+https://www.w3.org/WAI/WCAG22/Understanding/focus-visible.html
+https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html
+https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html
+https://www.w3.org/WAI/WCAG22/Understanding/label-in-name.html
+AA focus not entirely obscured is not AAA full visibility. Prior disclosure normative classification remains qualified by W3C Note2.
+
+Current corrected tests revalidate visual/raster conclusions. Older unbounded captures or screenshot-width-derived pixel scales are NOT current proof. No score, tree, DOM live-region change or documentation parity establishes general WCAG conformance or spoken screen-reader operation.

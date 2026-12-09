@@ -1,6 +1,8 @@
 import { choosePlaygroundOption } from './helpers/playground-choice.mjs';
 import { verifyInstalledButtonLayouts } from './helpers/button-layout.mjs';
 import { verifyInstalledButtonFocus } from './helpers/button-focus.mjs';
+import { setChromeTextSettings } from './helpers/button-layout.mjs';
+import { auditButtonPage, auditButtonLighthouse } from './helpers/button-audit.mjs';
 import assert from 'node:assert/strict';
 import { execFile, spawn } from 'node:child_process';
 import { cp, mkdir, mkdtemp, readFile, rename, rm, writeFile } from 'node:fs/promises';
@@ -14,6 +16,7 @@ const demo = process.argv[2];
 // The ordinary-label layout mode is separate from the unchanged escaping probe.
 const layoutEvidence = process.env.YADS_BUTTON_LAYOUT_EVIDENCE;
 const focusEvidence = process.env.YADS_BUTTON_FOCUS_EVIDENCE;
+const auditEvidence = process.env.YADS_BUTTON_AUDIT_EVIDENCE;
 // An explicit revision exercises the published GitHub address, not local payloads.
 const publishedRevision = process.argv[3];
 if (publishedRevision) assert.match(publishedRevision, /^[a-f0-9]{40}$/);
@@ -54,7 +57,7 @@ try {
     join(consumer, 'src/main.tsx'),
   );
   let context;
-  if (layoutEvidence || focusEvidence) {
+  if (layoutEvidence || focusEvidence || auditEvidence) {
     context = await chromium.launchPersistentContext(join(scratch, 'chrome-profile'), {
       channel: 'chrome', viewport: null, args: ['--window-size=1280,1000'],
       permissions: ['clipboard-read', 'clipboard-write'], reducedMotion: 'reduce',
@@ -73,7 +76,7 @@ try {
       `pnpm dlx shadcn@4.23.1 add biehlio/yet-another-design-system/button#${publishedRevision}`);
   }
   const playground = docs.getByRole('region', { name: 'Usage playground' });
-  const label = layoutEvidence || focusEvidence ? 'Publish changes' : 'Ship "quoted" <tag> {value} & \\ path ` ${safe} \u2028';
+  const label = layoutEvidence || focusEvidence || auditEvidence ? 'Publish changes' : 'Ship "quoted" <tag> {value} & \\ path ` ${safe} \u2028';
   await playground.getByLabel('Label', { exact: true }).fill(label);
   await choosePlaygroundOption(playground, 'Variant', 'outline');
   await choosePlaygroundOption(playground, 'Size', 'lg');
@@ -327,6 +330,14 @@ export default function Page() {
     const settings = await context.newPage();
     await settings.goto('chrome://settings/appearance');
     await verifyInstalledButtonFocus(page, settings, focusEvidence);
+  }
+  if (auditEvidence) {
+    const settings = await context.newPage();
+    await settings.goto('chrome://settings/appearance');
+    await setChromeTextSettings(settings, { zoom: 1, font: 16 });
+    await auditButtonPage(page, url, join(auditEvidence, 'axe'));
+    await browser.close();
+    await auditButtonLighthouse(url, join(auditEvidence, 'lighthouse'));
   }
   assert.deepEqual(errors, []);
   passed = true;

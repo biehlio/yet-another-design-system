@@ -1,0 +1,19 @@
+import {pathToFileURL} from 'node:url';
+import {mkdir,writeFile,mkdtemp,rm} from 'node:fs/promises';
+import {tmpdir} from 'node:os';
+const root=process.cwd();const {chromium}=await import(pathToFileURL(root+'/node_modules/playwright-core/index.mjs'));
+const {serveInputArtifact}=await import(pathToFileURL(root+'/tests/helpers/input-static-server.mjs'));
+const {setChromeTextSettings}=await import(pathToFileURL(root+'/tests/helpers/button-layout.mjs'));
+const out='/tmp/yads-a11y-ticket-81/capture-transient';await mkdir(out,{recursive:true});const site=await serveInputArtifact('out');let context;
+const profile=await mkdtemp(tmpdir()+'/yads-button-capture-');
+try{
+ const browser=await chromium.launch({channel:'chrome'});context=await browser.newContext();context.closeBrowser=()=>browser.close();const page=await context.newPage();
+ for(const tc of [{name:'transient320',zoom:1,width:320}]){
+ if(tc.width)await page.setViewportSize({width:tc.width,height:1000});
+ await page.goto(site.url+'/button/');await page.evaluate(()=>document.fonts.ready);const cdp=await context.newCDPSession(page);
+ const metrics=await cdp.send('Page.getLayoutMetrics');const dom=await page.evaluate(()=>({innerWidth,innerHeight,outerWidth,dpr:devicePixelRatio,vv:{width:visualViewport.width,height:visualViewport.height,scale:visualViewport.scale,pageLeft:visualViewport.pageLeft,pageTop:visualViewport.pageTop}}));
+ for(const [name,args] of [['unclipped',{captureBeyondViewport:false}],['clip',{captureBeyondViewport:false,clip:{x:0,y:0,width:dom.innerWidth,height:dom.innerHeight,scale:1}}],['clipDpr',{captureBeyondViewport:false,clip:{x:0,y:0,width:dom.innerWidth,height:dom.innerHeight,scale:dom.dpr}}]]){
+ const shot=await cdp.send('Page.captureScreenshot',{format:'png',...args});const b=Buffer.from(shot.data,'base64');await writeFile(out+'/'+tc.name+'-'+name+'.png',b);console.log(JSON.stringify({tc,name,pngWidth:b.readUInt32BE(16),pngHeight:b.readUInt32BE(20),dom,metrics}));
+ }await cdp.detach();
+ }
+}finally{await context?.closeBrowser();await rm(profile,{recursive:true,force:true});await site.close();}

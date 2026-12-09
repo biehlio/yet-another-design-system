@@ -1,0 +1,31 @@
+import pathlib,subprocess,sys
+out=pathlib.Path('/tmp/yads-a11y-ticket-81');dest=out/'final';dest.mkdir(exist_ok=True)
+owned=['node',str(out/'run-owned.mjs')];lh=f'YADS_LIGHTHOUSE_MODULE={out}/tools/node_modules/lighthouse/core/index.js'
+checks=[
+('release-build',['pnpm','release:build']),
+('showcase-audit',['env',lh,'node','tests/button-audit-smoke.mjs',str(dest/'showcase-audit')]),
+('focus',['node','tests/button-focus-smoke.mjs',str(dest/'showcase-focus')]),
+('contrast',['node','tests/button-contrast-smoke.mjs',str(dest/'contrast')]),
+('layout',['node','tests/button-layout-smoke.mjs',str(dest/'showcase-layout')]),
+('consumer',['env',lh,f'YADS_BUTTON_LAYOUT_EVIDENCE={dest}/consumer-layout',f'YADS_BUTTON_FOCUS_EVIDENCE={dest}/consumer-focus',f'YADS_BUTTON_AUDIT_EVIDENCE={dest}/consumer-audit','YADS_KEEP_CONSUMER=1',*owned,'tests/button-registry-consumer.mjs']),
+('escaping-consumer',[*owned,'tests/button-registry-consumer.mjs']),
+('shared-choices',['node','tests/playground-choice-smoke.mjs']),
+('naming-axe',['node','tests/playground-choice-a11y.mjs',str(dest/'naming-axe')]),
+('button-docs',[*owned,'tests/button-docs-smoke.mjs']),
+('button-page',[*owned,'tests/button-page-smoke.mjs']),
+('button-gallery',[*owned,'tests/button-gallery-smoke.mjs']),
+('button-links',[*owned,'tests/button-links-smoke.mjs']),
+('switch-page',[*owned,'tests/switch-page-smoke.mjs']),
+('gallery-consumer',[*owned,'tests/button-gallery-registry-consumer.mjs']),
+('links-consumer',[*owned,'tests/button-links-registry-consumer.mjs']),
+('landing',['pnpm','test:landing']),
+('storybook-build',['pnpm','build-storybook']),
+('storybook',['node',str(out/'run-storybook.mjs'),'tests/storybook-smoke.mjs']),
+('gallery-storybook',['node',str(out/'run-storybook.mjs'),'tests/button-gallery-storybook.mjs']),
+('links-storybook',['node',str(out/'run-storybook.mjs'),'tests/button-links-storybook.mjs']),
+('release-check',['pnpm','release:check']),
+]
+for label,cmd in checks:
+ p=subprocess.run(['python3',str(out/'run.py'),'final-'+label,*cmd]);
+ if p.returncode:sys.exit(p.returncode)
+print('ALL 22 frozen-candidate commands passed once serially; review/acceptance pending')

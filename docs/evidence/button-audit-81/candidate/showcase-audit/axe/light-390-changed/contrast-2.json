@@ -1,0 +1,156 @@
+{
+  "text": "\"default\" | \"secondary\" | \"outline\" | \"ghost\" | \"link\" | \"destructive\" | null",
+  "foreground": [
+    18,
+    18,
+    18,
+    255
+  ],
+  "background": [
+    238,
+    238,
+    226,
+    255
+  ],
+  "outline": [
+    18,
+    18,
+    18,
+    255
+  ],
+  "border": [
+    167,
+    173,
+    153,
+    255
+  ],
+  "layers": [
+    {
+      "tag": "HTML",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "BODY",
+      "background": "rgb(238, 238, 226)"
+    },
+    {
+      "tag": "DIV",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "MAIN",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "SECTION",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "DIV",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "SECTION",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "DIV",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "TABLE",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "TBODY",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "TR",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "TD",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "CODE",
+      "background": "rgba(0, 0, 0, 0)"
+    }
+  ],
+  "outside": [
+    238,
+    238,
+    226,
+    255
+  ],
+  "fontSize": 12,
+  "fontWeight": 400,
+  "outlineWidth": "3px",
+  "outlineOffset": "0px",
+  "focusVisible": false,
+  "box": {
+    "x": 40.03125,
+    "y": 199.6875,
+    "width": 202.296875,
+    "height": 56,
+    "top": 199.6875,
+    "right": 242.328125,
+    "bottom": 255.6875,
+    "left": 40.03125
+  },
+  "ratio": 16.024811982953157,
+  "required": 4.5,
+  "fragment": {
+    "box": {
+      "x": 40.03125,
+      "y": 199.6875,
+      "width": 43.359375,
+      "height": 14,
+      "top": 199.6875,
+      "right": 83.390625,
+      "bottom": 213.6875,
+      "left": 40.03125
+    },
+    "visible": true,
+    "top": "<code>\"default\" | \"secondary\" | \"outline\" | \"ghost\" | \"link\" | \"destructive\" | null</code>",
+    "scrollY": 13473
+  },
+  "screenshot": "contrast-2.png",
+  "raster": {
+    "scale": 1,
+    "fragment": {
+      "x": 40.03125,
+      "y": 199.6875,
+      "width": 43.359375,
+      "height": 14,
+      "top": 199.6875,
+      "right": 83.390625,
+      "bottom": 213.6875,
+      "left": 40.03125
+    },
+    "foregroundDifference": 0,
+    "backgroundDifference": 0,
+    "foregroundPixel": {
+      "x": 52,
+      "y": 205,
+      "pixel": [
+        18,
+        18,
+        18,
+        255
+      ]
+    },
+    "backgroundPixel": {
+      "x": 41,
+      "y": 200,
+      "pixel": [
+        238,
+        238,
+        226,
+        255
+      ]
+    },
+    "outlineSamples": []
+  }
+}

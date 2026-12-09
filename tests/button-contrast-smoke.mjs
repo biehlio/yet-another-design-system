@@ -51,6 +51,7 @@ try {
         const node = column === 4 ? cell : cell.locator('code');
         const name = `api-${prop}-${column}`;
         const result = await inspectContrastNode(page, node, directory, name);
+        assert.equal(result.raster.scale, 1, 'At unzoomed 320px, raster coordinates must map 1:1 to CSS pixels; native window width is not a scale factor');
         outcomes.push({ prop, column, ...result, scan: 'initial', axeTargets: await matchedIncompleteTargets(node, initial), outcome: 'pass' });
       }
     }

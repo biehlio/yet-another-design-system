@@ -48,6 +48,7 @@ export async function renderedColors(locator) {
 
 async function confirmPaintedContent(page, path, locator, colors) {
   const image = (await readFile(path)).toString('base64');
+  const capture = JSON.parse(await readFile(`${path}.capture.json`, 'utf8'));
   const fragment = await locator.evaluate(element => {
     const walker = document.createTreeWalker(element, NodeFilter.SHOW_TEXT);
     let text; while (walker.nextNode()) if (walker.currentNode.textContent.trim()) { text = walker.currentNode; break; }
@@ -55,14 +56,16 @@ async function confirmPaintedContent(page, path, locator, colors) {
     const range = document.createRange(); range.setStart(text, 0); range.setEnd(text, Math.min(6, text.length));
     return range.getBoundingClientRect().toJSON();
   });
-  const raster = await page.evaluate(async ({ image, fragment, colors }) => {
+  const raster = await page.evaluate(async ({ image, fragment, colors, capture }) => {
     const bitmap = await createImageBitmap(await (await fetch(`data:image/png;base64,${image}`)).blob());
     const canvas = document.createElement('canvas'); canvas.width = bitmap.width; canvas.height = bitmap.height;
     const context = canvas.getContext('2d'); context.drawImage(bitmap, 0, 0);
     const data = context.getImageData(0, 0, bitmap.width, bitmap.height).data;
     const difference = (pixel, color) => Math.max(...pixel.slice(0, 3).map((value, index) => Math.abs(value - color[index])));
     let foregroundDifference = 255, backgroundDifference = 255, foregroundPixel, backgroundPixel;
-    const scale = bitmap.width / innerWidth;
+    const scale = capture.raster.scale;
+    if (bitmap.width !== Math.round(capture.cssBounds.width * scale) || bitmap.height !== Math.round(capture.cssBounds.height * scale))
+      throw new Error('Raster dimensions do not match the independently recorded CSS bounds/device scale');
     for (let y = Math.max(0, Math.ceil(fragment.top * scale)); y < Math.min(bitmap.height, Math.floor(fragment.bottom * scale)); y++)
       for (let x = Math.max(0, Math.ceil(fragment.left * scale)); x < Math.min(bitmap.width, Math.floor(fragment.right * scale)); x++) {
         const pixel = Array.from(data.slice((y * bitmap.width + x) * 4, (y * bitmap.width + x) * 4 + 4));
@@ -84,7 +87,7 @@ async function confirmPaintedContent(page, path, locator, colors) {
     }
     bitmap.close();
     return { scale, fragment, foregroundDifference, backgroundDifference, foregroundPixel, backgroundPixel, outlineSamples };
-  }, { image, fragment, colors });
+  }, { image, fragment, colors, capture });
   assert.ok(raster.backgroundDifference <= 1, `Screenshot corroborates actual background: ${JSON.stringify(raster)}`);
   assert.ok(raster.foregroundDifference <= 20, `Screenshot contains the measured text ink (allow antialiasing): ${JSON.stringify(raster)}`);
   if (colors.focusVisible && parseFloat(colors.outlineWidth) > 0)

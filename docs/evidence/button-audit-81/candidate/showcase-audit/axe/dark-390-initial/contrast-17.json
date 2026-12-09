@@ -1,0 +1,152 @@
+{
+  "text": "Forwarded to the rendered element. The public ref type is button-oriented; asChild does not provide arbitrary element/ref typing.",
+  "foreground": [
+    238,
+    238,
+    226,
+    255
+  ],
+  "background": [
+    24,
+    25,
+    22,
+    255
+  ],
+  "outline": [
+    238,
+    238,
+    226,
+    255
+  ],
+  "border": [
+    85,
+    91,
+    72,
+    255
+  ],
+  "layers": [
+    {
+      "tag": "HTML",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "BODY",
+      "background": "rgb(24, 25, 22)"
+    },
+    {
+      "tag": "DIV",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "MAIN",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "SECTION",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "DIV",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "SECTION",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "DIV",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "TABLE",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "TBODY",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "TR",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "TD",
+      "background": "rgba(0, 0, 0, 0)"
+    }
+  ],
+  "outside": [
+    24,
+    25,
+    22,
+    255
+  ],
+  "fontSize": 12,
+  "fontWeight": 400,
+  "outlineWidth": "3px",
+  "outlineOffset": "0px",
+  "focusVisible": false,
+  "box": {
+    "x": 175.546875,
+    "y": 185.1875,
+    "width": 189.453125,
+    "height": 171.5,
+    "top": 185.1875,
+    "right": 365,
+    "bottom": 356.6875,
+    "left": 175.546875
+  },
+  "ratio": 15.101980392286523,
+  "required": 4.5,
+  "fragment": {
+    "box": {
+      "x": 187.546875,
+      "y": 199.6875,
+      "width": 43.203125,
+      "height": 16,
+      "top": 199.6875,
+      "right": 230.75,
+      "bottom": 215.6875,
+      "left": 187.546875
+    },
+    "visible": true,
+    "top": "<td>Forwarded to the rendered element. The public ref type is button-oriented; asChild does not provide arbitrary element/ref typing.</td>",
+    "scrollY": 14785
+  },
+  "screenshot": "contrast-17.png",
+  "raster": {
+    "scale": 1,
+    "fragment": {
+      "x": 187.546875,
+      "y": 199.6875,
+      "width": 43.203125,
+      "height": 16,
+      "top": 199.6875,
+      "right": 230.75,
+      "bottom": 215.6875,
+      "left": 187.546875
+    },
+    "foregroundDifference": 2,
+    "backgroundDifference": 0,
+    "foregroundPixel": {
+      "x": 189,
+      "y": 203,
+      "pixel": [
+        236,
+        236,
+        224,
+        255
+      ]
+    },
+    "backgroundPixel": {
+      "x": 188,
+      "y": 200,
+      "pixel": [
+        24,
+        25,
+        22,
+        255
+      ]
+    },
+    "outlineSamples": []
+  }
+}

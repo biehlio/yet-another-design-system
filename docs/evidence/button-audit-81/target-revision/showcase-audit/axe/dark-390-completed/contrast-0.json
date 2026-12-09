@@ -1,0 +1,144 @@
+{
+  "text": "React / TSX",
+  "foreground": [
+    238,
+    238,
+    226,
+    255
+  ],
+  "background": [
+    37,
+    39,
+    31,
+    255
+  ],
+  "outline": [
+    238,
+    238,
+    226,
+    255
+  ],
+  "border": [
+    85,
+    91,
+    72,
+    255
+  ],
+  "layers": [
+    {
+      "tag": "HTML",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "BODY",
+      "background": "rgb(24, 25, 22)"
+    },
+    {
+      "tag": "DIV",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "MAIN",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "SECTION",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "DIV",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "SECTION",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "DIV",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "DIV",
+      "background": "rgb(37, 39, 31)"
+    },
+    {
+      "tag": "SPAN",
+      "background": "rgba(0, 0, 0, 0)"
+    }
+  ],
+  "outside": [
+    37,
+    39,
+    31,
+    255
+  ],
+  "fontSize": 14,
+  "fontWeight": 400,
+  "outlineWidth": "3px",
+  "outlineOffset": "0px",
+  "focusVisible": false,
+  "box": {
+    "x": 41,
+    "y": 199.1875,
+    "width": 92.40625,
+    "height": 20,
+    "top": 199.1875,
+    "right": 133.40625,
+    "bottom": 219.1875,
+    "left": 41
+  },
+  "ratio": 12.935842782705242,
+  "required": 4.5,
+  "fragment": {
+    "box": {
+      "x": 41,
+      "y": 200.1875,
+      "width": 50.40625,
+      "height": 18,
+      "top": 200.1875,
+      "right": 91.40625,
+      "bottom": 218.1875,
+      "left": 41
+    },
+    "visible": true,
+    "top": "<span class=\"text-sm\">React / TSX</span>",
+    "scrollY": 7023
+  },
+  "screenshot": "contrast-0.png",
+  "raster": {
+    "scale": 1,
+    "fragment": {
+      "x": 41,
+      "y": 200.1875,
+      "width": 50.40625,
+      "height": 18,
+      "top": 200.1875,
+      "right": 91.40625,
+      "bottom": 218.1875,
+      "left": 41
+    },
+    "foregroundDifference": 0,
+    "backgroundDifference": 0,
+    "foregroundPixel": {
+      "x": 47,
+      "y": 205,
+      "pixel": [
+        238,
+        238,
+        226,
+        255
+      ]
+    },
+    "backgroundPixel": {
+      "x": 41,
+      "y": 201,
+      "pixel": [
+        37,
+        39,
+        31,
+        255
+      ]
+    },
+    "outlineSamples": []
+  }
+}

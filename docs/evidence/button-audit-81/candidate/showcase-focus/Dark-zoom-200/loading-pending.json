@@ -1,0 +1,153 @@
+{
+  "html": "<button class=\"HjQxJG_button HjQxJG_default HjQxJG_regular HjQxJG_loading\" type=\"button\" aria-busy=\"true\" aria-disabled=\"true\">Save changes</button>",
+  "section": "loading-action",
+  "box": {
+    "x": 57,
+    "y": 407.6953125,
+    "width": 134.8046875,
+    "height": 40,
+    "top": 407.6953125,
+    "right": 191.8046875,
+    "bottom": 447.6953125,
+    "left": 57
+  },
+  "scrollY": 6364.5,
+  "innerWidth": 640,
+  "innerHeight": 456,
+  "dpr": 2,
+  "focusVisible": true,
+  "outline": "rgb(255, 233, 122) solid 2px",
+  "outlineOffset": "2px",
+  "outlineStyle": "solid",
+  "outlineWidth": "2px",
+  "boxShadow": "none",
+  "points": [
+    {
+      "x": 70.48046875,
+      "y": 411.6953125,
+      "visible": true
+    },
+    {
+      "x": 70.48046875,
+      "y": 419.6953125,
+      "visible": true
+    },
+    {
+      "x": 70.48046875,
+      "y": 427.6953125,
+      "visible": true
+    },
+    {
+      "x": 70.48046875,
+      "y": 435.6953125,
+      "visible": true
+    },
+    {
+      "x": 70.48046875,
+      "y": 443.6953125,
+      "visible": true
+    },
+    {
+      "x": 97.44140625,
+      "y": 411.6953125,
+      "visible": true
+    },
+    {
+      "x": 97.44140625,
+      "y": 419.6953125,
+      "visible": true
+    },
+    {
+      "x": 97.44140625,
+      "y": 427.6953125,
+      "visible": true
+    },
+    {
+      "x": 97.44140625,
+      "y": 435.6953125,
+      "visible": true
+    },
+    {
+      "x": 97.44140625,
+      "y": 443.6953125,
+      "visible": true
+    },
+    {
+      "x": 124.40234375,
+      "y": 411.6953125,
+      "visible": true
+    },
+    {
+      "x": 124.40234375,
+      "y": 419.6953125,
+      "visible": true
+    },
+    {
+      "x": 124.40234375,
+      "y": 427.6953125,
+      "visible": true
+    },
+    {
+      "x": 124.40234375,
+      "y": 435.6953125,
+      "visible": true
+    },
+    {
+      "x": 124.40234375,
+      "y": 443.6953125,
+      "visible": true
+    },
+    {
+      "x": 151.36328125,
+      "y": 411.6953125,
+      "visible": true
+    },
+    {
+      "x": 151.36328125,
+      "y": 419.6953125,
+      "visible": true
+    },
+    {
+      "x": 151.36328125,
+      "y": 427.6953125,
+      "visible": true
+    },
+    {
+      "x": 151.36328125,
+      "y": 435.6953125,
+      "visible": true
+    },
+    {
+      "x": 151.36328125,
+      "y": 443.6953125,
+      "visible": true
+    },
+    {
+      "x": 178.32421875,
+      "y": 411.6953125,
+      "visible": true
+    },
+    {
+      "x": 178.32421875,
+      "y": 419.6953125,
+      "visible": true
+    },
+    {
+      "x": 178.32421875,
+      "y": 427.6953125,
+      "visible": true
+    },
+    {
+      "x": 178.32421875,
+      "y": 435.6953125,
+      "visible": true
+    },
+    {
+      "x": 178.32421875,
+      "y": 443.6953125,
+      "visible": true
+    }
+  ],
+  "visiblePoints": 25,
+  "tree": "- button \"Save changes\" [disabled]"
+}

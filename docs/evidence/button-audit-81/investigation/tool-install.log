@@ -1,0 +1,9 @@
+Progress: resolved 1, reused 0, downloaded 0, added 0
+Packages: +68
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Progress: resolved 68, reused 68, downloaded 0, added 68, done
+
+dependencies:
++ lighthouse 13.7.0
+
+Done in 1s using pnpm v10.30.3

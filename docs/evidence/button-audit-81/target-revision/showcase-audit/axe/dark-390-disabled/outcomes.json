@@ -1,0 +1,3133 @@
+{
+  "chrome": "158.0.8127.108",
+  "axe": {
+    "name": "axe-core",
+    "version": "4.14.1"
+  },
+  "theme": "dark",
+  "width": 390,
+  "state": "disabled",
+  "tags": [
+    "wcag2a",
+    "wcag2aa",
+    "wcag21a",
+    "wcag21aa",
+    "wcag22aa"
+  ],
+  "violations": [],
+  "incomplete": [
+    {
+      "id": "color-contrast",
+      "impact": "serious",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "ACT",
+        "RGAAv4",
+        "RGAA-3.2.1"
+      ],
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+      "nodes": [
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "10.5pt (14px)",
+                "fontWeight": "normal",
+                "messageKey": "bgOverlap",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [],
+              "impact": "serious",
+              "message": "Element's background color could not be determined because it is overlapped by another element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<label class=\"WeEVDq_label\">",
+          "target": [
+            ".sm\\:grid-cols-2 > label:nth-child(1)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": "elmPartiallyObscured",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<body class=\"relative min-h-screen bg-background font-sans antialiased uA3Ria_variable\" style=\"\">",
+                  "target": [
+                    "body"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined because it's partially obscured by another element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<code>variant</code>",
+          "target": [
+            "tr:nth-child(1) > th[scope=\"row\"] > code"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "normal",
+                "messageKey": "elmPartiallyObscured",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<body class=\"relative min-h-screen bg-background font-sans antialiased uA3Ria_variable\" style=\"\">",
+                  "target": [
+                    "body"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined because it's partially obscured by another element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<td>Visual hierarchy. Both the playground and component start with default.</td>",
+          "target": [
+            "tr:nth-child(1) > td:nth-child(4)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "normal",
+                "messageKey": "elmPartiallyObscured",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<body class=\"relative min-h-screen bg-background font-sans antialiased uA3Ria_variable\" style=\"\">",
+                  "target": [
+                    "body"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined because it's partially obscured by another element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<td>Height and padding; icon is square and needs an accessible name.</td>",
+          "target": [
+            "tr:nth-child(2) > td:nth-child(4)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": "elmPartiallyObscured",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<body class=\"relative min-h-screen bg-background font-sans antialiased uA3Ria_variable\" style=\"\">",
+                  "target": [
+                    "body"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined because it's partially obscured by another element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<code>loading</code>",
+          "target": [
+            "tr:nth-child(3) > th[scope=\"row\"] > code"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "normal",
+                "messageKey": "elmPartiallyObscured",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<body class=\"relative min-h-screen bg-background font-sans antialiased uA3Ria_variable\" style=\"\">",
+                  "target": [
+                    "body"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined because it's partially obscured by another element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<td>Shows a decorative spinner; sets aria-busy and aria-disabled, retains focus, name and layout, and suppresses activation. Keep children stable.</td>",
+          "target": [
+            "tr:nth-child(3) > td:nth-child(4)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": "elmPartiallyObscured",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<body class=\"relative min-h-screen bg-background font-sans antialiased uA3Ria_variable\" style=\"\">",
+                  "target": [
+                    "body"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined because it's partially obscured by another element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<code>asChild</code>",
+          "target": [
+            "tr:nth-child(4) > th[scope=\"row\"] > code"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "normal",
+                "messageKey": "elmPartiallyObscured",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<body class=\"relative min-h-screen bg-background font-sans antialiased uA3Ria_variable\" style=\"\">",
+                  "target": [
+                    "body"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined because it's partially obscured by another element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<td>Uses Radix Slot to merge onto one child rather than render a button. Disabled/loading composition requires one direct &lt;a&gt; child; nested Slot and custom children are unsupported for blocking.</td>",
+          "target": [
+            "tr:nth-child(4) > td:nth-child(4)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": "elmPartiallyObscured",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<body class=\"relative min-h-screen bg-background font-sans antialiased uA3Ria_variable\" style=\"\">",
+                  "target": [
+                    "body"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined because it's partially obscured by another element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<code>disabled</code>",
+          "target": [
+            "tr:nth-child(5) > th[scope=\"row\"] > code"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "normal",
+                "messageKey": "elmPartiallyObscured",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<body class=\"relative min-h-screen bg-background font-sans antialiased uA3Ria_variable\" style=\"\">",
+                  "target": [
+                    "body"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined because it's partially obscured by another element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<td>Native disabled on buttons. Direct anchors omit href, expose aria-disabled and use tabIndex=-1; disabled wins over loading for tab order.</td>",
+          "target": [
+            "tr:nth-child(5) > td:nth-child(4)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "normal",
+                "messageKey": "elmPartiallyObscured",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<body class=\"relative min-h-screen bg-background font-sans antialiased uA3Ria_variable\" style=\"\">",
+                  "target": [
+                    "body"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined because it's partially obscured by another element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<td>Native browser default applies (normally submit inside a form). Set type=\"button\" for non-submit actions. Put navigation attributes on the direct anchor child.</td>",
+          "target": [
+            "tr:nth-child(6) > td:nth-child(4)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": "elmPartiallyObscured",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<body class=\"relative min-h-screen bg-background font-sans antialiased uA3Ria_variable\" style=\"\">",
+                  "target": [
+                    "body"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined because it's partially obscured by another element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<code>className</code>",
+          "target": [
+            "tr:nth-child(7) > th[scope=\"row\"] > code"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "normal",
+                "messageKey": "elmPartiallyObscured",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<body class=\"relative min-h-screen bg-background font-sans antialiased uA3Ria_variable\" style=\"\">",
+                  "target": [
+                    "body"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined because it's partially obscured by another element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<td>Adds classes to the variant and size classes. Use ordinary CSS with sufficient specificity, as in the customization recipes.</td>",
+          "target": [
+            "tr:nth-child(7) > td:nth-child(4)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "bold",
+                "messageKey": "elmPartiallyObscured",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<body class=\"relative min-h-screen bg-background font-sans antialiased uA3Ria_variable\" style=\"\">",
+                  "target": [
+                    "body"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined because it's partially obscured by another element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<code>children</code>",
+          "target": [
+            "tr:nth-child(8) > th[scope=\"row\"] > code"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "normal",
+                "messageKey": "elmPartiallyObscured",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<body class=\"relative min-h-screen bg-background font-sans antialiased uA3Ria_variable\" style=\"\">",
+                  "target": [
+                    "body"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined because it's partially obscured by another element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<td>Button content, or one child with asChild. Provide a visible label or aria-label for icon-only actions.</td>",
+          "target": [
+            "tr:nth-child(8) > td:nth-child(4)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "normal",
+                "messageKey": "elmPartiallyObscured",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<body class=\"relative min-h-screen bg-background font-sans antialiased uA3Ria_variable\" style=\"\">",
+                  "target": [
+                    "body"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined because it's partially obscured by another element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<td>Forwarded to the rendered element. The public ref type is button-oriented; asChild does not provide arbitrary element/ref typing.</td>",
+          "target": [
+            "tr:nth-child(9) > td:nth-child(4)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+        }
+      ]
+    }
+  ],
+  "outcomes": [
+    {
+      "rule": "color-contrast",
+      "target": [
+        ".sm\\:grid-cols-2 > label:nth-child(1)"
+      ],
+      "outcome": "pass",
+      "measurementContext": "Real scrolling of scanned page",
+      "measurement": {
+        "text": "Variantoutline",
+        "foreground": [
+          238,
+          238,
+          226,
+          255
+        ],
+        "background": [
+          24,
+          25,
+          22,
+          255
+        ],
+        "outline": [
+          238,
+          238,
+          226,
+          255
+        ],
+        "border": [
+          85,
+          91,
+          72,
+          255
+        ],
+        "layers": [
+          {
+            "tag": "HTML",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "BODY",
+            "background": "rgb(24, 25, 22)"
+          },
+          {
+            "tag": "DIV",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "MAIN",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "SECTION",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "DIV",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "SECTION",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "DIV",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "DIV",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "DIV",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "DIV",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "LABEL",
+            "background": "rgba(0, 0, 0, 0)"
+          }
+        ],
+        "outside": [
+          24,
+          25,
+          22,
+          255
+        ],
+        "fontSize": 14,
+        "fontWeight": 500,
+        "outlineWidth": "3px",
+        "outlineOffset": "0px",
+        "focusVisible": false,
+        "box": {
+          "x": 41,
+          "y": 199,
+          "width": 308,
+          "height": 69,
+          "top": 199,
+          "right": 349,
+          "bottom": 268,
+          "left": 41
+        },
+        "ratio": 15.101980392286523,
+        "required": 4.5,
+        "fragment": {
+          "box": {
+            "x": 41,
+            "y": 200,
+            "width": 50.40625,
+            "height": 18,
+            "top": 200,
+            "right": 91.40625,
+            "bottom": 218,
+            "left": 41
+          },
+          "visible": true,
+          "top": "<label class=\"WeEVDq_label\">Variant<button class=\"HjQxJG_button HjQxJG_outline HjQxJG_regular mt-2 w-full !justify-between\" type=\"button\" aria-label=\"Variant: outline\" data-value=\"outline\" id=\"radix-_R_haqaav5utb_\" aria-haspopup=\"menu\" aria-expanded=\"false\" data-state=\"closed\">outline<svg xmlns=\"htt",
+          "scrollY": 699
+        },
+        "screenshot": "contrast-0.png",
+        "raster": {
+          "scale": 1,
+          "fragment": {
+            "x": 41,
+            "y": 200,
+            "width": 50.40625,
+            "height": 18,
+            "top": 200,
+            "right": 91.40625,
+            "bottom": 218,
+            "left": 41
+          },
+          "foregroundDifference": 0,
+          "backgroundDifference": 0,
+          "foregroundPixel": {
+            "x": 42,
+            "y": 204,
+            "pixel": [
+              238,
+              238,
+              226,
+              255
+            ]
+          },
+          "backgroundPixel": {
+            "x": 41,
+            "y": 200,
+            "pixel": [
+              24,
+              25,
+              22,
+              255
+            ]
+          },
+          "outlineSamples": []
+        }
+      }
+    },
+    {
+      "rule": "color-contrast",
+      "target": [
+        "tr:nth-child(1) > th[scope=\"row\"] > code"
+      ],
+      "outcome": "pass",
+      "measurementContext": "Real scrolling of scanned page",
+      "measurement": {
+        "text": "variant",
+        "foreground": [
+          238,
+          238,
+          226,
+          255
+        ],
+        "background": [
+          24,
+          25,
+          22,
+          255
+        ],
+        "outline": [
+          238,
+          238,
+          226,
+          255
+        ],
+        "border": [
+          85,
+          91,
+          72,
+          255
+        ],
+        "layers": [
+          {
+            "tag": "HTML",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "BODY",
+            "background": "rgb(24, 25, 22)"
+          },
+          {
+            "tag": "DIV",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "MAIN",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "SECTION",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "DIV",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "SECTION",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "DIV",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "TABLE",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "TBODY",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "TR",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "TH",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "CODE",
+            "background": "rgba(0, 0, 0, 0)"
+          }
+        ],
+        "outside": [
+          24,
+          25,
+          22,
+          255
+        ],
+        "fontSize": 12,
+        "fontWeight": 700,
+        "outlineWidth": "3px",
+        "outlineOffset": "0px",
+        "focusVisible": false,
+        "box": {
+          "x": 37,
+          "y": 199.6875,
+          "width": 50.578125,
+          "height": 14,
+          "top": 199.6875,
+          "right": 87.578125,
+          "bottom": 213.6875,
+          "left": 37
+        },
+        "ratio": 15.101980392286523,
+        "required": 4.5,
+        "fragment": {
+          "box": {
+            "x": 37,
+            "y": 199.6875,
+            "width": 43.359375,
+            "height": 14,
+            "top": 199.6875,
+            "right": 80.359375,
+            "bottom": 213.6875,
+            "left": 37
+          },
+          "visible": true,
+          "top": "<code>variant</code>",
+          "scrollY": 13473
+        },
+        "screenshot": "contrast-1.png",
+        "raster": {
+          "scale": 1,
+          "fragment": {
+            "x": 37,
+            "y": 199.6875,
+            "width": 43.359375,
+            "height": 14,
+            "top": 199.6875,
+            "right": 80.359375,
+            "bottom": 213.6875,
+            "left": 37
+          },
+          "foregroundDifference": 0,
+          "backgroundDifference": 0,
+          "foregroundPixel": {
+            "x": 38,
+            "y": 205,
+            "pixel": [
+              238,
+              238,
+              226,
+              255
+            ]
+          },
+          "backgroundPixel": {
+            "x": 37,
+            "y": 200,
+            "pixel": [
+              24,
+              25,
+              22,
+              255
+            ]
+          },
+          "outlineSamples": []
+        }
+      }
+    },
+    {
+      "rule": "color-contrast",
+      "target": [
+        "tr:nth-child(1) > td:nth-child(4)"
+      ],
+      "outcome": "pass",
+      "measurementContext": "Real scrolling of scanned page",
+      "measurement": {
+        "text": "Visual hierarchy. Both the playground and component start with default.",
+        "foreground": [
+          238,
+          238,
+          226,
+          255
+        ],
+        "background": [
+          24,
+          25,
+          22,
+          255
+        ],
+        "outline": [
+          238,
+          238,
+          226,
+          255
+        ],
+        "border": [
+          85,
+          91,
+          72,
+          255
+        ],
+        "layers": [
+          {
+            "tag": "HTML",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "BODY",
+            "background": "rgb(24, 25, 22)"
+          },
+          {
+            "tag": "DIV",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "MAIN",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "SECTION",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "DIV",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "SECTION",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "DIV",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "TABLE",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "TBODY",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "TR",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "TD",
+            "background": "rgba(0, 0, 0, 0)"
+          }
+        ],
+        "outside": [
+          24,
+          25,
+          22,
+          255
+        ],
+        "fontSize": 12,
+        "fontWeight": 400,
+        "outlineWidth": "3px",
+        "outlineOffset": "0px",
+        "focusVisible": false,
+        "box": {
+          "x": 175.546875,
+          "y": 185.6875,
+          "width": 189.453125,
+          "height": 108.5,
+          "top": 185.6875,
+          "right": 365,
+          "bottom": 294.1875,
+          "left": 175.546875
+        },
+        "ratio": 15.101980392286523,
+        "required": 4.5,
+        "fragment": {
+          "box": {
+            "x": 187.546875,
+            "y": 199.6875,
+            "width": 43.203125,
+            "height": 16,
+            "top": 199.6875,
+            "right": 230.75,
+            "bottom": 215.6875,
+            "left": 187.546875
+          },
+          "visible": true,
+          "top": "<td>Visual hierarchy. Both the playground and component start with default.</td>",
+          "scrollY": 13472
+        },
+        "screenshot": "contrast-2.png",
+        "raster": {
+          "scale": 1,
+          "fragment": {
+            "x": 187.546875,
+            "y": 199.6875,
+            "width": 43.203125,
+            "height": 16,
+            "top": 199.6875,
+            "right": 230.75,
+            "bottom": 215.6875,
+            "left": 187.546875
+          },
+          "foregroundDifference": 0,
+          "backgroundDifference": 0,
+          "foregroundPixel": {
+            "x": 226,
+            "y": 203,
+            "pixel": [
+              238,
+              238,
+              226,
+              255
+            ]
+          },
+          "backgroundPixel": {
+            "x": 188,
+            "y": 200,
+            "pixel": [
+              24,
+              25,
+              22,
+              255
+            ]
+          },
+          "outlineSamples": []
+        }
+      }
+    },
+    {
+      "rule": "color-contrast",
+      "target": [
+        "tr:nth-child(2) > td:nth-child(4)"
+      ],
+      "outcome": "pass",
+      "measurementContext": "Real scrolling of scanned page",
+      "measurement": {
+        "text": "Height and padding; icon is square and needs an accessible name.",
+        "foreground": [
+          238,
+          238,
+          226,
+          255
+        ],
+        "background": [
+          24,
+          25,
+          22,
+          255
+        ],
+        "outline": [
+          238,
+          238,
+          226,
+          255
+        ],
+        "border": [
+          85,
+          91,
+          72,
+          255
+        ],
+        "layers": [
+          {
+            "tag": "HTML",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "BODY",
+            "background": "rgb(24, 25, 22)"
+          },
+          {
+            "tag": "DIV",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "MAIN",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "SECTION",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "DIV",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "SECTION",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "DIV",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "TABLE",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "TBODY",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "TR",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "TD",
+            "background": "rgba(0, 0, 0, 0)"
+          }
+        ],
+        "outside": [
+          24,
+          25,
+          22,
+          255
+        ],
+        "fontSize": 12,
+        "fontWeight": 400,
+        "outlineWidth": "3px",
+        "outlineOffset": "0px",
+        "focusVisible": false,
+        "box": {
+          "x": 175.546875,
+          "y": 185.1875,
+          "width": 189.453125,
+          "height": 109,
+          "top": 185.1875,
+          "right": 365,
+          "bottom": 294.1875,
+          "left": 175.546875
+        },
+        "ratio": 15.101980392286523,
+        "required": 4.5,
+        "fragment": {
+          "box": {
+            "x": 187.546875,
+            "y": 199.6875,
+            "width": 43.203125,
+            "height": 16,
+            "top": 199.6875,
+            "right": 230.75,
+            "bottom": 215.6875,
+            "left": 187.546875
+          },
+          "visible": true,
+          "top": "<td>Height and padding; icon is square and needs an accessible name.</td>",
+          "scrollY": 13581
+        },
+        "screenshot": "contrast-3.png",
+        "raster": {
+          "scale": 1,
+          "fragment": {
+            "x": 187.546875,
+            "y": 199.6875,
+            "width": 43.203125,
+            "height": 16,
+            "top": 199.6875,
+            "right": 230.75,
+            "bottom": 215.6875,
+            "left": 187.546875
+          },
+          "foregroundDifference": 0,
+          "backgroundDifference": 0,
+          "foregroundPixel": {
+            "x": 226,
+            "y": 205,
+            "pixel": [
+              238,
+              238,
+              226,
+              255
+            ]
+          },
+          "backgroundPixel": {
+            "x": 188,
+            "y": 200,
+            "pixel": [
+              24,
+              25,
+              22,
+              255
+            ]
+          },
+          "outlineSamples": []
+        }
+      }
+    },
+    {
+      "rule": "color-contrast",
+      "target": [
+        "tr:nth-child(3) > th[scope=\"row\"] > code"
+      ],
+      "outcome": "pass",
+      "measurementContext": "Real scrolling of scanned page",
+      "measurement": {
+        "text": "loading",
+        "foreground": [
+          238,
+          238,
+          226,
+          255
+        ],
+        "background": [
+          24,
+          25,
+          22,
+          255
+        ],
+        "outline": [
+          238,
+          238,
+          226,
+          255
+        ],
+        "border": [
+          85,
+          91,
+          72,
+          255
+        ],
+        "layers": [
+          {
+            "tag": "HTML",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "BODY",
+            "background": "rgb(24, 25, 22)"
+          },
+          {
+            "tag": "DIV",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "MAIN",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "SECTION",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "DIV",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "SECTION",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "DIV",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "TABLE",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "TBODY",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "TR",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "TH",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "CODE",
+            "background": "rgba(0, 0, 0, 0)"
+          }
+        ],
+        "outside": [
+          24,
+          25,
+          22,
+          255
+        ],
+        "fontSize": 12,
+        "fontWeight": 700,
+        "outlineWidth": "3px",
+        "outlineOffset": "0px",
+        "focusVisible": false,
+        "box": {
+          "x": 37,
+          "y": 199.6875,
+          "width": 50.578125,
+          "height": 14,
+          "top": 199.6875,
+          "right": 87.578125,
+          "bottom": 213.6875,
+          "left": 37
+        },
+        "ratio": 15.101980392286523,
+        "required": 4.5,
+        "fragment": {
+          "box": {
+            "x": 37,
+            "y": 199.6875,
+            "width": 43.359375,
+            "height": 14,
+            "top": 199.6875,
+            "right": 80.359375,
+            "bottom": 213.6875,
+            "left": 37
+          },
+          "visible": true,
+          "top": "<code>loading</code>",
+          "scrollY": 13691
+        },
+        "screenshot": "contrast-4.png",
+        "raster": {
+          "scale": 1,
+          "fragment": {
+            "x": 37,
+            "y": 199.6875,
+            "width": 43.359375,
+            "height": 14,
+            "top": 199.6875,
+            "right": 80.359375,
+            "bottom": 213.6875,
+            "left": 37
+          },
+          "foregroundDifference": 0,
+          "backgroundDifference": 0,
+          "foregroundPixel": {
+            "x": 64,
+            "y": 202,
+            "pixel": [
+              238,
+              238,
+              226,
+              255
+            ]
+          },
+          "backgroundPixel": {
+            "x": 37,
+            "y": 200,
+            "pixel": [
+              24,
+              25,
+              22,
+              255
+            ]
+          },
+          "outlineSamples": []
+        }
+      }
+    },
+    {
+      "rule": "color-contrast",
+      "target": [
+        "tr:nth-child(3) > td:nth-child(4)"
+      ],
+      "outcome": "pass",
+      "measurementContext": "Real scrolling of scanned page",
+      "measurement": {
+        "text": "Shows a decorative spinner; sets aria-busy and aria-disabled, retains focus, name and layout, and suppresses activation. Keep children stable.",
+        "foreground": [
+          238,
+          238,
+          226,
+          255
+        ],
+        "background": [
+          24,
+          25,
+          22,
+          255
+        ],
+        "outline": [
+          238,
+          238,
+          226,
+          255
+        ],
+        "border": [
+          85,
+          91,
+          72,
+          255
+        ],
+        "layers": [
+          {
+            "tag": "HTML",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "BODY",
+            "background": "rgb(24, 25, 22)"
+          },
+          {
+            "tag": "DIV",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "MAIN",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "SECTION",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "DIV",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "SECTION",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "DIV",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "TABLE",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "TBODY",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "TR",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "TD",
+            "background": "rgba(0, 0, 0, 0)"
+          }
+        ],
+        "outside": [
+          24,
+          25,
+          22,
+          255
+        ],
+        "fontSize": 12,
+        "fontWeight": 400,
+        "outlineWidth": "3px",
+        "outlineOffset": "0px",
+        "focusVisible": false,
+        "box": {
+          "x": 175.546875,
+          "y": 185.1875,
+          "width": 189.453125,
+          "height": 193,
+          "top": 185.1875,
+          "right": 365,
+          "bottom": 378.1875,
+          "left": 175.546875
+        },
+        "ratio": 15.101980392286523,
+        "required": 4.5,
+        "fragment": {
+          "box": {
+            "x": 187.546875,
+            "y": 199.6875,
+            "width": 43.203125,
+            "height": 16,
+            "top": 199.6875,
+            "right": 230.75,
+            "bottom": 215.6875,
+            "left": 187.546875
+          },
+          "visible": true,
+          "top": "<td>Shows a decorative spinner; sets aria-busy and aria-disabled, retains focus, name and layout, and suppresses activation. Keep children stable.</td>",
+          "scrollY": 13690
+        },
+        "screenshot": "contrast-5.png",
+        "raster": {
+          "scale": 1,
+          "fragment": {
+            "x": 187.546875,
+            "y": 199.6875,
+            "width": 43.203125,
+            "height": 16,
+            "top": 199.6875,
+            "right": 230.75,
+            "bottom": 215.6875,
+            "left": 187.546875
+          },
+          "foregroundDifference": 4,
+          "backgroundDifference": 0,
+          "foregroundPixel": {
+            "x": 191,
+            "y": 207,
+            "pixel": [
+              234,
+              234,
+              222,
+              255
+            ]
+          },
+          "backgroundPixel": {
+            "x": 188,
+            "y": 200,
+            "pixel": [
+              24,
+              25,
+              22,
+              255
+            ]
+          },
+          "outlineSamples": []
+        }
+      }
+    },
+    {
+      "rule": "color-contrast",
+      "target": [
+        "tr:nth-child(4) > th[scope=\"row\"] > code"
+      ],
+      "outcome": "pass",
+      "measurementContext": "Real scrolling of scanned page",
+      "measurement": {
+        "text": "asChild",
+        "foreground": [
+          238,
+          238,
+          226,
+          255
+        ],
+        "background": [
+          24,
+          25,
+          22,
+          255
+        ],
+        "outline": [
+          238,
+          238,
+          226,
+          255
+        ],
+        "border": [
+          85,
+          91,
+          72,
+          255
+        ],
+        "layers": [
+          {
+            "tag": "HTML",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "BODY",
+            "background": "rgb(24, 25, 22)"
+          },
+          {
+            "tag": "DIV",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "MAIN",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "SECTION",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "DIV",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "SECTION",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "DIV",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "TABLE",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "TBODY",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "TR",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "TH",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "CODE",
+            "background": "rgba(0, 0, 0, 0)"
+          }
+        ],
+        "outside": [
+          24,
+          25,
+          22,
+          255
+        ],
+        "fontSize": 12,
+        "fontWeight": 700,
+        "outlineWidth": "3px",
+        "outlineOffset": "0px",
+        "focusVisible": false,
+        "box": {
+          "x": 37,
+          "y": 199.6875,
+          "width": 50.578125,
+          "height": 14,
+          "top": 199.6875,
+          "right": 87.578125,
+          "bottom": 213.6875,
+          "left": 37
+        },
+        "ratio": 15.101980392286523,
+        "required": 4.5,
+        "fragment": {
+          "box": {
+            "x": 37,
+            "y": 199.6875,
+            "width": 43.359375,
+            "height": 14,
+            "top": 199.6875,
+            "right": 80.359375,
+            "bottom": 213.6875,
+            "left": 37
+          },
+          "visible": true,
+          "top": "<code>asChild</code>",
+          "scrollY": 13884
+        },
+        "screenshot": "contrast-6.png",
+        "raster": {
+          "scale": 1,
+          "fragment": {
+            "x": 37,
+            "y": 199.6875,
+            "width": 43.359375,
+            "height": 14,
+            "top": 199.6875,
+            "right": 80.359375,
+            "bottom": 213.6875,
+            "left": 37
+          },
+          "foregroundDifference": 0,
+          "backgroundDifference": 0,
+          "foregroundPixel": {
+            "x": 56,
+            "y": 202,
+            "pixel": [
+              238,
+              238,
+              226,
+              255
+            ]
+          },
+          "backgroundPixel": {
+            "x": 37,
+            "y": 200,
+            "pixel": [
+              24,
+              25,
+              22,
+              255
+            ]
+          },
+          "outlineSamples": []
+        }
+      }
+    },
+    {
+      "rule": "color-contrast",
+      "target": [
+        "tr:nth-child(4) > td:nth-child(4)"
+      ],
+      "outcome": "pass",
+      "measurementContext": "Real scrolling of scanned page",
+      "measurement": {
+        "text": "Uses Radix Slot to merge onto one child rather than render a button. Disabled/loading composition requires one direct <a> child; nested Slot and custom children are unsupported for blocking.",
+        "foreground": [
+          238,
+          238,
+          226,
+          255
+        ],
+        "background": [
+          24,
+          25,
+          22,
+          255
+        ],
+        "outline": [
+          238,
+          238,
+          226,
+          255
+        ],
+        "border": [
+          85,
+          91,
+          72,
+          255
+        ],
+        "layers": [
+          {
+            "tag": "HTML",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "BODY",
+            "background": "rgb(24, 25, 22)"
+          },
+          {
+            "tag": "DIV",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "MAIN",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "SECTION",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "DIV",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "SECTION",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "DIV",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "TABLE",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "TBODY",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "TR",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "TD",
+            "background": "rgba(0, 0, 0, 0)"
+          }
+        ],
+        "outside": [
+          24,
+          25,
+          22,
+          255
+        ],
+        "fontSize": 12,
+        "fontWeight": 400,
+        "outlineWidth": "3px",
+        "outlineOffset": "0px",
+        "focusVisible": false,
+        "box": {
+          "x": 175.546875,
+          "y": 185.1875,
+          "width": 189.453125,
+          "height": 256,
+          "top": 185.1875,
+          "right": 365,
+          "bottom": 441.1875,
+          "left": 175.546875
+        },
+        "ratio": 15.101980392286523,
+        "required": 4.5,
+        "fragment": {
+          "box": {
+            "x": 187.546875,
+            "y": 199.6875,
+            "width": 43.203125,
+            "height": 16,
+            "top": 199.6875,
+            "right": 230.75,
+            "bottom": 215.6875,
+            "left": 187.546875
+          },
+          "visible": true,
+          "top": "<td>Uses Radix Slot to merge onto one child rather than render a button. Disabled/loading composition requires one direct &lt;a&gt; child; nested Slot and custom children are unsupported for blocking.</td>",
+          "scrollY": 13883
+        },
+        "screenshot": "contrast-7.png",
+        "raster": {
+          "scale": 1,
+          "fragment": {
+            "x": 187.546875,
+            "y": 199.6875,
+            "width": 43.203125,
+            "height": 16,
+            "top": 199.6875,
+            "right": 230.75,
+            "bottom": 215.6875,
+            "left": 187.546875
+          },
+          "foregroundDifference": 2,
+          "backgroundDifference": 0,
+          "foregroundPixel": {
+            "x": 225,
+            "y": 203,
+            "pixel": [
+              236,
+              236,
+              224,
+              255
+            ]
+          },
+          "backgroundPixel": {
+            "x": 188,
+            "y": 200,
+            "pixel": [
+              24,
+              25,
+              22,
+              255
+            ]
+          },
+          "outlineSamples": []
+        }
+      }
+    },
+    {
+      "rule": "color-contrast",
+      "target": [
+        "tr:nth-child(5) > th[scope=\"row\"] > code"
+      ],
+      "outcome": "pass",
+      "measurementContext": "Real scrolling of scanned page",
+      "measurement": {
+        "text": "disabled",
+        "foreground": [
+          238,
+          238,
+          226,
+          255
+        ],
+        "background": [
+          24,
+          25,
+          22,
+          255
+        ],
+        "outline": [
+          238,
+          238,
+          226,
+          255
+        ],
+        "border": [
+          85,
+          91,
+          72,
+          255
+        ],
+        "layers": [
+          {
+            "tag": "HTML",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "BODY",
+            "background": "rgb(24, 25, 22)"
+          },
+          {
+            "tag": "DIV",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "MAIN",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "SECTION",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "DIV",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "SECTION",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "DIV",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "TABLE",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "TBODY",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "TR",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "TH",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "CODE",
+            "background": "rgba(0, 0, 0, 0)"
+          }
+        ],
+        "outside": [
+          24,
+          25,
+          22,
+          255
+        ],
+        "fontSize": 12,
+        "fontWeight": 700,
+        "outlineWidth": "3px",
+        "outlineOffset": "0px",
+        "focusVisible": false,
+        "box": {
+          "x": 37,
+          "y": 199.6875,
+          "width": 57.796875,
+          "height": 14,
+          "top": 199.6875,
+          "right": 94.796875,
+          "bottom": 213.6875,
+          "left": 37
+        },
+        "ratio": 15.101980392286523,
+        "required": 4.5,
+        "fragment": {
+          "box": {
+            "x": 37,
+            "y": 199.6875,
+            "width": 43.359375,
+            "height": 14,
+            "top": 199.6875,
+            "right": 80.359375,
+            "bottom": 213.6875,
+            "left": 37
+          },
+          "visible": true,
+          "top": "<code>disabled</code>",
+          "scrollY": 14140
+        },
+        "screenshot": "contrast-8.png",
+        "raster": {
+          "scale": 1,
+          "fragment": {
+            "x": 37,
+            "y": 199.6875,
+            "width": 43.359375,
+            "height": 14,
+            "top": 199.6875,
+            "right": 80.359375,
+            "bottom": 213.6875,
+            "left": 37
+          },
+          "foregroundDifference": 0,
+          "backgroundDifference": 0,
+          "foregroundPixel": {
+            "x": 42,
+            "y": 202,
+            "pixel": [
+              238,
+              238,
+              226,
+              255
+            ]
+          },
+          "backgroundPixel": {
+            "x": 37,
+            "y": 200,
+            "pixel": [
+              24,
+              25,
+              22,
+              255
+            ]
+          },
+          "outlineSamples": []
+        }
+      }
+    },
+    {
+      "rule": "color-contrast",
+      "target": [
+        "tr:nth-child(5) > td:nth-child(4)"
+      ],
+      "outcome": "pass",
+      "measurementContext": "Real scrolling of scanned page",
+      "measurement": {
+        "text": "Native disabled on buttons. Direct anchors omit href, expose aria-disabled and use tabIndex=-1; disabled wins over loading for tab order.",
+        "foreground": [
+          238,
+          238,
+          226,
+          255
+        ],
+        "background": [
+          24,
+          25,
+          22,
+          255
+        ],
+        "outline": [
+          238,
+          238,
+          226,
+          255
+        ],
+        "border": [
+          85,
+          91,
+          72,
+          255
+        ],
+        "layers": [
+          {
+            "tag": "HTML",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "BODY",
+            "background": "rgb(24, 25, 22)"
+          },
+          {
+            "tag": "DIV",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "MAIN",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "SECTION",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "DIV",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "SECTION",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "DIV",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "TABLE",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "TBODY",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "TR",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "TD",
+            "background": "rgba(0, 0, 0, 0)"
+          }
+        ],
+        "outside": [
+          24,
+          25,
+          22,
+          255
+        ],
+        "fontSize": 12,
+        "fontWeight": 400,
+        "outlineWidth": "3px",
+        "outlineOffset": "0px",
+        "focusVisible": false,
+        "box": {
+          "x": 175.546875,
+          "y": 185.1875,
+          "width": 189.453125,
+          "height": 172,
+          "top": 185.1875,
+          "right": 365,
+          "bottom": 357.1875,
+          "left": 175.546875
+        },
+        "ratio": 15.101980392286523,
+        "required": 4.5,
+        "fragment": {
+          "box": {
+            "x": 187.546875,
+            "y": 199.6875,
+            "width": 43.203125,
+            "height": 16,
+            "top": 199.6875,
+            "right": 230.75,
+            "bottom": 215.6875,
+            "left": 187.546875
+          },
+          "visible": true,
+          "top": "<td>Native disabled on buttons. Direct anchors omit href, expose aria-disabled and use tabIndex=-1; disabled wins over loading for tab order.</td>",
+          "scrollY": 14139
+        },
+        "screenshot": "contrast-9.png",
+        "raster": {
+          "scale": 1,
+          "fragment": {
+            "x": 187.546875,
+            "y": 199.6875,
+            "width": 43.203125,
+            "height": 16,
+            "top": 199.6875,
+            "right": 230.75,
+            "bottom": 215.6875,
+            "left": 187.546875
+          },
+          "foregroundDifference": 0,
+          "backgroundDifference": 0,
+          "foregroundPixel": {
+            "x": 189,
+            "y": 203,
+            "pixel": [
+              238,
+              238,
+              226,
+              255
+            ]
+          },
+          "backgroundPixel": {
+            "x": 188,
+            "y": 200,
+            "pixel": [
+              24,
+              25,
+              22,
+              255
+            ]
+          },
+          "outlineSamples": []
+        }
+      }
+    },
+    {
+      "rule": "color-contrast",
+      "target": [
+        "tr:nth-child(6) > td:nth-child(4)"
+      ],
+      "outcome": "pass",
+      "measurementContext": "Real scrolling of scanned page",
+      "measurement": {
+        "text": "Native browser default applies (normally submit inside a form). Set type=\"button\" for non-submit actions. Put navigation attributes on the direct anchor child.",
+        "foreground": [
+          238,
+          238,
+          226,
+          255
+        ],
+        "background": [
+          24,
+          25,
+          22,
+          255
+        ],
+        "outline": [
+          238,
+          238,
+          226,
+          255
+        ],
+        "border": [
+          85,
+          91,
+          72,
+          255
+        ],
+        "layers": [
+          {
+            "tag": "HTML",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "BODY",
+            "background": "rgb(24, 25, 22)"
+          },
+          {
+            "tag": "DIV",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "MAIN",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "SECTION",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "DIV",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "SECTION",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "DIV",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "TABLE",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "TBODY",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "TR",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "TD",
+            "background": "rgba(0, 0, 0, 0)"
+          }
+        ],
+        "outside": [
+          24,
+          25,
+          22,
+          255
+        ],
+        "fontSize": 12,
+        "fontWeight": 400,
+        "outlineWidth": "3px",
+        "outlineOffset": "0px",
+        "focusVisible": false,
+        "box": {
+          "x": 175.546875,
+          "y": 185.1875,
+          "width": 189.453125,
+          "height": 193,
+          "top": 185.1875,
+          "right": 365,
+          "bottom": 378.1875,
+          "left": 175.546875
+        },
+        "ratio": 15.101980392286523,
+        "required": 4.5,
+        "fragment": {
+          "box": {
+            "x": 187.546875,
+            "y": 199.6875,
+            "width": 43.203125,
+            "height": 16,
+            "top": 199.6875,
+            "right": 230.75,
+            "bottom": 215.6875,
+            "left": 187.546875
+          },
+          "visible": true,
+          "top": "<td>Native browser default applies (normally submit inside a form). Set type=\"button\" for non-submit actions. Put navigation attributes on the direct anchor child.</td>",
+          "scrollY": 14311
+        },
+        "screenshot": "contrast-10.png",
+        "raster": {
+          "scale": 1,
+          "fragment": {
+            "x": 187.546875,
+            "y": 199.6875,
+            "width": 43.203125,
+            "height": 16,
+            "top": 199.6875,
+            "right": 230.75,
+            "bottom": 215.6875,
+            "left": 187.546875
+          },
+          "foregroundDifference": 0,
+          "backgroundDifference": 0,
+          "foregroundPixel": {
+            "x": 189,
+            "y": 203,
+            "pixel": [
+              238,
+              238,
+              226,
+              255
+            ]
+          },
+          "backgroundPixel": {
+            "x": 188,
+            "y": 200,
+            "pixel": [
+              24,
+              25,
+              22,
+              255
+            ]
+          },
+          "outlineSamples": []
+        }
+      }
+    },
+    {
+      "rule": "color-contrast",
+      "target": [
+        "tr:nth-child(7) > th[scope=\"row\"] > code"
+      ],
+      "outcome": "pass",
+      "measurementContext": "Real scrolling of scanned page",
+      "measurement": {
+        "text": "className",
+        "foreground": [
+          238,
+          238,
+          226,
+          255
+        ],
+        "background": [
+          24,
+          25,
+          22,
+          255
+        ],
+        "outline": [
+          238,
+          238,
+          226,
+          255
+        ],
+        "border": [
+          85,
+          91,
+          72,
+          255
+        ],
+        "layers": [
+          {
+            "tag": "HTML",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "BODY",
+            "background": "rgb(24, 25, 22)"
+          },
+          {
+            "tag": "DIV",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "MAIN",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "SECTION",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "DIV",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "SECTION",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "DIV",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "TABLE",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "TBODY",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "TR",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "TH",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "CODE",
+            "background": "rgba(0, 0, 0, 0)"
+          }
+        ],
+        "outside": [
+          24,
+          25,
+          22,
+          255
+        ],
+        "fontSize": 12,
+        "fontWeight": 700,
+        "outlineWidth": "3px",
+        "outlineOffset": "0px",
+        "focusVisible": false,
+        "box": {
+          "x": 37,
+          "y": 199.6875,
+          "width": 65.03125,
+          "height": 14,
+          "top": 199.6875,
+          "right": 102.03125,
+          "bottom": 213.6875,
+          "left": 37
+        },
+        "ratio": 15.101980392286523,
+        "required": 4.5,
+        "fragment": {
+          "box": {
+            "x": 37,
+            "y": 199.6875,
+            "width": 43.359375,
+            "height": 14,
+            "top": 199.6875,
+            "right": 80.359375,
+            "bottom": 213.6875,
+            "left": 37
+          },
+          "visible": true,
+          "top": "<code>className</code>",
+          "scrollY": 14505
+        },
+        "screenshot": "contrast-11.png",
+        "raster": {
+          "scale": 1,
+          "fragment": {
+            "x": 37,
+            "y": 199.6875,
+            "width": 43.359375,
+            "height": 14,
+            "top": 199.6875,
+            "right": 80.359375,
+            "bottom": 213.6875,
+            "left": 37
+          },
+          "foregroundDifference": 0,
+          "backgroundDifference": 0,
+          "foregroundPixel": {
+            "x": 47,
+            "y": 202,
+            "pixel": [
+              238,
+              238,
+              226,
+              255
+            ]
+          },
+          "backgroundPixel": {
+            "x": 37,
+            "y": 200,
+            "pixel": [
+              24,
+              25,
+              22,
+              255
+            ]
+          },
+          "outlineSamples": []
+        }
+      }
+    },
+    {
+      "rule": "color-contrast",
+      "target": [
+        "tr:nth-child(7) > td:nth-child(4)"
+      ],
+      "outcome": "pass",
+      "measurementContext": "Real scrolling of scanned page",
+      "measurement": {
+        "text": "Adds classes to the variant and size classes. Use ordinary CSS with sufficient specificity, as in the customization recipes.",
+        "foreground": [
+          238,
+          238,
+          226,
+          255
+        ],
+        "background": [
+          24,
+          25,
+          22,
+          255
+        ],
+        "outline": [
+          238,
+          238,
+          226,
+          255
+        ],
+        "border": [
+          85,
+          91,
+          72,
+          255
+        ],
+        "layers": [
+          {
+            "tag": "HTML",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "BODY",
+            "background": "rgb(24, 25, 22)"
+          },
+          {
+            "tag": "DIV",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "MAIN",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "SECTION",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "DIV",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "SECTION",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "DIV",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "TABLE",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "TBODY",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "TR",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "TD",
+            "background": "rgba(0, 0, 0, 0)"
+          }
+        ],
+        "outside": [
+          24,
+          25,
+          22,
+          255
+        ],
+        "fontSize": 12,
+        "fontWeight": 400,
+        "outlineWidth": "3px",
+        "outlineOffset": "0px",
+        "focusVisible": false,
+        "box": {
+          "x": 175.546875,
+          "y": 185.1875,
+          "width": 189.453125,
+          "height": 151,
+          "top": 185.1875,
+          "right": 365,
+          "bottom": 336.1875,
+          "left": 175.546875
+        },
+        "ratio": 15.101980392286523,
+        "required": 4.5,
+        "fragment": {
+          "box": {
+            "x": 187.546875,
+            "y": 199.6875,
+            "width": 43.203125,
+            "height": 16,
+            "top": 199.6875,
+            "right": 230.75,
+            "bottom": 215.6875,
+            "left": 187.546875
+          },
+          "visible": true,
+          "top": "<td>Adds classes to the variant and size classes. Use ordinary CSS with sufficient specificity, as in the customization recipes.</td>",
+          "scrollY": 14504
+        },
+        "screenshot": "contrast-12.png",
+        "raster": {
+          "scale": 1,
+          "fragment": {
+            "x": 187.546875,
+            "y": 199.6875,
+            "width": 43.203125,
+            "height": 16,
+            "top": 199.6875,
+            "right": 230.75,
+            "bottom": 215.6875,
+            "left": 187.546875
+          },
+          "foregroundDifference": 0,
+          "backgroundDifference": 0,
+          "foregroundPixel": {
+            "x": 207,
+            "y": 210,
+            "pixel": [
+              238,
+              238,
+              226,
+              255
+            ]
+          },
+          "backgroundPixel": {
+            "x": 188,
+            "y": 200,
+            "pixel": [
+              24,
+              25,
+              22,
+              255
+            ]
+          },
+          "outlineSamples": []
+        }
+      }
+    },
+    {
+      "rule": "color-contrast",
+      "target": [
+        "tr:nth-child(8) > th[scope=\"row\"] > code"
+      ],
+      "outcome": "pass",
+      "measurementContext": "Real scrolling of scanned page",
+      "measurement": {
+        "text": "children",
+        "foreground": [
+          238,
+          238,
+          226,
+          255
+        ],
+        "background": [
+          24,
+          25,
+          22,
+          255
+        ],
+        "outline": [
+          238,
+          238,
+          226,
+          255
+        ],
+        "border": [
+          85,
+          91,
+          72,
+          255
+        ],
+        "layers": [
+          {
+            "tag": "HTML",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "BODY",
+            "background": "rgb(24, 25, 22)"
+          },
+          {
+            "tag": "DIV",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "MAIN",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "SECTION",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "DIV",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "SECTION",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "DIV",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "TABLE",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "TBODY",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "TR",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "TH",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "CODE",
+            "background": "rgba(0, 0, 0, 0)"
+          }
+        ],
+        "outside": [
+          24,
+          25,
+          22,
+          255
+        ],
+        "fontSize": 12,
+        "fontWeight": 700,
+        "outlineWidth": "3px",
+        "outlineOffset": "0px",
+        "focusVisible": false,
+        "box": {
+          "x": 37,
+          "y": 199.6875,
+          "width": 57.796875,
+          "height": 14,
+          "top": 199.6875,
+          "right": 94.796875,
+          "bottom": 213.6875,
+          "left": 37
+        },
+        "ratio": 15.101980392286523,
+        "required": 4.5,
+        "fragment": {
+          "box": {
+            "x": 37,
+            "y": 199.6875,
+            "width": 43.359375,
+            "height": 14,
+            "top": 199.6875,
+            "right": 80.359375,
+            "bottom": 213.6875,
+            "left": 37
+          },
+          "visible": true,
+          "top": "<code>children</code>",
+          "scrollY": 14656
+        },
+        "screenshot": "contrast-13.png",
+        "raster": {
+          "scale": 1,
+          "fragment": {
+            "x": 37,
+            "y": 199.6875,
+            "width": 43.359375,
+            "height": 14,
+            "top": 199.6875,
+            "right": 80.359375,
+            "bottom": 213.6875,
+            "left": 37
+          },
+          "foregroundDifference": 0,
+          "backgroundDifference": 0,
+          "foregroundPixel": {
+            "x": 61,
+            "y": 202,
+            "pixel": [
+              238,
+              238,
+              226,
+              255
+            ]
+          },
+          "backgroundPixel": {
+            "x": 37,
+            "y": 200,
+            "pixel": [
+              24,
+              25,
+              22,
+              255
+            ]
+          },
+          "outlineSamples": []
+        }
+      }
+    },
+    {
+      "rule": "color-contrast",
+      "target": [
+        "tr:nth-child(8) > td:nth-child(4)"
+      ],
+      "outcome": "pass",
+      "measurementContext": "Real scrolling of scanned page",
+      "measurement": {
+        "text": "Button content, or one child with asChild. Provide a visible label or aria-label for icon-only actions.",
+        "foreground": [
+          238,
+          238,
+          226,
+          255
+        ],
+        "background": [
+          24,
+          25,
+          22,
+          255
+        ],
+        "outline": [
+          238,
+          238,
+          226,
+          255
+        ],
+        "border": [
+          85,
+          91,
+          72,
+          255
+        ],
+        "layers": [
+          {
+            "tag": "HTML",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "BODY",
+            "background": "rgb(24, 25, 22)"
+          },
+          {
+            "tag": "DIV",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "MAIN",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "SECTION",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "DIV",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "SECTION",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "DIV",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "TABLE",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "TBODY",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "TR",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "TD",
+            "background": "rgba(0, 0, 0, 0)"
+          }
+        ],
+        "outside": [
+          24,
+          25,
+          22,
+          255
+        ],
+        "fontSize": 12,
+        "fontWeight": 400,
+        "outlineWidth": "3px",
+        "outlineOffset": "0px",
+        "focusVisible": false,
+        "box": {
+          "x": 175.546875,
+          "y": 185.1875,
+          "width": 189.453125,
+          "height": 130,
+          "top": 185.1875,
+          "right": 365,
+          "bottom": 315.1875,
+          "left": 175.546875
+        },
+        "ratio": 15.101980392286523,
+        "required": 4.5,
+        "fragment": {
+          "box": {
+            "x": 187.546875,
+            "y": 199.6875,
+            "width": 43.203125,
+            "height": 16,
+            "top": 199.6875,
+            "right": 230.75,
+            "bottom": 215.6875,
+            "left": 187.546875
+          },
+          "visible": true,
+          "top": "<td>Button content, or one child with asChild. Provide a visible label or aria-label for icon-only actions.</td>",
+          "scrollY": 14655
+        },
+        "screenshot": "contrast-14.png",
+        "raster": {
+          "scale": 1,
+          "fragment": {
+            "x": 187.546875,
+            "y": 199.6875,
+            "width": 43.203125,
+            "height": 16,
+            "top": 199.6875,
+            "right": 230.75,
+            "bottom": 215.6875,
+            "left": 187.546875
+          },
+          "foregroundDifference": 2,
+          "backgroundDifference": 0,
+          "foregroundPixel": {
+            "x": 189,
+            "y": 203,
+            "pixel": [
+              236,
+              236,
+              224,
+              255
+            ]
+          },
+          "backgroundPixel": {
+            "x": 188,
+            "y": 200,
+            "pixel": [
+              24,
+              25,
+              22,
+              255
+            ]
+          },
+          "outlineSamples": []
+        }
+      }
+    },
+    {
+      "rule": "color-contrast",
+      "target": [
+        "tr:nth-child(9) > td:nth-child(4)"
+      ],
+      "outcome": "pass",
+      "measurementContext": "Real scrolling of scanned page",
+      "measurement": {
+        "text": "Forwarded to the rendered element. The public ref type is button-oriented; asChild does not provide arbitrary element/ref typing.",
+        "foreground": [
+          238,
+          238,
+          226,
+          255
+        ],
+        "background": [
+          24,
+          25,
+          22,
+          255
+        ],
+        "outline": [
+          238,
+          238,
+          226,
+          255
+        ],
+        "border": [
+          85,
+          91,
+          72,
+          255
+        ],
+        "layers": [
+          {
+            "tag": "HTML",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "BODY",
+            "background": "rgb(24, 25, 22)"
+          },
+          {
+            "tag": "DIV",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "MAIN",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "SECTION",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "DIV",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "SECTION",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "DIV",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "TABLE",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "TBODY",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "TR",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "TD",
+            "background": "rgba(0, 0, 0, 0)"
+          }
+        ],
+        "outside": [
+          24,
+          25,
+          22,
+          255
+        ],
+        "fontSize": 12,
+        "fontWeight": 400,
+        "outlineWidth": "3px",
+        "outlineOffset": "0px",
+        "focusVisible": false,
+        "box": {
+          "x": 175.546875,
+          "y": 185.1875,
+          "width": 189.453125,
+          "height": 171.5,
+          "top": 185.1875,
+          "right": 365,
+          "bottom": 356.6875,
+          "left": 175.546875
+        },
+        "ratio": 15.101980392286523,
+        "required": 4.5,
+        "fragment": {
+          "box": {
+            "x": 187.546875,
+            "y": 199.6875,
+            "width": 43.203125,
+            "height": 16,
+            "top": 199.6875,
+            "right": 230.75,
+            "bottom": 215.6875,
+            "left": 187.546875
+          },
+          "visible": true,
+          "top": "<td>Forwarded to the rendered element. The public ref type is button-oriented; asChild does not provide arbitrary element/ref typing.</td>",
+          "scrollY": 14785
+        },
+        "screenshot": "contrast-15.png",
+        "raster": {
+          "scale": 1,
+          "fragment": {
+            "x": 187.546875,
+            "y": 199.6875,
+            "width": 43.203125,
+            "height": 16,
+            "top": 199.6875,
+            "right": 230.75,
+            "bottom": 215.6875,
+            "left": 187.546875
+          },
+          "foregroundDifference": 2,
+          "backgroundDifference": 0,
+          "foregroundPixel": {
+            "x": 189,
+            "y": 203,
+            "pixel": [
+              236,
+              236,
+              224,
+              255
+            ]
+          },
+          "backgroundPixel": {
+            "x": 188,
+            "y": 200,
+            "pixel": [
+              24,
+              25,
+              22,
+              255
+            ]
+          },
+          "outlineSamples": []
+        }
+      }
+    }
+  ],
+  "unresolved": []
+}

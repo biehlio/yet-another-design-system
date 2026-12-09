@@ -1,0 +1,153 @@
+{
+  "html": "<a role=\"link\" tabindex=\"0\" aria-disabled=\"true\" aria-busy=\"true\" class=\"_button_1ghph_1 _default_1ghph_21 _regular_1ghph_39 _loading_1ghph_45\">Pending link</a>",
+  "section": "Native loading contract",
+  "box": {
+    "x": 453.21875,
+    "y": 867,
+    "width": 134.8125,
+    "height": 40,
+    "top": 867,
+    "right": 588.03125,
+    "bottom": 907,
+    "left": 453.21875
+  },
+  "scrollY": 0,
+  "innerWidth": 1280,
+  "innerHeight": 913,
+  "dpr": 1,
+  "focusVisible": true,
+  "outline": "rgb(255, 233, 122) solid 2px",
+  "outlineOffset": "2px",
+  "outlineStyle": "solid",
+  "outlineWidth": "2px",
+  "boxShadow": "none",
+  "points": [
+    {
+      "x": 466.7,
+      "y": 871,
+      "visible": true
+    },
+    {
+      "x": 466.7,
+      "y": 879,
+      "visible": true
+    },
+    {
+      "x": 466.7,
+      "y": 887,
+      "visible": true
+    },
+    {
+      "x": 466.7,
+      "y": 895,
+      "visible": true
+    },
+    {
+      "x": 466.7,
+      "y": 903,
+      "visible": true
+    },
+    {
+      "x": 493.6625,
+      "y": 871,
+      "visible": true
+    },
+    {
+      "x": 493.6625,
+      "y": 879,
+      "visible": true
+    },
+    {
+      "x": 493.6625,
+      "y": 887,
+      "visible": true
+    },
+    {
+      "x": 493.6625,
+      "y": 895,
+      "visible": true
+    },
+    {
+      "x": 493.6625,
+      "y": 903,
+      "visible": true
+    },
+    {
+      "x": 520.625,
+      "y": 871,
+      "visible": true
+    },
+    {
+      "x": 520.625,
+      "y": 879,
+      "visible": true
+    },
+    {
+      "x": 520.625,
+      "y": 887,
+      "visible": true
+    },
+    {
+      "x": 520.625,
+      "y": 895,
+      "visible": true
+    },
+    {
+      "x": 520.625,
+      "y": 903,
+      "visible": true
+    },
+    {
+      "x": 547.5875,
+      "y": 871,
+      "visible": true
+    },
+    {
+      "x": 547.5875,
+      "y": 879,
+      "visible": true
+    },
+    {
+      "x": 547.5875,
+      "y": 887,
+      "visible": true
+    },
+    {
+      "x": 547.5875,
+      "y": 895,
+      "visible": true
+    },
+    {
+      "x": 547.5875,
+      "y": 903,
+      "visible": true
+    },
+    {
+      "x": 574.55,
+      "y": 871,
+      "visible": true
+    },
+    {
+      "x": 574.55,
+      "y": 879,
+      "visible": true
+    },
+    {
+      "x": 574.55,
+      "y": 887,
+      "visible": true
+    },
+    {
+      "x": 574.55,
+      "y": 895,
+      "visible": true
+    },
+    {
+      "x": 574.55,
+      "y": 903,
+      "visible": true
+    }
+  ],
+  "visiblePoints": 25,
+  "tree": "- link \"Pending link\" [disabled]"
+}

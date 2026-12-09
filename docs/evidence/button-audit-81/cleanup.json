@@ -1,0 +1,7 @@
+{
+  "time": "2026-12-09T03:16:22.268655+00:00",
+  "matchingOwnedProcesses": [],
+  "noMatchingOwnedProcesses": true,
+  "processesStoppedByCollector": [],
+  "note": "Each test owns/closes browser and loopback server in finally. Consumer preview process groups terminated/awaited. Lighthouse browser disconnect/launcher kill in finally. No unrelated process stopped; ancestors excluded from supplementary inspection."
+}

@@ -1,0 +1,28 @@
+{
+  "method": "Images opened with file image viewer, not inferred from metadata alone",
+  "viewed": [
+    "candidate/capture/zoom-400/default-button.png",
+    "candidate/showcase-audit/axe/light-390-completed/target-keyboard.png",
+    "candidate/showcase-focus/Dark-zoom-400/sections-destination.png",
+    "candidate/consumer-layout/light-zoom-400-spacing/native-links-form.png",
+    "target-revision/showcase-audit/axe/dark-390-completed/target-original.png",
+    "target-revision/showcase-audit/axe/dark-390-completed/target-keyboard.png",
+    "target-revision/showcase-audit/axe/light-390-completed/target-keyboard.png",
+    "target-revision/showcase-audit/axe/light-390-completed/target-revealed.png"
+  ],
+  "alsoViewedHistorical": [
+    "investigation/initial-target-finding/scan.png",
+    "investigation/failed-css-coordinate-capture/zoom-200/default-button.png"
+  ],
+  "observations": [
+    "Corrected actual400 image frames real Default/Secondary glyphs and fills; metadata/pixel regression corroborates mapping.",
+    "Keyboard-arrived copy target has painted indicator/visible portion below sticky bar.",
+    "Actual400 dark destination has clearly painted heading outline and usable section chrome.",
+    "Installed actual400 plus spacing retains native/status/link content in local viewport; disabled appearance is not contrast failure claim.",
+    "Historical first CSS-coordinate screenshot is blank, correctly failed; not used as final evidence.",
+    "Review-correction original-state dark image shows Copy fully under sticky summary while completed Save remains focused.",
+    "Review-correction keyboard images in light/dark show a painted lower/side2px outline and visible icon below sticky bar; partial top coverage retained, not AAA passed.",
+    "Review-correction restored-state pointer wheel image shows full Copy target; completed status remains visible."
+  ],
+  "limitations": "Selected views support recorded procedures, not exhaustive visual or assistive-technology evaluation."
+}

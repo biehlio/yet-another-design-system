@@ -1,0 +1,153 @@
+{
+  "html": "<a href=\"#button-sizes\">Sizes</a>",
+  "section": "button",
+  "box": {
+    "x": 33,
+    "y": 294,
+    "width": 324,
+    "height": 34,
+    "top": 294,
+    "right": 357,
+    "bottom": 328,
+    "left": 33
+  },
+  "scrollY": 0,
+  "innerWidth": 390,
+  "innerHeight": 900,
+  "dpr": 1,
+  "focusVisible": true,
+  "outline": "rgb(18, 18, 18) solid 2px",
+  "outlineOffset": "3px",
+  "outlineStyle": "solid",
+  "outlineWidth": "2px",
+  "boxShadow": "none",
+  "points": [
+    {
+      "x": 65.4,
+      "y": 297.4,
+      "visible": true
+    },
+    {
+      "x": 65.4,
+      "y": 304.2,
+      "visible": true
+    },
+    {
+      "x": 65.4,
+      "y": 311,
+      "visible": true
+    },
+    {
+      "x": 65.4,
+      "y": 317.8,
+      "visible": true
+    },
+    {
+      "x": 65.4,
+      "y": 324.6,
+      "visible": true
+    },
+    {
+      "x": 130.2,
+      "y": 297.4,
+      "visible": true
+    },
+    {
+      "x": 130.2,
+      "y": 304.2,
+      "visible": true
+    },
+    {
+      "x": 130.2,
+      "y": 311,
+      "visible": true
+    },
+    {
+      "x": 130.2,
+      "y": 317.8,
+      "visible": true
+    },
+    {
+      "x": 130.2,
+      "y": 324.6,
+      "visible": true
+    },
+    {
+      "x": 195,
+      "y": 297.4,
+      "visible": true
+    },
+    {
+      "x": 195,
+      "y": 304.2,
+      "visible": true
+    },
+    {
+      "x": 195,
+      "y": 311,
+      "visible": true
+    },
+    {
+      "x": 195,
+      "y": 317.8,
+      "visible": true
+    },
+    {
+      "x": 195,
+      "y": 324.6,
+      "visible": true
+    },
+    {
+      "x": 259.79999999999995,
+      "y": 297.4,
+      "visible": true
+    },
+    {
+      "x": 259.79999999999995,
+      "y": 304.2,
+      "visible": true
+    },
+    {
+      "x": 259.79999999999995,
+      "y": 311,
+      "visible": true
+    },
+    {
+      "x": 259.79999999999995,
+      "y": 317.8,
+      "visible": true
+    },
+    {
+      "x": 259.79999999999995,
+      "y": 324.6,
+      "visible": true
+    },
+    {
+      "x": 324.6,
+      "y": 297.4,
+      "visible": true
+    },
+    {
+      "x": 324.6,
+      "y": 304.2,
+      "visible": true
+    },
+    {
+      "x": 324.6,
+      "y": 311,
+      "visible": true
+    },
+    {
+      "x": 324.6,
+      "y": 317.8,
+      "visible": true
+    },
+    {
+      "x": 324.6,
+      "y": 324.6,
+      "visible": true
+    }
+  ],
+  "visiblePoints": 25,
+  "tree": "- link \"Sizes\":\n  - /url: \"#button-sizes\""
+}
