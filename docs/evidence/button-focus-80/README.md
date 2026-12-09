@@ -1,4 +1,9 @@
-# #80 review evidence — provisional working tree
+# #80 original review evidence — provisional working tree
+
+**Final clean committed-A checks are retained separately in
+[committed-final/README.md](committed-final/README.md).** Both independent review
+axes approved the unchanged candidate; final parent acceptance is pending.
+The original evidence below remains historical, not a clean-commit claim.
 
 Read `../../button-focus-accessibility.md` for scope, two red/green slices, exact
 provenance, contrast outcomes, W3C Note 2 qualification and limitations. This is

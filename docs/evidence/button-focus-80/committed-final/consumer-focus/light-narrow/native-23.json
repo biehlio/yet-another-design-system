@@ -1,0 +1,153 @@
+{
+  "html": "<input type=\"checkbox\">",
+  "section": "Native loading contract",
+  "box": {
+    "x": 36,
+    "y": 636,
+    "width": 13,
+    "height": 13,
+    "top": 636,
+    "right": 49,
+    "bottom": 649,
+    "left": 36
+  },
+  "scrollY": 485,
+  "innerWidth": 390,
+  "innerHeight": 900,
+  "dpr": 1,
+  "focusVisible": true,
+  "outline": "rgb(0, 95, 204) auto 1px",
+  "outlineOffset": "2px",
+  "outlineStyle": "auto",
+  "outlineWidth": "1px",
+  "boxShadow": "none",
+  "points": [
+    {
+      "x": 37.3,
+      "y": 637.3,
+      "visible": true
+    },
+    {
+      "x": 37.3,
+      "y": 639.9,
+      "visible": true
+    },
+    {
+      "x": 37.3,
+      "y": 642.5,
+      "visible": true
+    },
+    {
+      "x": 37.3,
+      "y": 645.1,
+      "visible": true
+    },
+    {
+      "x": 37.3,
+      "y": 647.7,
+      "visible": true
+    },
+    {
+      "x": 39.9,
+      "y": 637.3,
+      "visible": true
+    },
+    {
+      "x": 39.9,
+      "y": 639.9,
+      "visible": true
+    },
+    {
+      "x": 39.9,
+      "y": 642.5,
+      "visible": true
+    },
+    {
+      "x": 39.9,
+      "y": 645.1,
+      "visible": true
+    },
+    {
+      "x": 39.9,
+      "y": 647.7,
+      "visible": true
+    },
+    {
+      "x": 42.5,
+      "y": 637.3,
+      "visible": true
+    },
+    {
+      "x": 42.5,
+      "y": 639.9,
+      "visible": true
+    },
+    {
+      "x": 42.5,
+      "y": 642.5,
+      "visible": true
+    },
+    {
+      "x": 42.5,
+      "y": 645.1,
+      "visible": true
+    },
+    {
+      "x": 42.5,
+      "y": 647.7,
+      "visible": true
+    },
+    {
+      "x": 45.1,
+      "y": 637.3,
+      "visible": true
+    },
+    {
+      "x": 45.1,
+      "y": 639.9,
+      "visible": true
+    },
+    {
+      "x": 45.1,
+      "y": 642.5,
+      "visible": true
+    },
+    {
+      "x": 45.1,
+      "y": 645.1,
+      "visible": true
+    },
+    {
+      "x": 45.1,
+      "y": 647.7,
+      "visible": true
+    },
+    {
+      "x": 47.7,
+      "y": 637.3,
+      "visible": true
+    },
+    {
+      "x": 47.7,
+      "y": 639.9,
+      "visible": true
+    },
+    {
+      "x": 47.7,
+      "y": 642.5,
+      "visible": true
+    },
+    {
+      "x": 47.7,
+      "y": 645.1,
+      "visible": true
+    },
+    {
+      "x": 47.7,
+      "y": 647.7,
+      "visible": true
+    }
+  ],
+  "visiblePoints": 25,
+  "tree": "- checkbox \"Busy\""
+}

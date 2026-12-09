@@ -1,0 +1,153 @@
+{
+  "html": "<a href=\"#button-icons\">Leading and trailing icons</a>",
+  "section": "button",
+  "box": {
+    "x": 33,
+    "y": 156.25,
+    "width": 254,
+    "height": 34,
+    "top": 156.25,
+    "right": 287,
+    "bottom": 190.25,
+    "left": 33
+  },
+  "scrollY": 163,
+  "innerWidth": 320,
+  "innerHeight": 228,
+  "dpr": 4,
+  "focusVisible": true,
+  "outline": "rgb(18, 18, 18) solid 2px",
+  "outlineOffset": "3px",
+  "outlineStyle": "solid",
+  "outlineWidth": "2px",
+  "boxShadow": "none",
+  "points": [
+    {
+      "x": 58.400000000000006,
+      "y": 159.65,
+      "visible": true
+    },
+    {
+      "x": 58.400000000000006,
+      "y": 166.45,
+      "visible": true
+    },
+    {
+      "x": 58.400000000000006,
+      "y": 173.25,
+      "visible": true
+    },
+    {
+      "x": 58.400000000000006,
+      "y": 180.05,
+      "visible": true
+    },
+    {
+      "x": 58.400000000000006,
+      "y": 186.85,
+      "visible": true
+    },
+    {
+      "x": 109.2,
+      "y": 159.65,
+      "visible": true
+    },
+    {
+      "x": 109.2,
+      "y": 166.45,
+      "visible": true
+    },
+    {
+      "x": 109.2,
+      "y": 173.25,
+      "visible": true
+    },
+    {
+      "x": 109.2,
+      "y": 180.05,
+      "visible": true
+    },
+    {
+      "x": 109.2,
+      "y": 186.85,
+      "visible": true
+    },
+    {
+      "x": 160,
+      "y": 159.65,
+      "visible": true
+    },
+    {
+      "x": 160,
+      "y": 166.45,
+      "visible": true
+    },
+    {
+      "x": 160,
+      "y": 173.25,
+      "visible": true
+    },
+    {
+      "x": 160,
+      "y": 180.05,
+      "visible": true
+    },
+    {
+      "x": 160,
+      "y": 186.85,
+      "visible": true
+    },
+    {
+      "x": 210.79999999999998,
+      "y": 159.65,
+      "visible": true
+    },
+    {
+      "x": 210.79999999999998,
+      "y": 166.45,
+      "visible": true
+    },
+    {
+      "x": 210.79999999999998,
+      "y": 173.25,
+      "visible": true
+    },
+    {
+      "x": 210.79999999999998,
+      "y": 180.05,
+      "visible": true
+    },
+    {
+      "x": 210.79999999999998,
+      "y": 186.85,
+      "visible": true
+    },
+    {
+      "x": 261.6,
+      "y": 159.65,
+      "visible": true
+    },
+    {
+      "x": 261.6,
+      "y": 166.45,
+      "visible": true
+    },
+    {
+      "x": 261.6,
+      "y": 173.25,
+      "visible": true
+    },
+    {
+      "x": 261.6,
+      "y": 180.05,
+      "visible": true
+    },
+    {
+      "x": 261.6,
+      "y": 186.85,
+      "visible": true
+    }
+  ],
+  "visiblePoints": 25,
+  "tree": "- link \"Leading and trailing icons\":\n  - /url: \"#button-icons\""
+}

@@ -1,0 +1,7 @@
+{
+  "time": "2026-12-09T02:36:43.706971+00:00",
+  "matchingProcesses": [],
+  "noMatchingTestOwnedProcesses": true,
+  "processesStoppedByCollector": [],
+  "note": "Every browser and test-owned static server closes in finally; detached consumer preview groups are terminated and awaited. This supplementary ps inspection excludes collector ancestors to avoid self-matching shell text. No unrelated process stopped. Retained consumer directory contains files only, no live server."
+}

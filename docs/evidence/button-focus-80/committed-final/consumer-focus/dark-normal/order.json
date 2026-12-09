@@ -1,0 +1,6122 @@
+[
+  {
+    "html": "<button class=\"_button_1ghph_1 _default_1ghph_21 _small_1ghph_40\">default sm</button>",
+    "section": "Variant and size matrix",
+    "box": {
+      "x": 32,
+      "y": 80,
+      "width": 110,
+      "height": 36,
+      "top": 80,
+      "right": 142,
+      "bottom": 116,
+      "left": 32
+    },
+    "scrollY": 0,
+    "innerWidth": 1280,
+    "innerHeight": 913,
+    "dpr": 1,
+    "focusVisible": true,
+    "outline": "rgb(255, 233, 122) solid 2px",
+    "outlineOffset": "2px",
+    "outlineStyle": "solid",
+    "outlineWidth": "2px",
+    "boxShadow": "none",
+    "points": [
+      {
+        "x": 43,
+        "y": 83.6,
+        "visible": true
+      },
+      {
+        "x": 43,
+        "y": 90.8,
+        "visible": true
+      },
+      {
+        "x": 43,
+        "y": 98,
+        "visible": true
+      },
+      {
+        "x": 43,
+        "y": 105.2,
+        "visible": true
+      },
+      {
+        "x": 43,
+        "y": 112.4,
+        "visible": true
+      },
+      {
+        "x": 65,
+        "y": 83.6,
+        "visible": true
+      },
+      {
+        "x": 65,
+        "y": 90.8,
+        "visible": true
+      },
+      {
+        "x": 65,
+        "y": 98,
+        "visible": true
+      },
+      {
+        "x": 65,
+        "y": 105.2,
+        "visible": true
+      },
+      {
+        "x": 65,
+        "y": 112.4,
+        "visible": true
+      },
+      {
+        "x": 87,
+        "y": 83.6,
+        "visible": true
+      },
+      {
+        "x": 87,
+        "y": 90.8,
+        "visible": true
+      },
+      {
+        "x": 87,
+        "y": 98,
+        "visible": true
+      },
+      {
+        "x": 87,
+        "y": 105.2,
+        "visible": true
+      },
+      {
+        "x": 87,
+        "y": 112.4,
+        "visible": true
+      },
+      {
+        "x": 109,
+        "y": 83.6,
+        "visible": true
+      },
+      {
+        "x": 109,
+        "y": 90.8,
+        "visible": true
+      },
+      {
+        "x": 109,
+        "y": 98,
+        "visible": true
+      },
+      {
+        "x": 109,
+        "y": 105.2,
+        "visible": true
+      },
+      {
+        "x": 109,
+        "y": 112.4,
+        "visible": true
+      },
+      {
+        "x": 131,
+        "y": 83.6,
+        "visible": true
+      },
+      {
+        "x": 131,
+        "y": 90.8,
+        "visible": true
+      },
+      {
+        "x": 131,
+        "y": 98,
+        "visible": true
+      },
+      {
+        "x": 131,
+        "y": 105.2,
+        "visible": true
+      },
+      {
+        "x": 131,
+        "y": 112.4,
+        "visible": true
+      }
+    ],
+    "visiblePoints": 25,
+    "tree": "- button \"default sm\""
+  },
+  {
+    "html": "<button class=\"_button_1ghph_1 _default_1ghph_21 _regular_1ghph_39\">default default</button>",
+    "section": "Variant and size matrix",
+    "box": {
+      "x": 158,
+      "y": 80,
+      "width": 160,
+      "height": 40,
+      "top": 80,
+      "right": 318,
+      "bottom": 120,
+      "left": 158
+    },
+    "scrollY": 0,
+    "innerWidth": 1280,
+    "innerHeight": 913,
+    "dpr": 1,
+    "focusVisible": true,
+    "outline": "rgb(255, 233, 122) solid 2px",
+    "outlineOffset": "2px",
+    "outlineStyle": "solid",
+    "outlineWidth": "2px",
+    "boxShadow": "none",
+    "points": [
+      {
+        "x": 174,
+        "y": 84,
+        "visible": true
+      },
+      {
+        "x": 174,
+        "y": 92,
+        "visible": true
+      },
+      {
+        "x": 174,
+        "y": 100,
+        "visible": true
+      },
+      {
+        "x": 174,
+        "y": 108,
+        "visible": true
+      },
+      {
+        "x": 174,
+        "y": 116,
+        "visible": true
+      },
+      {
+        "x": 206,
+        "y": 84,
+        "visible": true
+      },
+      {
+        "x": 206,
+        "y": 92,
+        "visible": true
+      },
+      {
+        "x": 206,
+        "y": 100,
+        "visible": true
+      },
+      {
+        "x": 206,
+        "y": 108,
+        "visible": true
+      },
+      {
+        "x": 206,
+        "y": 116,
+        "visible": true
+      },
+      {
+        "x": 238,
+        "y": 84,
+        "visible": true
+      },
+      {
+        "x": 238,
+        "y": 92,
+        "visible": true
+      },
+      {
+        "x": 238,
+        "y": 100,
+        "visible": true
+      },
+      {
+        "x": 238,
+        "y": 108,
+        "visible": true
+      },
+      {
+        "x": 238,
+        "y": 116,
+        "visible": true
+      },
+      {
+        "x": 270,
+        "y": 84,
+        "visible": true
+      },
+      {
+        "x": 270,
+        "y": 92,
+        "visible": true
+      },
+      {
+        "x": 270,
+        "y": 100,
+        "visible": true
+      },
+      {
+        "x": 270,
+        "y": 108,
+        "visible": true
+      },
+      {
+        "x": 270,
+        "y": 116,
+        "visible": true
+      },
+      {
+        "x": 302,
+        "y": 84,
+        "visible": true
+      },
+      {
+        "x": 302,
+        "y": 92,
+        "visible": true
+      },
+      {
+        "x": 302,
+        "y": 100,
+        "visible": true
+      },
+      {
+        "x": 302,
+        "y": 108,
+        "visible": true
+      },
+      {
+        "x": 302,
+        "y": 116,
+        "visible": true
+      }
+    ],
+    "visiblePoints": 25,
+    "tree": "- button \"default default\""
+  },
+  {
+    "html": "<button class=\"_button_1ghph_1 _default_1ghph_21 _large_1ghph_41\">default lg</button>",
+    "section": "Variant and size matrix",
+    "box": {
+      "x": 334,
+      "y": 80,
+      "width": 150,
+      "height": 44,
+      "top": 80,
+      "right": 484,
+      "bottom": 124,
+      "left": 334
+    },
+    "scrollY": 0,
+    "innerWidth": 1280,
+    "innerHeight": 913,
+    "dpr": 1,
+    "focusVisible": true,
+    "outline": "rgb(255, 233, 122) solid 2px",
+    "outlineOffset": "2px",
+    "outlineStyle": "solid",
+    "outlineWidth": "2px",
+    "boxShadow": "none",
+    "points": [
+      {
+        "x": 349,
+        "y": 84.4,
+        "visible": true
+      },
+      {
+        "x": 349,
+        "y": 93.2,
+        "visible": true
+      },
+      {
+        "x": 349,
+        "y": 102,
+        "visible": true
+      },
+      {
+        "x": 349,
+        "y": 110.8,
+        "visible": true
+      },
+      {
+        "x": 349,
+        "y": 119.6,
+        "visible": true
+      },
+      {
+        "x": 379,
+        "y": 84.4,
+        "visible": true
+      },
+      {
+        "x": 379,
+        "y": 93.2,
+        "visible": true
+      },
+      {
+        "x": 379,
+        "y": 102,
+        "visible": true
+      },
+      {
+        "x": 379,
+        "y": 110.8,
+        "visible": true
+      },
+      {
+        "x": 379,
+        "y": 119.6,
+        "visible": true
+      },
+      {
+        "x": 409,
+        "y": 84.4,
+        "visible": true
+      },
+      {
+        "x": 409,
+        "y": 93.2,
+        "visible": true
+      },
+      {
+        "x": 409,
+        "y": 102,
+        "visible": true
+      },
+      {
+        "x": 409,
+        "y": 110.8,
+        "visible": true
+      },
+      {
+        "x": 409,
+        "y": 119.6,
+        "visible": true
+      },
+      {
+        "x": 439,
+        "y": 84.4,
+        "visible": true
+      },
+      {
+        "x": 439,
+        "y": 93.2,
+        "visible": true
+      },
+      {
+        "x": 439,
+        "y": 102,
+        "visible": true
+      },
+      {
+        "x": 439,
+        "y": 110.8,
+        "visible": true
+      },
+      {
+        "x": 439,
+        "y": 119.6,
+        "visible": true
+      },
+      {
+        "x": 469,
+        "y": 84.4,
+        "visible": true
+      },
+      {
+        "x": 469,
+        "y": 93.2,
+        "visible": true
+      },
+      {
+        "x": 469,
+        "y": 102,
+        "visible": true
+      },
+      {
+        "x": 469,
+        "y": 110.8,
+        "visible": true
+      },
+      {
+        "x": 469,
+        "y": 119.6,
+        "visible": true
+      }
+    ],
+    "visiblePoints": 25,
+    "tree": "- button \"default lg\""
+  },
+  {
+    "html": "<button class=\"_button_1ghph_1 _default_1ghph_21 _icon_1ghph_42\" aria-label=\"default icon action\"><svg aria-hidden=\"true\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\"><path d=\"M12 5v14M5 12h14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"></path></svg></button>",
+    "section": "Variant and size matrix",
+    "box": {
+      "x": 500,
+      "y": 80,
+      "width": 40,
+      "height": 40,
+      "top": 80,
+      "right": 540,
+      "bottom": 120,
+      "left": 500
+    },
+    "scrollY": 0,
+    "innerWidth": 1280,
+    "innerHeight": 913,
+    "dpr": 1,
+    "focusVisible": true,
+    "outline": "rgb(255, 233, 122) solid 2px",
+    "outlineOffset": "2px",
+    "outlineStyle": "solid",
+    "outlineWidth": "2px",
+    "boxShadow": "none",
+    "points": [
+      {
+        "x": 504,
+        "y": 84,
+        "visible": true
+      },
+      {
+        "x": 504,
+        "y": 92,
+        "visible": true
+      },
+      {
+        "x": 504,
+        "y": 100,
+        "visible": true
+      },
+      {
+        "x": 504,
+        "y": 108,
+        "visible": true
+      },
+      {
+        "x": 504,
+        "y": 116,
+        "visible": true
+      },
+      {
+        "x": 512,
+        "y": 84,
+        "visible": true
+      },
+      {
+        "x": 512,
+        "y": 92,
+        "visible": true
+      },
+      {
+        "x": 512,
+        "y": 100,
+        "visible": true
+      },
+      {
+        "x": 512,
+        "y": 108,
+        "visible": true
+      },
+      {
+        "x": 512,
+        "y": 116,
+        "visible": true
+      },
+      {
+        "x": 520,
+        "y": 84,
+        "visible": true
+      },
+      {
+        "x": 520,
+        "y": 92,
+        "visible": true
+      },
+      {
+        "x": 520,
+        "y": 100,
+        "visible": true
+      },
+      {
+        "x": 520,
+        "y": 108,
+        "visible": true
+      },
+      {
+        "x": 520,
+        "y": 116,
+        "visible": true
+      },
+      {
+        "x": 528,
+        "y": 84,
+        "visible": true
+      },
+      {
+        "x": 528,
+        "y": 92,
+        "visible": true
+      },
+      {
+        "x": 528,
+        "y": 100,
+        "visible": true
+      },
+      {
+        "x": 528,
+        "y": 108,
+        "visible": true
+      },
+      {
+        "x": 528,
+        "y": 116,
+        "visible": true
+      },
+      {
+        "x": 536,
+        "y": 84,
+        "visible": true
+      },
+      {
+        "x": 536,
+        "y": 92,
+        "visible": true
+      },
+      {
+        "x": 536,
+        "y": 100,
+        "visible": true
+      },
+      {
+        "x": 536,
+        "y": 108,
+        "visible": true
+      },
+      {
+        "x": 536,
+        "y": 116,
+        "visible": true
+      }
+    ],
+    "visiblePoints": 25,
+    "tree": "- button \"default icon action\""
+  },
+  {
+    "html": "<button class=\"_button_1ghph_1 _secondary_1ghph_22 _small_1ghph_40\">secondary sm</button>",
+    "section": "Variant and size matrix",
+    "box": {
+      "x": 32,
+      "y": 144,
+      "width": 126.8125,
+      "height": 36,
+      "top": 144,
+      "right": 158.8125,
+      "bottom": 180,
+      "left": 32
+    },
+    "scrollY": 0,
+    "innerWidth": 1280,
+    "innerHeight": 913,
+    "dpr": 1,
+    "focusVisible": true,
+    "outline": "rgb(255, 233, 122) solid 2px",
+    "outlineOffset": "2px",
+    "outlineStyle": "solid",
+    "outlineWidth": "2px",
+    "boxShadow": "none",
+    "points": [
+      {
+        "x": 44.68125,
+        "y": 147.6,
+        "visible": true
+      },
+      {
+        "x": 44.68125,
+        "y": 154.8,
+        "visible": true
+      },
+      {
+        "x": 44.68125,
+        "y": 162,
+        "visible": true
+      },
+      {
+        "x": 44.68125,
+        "y": 169.2,
+        "visible": true
+      },
+      {
+        "x": 44.68125,
+        "y": 176.4,
+        "visible": true
+      },
+      {
+        "x": 70.04374999999999,
+        "y": 147.6,
+        "visible": true
+      },
+      {
+        "x": 70.04374999999999,
+        "y": 154.8,
+        "visible": true
+      },
+      {
+        "x": 70.04374999999999,
+        "y": 162,
+        "visible": true
+      },
+      {
+        "x": 70.04374999999999,
+        "y": 169.2,
+        "visible": true
+      },
+      {
+        "x": 70.04374999999999,
+        "y": 176.4,
+        "visible": true
+      },
+      {
+        "x": 95.40625,
+        "y": 147.6,
+        "visible": true
+      },
+      {
+        "x": 95.40625,
+        "y": 154.8,
+        "visible": true
+      },
+      {
+        "x": 95.40625,
+        "y": 162,
+        "visible": true
+      },
+      {
+        "x": 95.40625,
+        "y": 169.2,
+        "visible": true
+      },
+      {
+        "x": 95.40625,
+        "y": 176.4,
+        "visible": true
+      },
+      {
+        "x": 120.76875,
+        "y": 147.6,
+        "visible": true
+      },
+      {
+        "x": 120.76875,
+        "y": 154.8,
+        "visible": true
+      },
+      {
+        "x": 120.76875,
+        "y": 162,
+        "visible": true
+      },
+      {
+        "x": 120.76875,
+        "y": 169.2,
+        "visible": true
+      },
+      {
+        "x": 120.76875,
+        "y": 176.4,
+        "visible": true
+      },
+      {
+        "x": 146.13125000000002,
+        "y": 147.6,
+        "visible": true
+      },
+      {
+        "x": 146.13125000000002,
+        "y": 154.8,
+        "visible": true
+      },
+      {
+        "x": 146.13125000000002,
+        "y": 162,
+        "visible": true
+      },
+      {
+        "x": 146.13125000000002,
+        "y": 169.2,
+        "visible": true
+      },
+      {
+        "x": 146.13125000000002,
+        "y": 176.4,
+        "visible": true
+      }
+    ],
+    "visiblePoints": 25,
+    "tree": "- button \"secondary sm\""
+  },
+  {
+    "html": "<button class=\"_button_1ghph_1 _secondary_1ghph_22 _regular_1ghph_39\">secondary default</button>",
+    "section": "Variant and size matrix",
+    "box": {
+      "x": 174.8125,
+      "y": 144,
+      "width": 176.8125,
+      "height": 40,
+      "top": 144,
+      "right": 351.625,
+      "bottom": 184,
+      "left": 174.8125
+    },
+    "scrollY": 0,
+    "innerWidth": 1280,
+    "innerHeight": 913,
+    "dpr": 1,
+    "focusVisible": true,
+    "outline": "rgb(255, 233, 122) solid 2px",
+    "outlineOffset": "2px",
+    "outlineStyle": "solid",
+    "outlineWidth": "2px",
+    "boxShadow": "none",
+    "points": [
+      {
+        "x": 192.49375,
+        "y": 148,
+        "visible": true
+      },
+      {
+        "x": 192.49375,
+        "y": 156,
+        "visible": true
+      },
+      {
+        "x": 192.49375,
+        "y": 164,
+        "visible": true
+      },
+      {
+        "x": 192.49375,
+        "y": 172,
+        "visible": true
+      },
+      {
+        "x": 192.49375,
+        "y": 180,
+        "visible": true
+      },
+      {
+        "x": 227.85625,
+        "y": 148,
+        "visible": true
+      },
+      {
+        "x": 227.85625,
+        "y": 156,
+        "visible": true
+      },
+      {
+        "x": 227.85625,
+        "y": 164,
+        "visible": true
+      },
+      {
+        "x": 227.85625,
+        "y": 172,
+        "visible": true
+      },
+      {
+        "x": 227.85625,
+        "y": 180,
+        "visible": true
+      },
+      {
+        "x": 263.21875,
+        "y": 148,
+        "visible": true
+      },
+      {
+        "x": 263.21875,
+        "y": 156,
+        "visible": true
+      },
+      {
+        "x": 263.21875,
+        "y": 164,
+        "visible": true
+      },
+      {
+        "x": 263.21875,
+        "y": 172,
+        "visible": true
+      },
+      {
+        "x": 263.21875,
+        "y": 180,
+        "visible": true
+      },
+      {
+        "x": 298.58125,
+        "y": 148,
+        "visible": true
+      },
+      {
+        "x": 298.58125,
+        "y": 156,
+        "visible": true
+      },
+      {
+        "x": 298.58125,
+        "y": 164,
+        "visible": true
+      },
+      {
+        "x": 298.58125,
+        "y": 172,
+        "visible": true
+      },
+      {
+        "x": 298.58125,
+        "y": 180,
+        "visible": true
+      },
+      {
+        "x": 333.94375,
+        "y": 148,
+        "visible": true
+      },
+      {
+        "x": 333.94375,
+        "y": 156,
+        "visible": true
+      },
+      {
+        "x": 333.94375,
+        "y": 164,
+        "visible": true
+      },
+      {
+        "x": 333.94375,
+        "y": 172,
+        "visible": true
+      },
+      {
+        "x": 333.94375,
+        "y": 180,
+        "visible": true
+      }
+    ],
+    "visiblePoints": 25,
+    "tree": "- button \"secondary default\""
+  },
+  {
+    "html": "<button class=\"_button_1ghph_1 _secondary_1ghph_22 _large_1ghph_41\">secondary lg</button>",
+    "section": "Variant and size matrix",
+    "box": {
+      "x": 367.625,
+      "y": 144,
+      "width": 166.8125,
+      "height": 44,
+      "top": 144,
+      "right": 534.4375,
+      "bottom": 188,
+      "left": 367.625
+    },
+    "scrollY": 0,
+    "innerWidth": 1280,
+    "innerHeight": 913,
+    "dpr": 1,
+    "focusVisible": true,
+    "outline": "rgb(255, 233, 122) solid 2px",
+    "outlineOffset": "2px",
+    "outlineStyle": "solid",
+    "outlineWidth": "2px",
+    "boxShadow": "none",
+    "points": [
+      {
+        "x": 384.30625,
+        "y": 148.4,
+        "visible": true
+      },
+      {
+        "x": 384.30625,
+        "y": 157.2,
+        "visible": true
+      },
+      {
+        "x": 384.30625,
+        "y": 166,
+        "visible": true
+      },
+      {
+        "x": 384.30625,
+        "y": 174.8,
+        "visible": true
+      },
+      {
+        "x": 384.30625,
+        "y": 183.6,
+        "visible": true
+      },
+      {
+        "x": 417.66875,
+        "y": 148.4,
+        "visible": true
+      },
+      {
+        "x": 417.66875,
+        "y": 157.2,
+        "visible": true
+      },
+      {
+        "x": 417.66875,
+        "y": 166,
+        "visible": true
+      },
+      {
+        "x": 417.66875,
+        "y": 174.8,
+        "visible": true
+      },
+      {
+        "x": 417.66875,
+        "y": 183.6,
+        "visible": true
+      },
+      {
+        "x": 451.03125,
+        "y": 148.4,
+        "visible": true
+      },
+      {
+        "x": 451.03125,
+        "y": 157.2,
+        "visible": true
+      },
+      {
+        "x": 451.03125,
+        "y": 166,
+        "visible": true
+      },
+      {
+        "x": 451.03125,
+        "y": 174.8,
+        "visible": true
+      },
+      {
+        "x": 451.03125,
+        "y": 183.6,
+        "visible": true
+      },
+      {
+        "x": 484.39375,
+        "y": 148.4,
+        "visible": true
+      },
+      {
+        "x": 484.39375,
+        "y": 157.2,
+        "visible": true
+      },
+      {
+        "x": 484.39375,
+        "y": 166,
+        "visible": true
+      },
+      {
+        "x": 484.39375,
+        "y": 174.8,
+        "visible": true
+      },
+      {
+        "x": 484.39375,
+        "y": 183.6,
+        "visible": true
+      },
+      {
+        "x": 517.75625,
+        "y": 148.4,
+        "visible": true
+      },
+      {
+        "x": 517.75625,
+        "y": 157.2,
+        "visible": true
+      },
+      {
+        "x": 517.75625,
+        "y": 166,
+        "visible": true
+      },
+      {
+        "x": 517.75625,
+        "y": 174.8,
+        "visible": true
+      },
+      {
+        "x": 517.75625,
+        "y": 183.6,
+        "visible": true
+      }
+    ],
+    "visiblePoints": 25,
+    "tree": "- button \"secondary lg\""
+  },
+  {
+    "html": "<button class=\"_button_1ghph_1 _secondary_1ghph_22 _icon_1ghph_42\" aria-label=\"secondary icon action\"><svg aria-hidden=\"true\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\"><path d=\"M12 5v14M5 12h14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"></path></svg></button>",
+    "section": "Variant and size matrix",
+    "box": {
+      "x": 550.4375,
+      "y": 144,
+      "width": 40,
+      "height": 40,
+      "top": 144,
+      "right": 590.4375,
+      "bottom": 184,
+      "left": 550.4375
+    },
+    "scrollY": 0,
+    "innerWidth": 1280,
+    "innerHeight": 913,
+    "dpr": 1,
+    "focusVisible": true,
+    "outline": "rgb(255, 233, 122) solid 2px",
+    "outlineOffset": "2px",
+    "outlineStyle": "solid",
+    "outlineWidth": "2px",
+    "boxShadow": "none",
+    "points": [
+      {
+        "x": 554.4375,
+        "y": 148,
+        "visible": true
+      },
+      {
+        "x": 554.4375,
+        "y": 156,
+        "visible": true
+      },
+      {
+        "x": 554.4375,
+        "y": 164,
+        "visible": true
+      },
+      {
+        "x": 554.4375,
+        "y": 172,
+        "visible": true
+      },
+      {
+        "x": 554.4375,
+        "y": 180,
+        "visible": true
+      },
+      {
+        "x": 562.4375,
+        "y": 148,
+        "visible": true
+      },
+      {
+        "x": 562.4375,
+        "y": 156,
+        "visible": true
+      },
+      {
+        "x": 562.4375,
+        "y": 164,
+        "visible": true
+      },
+      {
+        "x": 562.4375,
+        "y": 172,
+        "visible": true
+      },
+      {
+        "x": 562.4375,
+        "y": 180,
+        "visible": true
+      },
+      {
+        "x": 570.4375,
+        "y": 148,
+        "visible": true
+      },
+      {
+        "x": 570.4375,
+        "y": 156,
+        "visible": true
+      },
+      {
+        "x": 570.4375,
+        "y": 164,
+        "visible": true
+      },
+      {
+        "x": 570.4375,
+        "y": 172,
+        "visible": true
+      },
+      {
+        "x": 570.4375,
+        "y": 180,
+        "visible": true
+      },
+      {
+        "x": 578.4375,
+        "y": 148,
+        "visible": true
+      },
+      {
+        "x": 578.4375,
+        "y": 156,
+        "visible": true
+      },
+      {
+        "x": 578.4375,
+        "y": 164,
+        "visible": true
+      },
+      {
+        "x": 578.4375,
+        "y": 172,
+        "visible": true
+      },
+      {
+        "x": 578.4375,
+        "y": 180,
+        "visible": true
+      },
+      {
+        "x": 586.4375,
+        "y": 148,
+        "visible": true
+      },
+      {
+        "x": 586.4375,
+        "y": 156,
+        "visible": true
+      },
+      {
+        "x": 586.4375,
+        "y": 164,
+        "visible": true
+      },
+      {
+        "x": 586.4375,
+        "y": 172,
+        "visible": true
+      },
+      {
+        "x": 586.4375,
+        "y": 180,
+        "visible": true
+      }
+    ],
+    "visiblePoints": 25,
+    "tree": "- button \"secondary icon action\""
+  },
+  {
+    "html": "<button class=\"_button_1ghph_1 _outline_1ghph_27 _small_1ghph_40\">outline sm</button>",
+    "section": "Variant and size matrix",
+    "box": {
+      "x": 32,
+      "y": 208,
+      "width": 110,
+      "height": 36,
+      "top": 208,
+      "right": 142,
+      "bottom": 244,
+      "left": 32
+    },
+    "scrollY": 0,
+    "innerWidth": 1280,
+    "innerHeight": 913,
+    "dpr": 1,
+    "focusVisible": true,
+    "outline": "rgb(255, 233, 122) solid 2px",
+    "outlineOffset": "2px",
+    "outlineStyle": "solid",
+    "outlineWidth": "2px",
+    "boxShadow": "none",
+    "points": [
+      {
+        "x": 43,
+        "y": 211.6,
+        "visible": true
+      },
+      {
+        "x": 43,
+        "y": 218.8,
+        "visible": true
+      },
+      {
+        "x": 43,
+        "y": 226,
+        "visible": true
+      },
+      {
+        "x": 43,
+        "y": 233.2,
+        "visible": true
+      },
+      {
+        "x": 43,
+        "y": 240.4,
+        "visible": true
+      },
+      {
+        "x": 65,
+        "y": 211.6,
+        "visible": true
+      },
+      {
+        "x": 65,
+        "y": 218.8,
+        "visible": true
+      },
+      {
+        "x": 65,
+        "y": 226,
+        "visible": true
+      },
+      {
+        "x": 65,
+        "y": 233.2,
+        "visible": true
+      },
+      {
+        "x": 65,
+        "y": 240.4,
+        "visible": true
+      },
+      {
+        "x": 87,
+        "y": 211.6,
+        "visible": true
+      },
+      {
+        "x": 87,
+        "y": 218.8,
+        "visible": true
+      },
+      {
+        "x": 87,
+        "y": 226,
+        "visible": true
+      },
+      {
+        "x": 87,
+        "y": 233.2,
+        "visible": true
+      },
+      {
+        "x": 87,
+        "y": 240.4,
+        "visible": true
+      },
+      {
+        "x": 109,
+        "y": 211.6,
+        "visible": true
+      },
+      {
+        "x": 109,
+        "y": 218.8,
+        "visible": true
+      },
+      {
+        "x": 109,
+        "y": 226,
+        "visible": true
+      },
+      {
+        "x": 109,
+        "y": 233.2,
+        "visible": true
+      },
+      {
+        "x": 109,
+        "y": 240.4,
+        "visible": true
+      },
+      {
+        "x": 131,
+        "y": 211.6,
+        "visible": true
+      },
+      {
+        "x": 131,
+        "y": 218.8,
+        "visible": true
+      },
+      {
+        "x": 131,
+        "y": 226,
+        "visible": true
+      },
+      {
+        "x": 131,
+        "y": 233.2,
+        "visible": true
+      },
+      {
+        "x": 131,
+        "y": 240.4,
+        "visible": true
+      }
+    ],
+    "visiblePoints": 25,
+    "tree": "- button \"outline sm\""
+  },
+  {
+    "html": "<button class=\"_button_1ghph_1 _outline_1ghph_27 _regular_1ghph_39\">outline default</button>",
+    "section": "Variant and size matrix",
+    "box": {
+      "x": 158,
+      "y": 208,
+      "width": 160,
+      "height": 40,
+      "top": 208,
+      "right": 318,
+      "bottom": 248,
+      "left": 158
+    },
+    "scrollY": 0,
+    "innerWidth": 1280,
+    "innerHeight": 913,
+    "dpr": 1,
+    "focusVisible": true,
+    "outline": "rgb(255, 233, 122) solid 2px",
+    "outlineOffset": "2px",
+    "outlineStyle": "solid",
+    "outlineWidth": "2px",
+    "boxShadow": "none",
+    "points": [
+      {
+        "x": 174,
+        "y": 212,
+        "visible": true
+      },
+      {
+        "x": 174,
+        "y": 220,
+        "visible": true
+      },
+      {
+        "x": 174,
+        "y": 228,
+        "visible": true
+      },
+      {
+        "x": 174,
+        "y": 236,
+        "visible": true
+      },
+      {
+        "x": 174,
+        "y": 244,
+        "visible": true
+      },
+      {
+        "x": 206,
+        "y": 212,
+        "visible": true
+      },
+      {
+        "x": 206,
+        "y": 220,
+        "visible": true
+      },
+      {
+        "x": 206,
+        "y": 228,
+        "visible": true
+      },
+      {
+        "x": 206,
+        "y": 236,
+        "visible": true
+      },
+      {
+        "x": 206,
+        "y": 244,
+        "visible": true
+      },
+      {
+        "x": 238,
+        "y": 212,
+        "visible": true
+      },
+      {
+        "x": 238,
+        "y": 220,
+        "visible": true
+      },
+      {
+        "x": 238,
+        "y": 228,
+        "visible": true
+      },
+      {
+        "x": 238,
+        "y": 236,
+        "visible": true
+      },
+      {
+        "x": 238,
+        "y": 244,
+        "visible": true
+      },
+      {
+        "x": 270,
+        "y": 212,
+        "visible": true
+      },
+      {
+        "x": 270,
+        "y": 220,
+        "visible": true
+      },
+      {
+        "x": 270,
+        "y": 228,
+        "visible": true
+      },
+      {
+        "x": 270,
+        "y": 236,
+        "visible": true
+      },
+      {
+        "x": 270,
+        "y": 244,
+        "visible": true
+      },
+      {
+        "x": 302,
+        "y": 212,
+        "visible": true
+      },
+      {
+        "x": 302,
+        "y": 220,
+        "visible": true
+      },
+      {
+        "x": 302,
+        "y": 228,
+        "visible": true
+      },
+      {
+        "x": 302,
+        "y": 236,
+        "visible": true
+      },
+      {
+        "x": 302,
+        "y": 244,
+        "visible": true
+      }
+    ],
+    "visiblePoints": 25,
+    "tree": "- button \"outline default\""
+  },
+  {
+    "html": "<button class=\"_button_1ghph_1 _outline_1ghph_27 _large_1ghph_41\">outline lg</button>",
+    "section": "Variant and size matrix",
+    "box": {
+      "x": 334,
+      "y": 208,
+      "width": 150,
+      "height": 44,
+      "top": 208,
+      "right": 484,
+      "bottom": 252,
+      "left": 334
+    },
+    "scrollY": 0,
+    "innerWidth": 1280,
+    "innerHeight": 913,
+    "dpr": 1,
+    "focusVisible": true,
+    "outline": "rgb(255, 233, 122) solid 2px",
+    "outlineOffset": "2px",
+    "outlineStyle": "solid",
+    "outlineWidth": "2px",
+    "boxShadow": "none",
+    "points": [
+      {
+        "x": 349,
+        "y": 212.4,
+        "visible": true
+      },
+      {
+        "x": 349,
+        "y": 221.2,
+        "visible": true
+      },
+      {
+        "x": 349,
+        "y": 230,
+        "visible": true
+      },
+      {
+        "x": 349,
+        "y": 238.8,
+        "visible": true
+      },
+      {
+        "x": 349,
+        "y": 247.6,
+        "visible": true
+      },
+      {
+        "x": 379,
+        "y": 212.4,
+        "visible": true
+      },
+      {
+        "x": 379,
+        "y": 221.2,
+        "visible": true
+      },
+      {
+        "x": 379,
+        "y": 230,
+        "visible": true
+      },
+      {
+        "x": 379,
+        "y": 238.8,
+        "visible": true
+      },
+      {
+        "x": 379,
+        "y": 247.6,
+        "visible": true
+      },
+      {
+        "x": 409,
+        "y": 212.4,
+        "visible": true
+      },
+      {
+        "x": 409,
+        "y": 221.2,
+        "visible": true
+      },
+      {
+        "x": 409,
+        "y": 230,
+        "visible": true
+      },
+      {
+        "x": 409,
+        "y": 238.8,
+        "visible": true
+      },
+      {
+        "x": 409,
+        "y": 247.6,
+        "visible": true
+      },
+      {
+        "x": 439,
+        "y": 212.4,
+        "visible": true
+      },
+      {
+        "x": 439,
+        "y": 221.2,
+        "visible": true
+      },
+      {
+        "x": 439,
+        "y": 230,
+        "visible": true
+      },
+      {
+        "x": 439,
+        "y": 238.8,
+        "visible": true
+      },
+      {
+        "x": 439,
+        "y": 247.6,
+        "visible": true
+      },
+      {
+        "x": 469,
+        "y": 212.4,
+        "visible": true
+      },
+      {
+        "x": 469,
+        "y": 221.2,
+        "visible": true
+      },
+      {
+        "x": 469,
+        "y": 230,
+        "visible": true
+      },
+      {
+        "x": 469,
+        "y": 238.8,
+        "visible": true
+      },
+      {
+        "x": 469,
+        "y": 247.6,
+        "visible": true
+      }
+    ],
+    "visiblePoints": 25,
+    "tree": "- button \"outline lg\""
+  },
+  {
+    "html": "<button class=\"_button_1ghph_1 _outline_1ghph_27 _icon_1ghph_42\" aria-label=\"outline icon action\"><svg aria-hidden=\"true\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\"><path d=\"M12 5v14M5 12h14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"></path></svg></button>",
+    "section": "Variant and size matrix",
+    "box": {
+      "x": 500,
+      "y": 208,
+      "width": 40,
+      "height": 40,
+      "top": 208,
+      "right": 540,
+      "bottom": 248,
+      "left": 500
+    },
+    "scrollY": 0,
+    "innerWidth": 1280,
+    "innerHeight": 913,
+    "dpr": 1,
+    "focusVisible": true,
+    "outline": "rgb(255, 233, 122) solid 2px",
+    "outlineOffset": "2px",
+    "outlineStyle": "solid",
+    "outlineWidth": "2px",
+    "boxShadow": "none",
+    "points": [
+      {
+        "x": 504,
+        "y": 212,
+        "visible": true
+      },
+      {
+        "x": 504,
+        "y": 220,
+        "visible": true
+      },
+      {
+        "x": 504,
+        "y": 228,
+        "visible": true
+      },
+      {
+        "x": 504,
+        "y": 236,
+        "visible": true
+      },
+      {
+        "x": 504,
+        "y": 244,
+        "visible": true
+      },
+      {
+        "x": 512,
+        "y": 212,
+        "visible": true
+      },
+      {
+        "x": 512,
+        "y": 220,
+        "visible": true
+      },
+      {
+        "x": 512,
+        "y": 228,
+        "visible": true
+      },
+      {
+        "x": 512,
+        "y": 236,
+        "visible": true
+      },
+      {
+        "x": 512,
+        "y": 244,
+        "visible": true
+      },
+      {
+        "x": 520,
+        "y": 212,
+        "visible": true
+      },
+      {
+        "x": 520,
+        "y": 220,
+        "visible": true
+      },
+      {
+        "x": 520,
+        "y": 228,
+        "visible": true
+      },
+      {
+        "x": 520,
+        "y": 236,
+        "visible": true
+      },
+      {
+        "x": 520,
+        "y": 244,
+        "visible": true
+      },
+      {
+        "x": 528,
+        "y": 212,
+        "visible": true
+      },
+      {
+        "x": 528,
+        "y": 220,
+        "visible": true
+      },
+      {
+        "x": 528,
+        "y": 228,
+        "visible": true
+      },
+      {
+        "x": 528,
+        "y": 236,
+        "visible": true
+      },
+      {
+        "x": 528,
+        "y": 244,
+        "visible": true
+      },
+      {
+        "x": 536,
+        "y": 212,
+        "visible": true
+      },
+      {
+        "x": 536,
+        "y": 220,
+        "visible": true
+      },
+      {
+        "x": 536,
+        "y": 228,
+        "visible": true
+      },
+      {
+        "x": 536,
+        "y": 236,
+        "visible": true
+      },
+      {
+        "x": 536,
+        "y": 244,
+        "visible": true
+      }
+    ],
+    "visiblePoints": 25,
+    "tree": "- button \"outline icon action\""
+  },
+  {
+    "html": "<button class=\"_button_1ghph_1 _ghost_1ghph_28 _small_1ghph_40\">ghost sm</button>",
+    "section": "Variant and size matrix",
+    "box": {
+      "x": 32,
+      "y": 272,
+      "width": 93.203125,
+      "height": 36,
+      "top": 272,
+      "right": 125.203125,
+      "bottom": 308,
+      "left": 32
+    },
+    "scrollY": 0,
+    "innerWidth": 1280,
+    "innerHeight": 913,
+    "dpr": 1,
+    "focusVisible": true,
+    "outline": "rgb(255, 233, 122) solid 2px",
+    "outlineOffset": "2px",
+    "outlineStyle": "solid",
+    "outlineWidth": "2px",
+    "boxShadow": "none",
+    "points": [
+      {
+        "x": 41.3203125,
+        "y": 275.6,
+        "visible": true
+      },
+      {
+        "x": 41.3203125,
+        "y": 282.8,
+        "visible": true
+      },
+      {
+        "x": 41.3203125,
+        "y": 290,
+        "visible": true
+      },
+      {
+        "x": 41.3203125,
+        "y": 297.2,
+        "visible": true
+      },
+      {
+        "x": 41.3203125,
+        "y": 304.4,
+        "visible": true
+      },
+      {
+        "x": 59.9609375,
+        "y": 275.6,
+        "visible": true
+      },
+      {
+        "x": 59.9609375,
+        "y": 282.8,
+        "visible": true
+      },
+      {
+        "x": 59.9609375,
+        "y": 290,
+        "visible": true
+      },
+      {
+        "x": 59.9609375,
+        "y": 297.2,
+        "visible": true
+      },
+      {
+        "x": 59.9609375,
+        "y": 304.4,
+        "visible": true
+      },
+      {
+        "x": 78.6015625,
+        "y": 275.6,
+        "visible": true
+      },
+      {
+        "x": 78.6015625,
+        "y": 282.8,
+        "visible": true
+      },
+      {
+        "x": 78.6015625,
+        "y": 290,
+        "visible": true
+      },
+      {
+        "x": 78.6015625,
+        "y": 297.2,
+        "visible": true
+      },
+      {
+        "x": 78.6015625,
+        "y": 304.4,
+        "visible": true
+      },
+      {
+        "x": 97.2421875,
+        "y": 275.6,
+        "visible": true
+      },
+      {
+        "x": 97.2421875,
+        "y": 282.8,
+        "visible": true
+      },
+      {
+        "x": 97.2421875,
+        "y": 290,
+        "visible": true
+      },
+      {
+        "x": 97.2421875,
+        "y": 297.2,
+        "visible": true
+      },
+      {
+        "x": 97.2421875,
+        "y": 304.4,
+        "visible": true
+      },
+      {
+        "x": 115.8828125,
+        "y": 275.6,
+        "visible": true
+      },
+      {
+        "x": 115.8828125,
+        "y": 282.8,
+        "visible": true
+      },
+      {
+        "x": 115.8828125,
+        "y": 290,
+        "visible": true
+      },
+      {
+        "x": 115.8828125,
+        "y": 297.2,
+        "visible": true
+      },
+      {
+        "x": 115.8828125,
+        "y": 304.4,
+        "visible": true
+      }
+    ],
+    "visiblePoints": 25,
+    "tree": "- button \"ghost sm\""
+  },
+  {
+    "html": "<button class=\"_button_1ghph_1 _ghost_1ghph_28 _regular_1ghph_39\">ghost default</button>",
+    "section": "Variant and size matrix",
+    "box": {
+      "x": 141.203125,
+      "y": 272,
+      "width": 143.203125,
+      "height": 40,
+      "top": 272,
+      "right": 284.40625,
+      "bottom": 312,
+      "left": 141.203125
+    },
+    "scrollY": 0,
+    "innerWidth": 1280,
+    "innerHeight": 913,
+    "dpr": 1,
+    "focusVisible": true,
+    "outline": "rgb(255, 233, 122) solid 2px",
+    "outlineOffset": "2px",
+    "outlineStyle": "solid",
+    "outlineWidth": "2px",
+    "boxShadow": "none",
+    "points": [
+      {
+        "x": 155.5234375,
+        "y": 276,
+        "visible": true
+      },
+      {
+        "x": 155.5234375,
+        "y": 284,
+        "visible": true
+      },
+      {
+        "x": 155.5234375,
+        "y": 292,
+        "visible": true
+      },
+      {
+        "x": 155.5234375,
+        "y": 300,
+        "visible": true
+      },
+      {
+        "x": 155.5234375,
+        "y": 308,
+        "visible": true
+      },
+      {
+        "x": 184.1640625,
+        "y": 276,
+        "visible": true
+      },
+      {
+        "x": 184.1640625,
+        "y": 284,
+        "visible": true
+      },
+      {
+        "x": 184.1640625,
+        "y": 292,
+        "visible": true
+      },
+      {
+        "x": 184.1640625,
+        "y": 300,
+        "visible": true
+      },
+      {
+        "x": 184.1640625,
+        "y": 308,
+        "visible": true
+      },
+      {
+        "x": 212.8046875,
+        "y": 276,
+        "visible": true
+      },
+      {
+        "x": 212.8046875,
+        "y": 284,
+        "visible": true
+      },
+      {
+        "x": 212.8046875,
+        "y": 292,
+        "visible": true
+      },
+      {
+        "x": 212.8046875,
+        "y": 300,
+        "visible": true
+      },
+      {
+        "x": 212.8046875,
+        "y": 308,
+        "visible": true
+      },
+      {
+        "x": 241.4453125,
+        "y": 276,
+        "visible": true
+      },
+      {
+        "x": 241.4453125,
+        "y": 284,
+        "visible": true
+      },
+      {
+        "x": 241.4453125,
+        "y": 292,
+        "visible": true
+      },
+      {
+        "x": 241.4453125,
+        "y": 300,
+        "visible": true
+      },
+      {
+        "x": 241.4453125,
+        "y": 308,
+        "visible": true
+      },
+      {
+        "x": 270.0859375,
+        "y": 276,
+        "visible": true
+      },
+      {
+        "x": 270.0859375,
+        "y": 284,
+        "visible": true
+      },
+      {
+        "x": 270.0859375,
+        "y": 292,
+        "visible": true
+      },
+      {
+        "x": 270.0859375,
+        "y": 300,
+        "visible": true
+      },
+      {
+        "x": 270.0859375,
+        "y": 308,
+        "visible": true
+      }
+    ],
+    "visiblePoints": 25,
+    "tree": "- button \"ghost default\""
+  },
+  {
+    "html": "<button class=\"_button_1ghph_1 _ghost_1ghph_28 _large_1ghph_41\">ghost lg</button>",
+    "section": "Variant and size matrix",
+    "box": {
+      "x": 300.40625,
+      "y": 272,
+      "width": 133.203125,
+      "height": 44,
+      "top": 272,
+      "right": 433.609375,
+      "bottom": 316,
+      "left": 300.40625
+    },
+    "scrollY": 0,
+    "innerWidth": 1280,
+    "innerHeight": 913,
+    "dpr": 1,
+    "focusVisible": true,
+    "outline": "rgb(255, 233, 122) solid 2px",
+    "outlineOffset": "2px",
+    "outlineStyle": "solid",
+    "outlineWidth": "2px",
+    "boxShadow": "none",
+    "points": [
+      {
+        "x": 313.7265625,
+        "y": 276.4,
+        "visible": true
+      },
+      {
+        "x": 313.7265625,
+        "y": 285.2,
+        "visible": true
+      },
+      {
+        "x": 313.7265625,
+        "y": 294,
+        "visible": true
+      },
+      {
+        "x": 313.7265625,
+        "y": 302.8,
+        "visible": true
+      },
+      {
+        "x": 313.7265625,
+        "y": 311.6,
+        "visible": true
+      },
+      {
+        "x": 340.3671875,
+        "y": 276.4,
+        "visible": true
+      },
+      {
+        "x": 340.3671875,
+        "y": 285.2,
+        "visible": true
+      },
+      {
+        "x": 340.3671875,
+        "y": 294,
+        "visible": true
+      },
+      {
+        "x": 340.3671875,
+        "y": 302.8,
+        "visible": true
+      },
+      {
+        "x": 340.3671875,
+        "y": 311.6,
+        "visible": true
+      },
+      {
+        "x": 367.0078125,
+        "y": 276.4,
+        "visible": true
+      },
+      {
+        "x": 367.0078125,
+        "y": 285.2,
+        "visible": true
+      },
+      {
+        "x": 367.0078125,
+        "y": 294,
+        "visible": true
+      },
+      {
+        "x": 367.0078125,
+        "y": 302.8,
+        "visible": true
+      },
+      {
+        "x": 367.0078125,
+        "y": 311.6,
+        "visible": true
+      },
+      {
+        "x": 393.6484375,
+        "y": 276.4,
+        "visible": true
+      },
+      {
+        "x": 393.6484375,
+        "y": 285.2,
+        "visible": true
+      },
+      {
+        "x": 393.6484375,
+        "y": 294,
+        "visible": true
+      },
+      {
+        "x": 393.6484375,
+        "y": 302.8,
+        "visible": true
+      },
+      {
+        "x": 393.6484375,
+        "y": 311.6,
+        "visible": true
+      },
+      {
+        "x": 420.2890625,
+        "y": 276.4,
+        "visible": true
+      },
+      {
+        "x": 420.2890625,
+        "y": 285.2,
+        "visible": true
+      },
+      {
+        "x": 420.2890625,
+        "y": 294,
+        "visible": true
+      },
+      {
+        "x": 420.2890625,
+        "y": 302.8,
+        "visible": true
+      },
+      {
+        "x": 420.2890625,
+        "y": 311.6,
+        "visible": true
+      }
+    ],
+    "visiblePoints": 25,
+    "tree": "- button \"ghost lg\""
+  },
+  {
+    "html": "<button class=\"_button_1ghph_1 _ghost_1ghph_28 _icon_1ghph_42\" aria-label=\"ghost icon action\"><svg aria-hidden=\"true\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\"><path d=\"M12 5v14M5 12h14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"></path></svg></button>",
+    "section": "Variant and size matrix",
+    "box": {
+      "x": 449.609375,
+      "y": 272,
+      "width": 40,
+      "height": 40,
+      "top": 272,
+      "right": 489.609375,
+      "bottom": 312,
+      "left": 449.609375
+    },
+    "scrollY": 0,
+    "innerWidth": 1280,
+    "innerHeight": 913,
+    "dpr": 1,
+    "focusVisible": true,
+    "outline": "rgb(255, 233, 122) solid 2px",
+    "outlineOffset": "2px",
+    "outlineStyle": "solid",
+    "outlineWidth": "2px",
+    "boxShadow": "none",
+    "points": [
+      {
+        "x": 453.609375,
+        "y": 276,
+        "visible": true
+      },
+      {
+        "x": 453.609375,
+        "y": 284,
+        "visible": true
+      },
+      {
+        "x": 453.609375,
+        "y": 292,
+        "visible": true
+      },
+      {
+        "x": 453.609375,
+        "y": 300,
+        "visible": true
+      },
+      {
+        "x": 453.609375,
+        "y": 308,
+        "visible": true
+      },
+      {
+        "x": 461.609375,
+        "y": 276,
+        "visible": true
+      },
+      {
+        "x": 461.609375,
+        "y": 284,
+        "visible": true
+      },
+      {
+        "x": 461.609375,
+        "y": 292,
+        "visible": true
+      },
+      {
+        "x": 461.609375,
+        "y": 300,
+        "visible": true
+      },
+      {
+        "x": 461.609375,
+        "y": 308,
+        "visible": true
+      },
+      {
+        "x": 469.609375,
+        "y": 276,
+        "visible": true
+      },
+      {
+        "x": 469.609375,
+        "y": 284,
+        "visible": true
+      },
+      {
+        "x": 469.609375,
+        "y": 292,
+        "visible": true
+      },
+      {
+        "x": 469.609375,
+        "y": 300,
+        "visible": true
+      },
+      {
+        "x": 469.609375,
+        "y": 308,
+        "visible": true
+      },
+      {
+        "x": 477.609375,
+        "y": 276,
+        "visible": true
+      },
+      {
+        "x": 477.609375,
+        "y": 284,
+        "visible": true
+      },
+      {
+        "x": 477.609375,
+        "y": 292,
+        "visible": true
+      },
+      {
+        "x": 477.609375,
+        "y": 300,
+        "visible": true
+      },
+      {
+        "x": 477.609375,
+        "y": 308,
+        "visible": true
+      },
+      {
+        "x": 485.609375,
+        "y": 276,
+        "visible": true
+      },
+      {
+        "x": 485.609375,
+        "y": 284,
+        "visible": true
+      },
+      {
+        "x": 485.609375,
+        "y": 292,
+        "visible": true
+      },
+      {
+        "x": 485.609375,
+        "y": 300,
+        "visible": true
+      },
+      {
+        "x": 485.609375,
+        "y": 308,
+        "visible": true
+      }
+    ],
+    "visiblePoints": 25,
+    "tree": "- button \"ghost icon action\""
+  },
+  {
+    "html": "<button class=\"_button_1ghph_1 _link_1ghph_28 _small_1ghph_40\">link sm</button>",
+    "section": "Variant and size matrix",
+    "box": {
+      "x": 32,
+      "y": 336,
+      "width": 84.8125,
+      "height": 36,
+      "top": 336,
+      "right": 116.8125,
+      "bottom": 372,
+      "left": 32
+    },
+    "scrollY": 0,
+    "innerWidth": 1280,
+    "innerHeight": 913,
+    "dpr": 1,
+    "focusVisible": true,
+    "outline": "rgb(255, 233, 122) solid 2px",
+    "outlineOffset": "2px",
+    "outlineStyle": "solid",
+    "outlineWidth": "2px",
+    "boxShadow": "none",
+    "points": [
+      {
+        "x": 40.48125,
+        "y": 339.6,
+        "visible": true
+      },
+      {
+        "x": 40.48125,
+        "y": 346.8,
+        "visible": true
+      },
+      {
+        "x": 40.48125,
+        "y": 354,
+        "visible": true
+      },
+      {
+        "x": 40.48125,
+        "y": 361.2,
+        "visible": true
+      },
+      {
+        "x": 40.48125,
+        "y": 368.4,
+        "visible": true
+      },
+      {
+        "x": 57.443749999999994,
+        "y": 339.6,
+        "visible": true
+      },
+      {
+        "x": 57.443749999999994,
+        "y": 346.8,
+        "visible": true
+      },
+      {
+        "x": 57.443749999999994,
+        "y": 354,
+        "visible": true
+      },
+      {
+        "x": 57.443749999999994,
+        "y": 361.2,
+        "visible": true
+      },
+      {
+        "x": 57.443749999999994,
+        "y": 368.4,
+        "visible": true
+      },
+      {
+        "x": 74.40625,
+        "y": 339.6,
+        "visible": true
+      },
+      {
+        "x": 74.40625,
+        "y": 346.8,
+        "visible": true
+      },
+      {
+        "x": 74.40625,
+        "y": 354,
+        "visible": true
+      },
+      {
+        "x": 74.40625,
+        "y": 361.2,
+        "visible": true
+      },
+      {
+        "x": 74.40625,
+        "y": 368.4,
+        "visible": true
+      },
+      {
+        "x": 91.36875,
+        "y": 339.6,
+        "visible": true
+      },
+      {
+        "x": 91.36875,
+        "y": 346.8,
+        "visible": true
+      },
+      {
+        "x": 91.36875,
+        "y": 354,
+        "visible": true
+      },
+      {
+        "x": 91.36875,
+        "y": 361.2,
+        "visible": true
+      },
+      {
+        "x": 91.36875,
+        "y": 368.4,
+        "visible": true
+      },
+      {
+        "x": 108.33125,
+        "y": 339.6,
+        "visible": true
+      },
+      {
+        "x": 108.33125,
+        "y": 346.8,
+        "visible": true
+      },
+      {
+        "x": 108.33125,
+        "y": 354,
+        "visible": true
+      },
+      {
+        "x": 108.33125,
+        "y": 361.2,
+        "visible": true
+      },
+      {
+        "x": 108.33125,
+        "y": 368.4,
+        "visible": true
+      }
+    ],
+    "visiblePoints": 25,
+    "tree": "- button \"link sm\""
+  },
+  {
+    "html": "<button class=\"_button_1ghph_1 _link_1ghph_28 _regular_1ghph_39\">link default</button>",
+    "section": "Variant and size matrix",
+    "box": {
+      "x": 132.8125,
+      "y": 336,
+      "width": 134.8125,
+      "height": 40,
+      "top": 336,
+      "right": 267.625,
+      "bottom": 376,
+      "left": 132.8125
+    },
+    "scrollY": 0,
+    "innerWidth": 1280,
+    "innerHeight": 913,
+    "dpr": 1,
+    "focusVisible": true,
+    "outline": "rgb(255, 233, 122) solid 2px",
+    "outlineOffset": "2px",
+    "outlineStyle": "solid",
+    "outlineWidth": "2px",
+    "boxShadow": "none",
+    "points": [
+      {
+        "x": 146.29375,
+        "y": 340,
+        "visible": true
+      },
+      {
+        "x": 146.29375,
+        "y": 348,
+        "visible": true
+      },
+      {
+        "x": 146.29375,
+        "y": 356,
+        "visible": true
+      },
+      {
+        "x": 146.29375,
+        "y": 364,
+        "visible": true
+      },
+      {
+        "x": 146.29375,
+        "y": 372,
+        "visible": true
+      },
+      {
+        "x": 173.25625,
+        "y": 340,
+        "visible": true
+      },
+      {
+        "x": 173.25625,
+        "y": 348,
+        "visible": true
+      },
+      {
+        "x": 173.25625,
+        "y": 356,
+        "visible": true
+      },
+      {
+        "x": 173.25625,
+        "y": 364,
+        "visible": true
+      },
+      {
+        "x": 173.25625,
+        "y": 372,
+        "visible": true
+      },
+      {
+        "x": 200.21875,
+        "y": 340,
+        "visible": true
+      },
+      {
+        "x": 200.21875,
+        "y": 348,
+        "visible": true
+      },
+      {
+        "x": 200.21875,
+        "y": 356,
+        "visible": true
+      },
+      {
+        "x": 200.21875,
+        "y": 364,
+        "visible": true
+      },
+      {
+        "x": 200.21875,
+        "y": 372,
+        "visible": true
+      },
+      {
+        "x": 227.18124999999998,
+        "y": 340,
+        "visible": true
+      },
+      {
+        "x": 227.18124999999998,
+        "y": 348,
+        "visible": true
+      },
+      {
+        "x": 227.18124999999998,
+        "y": 356,
+        "visible": true
+      },
+      {
+        "x": 227.18124999999998,
+        "y": 364,
+        "visible": true
+      },
+      {
+        "x": 227.18124999999998,
+        "y": 372,
+        "visible": true
+      },
+      {
+        "x": 254.14375,
+        "y": 340,
+        "visible": true
+      },
+      {
+        "x": 254.14375,
+        "y": 348,
+        "visible": true
+      },
+      {
+        "x": 254.14375,
+        "y": 356,
+        "visible": true
+      },
+      {
+        "x": 254.14375,
+        "y": 364,
+        "visible": true
+      },
+      {
+        "x": 254.14375,
+        "y": 372,
+        "visible": true
+      }
+    ],
+    "visiblePoints": 25,
+    "tree": "- button \"link default\""
+  },
+  {
+    "html": "<button class=\"_button_1ghph_1 _link_1ghph_28 _large_1ghph_41\">link lg</button>",
+    "section": "Variant and size matrix",
+    "box": {
+      "x": 283.625,
+      "y": 336,
+      "width": 124.8125,
+      "height": 44,
+      "top": 336,
+      "right": 408.4375,
+      "bottom": 380,
+      "left": 283.625
+    },
+    "scrollY": 0,
+    "innerWidth": 1280,
+    "innerHeight": 913,
+    "dpr": 1,
+    "focusVisible": true,
+    "outline": "rgb(255, 233, 122) solid 2px",
+    "outlineOffset": "2px",
+    "outlineStyle": "solid",
+    "outlineWidth": "2px",
+    "boxShadow": "none",
+    "points": [
+      {
+        "x": 296.10625,
+        "y": 340.4,
+        "visible": true
+      },
+      {
+        "x": 296.10625,
+        "y": 349.2,
+        "visible": true
+      },
+      {
+        "x": 296.10625,
+        "y": 358,
+        "visible": true
+      },
+      {
+        "x": 296.10625,
+        "y": 366.8,
+        "visible": true
+      },
+      {
+        "x": 296.10625,
+        "y": 375.6,
+        "visible": true
+      },
+      {
+        "x": 321.06875,
+        "y": 340.4,
+        "visible": true
+      },
+      {
+        "x": 321.06875,
+        "y": 349.2,
+        "visible": true
+      },
+      {
+        "x": 321.06875,
+        "y": 358,
+        "visible": true
+      },
+      {
+        "x": 321.06875,
+        "y": 366.8,
+        "visible": true
+      },
+      {
+        "x": 321.06875,
+        "y": 375.6,
+        "visible": true
+      },
+      {
+        "x": 346.03125,
+        "y": 340.4,
+        "visible": true
+      },
+      {
+        "x": 346.03125,
+        "y": 349.2,
+        "visible": true
+      },
+      {
+        "x": 346.03125,
+        "y": 358,
+        "visible": true
+      },
+      {
+        "x": 346.03125,
+        "y": 366.8,
+        "visible": true
+      },
+      {
+        "x": 346.03125,
+        "y": 375.6,
+        "visible": true
+      },
+      {
+        "x": 370.99375,
+        "y": 340.4,
+        "visible": true
+      },
+      {
+        "x": 370.99375,
+        "y": 349.2,
+        "visible": true
+      },
+      {
+        "x": 370.99375,
+        "y": 358,
+        "visible": true
+      },
+      {
+        "x": 370.99375,
+        "y": 366.8,
+        "visible": true
+      },
+      {
+        "x": 370.99375,
+        "y": 375.6,
+        "visible": true
+      },
+      {
+        "x": 395.95625,
+        "y": 340.4,
+        "visible": true
+      },
+      {
+        "x": 395.95625,
+        "y": 349.2,
+        "visible": true
+      },
+      {
+        "x": 395.95625,
+        "y": 358,
+        "visible": true
+      },
+      {
+        "x": 395.95625,
+        "y": 366.8,
+        "visible": true
+      },
+      {
+        "x": 395.95625,
+        "y": 375.6,
+        "visible": true
+      }
+    ],
+    "visiblePoints": 25,
+    "tree": "- button \"link lg\""
+  },
+  {
+    "html": "<button class=\"_button_1ghph_1 _link_1ghph_28 _icon_1ghph_42\" aria-label=\"link icon action\"><svg aria-hidden=\"true\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\"><path d=\"M12 5v14M5 12h14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"></path></svg></button>",
+    "section": "Variant and size matrix",
+    "box": {
+      "x": 424.4375,
+      "y": 336,
+      "width": 40,
+      "height": 40,
+      "top": 336,
+      "right": 464.4375,
+      "bottom": 376,
+      "left": 424.4375
+    },
+    "scrollY": 0,
+    "innerWidth": 1280,
+    "innerHeight": 913,
+    "dpr": 1,
+    "focusVisible": true,
+    "outline": "rgb(255, 233, 122) solid 2px",
+    "outlineOffset": "2px",
+    "outlineStyle": "solid",
+    "outlineWidth": "2px",
+    "boxShadow": "none",
+    "points": [
+      {
+        "x": 428.4375,
+        "y": 340,
+        "visible": true
+      },
+      {
+        "x": 428.4375,
+        "y": 348,
+        "visible": true
+      },
+      {
+        "x": 428.4375,
+        "y": 356,
+        "visible": true
+      },
+      {
+        "x": 428.4375,
+        "y": 364,
+        "visible": true
+      },
+      {
+        "x": 428.4375,
+        "y": 372,
+        "visible": true
+      },
+      {
+        "x": 436.4375,
+        "y": 340,
+        "visible": true
+      },
+      {
+        "x": 436.4375,
+        "y": 348,
+        "visible": true
+      },
+      {
+        "x": 436.4375,
+        "y": 356,
+        "visible": true
+      },
+      {
+        "x": 436.4375,
+        "y": 364,
+        "visible": true
+      },
+      {
+        "x": 436.4375,
+        "y": 372,
+        "visible": true
+      },
+      {
+        "x": 444.4375,
+        "y": 340,
+        "visible": true
+      },
+      {
+        "x": 444.4375,
+        "y": 348,
+        "visible": true
+      },
+      {
+        "x": 444.4375,
+        "y": 356,
+        "visible": true
+      },
+      {
+        "x": 444.4375,
+        "y": 364,
+        "visible": true
+      },
+      {
+        "x": 444.4375,
+        "y": 372,
+        "visible": true
+      },
+      {
+        "x": 452.4375,
+        "y": 340,
+        "visible": true
+      },
+      {
+        "x": 452.4375,
+        "y": 348,
+        "visible": true
+      },
+      {
+        "x": 452.4375,
+        "y": 356,
+        "visible": true
+      },
+      {
+        "x": 452.4375,
+        "y": 364,
+        "visible": true
+      },
+      {
+        "x": 452.4375,
+        "y": 372,
+        "visible": true
+      },
+      {
+        "x": 460.4375,
+        "y": 340,
+        "visible": true
+      },
+      {
+        "x": 460.4375,
+        "y": 348,
+        "visible": true
+      },
+      {
+        "x": 460.4375,
+        "y": 356,
+        "visible": true
+      },
+      {
+        "x": 460.4375,
+        "y": 364,
+        "visible": true
+      },
+      {
+        "x": 460.4375,
+        "y": 372,
+        "visible": true
+      }
+    ],
+    "visiblePoints": 25,
+    "tree": "- button \"link icon action\""
+  },
+  {
+    "html": "<button class=\"_button_1ghph_1 _destructive_1ghph_26 _small_1ghph_40\">destructive sm</button>",
+    "section": "Variant and size matrix",
+    "box": {
+      "x": 32,
+      "y": 400,
+      "width": 143.609375,
+      "height": 36,
+      "top": 400,
+      "right": 175.609375,
+      "bottom": 436,
+      "left": 32
+    },
+    "scrollY": 0,
+    "innerWidth": 1280,
+    "innerHeight": 913,
+    "dpr": 1,
+    "focusVisible": true,
+    "outline": "rgb(255, 233, 122) solid 2px",
+    "outlineOffset": "2px",
+    "outlineStyle": "solid",
+    "outlineWidth": "2px",
+    "boxShadow": "none",
+    "points": [
+      {
+        "x": 46.3609375,
+        "y": 403.6,
+        "visible": true
+      },
+      {
+        "x": 46.3609375,
+        "y": 410.8,
+        "visible": true
+      },
+      {
+        "x": 46.3609375,
+        "y": 418,
+        "visible": true
+      },
+      {
+        "x": 46.3609375,
+        "y": 425.2,
+        "visible": true
+      },
+      {
+        "x": 46.3609375,
+        "y": 432.4,
+        "visible": true
+      },
+      {
+        "x": 75.08281249999999,
+        "y": 403.6,
+        "visible": true
+      },
+      {
+        "x": 75.08281249999999,
+        "y": 410.8,
+        "visible": true
+      },
+      {
+        "x": 75.08281249999999,
+        "y": 418,
+        "visible": true
+      },
+      {
+        "x": 75.08281249999999,
+        "y": 425.2,
+        "visible": true
+      },
+      {
+        "x": 75.08281249999999,
+        "y": 432.4,
+        "visible": true
+      },
+      {
+        "x": 103.8046875,
+        "y": 403.6,
+        "visible": true
+      },
+      {
+        "x": 103.8046875,
+        "y": 410.8,
+        "visible": true
+      },
+      {
+        "x": 103.8046875,
+        "y": 418,
+        "visible": true
+      },
+      {
+        "x": 103.8046875,
+        "y": 425.2,
+        "visible": true
+      },
+      {
+        "x": 103.8046875,
+        "y": 432.4,
+        "visible": true
+      },
+      {
+        "x": 132.5265625,
+        "y": 403.6,
+        "visible": true
+      },
+      {
+        "x": 132.5265625,
+        "y": 410.8,
+        "visible": true
+      },
+      {
+        "x": 132.5265625,
+        "y": 418,
+        "visible": true
+      },
+      {
+        "x": 132.5265625,
+        "y": 425.2,
+        "visible": true
+      },
+      {
+        "x": 132.5265625,
+        "y": 432.4,
+        "visible": true
+      },
+      {
+        "x": 161.2484375,
+        "y": 403.6,
+        "visible": true
+      },
+      {
+        "x": 161.2484375,
+        "y": 410.8,
+        "visible": true
+      },
+      {
+        "x": 161.2484375,
+        "y": 418,
+        "visible": true
+      },
+      {
+        "x": 161.2484375,
+        "y": 425.2,
+        "visible": true
+      },
+      {
+        "x": 161.2484375,
+        "y": 432.4,
+        "visible": true
+      }
+    ],
+    "visiblePoints": 25,
+    "tree": "- button \"destructive sm\""
+  },
+  {
+    "html": "<button class=\"_button_1ghph_1 _destructive_1ghph_26 _regular_1ghph_39\">destructive default</button>",
+    "section": "Variant and size matrix",
+    "box": {
+      "x": 191.609375,
+      "y": 400,
+      "width": 193.609375,
+      "height": 40,
+      "top": 400,
+      "right": 385.21875,
+      "bottom": 440,
+      "left": 191.609375
+    },
+    "scrollY": 0,
+    "innerWidth": 1280,
+    "innerHeight": 913,
+    "dpr": 1,
+    "focusVisible": true,
+    "outline": "rgb(255, 233, 122) solid 2px",
+    "outlineOffset": "2px",
+    "outlineStyle": "solid",
+    "outlineWidth": "2px",
+    "boxShadow": "none",
+    "points": [
+      {
+        "x": 210.9703125,
+        "y": 404,
+        "visible": true
+      },
+      {
+        "x": 210.9703125,
+        "y": 412,
+        "visible": true
+      },
+      {
+        "x": 210.9703125,
+        "y": 420,
+        "visible": true
+      },
+      {
+        "x": 210.9703125,
+        "y": 428,
+        "visible": true
+      },
+      {
+        "x": 210.9703125,
+        "y": 436,
+        "visible": true
+      },
+      {
+        "x": 249.6921875,
+        "y": 404,
+        "visible": true
+      },
+      {
+        "x": 249.6921875,
+        "y": 412,
+        "visible": true
+      },
+      {
+        "x": 249.6921875,
+        "y": 420,
+        "visible": true
+      },
+      {
+        "x": 249.6921875,
+        "y": 428,
+        "visible": true
+      },
+      {
+        "x": 249.6921875,
+        "y": 436,
+        "visible": true
+      },
+      {
+        "x": 288.4140625,
+        "y": 404,
+        "visible": true
+      },
+      {
+        "x": 288.4140625,
+        "y": 412,
+        "visible": true
+      },
+      {
+        "x": 288.4140625,
+        "y": 420,
+        "visible": true
+      },
+      {
+        "x": 288.4140625,
+        "y": 428,
+        "visible": true
+      },
+      {
+        "x": 288.4140625,
+        "y": 436,
+        "visible": true
+      },
+      {
+        "x": 327.13593749999995,
+        "y": 404,
+        "visible": true
+      },
+      {
+        "x": 327.13593749999995,
+        "y": 412,
+        "visible": true
+      },
+      {
+        "x": 327.13593749999995,
+        "y": 420,
+        "visible": true
+      },
+      {
+        "x": 327.13593749999995,
+        "y": 428,
+        "visible": true
+      },
+      {
+        "x": 327.13593749999995,
+        "y": 436,
+        "visible": true
+      },
+      {
+        "x": 365.8578125,
+        "y": 404,
+        "visible": true
+      },
+      {
+        "x": 365.8578125,
+        "y": 412,
+        "visible": true
+      },
+      {
+        "x": 365.8578125,
+        "y": 420,
+        "visible": true
+      },
+      {
+        "x": 365.8578125,
+        "y": 428,
+        "visible": true
+      },
+      {
+        "x": 365.8578125,
+        "y": 436,
+        "visible": true
+      }
+    ],
+    "visiblePoints": 25,
+    "tree": "- button \"destructive default\""
+  },
+  {
+    "html": "<button class=\"_button_1ghph_1 _destructive_1ghph_26 _large_1ghph_41\">destructive lg</button>",
+    "section": "Variant and size matrix",
+    "box": {
+      "x": 401.21875,
+      "y": 400,
+      "width": 183.609375,
+      "height": 44,
+      "top": 400,
+      "right": 584.828125,
+      "bottom": 444,
+      "left": 401.21875
+    },
+    "scrollY": 0,
+    "innerWidth": 1280,
+    "innerHeight": 913,
+    "dpr": 1,
+    "focusVisible": true,
+    "outline": "rgb(255, 233, 122) solid 2px",
+    "outlineOffset": "2px",
+    "outlineStyle": "solid",
+    "outlineWidth": "2px",
+    "boxShadow": "none",
+    "points": [
+      {
+        "x": 419.5796875,
+        "y": 404.4,
+        "visible": true
+      },
+      {
+        "x": 419.5796875,
+        "y": 413.2,
+        "visible": true
+      },
+      {
+        "x": 419.5796875,
+        "y": 422,
+        "visible": true
+      },
+      {
+        "x": 419.5796875,
+        "y": 430.8,
+        "visible": true
+      },
+      {
+        "x": 419.5796875,
+        "y": 439.6,
+        "visible": true
+      },
+      {
+        "x": 456.3015625,
+        "y": 404.4,
+        "visible": true
+      },
+      {
+        "x": 456.3015625,
+        "y": 413.2,
+        "visible": true
+      },
+      {
+        "x": 456.3015625,
+        "y": 422,
+        "visible": true
+      },
+      {
+        "x": 456.3015625,
+        "y": 430.8,
+        "visible": true
+      },
+      {
+        "x": 456.3015625,
+        "y": 439.6,
+        "visible": true
+      },
+      {
+        "x": 493.0234375,
+        "y": 404.4,
+        "visible": true
+      },
+      {
+        "x": 493.0234375,
+        "y": 413.2,
+        "visible": true
+      },
+      {
+        "x": 493.0234375,
+        "y": 422,
+        "visible": true
+      },
+      {
+        "x": 493.0234375,
+        "y": 430.8,
+        "visible": true
+      },
+      {
+        "x": 493.0234375,
+        "y": 439.6,
+        "visible": true
+      },
+      {
+        "x": 529.7453125,
+        "y": 404.4,
+        "visible": true
+      },
+      {
+        "x": 529.7453125,
+        "y": 413.2,
+        "visible": true
+      },
+      {
+        "x": 529.7453125,
+        "y": 422,
+        "visible": true
+      },
+      {
+        "x": 529.7453125,
+        "y": 430.8,
+        "visible": true
+      },
+      {
+        "x": 529.7453125,
+        "y": 439.6,
+        "visible": true
+      },
+      {
+        "x": 566.4671875,
+        "y": 404.4,
+        "visible": true
+      },
+      {
+        "x": 566.4671875,
+        "y": 413.2,
+        "visible": true
+      },
+      {
+        "x": 566.4671875,
+        "y": 422,
+        "visible": true
+      },
+      {
+        "x": 566.4671875,
+        "y": 430.8,
+        "visible": true
+      },
+      {
+        "x": 566.4671875,
+        "y": 439.6,
+        "visible": true
+      }
+    ],
+    "visiblePoints": 25,
+    "tree": "- button \"destructive lg\""
+  },
+  {
+    "html": "<button class=\"_button_1ghph_1 _destructive_1ghph_26 _icon_1ghph_42\" aria-label=\"destructive icon action\"><svg aria-hidden=\"true\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\"><path d=\"M12 5v14M5 12h14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"></path></svg></button>",
+    "section": "Variant and size matrix",
+    "box": {
+      "x": 32,
+      "y": 460,
+      "width": 40,
+      "height": 40,
+      "top": 460,
+      "right": 72,
+      "bottom": 500,
+      "left": 32
+    },
+    "scrollY": 0,
+    "innerWidth": 1280,
+    "innerHeight": 913,
+    "dpr": 1,
+    "focusVisible": true,
+    "outline": "rgb(255, 233, 122) solid 2px",
+    "outlineOffset": "2px",
+    "outlineStyle": "solid",
+    "outlineWidth": "2px",
+    "boxShadow": "none",
+    "points": [
+      {
+        "x": 36,
+        "y": 464,
+        "visible": true
+      },
+      {
+        "x": 36,
+        "y": 472,
+        "visible": true
+      },
+      {
+        "x": 36,
+        "y": 480,
+        "visible": true
+      },
+      {
+        "x": 36,
+        "y": 488,
+        "visible": true
+      },
+      {
+        "x": 36,
+        "y": 496,
+        "visible": true
+      },
+      {
+        "x": 44,
+        "y": 464,
+        "visible": true
+      },
+      {
+        "x": 44,
+        "y": 472,
+        "visible": true
+      },
+      {
+        "x": 44,
+        "y": 480,
+        "visible": true
+      },
+      {
+        "x": 44,
+        "y": 488,
+        "visible": true
+      },
+      {
+        "x": 44,
+        "y": 496,
+        "visible": true
+      },
+      {
+        "x": 52,
+        "y": 464,
+        "visible": true
+      },
+      {
+        "x": 52,
+        "y": 472,
+        "visible": true
+      },
+      {
+        "x": 52,
+        "y": 480,
+        "visible": true
+      },
+      {
+        "x": 52,
+        "y": 488,
+        "visible": true
+      },
+      {
+        "x": 52,
+        "y": 496,
+        "visible": true
+      },
+      {
+        "x": 60,
+        "y": 464,
+        "visible": true
+      },
+      {
+        "x": 60,
+        "y": 472,
+        "visible": true
+      },
+      {
+        "x": 60,
+        "y": 480,
+        "visible": true
+      },
+      {
+        "x": 60,
+        "y": 488,
+        "visible": true
+      },
+      {
+        "x": 60,
+        "y": 496,
+        "visible": true
+      },
+      {
+        "x": 68,
+        "y": 464,
+        "visible": true
+      },
+      {
+        "x": 68,
+        "y": 472,
+        "visible": true
+      },
+      {
+        "x": 68,
+        "y": 480,
+        "visible": true
+      },
+      {
+        "x": 68,
+        "y": 488,
+        "visible": true
+      },
+      {
+        "x": 68,
+        "y": 496,
+        "visible": true
+      }
+    ],
+    "visiblePoints": 25,
+    "tree": "- button \"destructive icon action\""
+  },
+  {
+    "html": "<button class=\"_button_1ghph_1 _outline_1ghph_27 _large_1ghph_41 w-full\"><svg aria-hidden=\"true\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M12 5v14M5 12h14\"></path></svg>Publish changes</button>",
+    "section": "Copied text example",
+    "box": {
+      "x": 32,
+      "y": 520,
+      "width": 216,
+      "height": 44,
+      "top": 520,
+      "right": 248,
+      "bottom": 564,
+      "left": 32
+    },
+    "scrollY": 0,
+    "innerWidth": 1280,
+    "innerHeight": 913,
+    "dpr": 1,
+    "focusVisible": true,
+    "outline": "rgb(255, 233, 122) solid 2px",
+    "outlineOffset": "2px",
+    "outlineStyle": "solid",
+    "outlineWidth": "2px",
+    "boxShadow": "none",
+    "points": [
+      {
+        "x": 53.6,
+        "y": 524.4,
+        "visible": true
+      },
+      {
+        "x": 53.6,
+        "y": 533.2,
+        "visible": true
+      },
+      {
+        "x": 53.6,
+        "y": 542,
+        "visible": true
+      },
+      {
+        "x": 53.6,
+        "y": 550.8,
+        "visible": true
+      },
+      {
+        "x": 53.6,
+        "y": 559.6,
+        "visible": true
+      },
+      {
+        "x": 96.8,
+        "y": 524.4,
+        "visible": true
+      },
+      {
+        "x": 96.8,
+        "y": 533.2,
+        "visible": true
+      },
+      {
+        "x": 96.8,
+        "y": 542,
+        "visible": true
+      },
+      {
+        "x": 96.8,
+        "y": 550.8,
+        "visible": true
+      },
+      {
+        "x": 96.8,
+        "y": 559.6,
+        "visible": true
+      },
+      {
+        "x": 140,
+        "y": 524.4,
+        "visible": true
+      },
+      {
+        "x": 140,
+        "y": 533.2,
+        "visible": true
+      },
+      {
+        "x": 140,
+        "y": 542,
+        "visible": true
+      },
+      {
+        "x": 140,
+        "y": 550.8,
+        "visible": true
+      },
+      {
+        "x": 140,
+        "y": 559.6,
+        "visible": true
+      },
+      {
+        "x": 183.2,
+        "y": 524.4,
+        "visible": true
+      },
+      {
+        "x": 183.2,
+        "y": 533.2,
+        "visible": true
+      },
+      {
+        "x": 183.2,
+        "y": 542,
+        "visible": true
+      },
+      {
+        "x": 183.2,
+        "y": 550.8,
+        "visible": true
+      },
+      {
+        "x": 183.2,
+        "y": 559.6,
+        "visible": true
+      },
+      {
+        "x": 226.4,
+        "y": 524.4,
+        "visible": true
+      },
+      {
+        "x": 226.4,
+        "y": 533.2,
+        "visible": true
+      },
+      {
+        "x": 226.4,
+        "y": 542,
+        "visible": true
+      },
+      {
+        "x": 226.4,
+        "y": 550.8,
+        "visible": true
+      },
+      {
+        "x": 226.4,
+        "y": 559.6,
+        "visible": true
+      }
+    ],
+    "visiblePoints": 25,
+    "tree": "- button \"Publish changes\""
+  },
+  {
+    "html": "<button class=\"_button_1ghph_1 _default_1ghph_21 _regular_1ghph_39 _loading_1ghph_45\" aria-busy=\"true\" aria-disabled=\"true\">Save changes</button>",
+    "section": "Copied loading example",
+    "box": {
+      "x": 32,
+      "y": 604,
+      "width": 134.8125,
+      "height": 40,
+      "top": 604,
+      "right": 166.8125,
+      "bottom": 644,
+      "left": 32
+    },
+    "scrollY": 0,
+    "innerWidth": 1280,
+    "innerHeight": 913,
+    "dpr": 1,
+    "focusVisible": true,
+    "outline": "rgb(255, 233, 122) solid 2px",
+    "outlineOffset": "2px",
+    "outlineStyle": "solid",
+    "outlineWidth": "2px",
+    "boxShadow": "none",
+    "points": [
+      {
+        "x": 45.48125,
+        "y": 608,
+        "visible": true
+      },
+      {
+        "x": 45.48125,
+        "y": 616,
+        "visible": true
+      },
+      {
+        "x": 45.48125,
+        "y": 624,
+        "visible": true
+      },
+      {
+        "x": 45.48125,
+        "y": 632,
+        "visible": true
+      },
+      {
+        "x": 45.48125,
+        "y": 640,
+        "visible": true
+      },
+      {
+        "x": 72.44375,
+        "y": 608,
+        "visible": true
+      },
+      {
+        "x": 72.44375,
+        "y": 616,
+        "visible": true
+      },
+      {
+        "x": 72.44375,
+        "y": 624,
+        "visible": true
+      },
+      {
+        "x": 72.44375,
+        "y": 632,
+        "visible": true
+      },
+      {
+        "x": 72.44375,
+        "y": 640,
+        "visible": true
+      },
+      {
+        "x": 99.40625,
+        "y": 608,
+        "visible": true
+      },
+      {
+        "x": 99.40625,
+        "y": 616,
+        "visible": true
+      },
+      {
+        "x": 99.40625,
+        "y": 624,
+        "visible": true
+      },
+      {
+        "x": 99.40625,
+        "y": 632,
+        "visible": true
+      },
+      {
+        "x": 99.40625,
+        "y": 640,
+        "visible": true
+      },
+      {
+        "x": 126.36874999999999,
+        "y": 608,
+        "visible": true
+      },
+      {
+        "x": 126.36874999999999,
+        "y": 616,
+        "visible": true
+      },
+      {
+        "x": 126.36874999999999,
+        "y": 624,
+        "visible": true
+      },
+      {
+        "x": 126.36874999999999,
+        "y": 632,
+        "visible": true
+      },
+      {
+        "x": 126.36874999999999,
+        "y": 640,
+        "visible": true
+      },
+      {
+        "x": 153.33125,
+        "y": 608,
+        "visible": true
+      },
+      {
+        "x": 153.33125,
+        "y": 616,
+        "visible": true
+      },
+      {
+        "x": 153.33125,
+        "y": 624,
+        "visible": true
+      },
+      {
+        "x": 153.33125,
+        "y": 632,
+        "visible": true
+      },
+      {
+        "x": 153.33125,
+        "y": 640,
+        "visible": true
+      }
+    ],
+    "visiblePoints": 25,
+    "tree": "- button \"Save changes\" [disabled]"
+  },
+  {
+    "html": "<button class=\"_button_1ghph_1 _default_1ghph_21 _regular_1ghph_39\" type=\"button\">Save changes</button>",
+    "section": "Copied loading action",
+    "box": {
+      "x": 32,
+      "y": 644,
+      "width": 134.8125,
+      "height": 40,
+      "top": 644,
+      "right": 166.8125,
+      "bottom": 684,
+      "left": 32
+    },
+    "scrollY": 0,
+    "innerWidth": 1280,
+    "innerHeight": 913,
+    "dpr": 1,
+    "focusVisible": true,
+    "outline": "rgb(255, 233, 122) solid 2px",
+    "outlineOffset": "2px",
+    "outlineStyle": "solid",
+    "outlineWidth": "2px",
+    "boxShadow": "none",
+    "points": [
+      {
+        "x": 45.48125,
+        "y": 648,
+        "visible": true
+      },
+      {
+        "x": 45.48125,
+        "y": 656,
+        "visible": true
+      },
+      {
+        "x": 45.48125,
+        "y": 664,
+        "visible": true
+      },
+      {
+        "x": 45.48125,
+        "y": 672,
+        "visible": true
+      },
+      {
+        "x": 45.48125,
+        "y": 680,
+        "visible": true
+      },
+      {
+        "x": 72.44375,
+        "y": 648,
+        "visible": true
+      },
+      {
+        "x": 72.44375,
+        "y": 656,
+        "visible": true
+      },
+      {
+        "x": 72.44375,
+        "y": 664,
+        "visible": true
+      },
+      {
+        "x": 72.44375,
+        "y": 672,
+        "visible": true
+      },
+      {
+        "x": 72.44375,
+        "y": 680,
+        "visible": true
+      },
+      {
+        "x": 99.40625,
+        "y": 648,
+        "visible": true
+      },
+      {
+        "x": 99.40625,
+        "y": 656,
+        "visible": true
+      },
+      {
+        "x": 99.40625,
+        "y": 664,
+        "visible": true
+      },
+      {
+        "x": 99.40625,
+        "y": 672,
+        "visible": true
+      },
+      {
+        "x": 99.40625,
+        "y": 680,
+        "visible": true
+      },
+      {
+        "x": 126.36874999999999,
+        "y": 648,
+        "visible": true
+      },
+      {
+        "x": 126.36874999999999,
+        "y": 656,
+        "visible": true
+      },
+      {
+        "x": 126.36874999999999,
+        "y": 664,
+        "visible": true
+      },
+      {
+        "x": 126.36874999999999,
+        "y": 672,
+        "visible": true
+      },
+      {
+        "x": 126.36874999999999,
+        "y": 680,
+        "visible": true
+      },
+      {
+        "x": 153.33125,
+        "y": 648,
+        "visible": true
+      },
+      {
+        "x": 153.33125,
+        "y": 656,
+        "visible": true
+      },
+      {
+        "x": 153.33125,
+        "y": 664,
+        "visible": true
+      },
+      {
+        "x": 153.33125,
+        "y": 672,
+        "visible": true
+      },
+      {
+        "x": 153.33125,
+        "y": 680,
+        "visible": true
+      }
+    ],
+    "visiblePoints": 25,
+    "tree": "- button \"Save changes\""
+  },
+  {
+    "html": "<button class=\"_button_1ghph_1 _default_1ghph_21 _regular_1ghph_39\" aria-label=\"Add item\"><svg aria-hidden=\"true\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M12 5v14M5 12h14\"></path></svg></button>",
+    "section": "Copied fallback examples",
+    "box": {
+      "x": 32,
+      "y": 737,
+      "width": 50,
+      "height": 40,
+      "top": 737,
+      "right": 82,
+      "bottom": 777,
+      "left": 32
+    },
+    "scrollY": 0,
+    "innerWidth": 1280,
+    "innerHeight": 913,
+    "dpr": 1,
+    "focusVisible": true,
+    "outline": "rgb(255, 233, 122) solid 2px",
+    "outlineOffset": "2px",
+    "outlineStyle": "solid",
+    "outlineWidth": "2px",
+    "boxShadow": "none",
+    "points": [
+      {
+        "x": 37,
+        "y": 741,
+        "visible": true
+      },
+      {
+        "x": 37,
+        "y": 749,
+        "visible": true
+      },
+      {
+        "x": 37,
+        "y": 757,
+        "visible": true
+      },
+      {
+        "x": 37,
+        "y": 765,
+        "visible": true
+      },
+      {
+        "x": 37,
+        "y": 773,
+        "visible": true
+      },
+      {
+        "x": 47,
+        "y": 741,
+        "visible": true
+      },
+      {
+        "x": 47,
+        "y": 749,
+        "visible": true
+      },
+      {
+        "x": 47,
+        "y": 757,
+        "visible": true
+      },
+      {
+        "x": 47,
+        "y": 765,
+        "visible": true
+      },
+      {
+        "x": 47,
+        "y": 773,
+        "visible": true
+      },
+      {
+        "x": 57,
+        "y": 741,
+        "visible": true
+      },
+      {
+        "x": 57,
+        "y": 749,
+        "visible": true
+      },
+      {
+        "x": 57,
+        "y": 757,
+        "visible": true
+      },
+      {
+        "x": 57,
+        "y": 765,
+        "visible": true
+      },
+      {
+        "x": 57,
+        "y": 773,
+        "visible": true
+      },
+      {
+        "x": 67,
+        "y": 741,
+        "visible": true
+      },
+      {
+        "x": 67,
+        "y": 749,
+        "visible": true
+      },
+      {
+        "x": 67,
+        "y": 757,
+        "visible": true
+      },
+      {
+        "x": 67,
+        "y": 765,
+        "visible": true
+      },
+      {
+        "x": 67,
+        "y": 773,
+        "visible": true
+      },
+      {
+        "x": 77,
+        "y": 741,
+        "visible": true
+      },
+      {
+        "x": 77,
+        "y": 749,
+        "visible": true
+      },
+      {
+        "x": 77,
+        "y": 757,
+        "visible": true
+      },
+      {
+        "x": 77,
+        "y": 765,
+        "visible": true
+      },
+      {
+        "x": 77,
+        "y": 773,
+        "visible": true
+      }
+    ],
+    "visiblePoints": 25,
+    "tree": "- button \"Add item\""
+  },
+  {
+    "html": "<button class=\"_button_1ghph_1 _default_1ghph_21 _regular_1ghph_39\" aria-label=\"Add item\"><svg aria-hidden=\"true\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M12 5v14M5 12h14\"></path></svg>   </button>",
+    "section": "Copied fallback examples",
+    "box": {
+      "x": 82,
+      "y": 737,
+      "width": 50,
+      "height": 40,
+      "top": 737,
+      "right": 132,
+      "bottom": 777,
+      "left": 82
+    },
+    "scrollY": 0,
+    "innerWidth": 1280,
+    "innerHeight": 913,
+    "dpr": 1,
+    "focusVisible": true,
+    "outline": "rgb(255, 233, 122) solid 2px",
+    "outlineOffset": "2px",
+    "outlineStyle": "solid",
+    "outlineWidth": "2px",
+    "boxShadow": "none",
+    "points": [
+      {
+        "x": 87,
+        "y": 741,
+        "visible": true
+      },
+      {
+        "x": 87,
+        "y": 749,
+        "visible": true
+      },
+      {
+        "x": 87,
+        "y": 757,
+        "visible": true
+      },
+      {
+        "x": 87,
+        "y": 765,
+        "visible": true
+      },
+      {
+        "x": 87,
+        "y": 773,
+        "visible": true
+      },
+      {
+        "x": 97,
+        "y": 741,
+        "visible": true
+      },
+      {
+        "x": 97,
+        "y": 749,
+        "visible": true
+      },
+      {
+        "x": 97,
+        "y": 757,
+        "visible": true
+      },
+      {
+        "x": 97,
+        "y": 765,
+        "visible": true
+      },
+      {
+        "x": 97,
+        "y": 773,
+        "visible": true
+      },
+      {
+        "x": 107,
+        "y": 741,
+        "visible": true
+      },
+      {
+        "x": 107,
+        "y": 749,
+        "visible": true
+      },
+      {
+        "x": 107,
+        "y": 757,
+        "visible": true
+      },
+      {
+        "x": 107,
+        "y": 765,
+        "visible": true
+      },
+      {
+        "x": 107,
+        "y": 773,
+        "visible": true
+      },
+      {
+        "x": 117,
+        "y": 741,
+        "visible": true
+      },
+      {
+        "x": 117,
+        "y": 749,
+        "visible": true
+      },
+      {
+        "x": 117,
+        "y": 757,
+        "visible": true
+      },
+      {
+        "x": 117,
+        "y": 765,
+        "visible": true
+      },
+      {
+        "x": 117,
+        "y": 773,
+        "visible": true
+      },
+      {
+        "x": 127,
+        "y": 741,
+        "visible": true
+      },
+      {
+        "x": 127,
+        "y": 749,
+        "visible": true
+      },
+      {
+        "x": 127,
+        "y": 757,
+        "visible": true
+      },
+      {
+        "x": 127,
+        "y": 765,
+        "visible": true
+      },
+      {
+        "x": 127,
+        "y": 773,
+        "visible": true
+      }
+    ],
+    "visiblePoints": 25,
+    "tree": "- button \"Add item\""
+  },
+  {
+    "html": "<button class=\"_button_1ghph_1 _default_1ghph_21 _regular_1ghph_39\" aria-label=\"Add item\"><svg aria-hidden=\"true\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M12 5v14M5 12h14\"></path></svg></button>",
+    "section": "Copied fallback examples",
+    "box": {
+      "x": 132,
+      "y": 737,
+      "width": 50,
+      "height": 40,
+      "top": 737,
+      "right": 182,
+      "bottom": 777,
+      "left": 132
+    },
+    "scrollY": 0,
+    "innerWidth": 1280,
+    "innerHeight": 913,
+    "dpr": 1,
+    "focusVisible": true,
+    "outline": "rgb(255, 233, 122) solid 2px",
+    "outlineOffset": "2px",
+    "outlineStyle": "solid",
+    "outlineWidth": "2px",
+    "boxShadow": "none",
+    "points": [
+      {
+        "x": 137,
+        "y": 741,
+        "visible": true
+      },
+      {
+        "x": 137,
+        "y": 749,
+        "visible": true
+      },
+      {
+        "x": 137,
+        "y": 757,
+        "visible": true
+      },
+      {
+        "x": 137,
+        "y": 765,
+        "visible": true
+      },
+      {
+        "x": 137,
+        "y": 773,
+        "visible": true
+      },
+      {
+        "x": 147,
+        "y": 741,
+        "visible": true
+      },
+      {
+        "x": 147,
+        "y": 749,
+        "visible": true
+      },
+      {
+        "x": 147,
+        "y": 757,
+        "visible": true
+      },
+      {
+        "x": 147,
+        "y": 765,
+        "visible": true
+      },
+      {
+        "x": 147,
+        "y": 773,
+        "visible": true
+      },
+      {
+        "x": 157,
+        "y": 741,
+        "visible": true
+      },
+      {
+        "x": 157,
+        "y": 749,
+        "visible": true
+      },
+      {
+        "x": 157,
+        "y": 757,
+        "visible": true
+      },
+      {
+        "x": 157,
+        "y": 765,
+        "visible": true
+      },
+      {
+        "x": 157,
+        "y": 773,
+        "visible": true
+      },
+      {
+        "x": 167,
+        "y": 741,
+        "visible": true
+      },
+      {
+        "x": 167,
+        "y": 749,
+        "visible": true
+      },
+      {
+        "x": 167,
+        "y": 757,
+        "visible": true
+      },
+      {
+        "x": 167,
+        "y": 765,
+        "visible": true
+      },
+      {
+        "x": 167,
+        "y": 773,
+        "visible": true
+      },
+      {
+        "x": 177,
+        "y": 741,
+        "visible": true
+      },
+      {
+        "x": 177,
+        "y": 749,
+        "visible": true
+      },
+      {
+        "x": 177,
+        "y": 757,
+        "visible": true
+      },
+      {
+        "x": 177,
+        "y": 765,
+        "visible": true
+      },
+      {
+        "x": 177,
+        "y": 773,
+        "visible": true
+      }
+    ],
+    "visiblePoints": 25,
+    "tree": "- button \"Add item\""
+  },
+  {
+    "html": "<button class=\"_button_1ghph_1 _default_1ghph_21 _regular_1ghph_39\" aria-label=\"Add item\">   <svg aria-hidden=\"true\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M12 5v14M5 12h14\"></path></svg></button>",
+    "section": "Copied fallback examples",
+    "box": {
+      "x": 182,
+      "y": 737,
+      "width": 50,
+      "height": 40,
+      "top": 737,
+      "right": 232,
+      "bottom": 777,
+      "left": 182
+    },
+    "scrollY": 0,
+    "innerWidth": 1280,
+    "innerHeight": 913,
+    "dpr": 1,
+    "focusVisible": true,
+    "outline": "rgb(255, 233, 122) solid 2px",
+    "outlineOffset": "2px",
+    "outlineStyle": "solid",
+    "outlineWidth": "2px",
+    "boxShadow": "none",
+    "points": [
+      {
+        "x": 187,
+        "y": 741,
+        "visible": true
+      },
+      {
+        "x": 187,
+        "y": 749,
+        "visible": true
+      },
+      {
+        "x": 187,
+        "y": 757,
+        "visible": true
+      },
+      {
+        "x": 187,
+        "y": 765,
+        "visible": true
+      },
+      {
+        "x": 187,
+        "y": 773,
+        "visible": true
+      },
+      {
+        "x": 197,
+        "y": 741,
+        "visible": true
+      },
+      {
+        "x": 197,
+        "y": 749,
+        "visible": true
+      },
+      {
+        "x": 197,
+        "y": 757,
+        "visible": true
+      },
+      {
+        "x": 197,
+        "y": 765,
+        "visible": true
+      },
+      {
+        "x": 197,
+        "y": 773,
+        "visible": true
+      },
+      {
+        "x": 207,
+        "y": 741,
+        "visible": true
+      },
+      {
+        "x": 207,
+        "y": 749,
+        "visible": true
+      },
+      {
+        "x": 207,
+        "y": 757,
+        "visible": true
+      },
+      {
+        "x": 207,
+        "y": 765,
+        "visible": true
+      },
+      {
+        "x": 207,
+        "y": 773,
+        "visible": true
+      },
+      {
+        "x": 217,
+        "y": 741,
+        "visible": true
+      },
+      {
+        "x": 217,
+        "y": 749,
+        "visible": true
+      },
+      {
+        "x": 217,
+        "y": 757,
+        "visible": true
+      },
+      {
+        "x": 217,
+        "y": 765,
+        "visible": true
+      },
+      {
+        "x": 217,
+        "y": 773,
+        "visible": true
+      },
+      {
+        "x": 227,
+        "y": 741,
+        "visible": true
+      },
+      {
+        "x": 227,
+        "y": 749,
+        "visible": true
+      },
+      {
+        "x": 227,
+        "y": 757,
+        "visible": true
+      },
+      {
+        "x": 227,
+        "y": 765,
+        "visible": true
+      },
+      {
+        "x": 227,
+        "y": 773,
+        "visible": true
+      }
+    ],
+    "visiblePoints": 25,
+    "tree": "- button \"Add item\""
+  },
+  {
+    "html": "<button class=\"_button_1ghph_1 _default_1ghph_21 _regular_1ghph_39\" aria-label=\"Add item\"></button>",
+    "section": "Copied fallback examples",
+    "box": {
+      "x": 232,
+      "y": 734,
+      "width": 34,
+      "height": 40,
+      "top": 734,
+      "right": 266,
+      "bottom": 774,
+      "left": 232
+    },
+    "scrollY": 0,
+    "innerWidth": 1280,
+    "innerHeight": 913,
+    "dpr": 1,
+    "focusVisible": true,
+    "outline": "rgb(255, 233, 122) solid 2px",
+    "outlineOffset": "2px",
+    "outlineStyle": "solid",
+    "outlineWidth": "2px",
+    "boxShadow": "none",
+    "points": [
+      {
+        "x": 235.4,
+        "y": 738,
+        "visible": true
+      },
+      {
+        "x": 235.4,
+        "y": 746,
+        "visible": true
+      },
+      {
+        "x": 235.4,
+        "y": 754,
+        "visible": true
+      },
+      {
+        "x": 235.4,
+        "y": 762,
+        "visible": true
+      },
+      {
+        "x": 235.4,
+        "y": 770,
+        "visible": true
+      },
+      {
+        "x": 242.2,
+        "y": 738,
+        "visible": true
+      },
+      {
+        "x": 242.2,
+        "y": 746,
+        "visible": true
+      },
+      {
+        "x": 242.2,
+        "y": 754,
+        "visible": true
+      },
+      {
+        "x": 242.2,
+        "y": 762,
+        "visible": true
+      },
+      {
+        "x": 242.2,
+        "y": 770,
+        "visible": true
+      },
+      {
+        "x": 249,
+        "y": 738,
+        "visible": true
+      },
+      {
+        "x": 249,
+        "y": 746,
+        "visible": true
+      },
+      {
+        "x": 249,
+        "y": 754,
+        "visible": true
+      },
+      {
+        "x": 249,
+        "y": 762,
+        "visible": true
+      },
+      {
+        "x": 249,
+        "y": 770,
+        "visible": true
+      },
+      {
+        "x": 255.8,
+        "y": 738,
+        "visible": true
+      },
+      {
+        "x": 255.8,
+        "y": 746,
+        "visible": true
+      },
+      {
+        "x": 255.8,
+        "y": 754,
+        "visible": true
+      },
+      {
+        "x": 255.8,
+        "y": 762,
+        "visible": true
+      },
+      {
+        "x": 255.8,
+        "y": 770,
+        "visible": true
+      },
+      {
+        "x": 262.6,
+        "y": 738,
+        "visible": true
+      },
+      {
+        "x": 262.6,
+        "y": 746,
+        "visible": true
+      },
+      {
+        "x": 262.6,
+        "y": 754,
+        "visible": true
+      },
+      {
+        "x": 262.6,
+        "y": 762,
+        "visible": true
+      },
+      {
+        "x": 262.6,
+        "y": 770,
+        "visible": true
+      }
+    ],
+    "visiblePoints": 25,
+    "tree": "- button \"Add item\""
+  },
+  {
+    "html": "<button class=\"_button_1ghph_1 _default_1ghph_21 _regular_1ghph_39\" aria-label=\"Add item\">   </button>",
+    "section": "Copied fallback examples",
+    "box": {
+      "x": 266,
+      "y": 734,
+      "width": 34,
+      "height": 40,
+      "top": 734,
+      "right": 300,
+      "bottom": 774,
+      "left": 266
+    },
+    "scrollY": 0,
+    "innerWidth": 1280,
+    "innerHeight": 913,
+    "dpr": 1,
+    "focusVisible": true,
+    "outline": "rgb(255, 233, 122) solid 2px",
+    "outlineOffset": "2px",
+    "outlineStyle": "solid",
+    "outlineWidth": "2px",
+    "boxShadow": "none",
+    "points": [
+      {
+        "x": 269.4,
+        "y": 738,
+        "visible": true
+      },
+      {
+        "x": 269.4,
+        "y": 746,
+        "visible": true
+      },
+      {
+        "x": 269.4,
+        "y": 754,
+        "visible": true
+      },
+      {
+        "x": 269.4,
+        "y": 762,
+        "visible": true
+      },
+      {
+        "x": 269.4,
+        "y": 770,
+        "visible": true
+      },
+      {
+        "x": 276.2,
+        "y": 738,
+        "visible": true
+      },
+      {
+        "x": 276.2,
+        "y": 746,
+        "visible": true
+      },
+      {
+        "x": 276.2,
+        "y": 754,
+        "visible": true
+      },
+      {
+        "x": 276.2,
+        "y": 762,
+        "visible": true
+      },
+      {
+        "x": 276.2,
+        "y": 770,
+        "visible": true
+      },
+      {
+        "x": 283,
+        "y": 738,
+        "visible": true
+      },
+      {
+        "x": 283,
+        "y": 746,
+        "visible": true
+      },
+      {
+        "x": 283,
+        "y": 754,
+        "visible": true
+      },
+      {
+        "x": 283,
+        "y": 762,
+        "visible": true
+      },
+      {
+        "x": 283,
+        "y": 770,
+        "visible": true
+      },
+      {
+        "x": 289.8,
+        "y": 738,
+        "visible": true
+      },
+      {
+        "x": 289.8,
+        "y": 746,
+        "visible": true
+      },
+      {
+        "x": 289.8,
+        "y": 754,
+        "visible": true
+      },
+      {
+        "x": 289.8,
+        "y": 762,
+        "visible": true
+      },
+      {
+        "x": 289.8,
+        "y": 770,
+        "visible": true
+      },
+      {
+        "x": 296.6,
+        "y": 738,
+        "visible": true
+      },
+      {
+        "x": 296.6,
+        "y": 746,
+        "visible": true
+      },
+      {
+        "x": 296.6,
+        "y": 754,
+        "visible": true
+      },
+      {
+        "x": 296.6,
+        "y": 762,
+        "visible": true
+      },
+      {
+        "x": 296.6,
+        "y": 770,
+        "visible": true
+      }
+    ],
+    "visiblePoints": 25,
+    "tree": "- button \"Add item\""
+  },
+  {
+    "html": "<input type=\"checkbox\">",
+    "section": "Native loading contract",
+    "box": {
+      "x": 36,
+      "y": 789,
+      "width": 13,
+      "height": 13,
+      "top": 789,
+      "right": 49,
+      "bottom": 802,
+      "left": 36
+    },
+    "scrollY": 0,
+    "innerWidth": 1280,
+    "innerHeight": 913,
+    "dpr": 1,
+    "focusVisible": true,
+    "outline": "rgb(0, 95, 204) auto 1px",
+    "outlineOffset": "2px",
+    "outlineStyle": "auto",
+    "outlineWidth": "1px",
+    "boxShadow": "none",
+    "points": [
+      {
+        "x": 37.3,
+        "y": 790.3,
+        "visible": true
+      },
+      {
+        "x": 37.3,
+        "y": 792.9,
+        "visible": true
+      },
+      {
+        "x": 37.3,
+        "y": 795.5,
+        "visible": true
+      },
+      {
+        "x": 37.3,
+        "y": 798.1,
+        "visible": true
+      },
+      {
+        "x": 37.3,
+        "y": 800.7,
+        "visible": true
+      },
+      {
+        "x": 39.9,
+        "y": 790.3,
+        "visible": true
+      },
+      {
+        "x": 39.9,
+        "y": 792.9,
+        "visible": true
+      },
+      {
+        "x": 39.9,
+        "y": 795.5,
+        "visible": true
+      },
+      {
+        "x": 39.9,
+        "y": 798.1,
+        "visible": true
+      },
+      {
+        "x": 39.9,
+        "y": 800.7,
+        "visible": true
+      },
+      {
+        "x": 42.5,
+        "y": 790.3,
+        "visible": true
+      },
+      {
+        "x": 42.5,
+        "y": 792.9,
+        "visible": true
+      },
+      {
+        "x": 42.5,
+        "y": 795.5,
+        "visible": true
+      },
+      {
+        "x": 42.5,
+        "y": 798.1,
+        "visible": true
+      },
+      {
+        "x": 42.5,
+        "y": 800.7,
+        "visible": true
+      },
+      {
+        "x": 45.1,
+        "y": 790.3,
+        "visible": true
+      },
+      {
+        "x": 45.1,
+        "y": 792.9,
+        "visible": true
+      },
+      {
+        "x": 45.1,
+        "y": 795.5,
+        "visible": true
+      },
+      {
+        "x": 45.1,
+        "y": 798.1,
+        "visible": true
+      },
+      {
+        "x": 45.1,
+        "y": 800.7,
+        "visible": true
+      },
+      {
+        "x": 47.7,
+        "y": 790.3,
+        "visible": true
+      },
+      {
+        "x": 47.7,
+        "y": 792.9,
+        "visible": true
+      },
+      {
+        "x": 47.7,
+        "y": 795.5,
+        "visible": true
+      },
+      {
+        "x": 47.7,
+        "y": 798.1,
+        "visible": true
+      },
+      {
+        "x": 47.7,
+        "y": 800.7,
+        "visible": true
+      }
+    ],
+    "visiblePoints": 25,
+    "tree": "- checkbox \"Busy\""
+  },
+  {
+    "html": "<input type=\"checkbox\">",
+    "section": "Native loading contract",
+    "box": {
+      "x": 88.90625,
+      "y": 789,
+      "width": 13,
+      "height": 13,
+      "top": 789,
+      "right": 101.90625,
+      "bottom": 802,
+      "left": 88.90625
+    },
+    "scrollY": 0,
+    "innerWidth": 1280,
+    "innerHeight": 913,
+    "dpr": 1,
+    "focusVisible": true,
+    "outline": "rgb(0, 95, 204) auto 1px",
+    "outlineOffset": "2px",
+    "outlineStyle": "auto",
+    "outlineWidth": "1px",
+    "boxShadow": "none",
+    "points": [
+      {
+        "x": 90.20625,
+        "y": 790.3,
+        "visible": true
+      },
+      {
+        "x": 90.20625,
+        "y": 792.9,
+        "visible": true
+      },
+      {
+        "x": 90.20625,
+        "y": 795.5,
+        "visible": true
+      },
+      {
+        "x": 90.20625,
+        "y": 798.1,
+        "visible": true
+      },
+      {
+        "x": 90.20625,
+        "y": 800.7,
+        "visible": true
+      },
+      {
+        "x": 92.80625,
+        "y": 790.3,
+        "visible": true
+      },
+      {
+        "x": 92.80625,
+        "y": 792.9,
+        "visible": true
+      },
+      {
+        "x": 92.80625,
+        "y": 795.5,
+        "visible": true
+      },
+      {
+        "x": 92.80625,
+        "y": 798.1,
+        "visible": true
+      },
+      {
+        "x": 92.80625,
+        "y": 800.7,
+        "visible": true
+      },
+      {
+        "x": 95.40625,
+        "y": 790.3,
+        "visible": true
+      },
+      {
+        "x": 95.40625,
+        "y": 792.9,
+        "visible": true
+      },
+      {
+        "x": 95.40625,
+        "y": 795.5,
+        "visible": true
+      },
+      {
+        "x": 95.40625,
+        "y": 798.1,
+        "visible": true
+      },
+      {
+        "x": 95.40625,
+        "y": 800.7,
+        "visible": true
+      },
+      {
+        "x": 98.00625,
+        "y": 790.3,
+        "visible": true
+      },
+      {
+        "x": 98.00625,
+        "y": 792.9,
+        "visible": true
+      },
+      {
+        "x": 98.00625,
+        "y": 795.5,
+        "visible": true
+      },
+      {
+        "x": 98.00625,
+        "y": 798.1,
+        "visible": true
+      },
+      {
+        "x": 98.00625,
+        "y": 800.7,
+        "visible": true
+      },
+      {
+        "x": 100.60625,
+        "y": 790.3,
+        "visible": true
+      },
+      {
+        "x": 100.60625,
+        "y": 792.9,
+        "visible": true
+      },
+      {
+        "x": 100.60625,
+        "y": 795.5,
+        "visible": true
+      },
+      {
+        "x": 100.60625,
+        "y": 798.1,
+        "visible": true
+      },
+      {
+        "x": 100.60625,
+        "y": 800.7,
+        "visible": true
+      }
+    ],
+    "visiblePoints": 25,
+    "tree": "- checkbox \"Unavailable\""
+  },
+  {
+    "html": "<button class=\"_button_1ghph_1 _default_1ghph_21 _regular_1ghph_39\" type=\"button\">Perform action</button>",
+    "section": "Native loading contract",
+    "box": {
+      "x": 182.203125,
+      "y": 777,
+      "width": 151.609375,
+      "height": 40,
+      "top": 777,
+      "right": 333.8125,
+      "bottom": 817,
+      "left": 182.203125
+    },
+    "scrollY": 0,
+    "innerWidth": 1280,
+    "innerHeight": 913,
+    "dpr": 1,
+    "focusVisible": true,
+    "outline": "rgb(255, 233, 122) solid 2px",
+    "outlineOffset": "2px",
+    "outlineStyle": "solid",
+    "outlineWidth": "2px",
+    "boxShadow": "none",
+    "points": [
+      {
+        "x": 197.3640625,
+        "y": 781,
+        "visible": true
+      },
+      {
+        "x": 197.3640625,
+        "y": 789,
+        "visible": true
+      },
+      {
+        "x": 197.3640625,
+        "y": 797,
+        "visible": true
+      },
+      {
+        "x": 197.3640625,
+        "y": 805,
+        "visible": true
+      },
+      {
+        "x": 197.3640625,
+        "y": 813,
+        "visible": true
+      },
+      {
+        "x": 227.6859375,
+        "y": 781,
+        "visible": true
+      },
+      {
+        "x": 227.6859375,
+        "y": 789,
+        "visible": true
+      },
+      {
+        "x": 227.6859375,
+        "y": 797,
+        "visible": true
+      },
+      {
+        "x": 227.6859375,
+        "y": 805,
+        "visible": true
+      },
+      {
+        "x": 227.6859375,
+        "y": 813,
+        "visible": true
+      },
+      {
+        "x": 258.0078125,
+        "y": 781,
+        "visible": true
+      },
+      {
+        "x": 258.0078125,
+        "y": 789,
+        "visible": true
+      },
+      {
+        "x": 258.0078125,
+        "y": 797,
+        "visible": true
+      },
+      {
+        "x": 258.0078125,
+        "y": 805,
+        "visible": true
+      },
+      {
+        "x": 258.0078125,
+        "y": 813,
+        "visible": true
+      },
+      {
+        "x": 288.3296875,
+        "y": 781,
+        "visible": true
+      },
+      {
+        "x": 288.3296875,
+        "y": 789,
+        "visible": true
+      },
+      {
+        "x": 288.3296875,
+        "y": 797,
+        "visible": true
+      },
+      {
+        "x": 288.3296875,
+        "y": 805,
+        "visible": true
+      },
+      {
+        "x": 288.3296875,
+        "y": 813,
+        "visible": true
+      },
+      {
+        "x": 318.6515625,
+        "y": 781,
+        "visible": true
+      },
+      {
+        "x": 318.6515625,
+        "y": 789,
+        "visible": true
+      },
+      {
+        "x": 318.6515625,
+        "y": 797,
+        "visible": true
+      },
+      {
+        "x": 318.6515625,
+        "y": 805,
+        "visible": true
+      },
+      {
+        "x": 318.6515625,
+        "y": 813,
+        "visible": true
+      }
+    ],
+    "visiblePoints": 25,
+    "tree": "- button \"Perform action\""
+  },
+  {
+    "html": "<button class=\"_button_1ghph_1 _default_1ghph_21 _regular_1ghph_39\" type=\"submit\">Submit request</button>",
+    "section": "Native loading contract",
+    "box": {
+      "x": 333.8125,
+      "y": 777,
+      "width": 151.609375,
+      "height": 40,
+      "top": 777,
+      "right": 485.421875,
+      "bottom": 817,
+      "left": 333.8125
+    },
+    "scrollY": 0,
+    "innerWidth": 1280,
+    "innerHeight": 913,
+    "dpr": 1,
+    "focusVisible": true,
+    "outline": "rgb(255, 233, 122) solid 2px",
+    "outlineOffset": "2px",
+    "outlineStyle": "solid",
+    "outlineWidth": "2px",
+    "boxShadow": "none",
+    "points": [
+      {
+        "x": 348.9734375,
+        "y": 781,
+        "visible": true
+      },
+      {
+        "x": 348.9734375,
+        "y": 789,
+        "visible": true
+      },
+      {
+        "x": 348.9734375,
+        "y": 797,
+        "visible": true
+      },
+      {
+        "x": 348.9734375,
+        "y": 805,
+        "visible": true
+      },
+      {
+        "x": 348.9734375,
+        "y": 813,
+        "visible": true
+      },
+      {
+        "x": 379.2953125,
+        "y": 781,
+        "visible": true
+      },
+      {
+        "x": 379.2953125,
+        "y": 789,
+        "visible": true
+      },
+      {
+        "x": 379.2953125,
+        "y": 797,
+        "visible": true
+      },
+      {
+        "x": 379.2953125,
+        "y": 805,
+        "visible": true
+      },
+      {
+        "x": 379.2953125,
+        "y": 813,
+        "visible": true
+      },
+      {
+        "x": 409.6171875,
+        "y": 781,
+        "visible": true
+      },
+      {
+        "x": 409.6171875,
+        "y": 789,
+        "visible": true
+      },
+      {
+        "x": 409.6171875,
+        "y": 797,
+        "visible": true
+      },
+      {
+        "x": 409.6171875,
+        "y": 805,
+        "visible": true
+      },
+      {
+        "x": 409.6171875,
+        "y": 813,
+        "visible": true
+      },
+      {
+        "x": 439.9390625,
+        "y": 781,
+        "visible": true
+      },
+      {
+        "x": 439.9390625,
+        "y": 789,
+        "visible": true
+      },
+      {
+        "x": 439.9390625,
+        "y": 797,
+        "visible": true
+      },
+      {
+        "x": 439.9390625,
+        "y": 805,
+        "visible": true
+      },
+      {
+        "x": 439.9390625,
+        "y": 813,
+        "visible": true
+      },
+      {
+        "x": 470.2609375,
+        "y": 781,
+        "visible": true
+      },
+      {
+        "x": 470.2609375,
+        "y": 789,
+        "visible": true
+      },
+      {
+        "x": 470.2609375,
+        "y": 797,
+        "visible": true
+      },
+      {
+        "x": 470.2609375,
+        "y": 805,
+        "visible": true
+      },
+      {
+        "x": 470.2609375,
+        "y": 813,
+        "visible": true
+      }
+    ],
+    "visiblePoints": 25,
+    "tree": "- button \"Submit request\""
+  },
+  {
+    "html": "<button class=\"_button_1ghph_1 _default_1ghph_21 _regular_1ghph_39\" type=\"button\">HTML action</button>",
+    "section": "Native loading contract",
+    "box": {
+      "x": 32,
+      "y": 867,
+      "width": 126.40625,
+      "height": 40,
+      "top": 867,
+      "right": 158.40625,
+      "bottom": 907,
+      "left": 32
+    },
+    "scrollY": 0,
+    "innerWidth": 1280,
+    "innerHeight": 913,
+    "dpr": 1,
+    "focusVisible": true,
+    "outline": "rgb(255, 233, 122) solid 2px",
+    "outlineOffset": "2px",
+    "outlineStyle": "solid",
+    "outlineWidth": "2px",
+    "boxShadow": "none",
+    "points": [
+      {
+        "x": 44.640625,
+        "y": 871,
+        "visible": true
+      },
+      {
+        "x": 44.640625,
+        "y": 879,
+        "visible": true
+      },
+      {
+        "x": 44.640625,
+        "y": 887,
+        "visible": true
+      },
+      {
+        "x": 44.640625,
+        "y": 895,
+        "visible": true
+      },
+      {
+        "x": 44.640625,
+        "y": 903,
+        "visible": true
+      },
+      {
+        "x": 69.921875,
+        "y": 871,
+        "visible": true
+      },
+      {
+        "x": 69.921875,
+        "y": 879,
+        "visible": true
+      },
+      {
+        "x": 69.921875,
+        "y": 887,
+        "visible": true
+      },
+      {
+        "x": 69.921875,
+        "y": 895,
+        "visible": true
+      },
+      {
+        "x": 69.921875,
+        "y": 903,
+        "visible": true
+      },
+      {
+        "x": 95.203125,
+        "y": 871,
+        "visible": true
+      },
+      {
+        "x": 95.203125,
+        "y": 879,
+        "visible": true
+      },
+      {
+        "x": 95.203125,
+        "y": 887,
+        "visible": true
+      },
+      {
+        "x": 95.203125,
+        "y": 895,
+        "visible": true
+      },
+      {
+        "x": 95.203125,
+        "y": 903,
+        "visible": true
+      },
+      {
+        "x": 120.484375,
+        "y": 871,
+        "visible": true
+      },
+      {
+        "x": 120.484375,
+        "y": 879,
+        "visible": true
+      },
+      {
+        "x": 120.484375,
+        "y": 887,
+        "visible": true
+      },
+      {
+        "x": 120.484375,
+        "y": 895,
+        "visible": true
+      },
+      {
+        "x": 120.484375,
+        "y": 903,
+        "visible": true
+      },
+      {
+        "x": 145.765625,
+        "y": 871,
+        "visible": true
+      },
+      {
+        "x": 145.765625,
+        "y": 879,
+        "visible": true
+      },
+      {
+        "x": 145.765625,
+        "y": 887,
+        "visible": true
+      },
+      {
+        "x": 145.765625,
+        "y": 895,
+        "visible": true
+      },
+      {
+        "x": 145.765625,
+        "y": 903,
+        "visible": true
+      }
+    ],
+    "visiblePoints": 25,
+    "tree": "- button \"HTML action\""
+  },
+  {
+    "html": "<a href=\"#destination\" class=\"_button_1ghph_1 _default_1ghph_21 _regular_1ghph_39\">Destination</a>",
+    "section": "Native loading contract",
+    "box": {
+      "x": 158.40625,
+      "y": 867,
+      "width": 126.40625,
+      "height": 40,
+      "top": 867,
+      "right": 284.8125,
+      "bottom": 907,
+      "left": 158.40625
+    },
+    "scrollY": 0,
+    "innerWidth": 1280,
+    "innerHeight": 913,
+    "dpr": 1,
+    "focusVisible": true,
+    "outline": "rgb(255, 233, 122) solid 2px",
+    "outlineOffset": "2px",
+    "outlineStyle": "solid",
+    "outlineWidth": "2px",
+    "boxShadow": "none",
+    "points": [
+      {
+        "x": 171.046875,
+        "y": 871,
+        "visible": true
+      },
+      {
+        "x": 171.046875,
+        "y": 879,
+        "visible": true
+      },
+      {
+        "x": 171.046875,
+        "y": 887,
+        "visible": true
+      },
+      {
+        "x": 171.046875,
+        "y": 895,
+        "visible": true
+      },
+      {
+        "x": 171.046875,
+        "y": 903,
+        "visible": true
+      },
+      {
+        "x": 196.328125,
+        "y": 871,
+        "visible": true
+      },
+      {
+        "x": 196.328125,
+        "y": 879,
+        "visible": true
+      },
+      {
+        "x": 196.328125,
+        "y": 887,
+        "visible": true
+      },
+      {
+        "x": 196.328125,
+        "y": 895,
+        "visible": true
+      },
+      {
+        "x": 196.328125,
+        "y": 903,
+        "visible": true
+      },
+      {
+        "x": 221.609375,
+        "y": 871,
+        "visible": true
+      },
+      {
+        "x": 221.609375,
+        "y": 879,
+        "visible": true
+      },
+      {
+        "x": 221.609375,
+        "y": 887,
+        "visible": true
+      },
+      {
+        "x": 221.609375,
+        "y": 895,
+        "visible": true
+      },
+      {
+        "x": 221.609375,
+        "y": 903,
+        "visible": true
+      },
+      {
+        "x": 246.890625,
+        "y": 871,
+        "visible": true
+      },
+      {
+        "x": 246.890625,
+        "y": 879,
+        "visible": true
+      },
+      {
+        "x": 246.890625,
+        "y": 887,
+        "visible": true
+      },
+      {
+        "x": 246.890625,
+        "y": 895,
+        "visible": true
+      },
+      {
+        "x": 246.890625,
+        "y": 903,
+        "visible": true
+      },
+      {
+        "x": 272.171875,
+        "y": 871,
+        "visible": true
+      },
+      {
+        "x": 272.171875,
+        "y": 879,
+        "visible": true
+      },
+      {
+        "x": 272.171875,
+        "y": 887,
+        "visible": true
+      },
+      {
+        "x": 272.171875,
+        "y": 895,
+        "visible": true
+      },
+      {
+        "x": 272.171875,
+        "y": 903,
+        "visible": true
+      }
+    ],
+    "visiblePoints": 25,
+    "tree": "- link \"Destination\":\n  - /url: \"#destination\""
+  },
+  {
+    "html": "<a role=\"link\" tabindex=\"0\" aria-disabled=\"true\" aria-busy=\"true\" class=\"_button_1ghph_1 _default_1ghph_21 _regular_1ghph_39 _loading_1ghph_45\">Pending link</a>",
+    "section": "Native loading contract",
+    "box": {
+      "x": 453.21875,
+      "y": 867,
+      "width": 134.8125,
+      "height": 40,
+      "top": 867,
+      "right": 588.03125,
+      "bottom": 907,
+      "left": 453.21875
+    },
+    "scrollY": 0,
+    "innerWidth": 1280,
+    "innerHeight": 913,
+    "dpr": 1,
+    "focusVisible": true,
+    "outline": "rgb(255, 233, 122) solid 2px",
+    "outlineOffset": "2px",
+    "outlineStyle": "solid",
+    "outlineWidth": "2px",
+    "boxShadow": "none",
+    "points": [
+      {
+        "x": 466.7,
+        "y": 871,
+        "visible": true
+      },
+      {
+        "x": 466.7,
+        "y": 879,
+        "visible": true
+      },
+      {
+        "x": 466.7,
+        "y": 887,
+        "visible": true
+      },
+      {
+        "x": 466.7,
+        "y": 895,
+        "visible": true
+      },
+      {
+        "x": 466.7,
+        "y": 903,
+        "visible": true
+      },
+      {
+        "x": 493.6625,
+        "y": 871,
+        "visible": true
+      },
+      {
+        "x": 493.6625,
+        "y": 879,
+        "visible": true
+      },
+      {
+        "x": 493.6625,
+        "y": 887,
+        "visible": true
+      },
+      {
+        "x": 493.6625,
+        "y": 895,
+        "visible": true
+      },
+      {
+        "x": 493.6625,
+        "y": 903,
+        "visible": true
+      },
+      {
+        "x": 520.625,
+        "y": 871,
+        "visible": true
+      },
+      {
+        "x": 520.625,
+        "y": 879,
+        "visible": true
+      },
+      {
+        "x": 520.625,
+        "y": 887,
+        "visible": true
+      },
+      {
+        "x": 520.625,
+        "y": 895,
+        "visible": true
+      },
+      {
+        "x": 520.625,
+        "y": 903,
+        "visible": true
+      },
+      {
+        "x": 547.5875,
+        "y": 871,
+        "visible": true
+      },
+      {
+        "x": 547.5875,
+        "y": 879,
+        "visible": true
+      },
+      {
+        "x": 547.5875,
+        "y": 887,
+        "visible": true
+      },
+      {
+        "x": 547.5875,
+        "y": 895,
+        "visible": true
+      },
+      {
+        "x": 547.5875,
+        "y": 903,
+        "visible": true
+      },
+      {
+        "x": 574.55,
+        "y": 871,
+        "visible": true
+      },
+      {
+        "x": 574.55,
+        "y": 879,
+        "visible": true
+      },
+      {
+        "x": 574.55,
+        "y": 887,
+        "visible": true
+      },
+      {
+        "x": 574.55,
+        "y": 895,
+        "visible": true
+      },
+      {
+        "x": 574.55,
+        "y": 903,
+        "visible": true
+      }
+    ],
+    "visiblePoints": 25,
+    "tree": "- link \"Pending link\" [disabled]"
+  }
+]

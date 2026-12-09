@@ -1,0 +1,2708 @@
+[
+  {
+    "text": "Default",
+    "foreground": [
+      24,
+      25,
+      22,
+      255
+    ],
+    "background": [
+      255,
+      233,
+      122,
+      255
+    ],
+    "outline": [
+      24,
+      25,
+      22,
+      255
+    ],
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "layers": [
+      {
+        "tag": "HTML",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "BODY",
+        "background": "rgb(24, 25, 22)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "MAIN",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(37, 39, 31, 0.45)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "BUTTON",
+        "background": "rgb(255, 233, 122)"
+      }
+    ],
+    "outside": [
+      30,
+      31,
+      26,
+      255
+    ],
+    "fontSize": 14,
+    "fontWeight": 500,
+    "outlineWidth": "3px",
+    "outlineOffset": "0px",
+    "focusVisible": false,
+    "box": {
+      "x": 321,
+      "y": 504.6875,
+      "width": 92.8125,
+      "height": 40,
+      "top": 504.6875,
+      "right": 413.8125,
+      "bottom": 544.6875,
+      "left": 321
+    },
+    "variant": "default",
+    "state": "normal",
+    "textRatio": 14.450561755242733,
+    "focusRatio": 1.064430829957017,
+    "boundaryRatio": 13.575857959531538,
+    "raster": {
+      "scale": 1,
+      "fragment": {
+        "x": 338,
+        "y": 515.6875,
+        "width": 50.40625,
+        "height": 18,
+        "top": 515.6875,
+        "right": 388.40625,
+        "bottom": 533.6875,
+        "left": 338
+      },
+      "foregroundDifference": 0,
+      "backgroundDifference": 0,
+      "foregroundPixel": {
+        "x": 340,
+        "y": 520,
+        "pixel": [
+          24,
+          25,
+          22,
+          255
+        ]
+      },
+      "backgroundPixel": {
+        "x": 338,
+        "y": 516,
+        "pixel": [
+          255,
+          233,
+          122,
+          255
+        ]
+      },
+      "outlineSamples": []
+    }
+  },
+  {
+    "text": "Default",
+    "foreground": [
+      24,
+      25,
+      22,
+      255
+    ],
+    "background": [
+      233,
+      213,
+      112,
+      255
+    ],
+    "outline": [
+      24,
+      25,
+      22,
+      255
+    ],
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "layers": [
+      {
+        "tag": "HTML",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "BODY",
+        "background": "rgb(24, 25, 22)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "MAIN",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(37, 39, 31, 0.45)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "BUTTON",
+        "background": "color(srgb 1 0.913725 0.478431 / 0.9)"
+      }
+    ],
+    "outside": [
+      30,
+      31,
+      26,
+      255
+    ],
+    "fontSize": 14,
+    "fontWeight": 500,
+    "outlineWidth": "3px",
+    "outlineOffset": "0px",
+    "focusVisible": false,
+    "box": {
+      "x": 321,
+      "y": 504.6875,
+      "width": 92.8125,
+      "height": 40,
+      "top": 504.6875,
+      "right": 413.8125,
+      "bottom": 544.6875,
+      "left": 321
+    },
+    "variant": "default",
+    "state": "hover",
+    "textRatio": 11.951817723654306,
+    "focusRatio": 1.064430829957017,
+    "boundaryRatio": 11.228364856866213,
+    "raster": {
+      "scale": 1,
+      "fragment": {
+        "x": 338,
+        "y": 515.6875,
+        "width": 50.40625,
+        "height": 18,
+        "top": 515.6875,
+        "right": 388.40625,
+        "bottom": 533.6875,
+        "left": 338
+      },
+      "foregroundDifference": 0,
+      "backgroundDifference": 1,
+      "foregroundPixel": {
+        "x": 340,
+        "y": 520,
+        "pixel": [
+          24,
+          25,
+          22,
+          255
+        ]
+      },
+      "backgroundPixel": {
+        "x": 338,
+        "y": 516,
+        "pixel": [
+          232,
+          213,
+          113,
+          255
+        ]
+      },
+      "outlineSamples": []
+    }
+  },
+  {
+    "text": "Default",
+    "foreground": [
+      24,
+      25,
+      22,
+      255
+    ],
+    "background": [
+      255,
+      233,
+      122,
+      255
+    ],
+    "outline": [
+      255,
+      233,
+      122,
+      255
+    ],
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "layers": [
+      {
+        "tag": "HTML",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "BODY",
+        "background": "rgb(24, 25, 22)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "MAIN",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(37, 39, 31, 0.45)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "BUTTON",
+        "background": "rgb(255, 233, 122)"
+      }
+    ],
+    "outside": [
+      30,
+      31,
+      26,
+      255
+    ],
+    "fontSize": 14,
+    "fontWeight": 500,
+    "outlineWidth": "2px",
+    "outlineOffset": "2px",
+    "focusVisible": true,
+    "box": {
+      "x": 321,
+      "y": 504.6875,
+      "width": 92.8125,
+      "height": 40,
+      "top": 504.6875,
+      "right": 413.8125,
+      "bottom": 544.6875,
+      "left": 321
+    },
+    "variant": "default",
+    "state": "focus",
+    "textRatio": 14.450561755242733,
+    "focusRatio": 13.575857959531538,
+    "boundaryRatio": 13.575857959531538,
+    "raster": {
+      "scale": 1,
+      "fragment": {
+        "x": 338,
+        "y": 515.6875,
+        "width": 50.40625,
+        "height": 18,
+        "top": 515.6875,
+        "right": 388.40625,
+        "bottom": 533.6875,
+        "left": 338
+      },
+      "foregroundDifference": 0,
+      "backgroundDifference": 0,
+      "foregroundPixel": {
+        "x": 340,
+        "y": 520,
+        "pixel": [
+          24,
+          25,
+          22,
+          255
+        ]
+      },
+      "backgroundPixel": {
+        "x": 338,
+        "y": 516,
+        "pixel": [
+          255,
+          233,
+          122,
+          255
+        ]
+      },
+      "outlineSamples": [
+        {
+          "x": 340,
+          "y": 502,
+          "pixel": [
+            255,
+            233,
+            122,
+            255
+          ],
+          "difference": 0
+        },
+        {
+          "x": 367,
+          "y": 502,
+          "pixel": [
+            255,
+            233,
+            122,
+            255
+          ],
+          "difference": 0
+        },
+        {
+          "x": 395,
+          "y": 502,
+          "pixel": [
+            255,
+            233,
+            122,
+            255
+          ],
+          "difference": 0
+        }
+      ]
+    }
+  },
+  {
+    "text": "Secondary",
+    "foreground": [
+      238,
+      238,
+      226,
+      255
+    ],
+    "background": [
+      48,
+      51,
+      41,
+      255
+    ],
+    "outline": [
+      238,
+      238,
+      226,
+      255
+    ],
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "layers": [
+      {
+        "tag": "HTML",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "BODY",
+        "background": "rgb(24, 25, 22)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "MAIN",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(37, 39, 31, 0.45)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "BUTTON",
+        "background": "rgb(48, 51, 41)"
+      }
+    ],
+    "outside": [
+      30,
+      31,
+      26,
+      255
+    ],
+    "fontSize": 14,
+    "fontWeight": 500,
+    "outlineWidth": "3px",
+    "outlineOffset": "0px",
+    "focusVisible": false,
+    "box": {
+      "x": 429.8125,
+      "y": 504.6875,
+      "width": 109.609375,
+      "height": 40,
+      "top": 504.6875,
+      "right": 539.421875,
+      "bottom": 544.6875,
+      "left": 429.8125
+    },
+    "variant": "secondary",
+    "state": "normal",
+    "textRatio": 11.012237171049282,
+    "focusRatio": 14.187845717411582,
+    "boundaryRatio": 1.2883708820502746,
+    "raster": {
+      "scale": 1,
+      "fragment": {
+        "x": 446.8125,
+        "y": 515.6875,
+        "width": 50.40625,
+        "height": 18,
+        "top": 515.6875,
+        "right": 497.21875,
+        "bottom": 533.6875,
+        "left": 446.8125
+      },
+      "foregroundDifference": 0,
+      "backgroundDifference": 0,
+      "foregroundPixel": {
+        "x": 450,
+        "y": 520,
+        "pixel": [
+          238,
+          238,
+          226,
+          255
+        ]
+      },
+      "backgroundPixel": {
+        "x": 447,
+        "y": 516,
+        "pixel": [
+          48,
+          51,
+          41,
+          255
+        ]
+      },
+      "outlineSamples": []
+    }
+  },
+  {
+    "text": "Secondary",
+    "foreground": [
+      238,
+      238,
+      226,
+      255
+    ],
+    "background": [
+      44,
+      47,
+      38,
+      255
+    ],
+    "outline": [
+      238,
+      238,
+      226,
+      255
+    ],
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "layers": [
+      {
+        "tag": "HTML",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "BODY",
+        "background": "rgb(24, 25, 22)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "MAIN",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(37, 39, 31, 0.45)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "BUTTON",
+        "background": "color(srgb 0.188235 0.2 0.160784 / 0.8)"
+      }
+    ],
+    "outside": [
+      30,
+      31,
+      26,
+      255
+    ],
+    "fontSize": 14,
+    "fontWeight": 500,
+    "outlineWidth": "3px",
+    "outlineOffset": "0px",
+    "focusVisible": false,
+    "box": {
+      "x": 429.8125,
+      "y": 504.6875,
+      "width": 109.609375,
+      "height": 40,
+      "top": 504.6875,
+      "right": 539.421875,
+      "bottom": 544.6875,
+      "left": 429.8125
+    },
+    "variant": "secondary",
+    "state": "hover",
+    "textRatio": 11.651794506125446,
+    "focusRatio": 14.187845717411582,
+    "boundaryRatio": 1.2176532730604641,
+    "raster": {
+      "scale": 1,
+      "fragment": {
+        "x": 446.8125,
+        "y": 515.6875,
+        "width": 50.40625,
+        "height": 18,
+        "top": 515.6875,
+        "right": 497.21875,
+        "bottom": 533.6875,
+        "left": 446.8125
+      },
+      "foregroundDifference": 0,
+      "backgroundDifference": 0,
+      "foregroundPixel": {
+        "x": 450,
+        "y": 520,
+        "pixel": [
+          238,
+          238,
+          226,
+          255
+        ]
+      },
+      "backgroundPixel": {
+        "x": 447,
+        "y": 516,
+        "pixel": [
+          44,
+          47,
+          38,
+          255
+        ]
+      },
+      "outlineSamples": []
+    }
+  },
+  {
+    "text": "Secondary",
+    "foreground": [
+      238,
+      238,
+      226,
+      255
+    ],
+    "background": [
+      48,
+      51,
+      41,
+      255
+    ],
+    "outline": [
+      255,
+      233,
+      122,
+      255
+    ],
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "layers": [
+      {
+        "tag": "HTML",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "BODY",
+        "background": "rgb(24, 25, 22)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "MAIN",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(37, 39, 31, 0.45)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "BUTTON",
+        "background": "rgb(48, 51, 41)"
+      }
+    ],
+    "outside": [
+      30,
+      31,
+      26,
+      255
+    ],
+    "fontSize": 14,
+    "fontWeight": 500,
+    "outlineWidth": "2px",
+    "outlineOffset": "2px",
+    "focusVisible": true,
+    "box": {
+      "x": 429.8125,
+      "y": 504.6875,
+      "width": 109.609375,
+      "height": 40,
+      "top": 504.6875,
+      "right": 539.421875,
+      "bottom": 544.6875,
+      "left": 429.8125
+    },
+    "variant": "secondary",
+    "state": "focus",
+    "textRatio": 11.012237171049282,
+    "focusRatio": 13.575857959531538,
+    "boundaryRatio": 1.2883708820502746,
+    "raster": {
+      "scale": 1,
+      "fragment": {
+        "x": 446.8125,
+        "y": 515.6875,
+        "width": 50.40625,
+        "height": 18,
+        "top": 515.6875,
+        "right": 497.21875,
+        "bottom": 533.6875,
+        "left": 446.8125
+      },
+      "foregroundDifference": 0,
+      "backgroundDifference": 0,
+      "foregroundPixel": {
+        "x": 450,
+        "y": 520,
+        "pixel": [
+          238,
+          238,
+          226,
+          255
+        ]
+      },
+      "backgroundPixel": {
+        "x": 447,
+        "y": 516,
+        "pixel": [
+          48,
+          51,
+          41,
+          255
+        ]
+      },
+      "outlineSamples": [
+        {
+          "x": 452,
+          "y": 502,
+          "pixel": [
+            255,
+            233,
+            122,
+            255
+          ],
+          "difference": 0
+        },
+        {
+          "x": 485,
+          "y": 502,
+          "pixel": [
+            255,
+            233,
+            122,
+            255
+          ],
+          "difference": 0
+        },
+        {
+          "x": 518,
+          "y": 502,
+          "pixel": [
+            255,
+            233,
+            122,
+            255
+          ],
+          "difference": 0
+        }
+      ]
+    }
+  },
+  {
+    "text": "Outline",
+    "foreground": [
+      238,
+      238,
+      226,
+      255
+    ],
+    "background": [
+      32,
+      34,
+      29,
+      255
+    ],
+    "outline": [
+      238,
+      238,
+      226,
+      255
+    ],
+    "border": [
+      114,
+      122,
+      96,
+      255
+    ],
+    "layers": [
+      {
+        "tag": "HTML",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "BODY",
+        "background": "rgb(24, 25, 22)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "MAIN",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(37, 39, 31, 0.45)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "BUTTON",
+        "background": "rgb(32, 34, 29)"
+      }
+    ],
+    "outside": [
+      30,
+      31,
+      26,
+      255
+    ],
+    "fontSize": 14,
+    "fontWeight": 500,
+    "outlineWidth": "3px",
+    "outlineOffset": "0px",
+    "focusVisible": false,
+    "box": {
+      "x": 555.421875,
+      "y": 504.6875,
+      "width": 92.8125,
+      "height": 40,
+      "top": 504.6875,
+      "right": 648.234375,
+      "bottom": 544.6875,
+      "left": 555.421875
+    },
+    "variant": "outline",
+    "state": "normal",
+    "textRatio": 13.733854114219536,
+    "focusRatio": 14.187845717411582,
+    "boundaryRatio": 3.6870281415280473,
+    "raster": {
+      "scale": 1,
+      "fragment": {
+        "x": 572.421875,
+        "y": 515.6875,
+        "width": 50.40625,
+        "height": 18,
+        "top": 515.6875,
+        "right": 622.828125,
+        "bottom": 533.6875,
+        "left": 572.421875
+      },
+      "foregroundDifference": 0,
+      "backgroundDifference": 0,
+      "foregroundPixel": {
+        "x": 575,
+        "y": 520,
+        "pixel": [
+          238,
+          238,
+          226,
+          255
+        ]
+      },
+      "backgroundPixel": {
+        "x": 573,
+        "y": 516,
+        "pixel": [
+          32,
+          34,
+          29,
+          255
+        ]
+      },
+      "outlineSamples": []
+    }
+  },
+  {
+    "text": "Outline",
+    "foreground": [
+      238,
+      238,
+      226,
+      255
+    ],
+    "background": [
+      60,
+      64,
+      47,
+      255
+    ],
+    "outline": [
+      238,
+      238,
+      226,
+      255
+    ],
+    "border": [
+      114,
+      122,
+      96,
+      255
+    ],
+    "layers": [
+      {
+        "tag": "HTML",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "BODY",
+        "background": "rgb(24, 25, 22)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "MAIN",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(37, 39, 31, 0.45)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "BUTTON",
+        "background": "rgb(60, 64, 47)"
+      }
+    ],
+    "outside": [
+      30,
+      31,
+      26,
+      255
+    ],
+    "fontSize": 14,
+    "fontWeight": 500,
+    "outlineWidth": "3px",
+    "outlineOffset": "0px",
+    "focusVisible": false,
+    "box": {
+      "x": 555.421875,
+      "y": 504.6875,
+      "width": 92.8125,
+      "height": 40,
+      "top": 504.6875,
+      "right": 648.234375,
+      "bottom": 544.6875,
+      "left": 555.421875
+    },
+    "variant": "outline",
+    "state": "hover",
+    "textRatio": 9.13455364026948,
+    "focusRatio": 14.187845717411582,
+    "boundaryRatio": 3.6870281415280473,
+    "raster": {
+      "scale": 1,
+      "fragment": {
+        "x": 572.421875,
+        "y": 515.6875,
+        "width": 50.40625,
+        "height": 18,
+        "top": 515.6875,
+        "right": 622.828125,
+        "bottom": 533.6875,
+        "left": 572.421875
+      },
+      "foregroundDifference": 0,
+      "backgroundDifference": 0,
+      "foregroundPixel": {
+        "x": 575,
+        "y": 520,
+        "pixel": [
+          238,
+          238,
+          226,
+          255
+        ]
+      },
+      "backgroundPixel": {
+        "x": 573,
+        "y": 516,
+        "pixel": [
+          60,
+          64,
+          47,
+          255
+        ]
+      },
+      "outlineSamples": []
+    }
+  },
+  {
+    "text": "Outline",
+    "foreground": [
+      238,
+      238,
+      226,
+      255
+    ],
+    "background": [
+      32,
+      34,
+      29,
+      255
+    ],
+    "outline": [
+      255,
+      233,
+      122,
+      255
+    ],
+    "border": [
+      114,
+      122,
+      96,
+      255
+    ],
+    "layers": [
+      {
+        "tag": "HTML",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "BODY",
+        "background": "rgb(24, 25, 22)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "MAIN",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(37, 39, 31, 0.45)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "BUTTON",
+        "background": "rgb(32, 34, 29)"
+      }
+    ],
+    "outside": [
+      30,
+      31,
+      26,
+      255
+    ],
+    "fontSize": 14,
+    "fontWeight": 500,
+    "outlineWidth": "2px",
+    "outlineOffset": "2px",
+    "focusVisible": true,
+    "box": {
+      "x": 555.421875,
+      "y": 504.6875,
+      "width": 92.8125,
+      "height": 40,
+      "top": 504.6875,
+      "right": 648.234375,
+      "bottom": 544.6875,
+      "left": 555.421875
+    },
+    "variant": "outline",
+    "state": "focus",
+    "textRatio": 13.733854114219536,
+    "focusRatio": 13.575857959531538,
+    "boundaryRatio": 3.6870281415280473,
+    "raster": {
+      "scale": 1,
+      "fragment": {
+        "x": 572.421875,
+        "y": 515.6875,
+        "width": 50.40625,
+        "height": 18,
+        "top": 515.6875,
+        "right": 622.828125,
+        "bottom": 533.6875,
+        "left": 572.421875
+      },
+      "foregroundDifference": 0,
+      "backgroundDifference": 0,
+      "foregroundPixel": {
+        "x": 575,
+        "y": 520,
+        "pixel": [
+          238,
+          238,
+          226,
+          255
+        ]
+      },
+      "backgroundPixel": {
+        "x": 573,
+        "y": 516,
+        "pixel": [
+          32,
+          34,
+          29,
+          255
+        ]
+      },
+      "outlineSamples": [
+        {
+          "x": 574,
+          "y": 502,
+          "pixel": [
+            255,
+            233,
+            122,
+            255
+          ],
+          "difference": 0
+        },
+        {
+          "x": 602,
+          "y": 502,
+          "pixel": [
+            255,
+            233,
+            122,
+            255
+          ],
+          "difference": 0
+        },
+        {
+          "x": 630,
+          "y": 502,
+          "pixel": [
+            255,
+            233,
+            122,
+            255
+          ],
+          "difference": 0
+        }
+      ]
+    }
+  },
+  {
+    "text": "Ghost",
+    "foreground": [
+      238,
+      238,
+      226,
+      255
+    ],
+    "background": [
+      30,
+      31,
+      26,
+      255
+    ],
+    "outline": [
+      238,
+      238,
+      226,
+      255
+    ],
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "layers": [
+      {
+        "tag": "HTML",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "BODY",
+        "background": "rgb(24, 25, 22)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "MAIN",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(37, 39, 31, 0.45)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "BUTTON",
+        "background": "rgba(0, 0, 0, 0)"
+      }
+    ],
+    "outside": [
+      30,
+      31,
+      26,
+      255
+    ],
+    "fontSize": 14,
+    "fontWeight": 500,
+    "outlineWidth": "3px",
+    "outlineOffset": "0px",
+    "focusVisible": false,
+    "box": {
+      "x": 664.234375,
+      "y": 504.6875,
+      "width": 76,
+      "height": 40,
+      "top": 504.6875,
+      "right": 740.234375,
+      "bottom": 544.6875,
+      "left": 664.234375
+    },
+    "variant": "ghost",
+    "state": "normal",
+    "textRatio": 14.187845717411582,
+    "focusRatio": 14.187845717411582,
+    "boundaryRatio": 1,
+    "raster": {
+      "scale": 1,
+      "fragment": {
+        "x": 681.234375,
+        "y": 515.6875,
+        "width": 42,
+        "height": 18,
+        "top": 515.6875,
+        "right": 723.234375,
+        "bottom": 533.6875,
+        "left": 681.234375
+      },
+      "foregroundDifference": 0,
+      "backgroundDifference": 0,
+      "foregroundPixel": {
+        "x": 684,
+        "y": 520,
+        "pixel": [
+          238,
+          238,
+          226,
+          255
+        ]
+      },
+      "backgroundPixel": {
+        "x": 682,
+        "y": 516,
+        "pixel": [
+          30,
+          31,
+          26,
+          255
+        ]
+      },
+      "outlineSamples": []
+    }
+  },
+  {
+    "text": "Ghost",
+    "foreground": [
+      238,
+      238,
+      226,
+      255
+    ],
+    "background": [
+      60,
+      64,
+      47,
+      255
+    ],
+    "outline": [
+      238,
+      238,
+      226,
+      255
+    ],
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "layers": [
+      {
+        "tag": "HTML",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "BODY",
+        "background": "rgb(24, 25, 22)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "MAIN",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(37, 39, 31, 0.45)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "BUTTON",
+        "background": "rgb(60, 64, 47)"
+      }
+    ],
+    "outside": [
+      30,
+      31,
+      26,
+      255
+    ],
+    "fontSize": 14,
+    "fontWeight": 500,
+    "outlineWidth": "3px",
+    "outlineOffset": "0px",
+    "focusVisible": false,
+    "box": {
+      "x": 664.234375,
+      "y": 504.6875,
+      "width": 76,
+      "height": 40,
+      "top": 504.6875,
+      "right": 740.234375,
+      "bottom": 544.6875,
+      "left": 664.234375
+    },
+    "variant": "ghost",
+    "state": "hover",
+    "textRatio": 9.13455364026948,
+    "focusRatio": 14.187845717411582,
+    "boundaryRatio": 1.5532062404083735,
+    "raster": {
+      "scale": 1,
+      "fragment": {
+        "x": 681.234375,
+        "y": 515.6875,
+        "width": 42,
+        "height": 18,
+        "top": 515.6875,
+        "right": 723.234375,
+        "bottom": 533.6875,
+        "left": 681.234375
+      },
+      "foregroundDifference": 0,
+      "backgroundDifference": 0,
+      "foregroundPixel": {
+        "x": 684,
+        "y": 520,
+        "pixel": [
+          238,
+          238,
+          226,
+          255
+        ]
+      },
+      "backgroundPixel": {
+        "x": 682,
+        "y": 516,
+        "pixel": [
+          60,
+          64,
+          47,
+          255
+        ]
+      },
+      "outlineSamples": []
+    }
+  },
+  {
+    "text": "Ghost",
+    "foreground": [
+      238,
+      238,
+      226,
+      255
+    ],
+    "background": [
+      30,
+      31,
+      26,
+      255
+    ],
+    "outline": [
+      255,
+      233,
+      122,
+      255
+    ],
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "layers": [
+      {
+        "tag": "HTML",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "BODY",
+        "background": "rgb(24, 25, 22)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "MAIN",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(37, 39, 31, 0.45)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "BUTTON",
+        "background": "rgba(0, 0, 0, 0)"
+      }
+    ],
+    "outside": [
+      30,
+      31,
+      26,
+      255
+    ],
+    "fontSize": 14,
+    "fontWeight": 500,
+    "outlineWidth": "2px",
+    "outlineOffset": "2px",
+    "focusVisible": true,
+    "box": {
+      "x": 664.234375,
+      "y": 504.6875,
+      "width": 76,
+      "height": 40,
+      "top": 504.6875,
+      "right": 740.234375,
+      "bottom": 544.6875,
+      "left": 664.234375
+    },
+    "variant": "ghost",
+    "state": "focus",
+    "textRatio": 14.187845717411582,
+    "focusRatio": 13.575857959531538,
+    "boundaryRatio": 1,
+    "raster": {
+      "scale": 1,
+      "fragment": {
+        "x": 681.234375,
+        "y": 515.6875,
+        "width": 42,
+        "height": 18,
+        "top": 515.6875,
+        "right": 723.234375,
+        "bottom": 533.6875,
+        "left": 681.234375
+      },
+      "foregroundDifference": 0,
+      "backgroundDifference": 0,
+      "foregroundPixel": {
+        "x": 684,
+        "y": 520,
+        "pixel": [
+          238,
+          238,
+          226,
+          255
+        ]
+      },
+      "backgroundPixel": {
+        "x": 682,
+        "y": 516,
+        "pixel": [
+          30,
+          31,
+          26,
+          255
+        ]
+      },
+      "outlineSamples": [
+        {
+          "x": 679,
+          "y": 502,
+          "pixel": [
+            255,
+            233,
+            122,
+            255
+          ],
+          "difference": 0
+        },
+        {
+          "x": 702,
+          "y": 502,
+          "pixel": [
+            255,
+            233,
+            122,
+            255
+          ],
+          "difference": 0
+        },
+        {
+          "x": 725,
+          "y": 502,
+          "pixel": [
+            255,
+            233,
+            122,
+            255
+          ],
+          "difference": 0
+        }
+      ]
+    }
+  },
+  {
+    "text": "Link",
+    "foreground": [
+      255,
+      233,
+      122,
+      255
+    ],
+    "background": [
+      30,
+      31,
+      26,
+      255
+    ],
+    "outline": [
+      255,
+      233,
+      122,
+      255
+    ],
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "layers": [
+      {
+        "tag": "HTML",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "BODY",
+        "background": "rgb(24, 25, 22)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "MAIN",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(37, 39, 31, 0.45)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "BUTTON",
+        "background": "rgba(0, 0, 0, 0)"
+      }
+    ],
+    "outside": [
+      30,
+      31,
+      26,
+      255
+    ],
+    "fontSize": 14,
+    "fontWeight": 500,
+    "outlineWidth": "3px",
+    "outlineOffset": "0px",
+    "focusVisible": false,
+    "box": {
+      "x": 756.234375,
+      "y": 504.6875,
+      "width": 67.609375,
+      "height": 40,
+      "top": 504.6875,
+      "right": 823.84375,
+      "bottom": 544.6875,
+      "left": 756.234375
+    },
+    "variant": "link",
+    "state": "normal",
+    "textRatio": 13.575857959531538,
+    "focusRatio": 13.575857959531538,
+    "boundaryRatio": 1,
+    "raster": {
+      "scale": 1,
+      "fragment": {
+        "x": 773.234375,
+        "y": 515.6875,
+        "width": 33.609375,
+        "height": 18,
+        "top": 515.6875,
+        "right": 806.84375,
+        "bottom": 533.6875,
+        "left": 773.234375
+      },
+      "foregroundDifference": 0,
+      "backgroundDifference": 0,
+      "foregroundPixel": {
+        "x": 775,
+        "y": 520,
+        "pixel": [
+          255,
+          233,
+          122,
+          255
+        ]
+      },
+      "backgroundPixel": {
+        "x": 774,
+        "y": 516,
+        "pixel": [
+          30,
+          31,
+          26,
+          255
+        ]
+      },
+      "outlineSamples": []
+    }
+  },
+  {
+    "text": "Link",
+    "foreground": [
+      255,
+      233,
+      122,
+      255
+    ],
+    "background": [
+      30,
+      31,
+      26,
+      255
+    ],
+    "outline": [
+      255,
+      233,
+      122,
+      255
+    ],
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "layers": [
+      {
+        "tag": "HTML",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "BODY",
+        "background": "rgb(24, 25, 22)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "MAIN",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(37, 39, 31, 0.45)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "BUTTON",
+        "background": "rgba(0, 0, 0, 0)"
+      }
+    ],
+    "outside": [
+      30,
+      31,
+      26,
+      255
+    ],
+    "fontSize": 14,
+    "fontWeight": 500,
+    "outlineWidth": "3px",
+    "outlineOffset": "0px",
+    "focusVisible": false,
+    "box": {
+      "x": 756.234375,
+      "y": 504.6875,
+      "width": 67.609375,
+      "height": 40,
+      "top": 504.6875,
+      "right": 823.84375,
+      "bottom": 544.6875,
+      "left": 756.234375
+    },
+    "variant": "link",
+    "state": "hover",
+    "textRatio": 13.575857959531538,
+    "focusRatio": 13.575857959531538,
+    "boundaryRatio": 1,
+    "raster": {
+      "scale": 1,
+      "fragment": {
+        "x": 773.234375,
+        "y": 515.6875,
+        "width": 33.609375,
+        "height": 18,
+        "top": 515.6875,
+        "right": 806.84375,
+        "bottom": 533.6875,
+        "left": 773.234375
+      },
+      "foregroundDifference": 0,
+      "backgroundDifference": 0,
+      "foregroundPixel": {
+        "x": 775,
+        "y": 520,
+        "pixel": [
+          255,
+          233,
+          122,
+          255
+        ]
+      },
+      "backgroundPixel": {
+        "x": 774,
+        "y": 516,
+        "pixel": [
+          30,
+          31,
+          26,
+          255
+        ]
+      },
+      "outlineSamples": []
+    }
+  },
+  {
+    "text": "Link",
+    "foreground": [
+      255,
+      233,
+      122,
+      255
+    ],
+    "background": [
+      30,
+      31,
+      26,
+      255
+    ],
+    "outline": [
+      255,
+      233,
+      122,
+      255
+    ],
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "layers": [
+      {
+        "tag": "HTML",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "BODY",
+        "background": "rgb(24, 25, 22)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "MAIN",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(37, 39, 31, 0.45)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "BUTTON",
+        "background": "rgba(0, 0, 0, 0)"
+      }
+    ],
+    "outside": [
+      30,
+      31,
+      26,
+      255
+    ],
+    "fontSize": 14,
+    "fontWeight": 500,
+    "outlineWidth": "2px",
+    "outlineOffset": "2px",
+    "focusVisible": true,
+    "box": {
+      "x": 756.234375,
+      "y": 504.6875,
+      "width": 67.609375,
+      "height": 40,
+      "top": 504.6875,
+      "right": 823.84375,
+      "bottom": 544.6875,
+      "left": 756.234375
+    },
+    "variant": "link",
+    "state": "focus",
+    "textRatio": 13.575857959531538,
+    "focusRatio": 13.575857959531538,
+    "boundaryRatio": 1,
+    "raster": {
+      "scale": 1,
+      "fragment": {
+        "x": 773.234375,
+        "y": 515.6875,
+        "width": 33.609375,
+        "height": 18,
+        "top": 515.6875,
+        "right": 806.84375,
+        "bottom": 533.6875,
+        "left": 773.234375
+      },
+      "foregroundDifference": 0,
+      "backgroundDifference": 0,
+      "foregroundPixel": {
+        "x": 775,
+        "y": 520,
+        "pixel": [
+          255,
+          233,
+          122,
+          255
+        ]
+      },
+      "backgroundPixel": {
+        "x": 774,
+        "y": 516,
+        "pixel": [
+          30,
+          31,
+          26,
+          255
+        ]
+      },
+      "outlineSamples": [
+        {
+          "x": 770,
+          "y": 502,
+          "pixel": [
+            255,
+            233,
+            122,
+            255
+          ],
+          "difference": 0
+        },
+        {
+          "x": 790,
+          "y": 502,
+          "pixel": [
+            255,
+            233,
+            122,
+            255
+          ],
+          "difference": 0
+        },
+        {
+          "x": 810,
+          "y": 502,
+          "pixel": [
+            255,
+            233,
+            122,
+            255
+          ],
+          "difference": 0
+        }
+      ]
+    }
+  },
+  {
+    "text": "Destructive",
+    "foreground": [
+      250,
+      250,
+      250,
+      255
+    ],
+    "background": [
+      168,
+      50,
+      50,
+      255
+    ],
+    "outline": [
+      250,
+      250,
+      250,
+      255
+    ],
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "layers": [
+      {
+        "tag": "HTML",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "BODY",
+        "background": "rgb(24, 25, 22)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "MAIN",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(37, 39, 31, 0.45)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "BUTTON",
+        "background": "rgb(168, 50, 50)"
+      }
+    ],
+    "outside": [
+      30,
+      31,
+      26,
+      255
+    ],
+    "fontSize": 14,
+    "fontWeight": 500,
+    "outlineWidth": "3px",
+    "outlineOffset": "0px",
+    "focusVisible": false,
+    "box": {
+      "x": 839.84375,
+      "y": 504.6875,
+      "width": 126.40625,
+      "height": 40,
+      "top": 504.6875,
+      "right": 966.25,
+      "bottom": 544.6875,
+      "left": 839.84375
+    },
+    "variant": "destructive",
+    "state": "normal",
+    "textRatio": 6.3523158540175535,
+    "focusRatio": 15.890714201792873,
+    "boundaryRatio": 2.501562354104718,
+    "raster": {
+      "scale": 1,
+      "fragment": {
+        "x": 856.84375,
+        "y": 515.6875,
+        "width": 50.40625,
+        "height": 18,
+        "top": 515.6875,
+        "right": 907.25,
+        "bottom": 533.6875,
+        "left": 856.84375
+      },
+      "foregroundDifference": 0,
+      "backgroundDifference": 0,
+      "foregroundPixel": {
+        "x": 858,
+        "y": 520,
+        "pixel": [
+          250,
+          250,
+          250,
+          255
+        ]
+      },
+      "backgroundPixel": {
+        "x": 857,
+        "y": 516,
+        "pixel": [
+          168,
+          50,
+          50,
+          255
+        ]
+      },
+      "outlineSamples": []
+    }
+  },
+  {
+    "text": "Destructive",
+    "foreground": [
+      250,
+      250,
+      250,
+      255
+    ],
+    "background": [
+      155,
+      48,
+      47,
+      255
+    ],
+    "outline": [
+      250,
+      250,
+      250,
+      255
+    ],
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "layers": [
+      {
+        "tag": "HTML",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "BODY",
+        "background": "rgb(24, 25, 22)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "MAIN",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(37, 39, 31, 0.45)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "BUTTON",
+        "background": "color(srgb 0.658824 0.196078 0.196078 / 0.9)"
+      }
+    ],
+    "outside": [
+      30,
+      31,
+      26,
+      255
+    ],
+    "fontSize": 14,
+    "fontWeight": 500,
+    "outlineWidth": "3px",
+    "outlineOffset": "0px",
+    "focusVisible": false,
+    "box": {
+      "x": 839.84375,
+      "y": 504.6875,
+      "width": 126.40625,
+      "height": 40,
+      "top": 504.6875,
+      "right": 966.25,
+      "bottom": 544.6875,
+      "left": 839.84375
+    },
+    "variant": "destructive",
+    "state": "hover",
+    "textRatio": 7.0408332351085,
+    "focusRatio": 15.890714201792873,
+    "boundaryRatio": 2.256936597014571,
+    "raster": {
+      "scale": 1,
+      "fragment": {
+        "x": 856.84375,
+        "y": 515.6875,
+        "width": 50.40625,
+        "height": 18,
+        "top": 515.6875,
+        "right": 907.25,
+        "bottom": 533.6875,
+        "left": 856.84375
+      },
+      "foregroundDifference": 0,
+      "backgroundDifference": 1,
+      "foregroundPixel": {
+        "x": 858,
+        "y": 520,
+        "pixel": [
+          250,
+          250,
+          250,
+          255
+        ]
+      },
+      "backgroundPixel": {
+        "x": 857,
+        "y": 516,
+        "pixel": [
+          154,
+          48,
+          48,
+          255
+        ]
+      },
+      "outlineSamples": []
+    }
+  },
+  {
+    "text": "Destructive",
+    "foreground": [
+      250,
+      250,
+      250,
+      255
+    ],
+    "background": [
+      168,
+      50,
+      50,
+      255
+    ],
+    "outline": [
+      255,
+      233,
+      122,
+      255
+    ],
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "layers": [
+      {
+        "tag": "HTML",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "BODY",
+        "background": "rgb(24, 25, 22)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "MAIN",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "SECTION",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(37, 39, 31, 0.45)"
+      },
+      {
+        "tag": "DIV",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "BUTTON",
+        "background": "rgb(168, 50, 50)"
+      }
+    ],
+    "outside": [
+      30,
+      31,
+      26,
+      255
+    ],
+    "fontSize": 14,
+    "fontWeight": 500,
+    "outlineWidth": "2px",
+    "outlineOffset": "2px",
+    "focusVisible": true,
+    "box": {
+      "x": 839.84375,
+      "y": 504.6875,
+      "width": 126.40625,
+      "height": 40,
+      "top": 504.6875,
+      "right": 966.25,
+      "bottom": 544.6875,
+      "left": 839.84375
+    },
+    "variant": "destructive",
+    "state": "focus",
+    "textRatio": 6.3523158540175535,
+    "focusRatio": 13.575857959531538,
+    "boundaryRatio": 2.501562354104718,
+    "raster": {
+      "scale": 1,
+      "fragment": {
+        "x": 856.84375,
+        "y": 515.6875,
+        "width": 50.40625,
+        "height": 18,
+        "top": 515.6875,
+        "right": 907.25,
+        "bottom": 533.6875,
+        "left": 856.84375
+      },
+      "foregroundDifference": 0,
+      "backgroundDifference": 0,
+      "foregroundPixel": {
+        "x": 858,
+        "y": 520,
+        "pixel": [
+          250,
+          250,
+          250,
+          255
+        ]
+      },
+      "backgroundPixel": {
+        "x": 857,
+        "y": 516,
+        "pixel": [
+          168,
+          50,
+          50,
+          255
+        ]
+      },
+      "outlineSamples": [
+        {
+          "x": 865,
+          "y": 502,
+          "pixel": [
+            255,
+            233,
+            122,
+            255
+          ],
+          "difference": 0
+        },
+        {
+          "x": 903,
+          "y": 502,
+          "pixel": [
+            255,
+            233,
+            122,
+            255
+          ],
+          "difference": 0
+        },
+        {
+          "x": 941,
+          "y": 502,
+          "pixel": [
+            255,
+            233,
+            122,
+            255
+          ],
+          "difference": 0
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,153 @@
+{
+  "html": "<summary>On this page <span>Introduction</span></summary>",
+  "section": "button",
+  "box": {
+    "x": 25,
+    "y": 1,
+    "width": 270,
+    "height": 42,
+    "top": 1,
+    "right": 295,
+    "bottom": 43,
+    "left": 25
+  },
+  "scrollY": 163,
+  "innerWidth": 320,
+  "innerHeight": 228,
+  "dpr": 4,
+  "focusVisible": true,
+  "outline": "rgb(238, 238, 226) solid 2px",
+  "outlineOffset": "3px",
+  "outlineStyle": "solid",
+  "outlineWidth": "2px",
+  "boxShadow": "none",
+  "points": [
+    {
+      "x": 52,
+      "y": 5.2,
+      "visible": true
+    },
+    {
+      "x": 52,
+      "y": 13.6,
+      "visible": true
+    },
+    {
+      "x": 52,
+      "y": 22,
+      "visible": true
+    },
+    {
+      "x": 52,
+      "y": 30.4,
+      "visible": true
+    },
+    {
+      "x": 52,
+      "y": 38.800000000000004,
+      "visible": true
+    },
+    {
+      "x": 106,
+      "y": 5.2,
+      "visible": true
+    },
+    {
+      "x": 106,
+      "y": 13.6,
+      "visible": true
+    },
+    {
+      "x": 106,
+      "y": 22,
+      "visible": true
+    },
+    {
+      "x": 106,
+      "y": 30.4,
+      "visible": true
+    },
+    {
+      "x": 106,
+      "y": 38.800000000000004,
+      "visible": true
+    },
+    {
+      "x": 160,
+      "y": 5.2,
+      "visible": true
+    },
+    {
+      "x": 160,
+      "y": 13.6,
+      "visible": true
+    },
+    {
+      "x": 160,
+      "y": 22,
+      "visible": true
+    },
+    {
+      "x": 160,
+      "y": 30.4,
+      "visible": true
+    },
+    {
+      "x": 160,
+      "y": 38.800000000000004,
+      "visible": true
+    },
+    {
+      "x": 214,
+      "y": 5.2,
+      "visible": true
+    },
+    {
+      "x": 214,
+      "y": 13.6,
+      "visible": true
+    },
+    {
+      "x": 214,
+      "y": 22,
+      "visible": true
+    },
+    {
+      "x": 214,
+      "y": 30.4,
+      "visible": true
+    },
+    {
+      "x": 214,
+      "y": 38.800000000000004,
+      "visible": true
+    },
+    {
+      "x": 268,
+      "y": 5.2,
+      "visible": true
+    },
+    {
+      "x": 268,
+      "y": 13.6,
+      "visible": true
+    },
+    {
+      "x": 268,
+      "y": 22,
+      "visible": true
+    },
+    {
+      "x": 268,
+      "y": 30.4,
+      "visible": true
+    },
+    {
+      "x": 268,
+      "y": 38.800000000000004,
+      "visible": true
+    }
+  ],
+  "visiblePoints": 25,
+  "tree": "- text: On this page Introduction"
+}

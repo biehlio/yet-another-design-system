@@ -1,0 +1,153 @@
+{
+  "html": "<a href=\"#button-accessibility\">Accessibility</a>",
+  "section": "button",
+  "box": {
+    "x": 33,
+    "y": 584,
+    "width": 324,
+    "height": 34,
+    "top": 584,
+    "right": 357,
+    "bottom": 618,
+    "left": 33
+  },
+  "scrollY": 0,
+  "innerWidth": 390,
+  "innerHeight": 900,
+  "dpr": 1,
+  "focusVisible": true,
+  "outline": "rgb(18, 18, 18) solid 2px",
+  "outlineOffset": "3px",
+  "outlineStyle": "solid",
+  "outlineWidth": "2px",
+  "boxShadow": "none",
+  "points": [
+    {
+      "x": 65.4,
+      "y": 587.4,
+      "visible": true
+    },
+    {
+      "x": 65.4,
+      "y": 594.2,
+      "visible": true
+    },
+    {
+      "x": 65.4,
+      "y": 601,
+      "visible": true
+    },
+    {
+      "x": 65.4,
+      "y": 607.8,
+      "visible": true
+    },
+    {
+      "x": 65.4,
+      "y": 614.6,
+      "visible": true
+    },
+    {
+      "x": 130.2,
+      "y": 587.4,
+      "visible": true
+    },
+    {
+      "x": 130.2,
+      "y": 594.2,
+      "visible": true
+    },
+    {
+      "x": 130.2,
+      "y": 601,
+      "visible": true
+    },
+    {
+      "x": 130.2,
+      "y": 607.8,
+      "visible": true
+    },
+    {
+      "x": 130.2,
+      "y": 614.6,
+      "visible": true
+    },
+    {
+      "x": 195,
+      "y": 587.4,
+      "visible": true
+    },
+    {
+      "x": 195,
+      "y": 594.2,
+      "visible": true
+    },
+    {
+      "x": 195,
+      "y": 601,
+      "visible": true
+    },
+    {
+      "x": 195,
+      "y": 607.8,
+      "visible": true
+    },
+    {
+      "x": 195,
+      "y": 614.6,
+      "visible": true
+    },
+    {
+      "x": 259.79999999999995,
+      "y": 587.4,
+      "visible": true
+    },
+    {
+      "x": 259.79999999999995,
+      "y": 594.2,
+      "visible": true
+    },
+    {
+      "x": 259.79999999999995,
+      "y": 601,
+      "visible": true
+    },
+    {
+      "x": 259.79999999999995,
+      "y": 607.8,
+      "visible": true
+    },
+    {
+      "x": 259.79999999999995,
+      "y": 614.6,
+      "visible": true
+    },
+    {
+      "x": 324.6,
+      "y": 587.4,
+      "visible": true
+    },
+    {
+      "x": 324.6,
+      "y": 594.2,
+      "visible": true
+    },
+    {
+      "x": 324.6,
+      "y": 601,
+      "visible": true
+    },
+    {
+      "x": 324.6,
+      "y": 607.8,
+      "visible": true
+    },
+    {
+      "x": 324.6,
+      "y": 614.6,
+      "visible": true
+    }
+  ],
+  "visiblePoints": 25,
+  "tree": "- link \"Accessibility\":\n  - /url: \"#button-accessibility\""
+}

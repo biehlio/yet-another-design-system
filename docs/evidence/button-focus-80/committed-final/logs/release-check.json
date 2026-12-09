@@ -1,0 +1,26 @@
+{
+  "label": "release-check",
+  "command": [
+    "pnpm",
+    "release:check"
+  ],
+  "cwd": "/Users/mattbiehl/Documents/Mappings/yads-component-worktrees/button-accessibility-audit",
+  "implementation": "f37f469d5ca56b9e36f1d5d529f2908e045c7952",
+  "start": "2026-12-09T02:34:56.077372+00:00",
+  "before": {
+    "head": "f37f469d5ca56b9e36f1d5d529f2908e045c7952",
+    "branch": "fix/button-accessibility-audit",
+    "status": "",
+    "staged": ""
+  },
+  "exitCode": 0,
+  "stdout": "\n> yet-another-design-system@0.1.0 release:check /Users/mattbiehl/Documents/Mappings/yads-component-worktrees/button-accessibility-audit\n> node scripts/release.mjs check\n\nRelease export verified: f37f469d5ca56b9e36f1d5d529f2908e045c7952\n",
+  "stderr": "",
+  "end": "2026-12-09T02:34:56.305648+00:00",
+  "after": {
+    "head": "f37f469d5ca56b9e36f1d5d529f2908e045c7952",
+    "branch": "fix/button-accessibility-audit",
+    "status": "",
+    "staged": ""
+  }
+}

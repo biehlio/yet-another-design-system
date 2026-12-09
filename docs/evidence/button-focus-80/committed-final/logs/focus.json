@@ -1,0 +1,27 @@
+{
+  "label": "focus",
+  "command": [
+    "node",
+    "tests/button-focus-smoke.mjs",
+    "/tmp/yads-a11y-ticket-80/committed-validation/showcase"
+  ],
+  "cwd": "/Users/mattbiehl/Documents/Mappings/yads-component-worktrees/button-accessibility-audit",
+  "implementation": "f37f469d5ca56b9e36f1d5d529f2908e045c7952",
+  "start": "2026-12-09T02:28:15.003336+00:00",
+  "before": {
+    "head": "f37f469d5ca56b9e36f1d5d529f2908e045c7952",
+    "branch": "fix/button-accessibility-audit",
+    "status": "",
+    "staged": ""
+  },
+  "exitCode": 0,
+  "stdout": "Sequential traversal: 148 focused controls; loading, menu selection/dismissal; returned to first control\nSequential traversal: 148 focused controls; loading, menu selection/dismissal; returned to first control\nSequential traversal: 99 focused controls; loading, menu selection/dismissal; returned to first control\nSequential traversal: 99 focused controls; loading, menu selection/dismissal; returned to first control\nSequential traversal: 99 focused controls; loading, menu selection/dismissal; returned to first control\nSequential traversal: 99 focused controls; loading, menu selection/dismissal; returned to first control\nSequential traversal: 99 focused controls; loading, menu selection/dismissal; returned to first control\nSequential traversal: 99 focused controls; loading, menu selection/dismissal; returned to first control\n",
+  "stderr": "",
+  "end": "2026-12-09T02:29:17.403510+00:00",
+  "after": {
+    "head": "f37f469d5ca56b9e36f1d5d529f2908e045c7952",
+    "branch": "fix/button-accessibility-audit",
+    "status": "",
+    "staged": ""
+  }
+}

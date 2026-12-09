@@ -1,0 +1,69 @@
+import pathlib,subprocess,json,shutil,hashlib,datetime,re,os,stat
+root=pathlib.Path('/Users/mattbiehl/Documents/Mappings/yads-component-worktrees/button-accessibility-audit')
+out=pathlib.Path('/tmp/yads-a11y-ticket-80/committed-validation');dest=root/'docs/evidence/button-focus-80/committed-final'
+A='f37f469d5ca56b9e36f1d5d529f2908e045c7952'
+def git(*args):return subprocess.check_output(['git',*args],cwd=root,text=True)
+assert git('rev-parse','HEAD').strip()==A and not git('status','--porcelain')
+def dump(p,v):
+ p=dest/p;p.parent.mkdir(parents=True,exist_ok=True);p.write_text(json.dumps(v,indent=2)+'\n')
+def copy(p,t):
+ target=dest/t;target.parent.mkdir(parents=True,exist_ok=True)
+ if p.is_dir():shutil.copytree(p,target)
+ else:shutil.copy2(p,target)
+for p in ['logs','showcase','contrast','layout','consumer-focus','consumer-layout','naming-axe','reviewed-files.json','precommit-verification.json','commands.jsonl','sequence-console.txt','issue-before.json','parent-before.json','blocker-78.json','blocker-79.json']:
+ copy(out/p,p)
+copy(out/'run-committed.py','procedures/run-committed.py.txt')
+copy(out/'package-final.py','procedures/package-final.py.txt')
+copy(out.parent/'run-owned.mjs','procedures/run-owned.mjs.txt')
+records=[json.loads(line) for line in (out/'commands.jsonl').read_text().splitlines()]
+assert len(records)==17 and len({r['label'] for r in records})==17
+assert all(r['exitCode']==0 and r['before']['head']==r['after']['head']==A and not r['before']['status'] and not r['after']['status'] and not r['before']['staged'] and not r['after']['staged'] for r in records)
+consumerLog=json.loads((out/'logs/consumer.json').read_text())
+scratch=pathlib.Path(re.search(r'Consumer evidence retained: (\S+)',consumerLog['stdout']).group(1))
+for path in ['src','app','package.json','pnpm-lock.yaml','components.json','tsconfig.json','vite.config.mjs','index.html','next.config.mjs','next-env.d.ts']:
+ source=scratch/'consumer'/path
+ if source.is_dir():
+  for p in sorted(source.rglob('*')):
+   if p.is_file():copy(p,pathlib.Path('installed/consumer')/str(p.relative_to(scratch/'consumer')).__add__('.txt'))
+ else:copy(source,pathlib.Path('installed/consumer')/(path+'.txt'))
+copy(scratch/'registry/button.json','installed/button.json')
+def manifest(directory):return [{'path':str(p.relative_to(directory)),'bytes':p.stat().st_size,'sha256':hashlib.sha256(p.read_bytes()).hexdigest()} for p in sorted(directory.rglob('*')) if p.is_file()]
+dump(pathlib.Path('installed/built-artifacts.json'),{'implementation':A,'scratch':str(scratch),'dist':manifest(scratch/'consumer/dist'),'out':manifest(scratch/'consumer/out')})
+release=json.loads((root/'out/release.json').read_text());assert release['revision']==A
+dump(pathlib.Path('build-artifacts.json'),{'implementation':A,'cleanCommittedResult':True,'release':release,'files':manifest(root/'out')})
+summary={'baseline':(out.parent/'base-sha.txt').read_text().strip(),'implementation':A,'commands':len(records),'failedCommands':0,'hiddenRetries':False,'focus':{},'contrast':{},'namingAxe':{'scans':0,'violations':0,'incomplete':0},'layoutCases':{}}
+for seam in ['showcase','consumer-focus']:
+ summary['focus'][seam]={}
+ for directory in sorted((dest/seam).iterdir()):
+  if not (directory/'order.json').exists():continue
+  order=json.loads((directory/'order.json').read_text());environment=json.loads((directory/'environment.json').read_text())
+  assert all(n['visiblePoints']>0 for n in order)
+  assert environment['selectedZoom']==str(environment['testCase']['zoom']*100)+'%'
+  summary['focus'][seam][directory.name]={'controls':len(order),'entirelyObscured':0,'partiallySampledVisible':sum(n['visiblePoints']<25 for n in order),'environment':environment}
+  paint=directory/'sections-destination-paint.json'
+  if paint.exists():
+   count=json.loads(paint.read_text())['changedPixels'];assert count>0;summary['focus'][seam][directory.name]['destinationChangedPixels']=count
+for theme in ['Light','Dark']:
+ directory=dest/'contrast'/theme;outcomes=json.loads((directory/'outcomes.json').read_text());unresolved=json.loads((directory/'unresolved.json').read_text());assert len(outcomes)==25 and not unresolved and all(n['outcome']=='pass' for n in outcomes)
+ scans={}
+ for name in ['axe-initial','axe-after-interaction']:
+  r=json.loads((directory/(name+'.json')).read_text());assert not r['violations'];scans[name]={'violations':0,'rawIncompleteRules':len(r['incomplete']),'rawIncompleteNodes':sum(len(rule['nodes']) for rule in r['incomplete'])}
+ summary['contrast'][theme]={'resolvedNodes':len(outcomes),'minimumTextRatio':min(n['ratio'] for n in outcomes),'unresolved':unresolved,'scans':scans}
+for f in (dest/'naming-axe').glob('*.json'):
+ r=json.loads(f.read_text());assert not r['violations'] and not r['incomplete'];summary['namingAxe']['scans']+=1
+assert summary['namingAxe']['scans']==20
+for seam in ['layout','consumer-layout']:summary['layoutCases'][seam]=len(list((dest/seam).glob('*/result.json')))
+dump(pathlib.Path('summary.json'),summary)
+# Inspect process arguments while excluding only this collector and its ancestors.
+lines=subprocess.check_output(['ps','-axo','pid=,ppid=,command='],text=True).splitlines();processes=[];parents={}
+for line in lines:
+ fields=line.strip().split(None,2)
+ if len(fields)==3:
+  pid,ppid,args=int(fields[0]),int(fields[1]),fields[2];processes.append((pid,ppid,args));parents[pid]=ppid
+ancestors=set();pid=os.getpid()
+while pid and pid not in ancestors:ancestors.add(pid);pid=parents.get(pid,0)
+matched=[{'pid':pid,'ppid':ppid,'command':args} for pid,ppid,args in processes if pid not in ancestors and (re.search(r'--user-data-dir=\S*yads-button-(focus|layout|consumer)-',args) or re.search(r'yads-button-consumer-[^/]+/consumer/.+vite',args))]
+dump(pathlib.Path('cleanup.json'),{'time':datetime.datetime.now(datetime.timezone.utc).isoformat(),'matchingProcesses':matched,'noMatchingTestOwnedProcesses':not matched,'processesStoppedByCollector':[],'note':'Every browser and test-owned static server closes in finally; detached consumer preview groups are terminated and awaited. This supplementary ps inspection excludes collector ancestors to avoid self-matching shell text. No unrelated process stopped. Retained consumer directory contains files only, no live server.'})
+assert not matched
+copy(out.parent/'review/bundle.json','review-bundle.json')
+print(json.dumps({'destination':str(dest),'focusLayouts':sum(len(v) for v in summary['focus'].values()),'layoutCases':summary['layoutCases'],'commands':len(records),'noOwnedProcesses':True},indent=2))

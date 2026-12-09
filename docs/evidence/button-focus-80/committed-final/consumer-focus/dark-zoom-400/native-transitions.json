@@ -1,0 +1,4776 @@
+[
+  {
+    "key": "Space",
+    "html": "<input type=\"checkbox\">",
+    "section": "Native loading contract",
+    "box": {
+      "x": 36,
+      "y": 137,
+      "width": 13,
+      "height": 13,
+      "top": 137,
+      "right": 49,
+      "bottom": 150,
+      "left": 36
+    },
+    "scrollY": 1171,
+    "innerWidth": 320,
+    "innerHeight": 228,
+    "dpr": 4,
+    "focusVisible": true,
+    "outline": "rgb(0, 95, 204) auto 1px",
+    "outlineOffset": "2px",
+    "outlineStyle": "auto",
+    "outlineWidth": "1px",
+    "boxShadow": "none",
+    "points": [
+      {
+        "x": 37.3,
+        "y": 138.3,
+        "visible": true
+      },
+      {
+        "x": 37.3,
+        "y": 140.9,
+        "visible": true
+      },
+      {
+        "x": 37.3,
+        "y": 143.5,
+        "visible": true
+      },
+      {
+        "x": 37.3,
+        "y": 146.1,
+        "visible": true
+      },
+      {
+        "x": 37.3,
+        "y": 148.7,
+        "visible": true
+      },
+      {
+        "x": 39.9,
+        "y": 138.3,
+        "visible": true
+      },
+      {
+        "x": 39.9,
+        "y": 140.9,
+        "visible": true
+      },
+      {
+        "x": 39.9,
+        "y": 143.5,
+        "visible": true
+      },
+      {
+        "x": 39.9,
+        "y": 146.1,
+        "visible": true
+      },
+      {
+        "x": 39.9,
+        "y": 148.7,
+        "visible": true
+      },
+      {
+        "x": 42.5,
+        "y": 138.3,
+        "visible": true
+      },
+      {
+        "x": 42.5,
+        "y": 140.9,
+        "visible": true
+      },
+      {
+        "x": 42.5,
+        "y": 143.5,
+        "visible": true
+      },
+      {
+        "x": 42.5,
+        "y": 146.1,
+        "visible": true
+      },
+      {
+        "x": 42.5,
+        "y": 148.7,
+        "visible": true
+      },
+      {
+        "x": 45.1,
+        "y": 138.3,
+        "visible": true
+      },
+      {
+        "x": 45.1,
+        "y": 140.9,
+        "visible": true
+      },
+      {
+        "x": 45.1,
+        "y": 143.5,
+        "visible": true
+      },
+      {
+        "x": 45.1,
+        "y": 146.1,
+        "visible": true
+      },
+      {
+        "x": 45.1,
+        "y": 148.7,
+        "visible": true
+      },
+      {
+        "x": 47.7,
+        "y": 138.3,
+        "visible": true
+      },
+      {
+        "x": 47.7,
+        "y": 140.9,
+        "visible": true
+      },
+      {
+        "x": 47.7,
+        "y": 143.5,
+        "visible": true
+      },
+      {
+        "x": 47.7,
+        "y": 146.1,
+        "visible": true
+      },
+      {
+        "x": 47.7,
+        "y": 148.7,
+        "visible": true
+      }
+    ],
+    "visiblePoints": 25,
+    "tree": "- checkbox \"Busy\" [checked]"
+  },
+  {
+    "key": "Tab",
+    "html": "<input type=\"checkbox\">",
+    "section": "Native loading contract",
+    "box": {
+      "x": 88.8984375,
+      "y": 137,
+      "width": 13,
+      "height": 13,
+      "top": 137,
+      "right": 101.8984375,
+      "bottom": 150,
+      "left": 88.8984375
+    },
+    "scrollY": 1171,
+    "innerWidth": 320,
+    "innerHeight": 228,
+    "dpr": 4,
+    "focusVisible": true,
+    "outline": "rgb(0, 95, 204) auto 1px",
+    "outlineOffset": "2px",
+    "outlineStyle": "auto",
+    "outlineWidth": "1px",
+    "boxShadow": "none",
+    "points": [
+      {
+        "x": 90.1984375,
+        "y": 138.3,
+        "visible": true
+      },
+      {
+        "x": 90.1984375,
+        "y": 140.9,
+        "visible": true
+      },
+      {
+        "x": 90.1984375,
+        "y": 143.5,
+        "visible": true
+      },
+      {
+        "x": 90.1984375,
+        "y": 146.1,
+        "visible": true
+      },
+      {
+        "x": 90.1984375,
+        "y": 148.7,
+        "visible": true
+      },
+      {
+        "x": 92.7984375,
+        "y": 138.3,
+        "visible": true
+      },
+      {
+        "x": 92.7984375,
+        "y": 140.9,
+        "visible": true
+      },
+      {
+        "x": 92.7984375,
+        "y": 143.5,
+        "visible": true
+      },
+      {
+        "x": 92.7984375,
+        "y": 146.1,
+        "visible": true
+      },
+      {
+        "x": 92.7984375,
+        "y": 148.7,
+        "visible": true
+      },
+      {
+        "x": 95.3984375,
+        "y": 138.3,
+        "visible": true
+      },
+      {
+        "x": 95.3984375,
+        "y": 140.9,
+        "visible": true
+      },
+      {
+        "x": 95.3984375,
+        "y": 143.5,
+        "visible": true
+      },
+      {
+        "x": 95.3984375,
+        "y": 146.1,
+        "visible": true
+      },
+      {
+        "x": 95.3984375,
+        "y": 148.7,
+        "visible": true
+      },
+      {
+        "x": 97.9984375,
+        "y": 138.3,
+        "visible": true
+      },
+      {
+        "x": 97.9984375,
+        "y": 140.9,
+        "visible": true
+      },
+      {
+        "x": 97.9984375,
+        "y": 143.5,
+        "visible": true
+      },
+      {
+        "x": 97.9984375,
+        "y": 146.1,
+        "visible": true
+      },
+      {
+        "x": 97.9984375,
+        "y": 148.7,
+        "visible": true
+      },
+      {
+        "x": 100.5984375,
+        "y": 138.3,
+        "visible": true
+      },
+      {
+        "x": 100.5984375,
+        "y": 140.9,
+        "visible": true
+      },
+      {
+        "x": 100.5984375,
+        "y": 143.5,
+        "visible": true
+      },
+      {
+        "x": 100.5984375,
+        "y": 146.1,
+        "visible": true
+      },
+      {
+        "x": 100.5984375,
+        "y": 148.7,
+        "visible": true
+      }
+    ],
+    "visiblePoints": 25,
+    "tree": "- checkbox \"Unavailable\""
+  },
+  {
+    "key": "Tab",
+    "html": "<button class=\"_button_1ghph_1 _default_1ghph_21 _regular_1ghph_39\" type=\"button\">Perform action</button>",
+    "section": "Native loading contract",
+    "box": {
+      "x": 32,
+      "y": 154,
+      "width": 151.6015625,
+      "height": 40,
+      "top": 154,
+      "right": 183.6015625,
+      "bottom": 194,
+      "left": 32
+    },
+    "scrollY": 1171,
+    "innerWidth": 320,
+    "innerHeight": 228,
+    "dpr": 4,
+    "focusVisible": true,
+    "outline": "rgb(255, 233, 122) solid 2px",
+    "outlineOffset": "2px",
+    "outlineStyle": "solid",
+    "outlineWidth": "2px",
+    "boxShadow": "none",
+    "points": [
+      {
+        "x": 47.16015625,
+        "y": 158,
+        "visible": true
+      },
+      {
+        "x": 47.16015625,
+        "y": 166,
+        "visible": true
+      },
+      {
+        "x": 47.16015625,
+        "y": 174,
+        "visible": true
+      },
+      {
+        "x": 47.16015625,
+        "y": 182,
+        "visible": true
+      },
+      {
+        "x": 47.16015625,
+        "y": 190,
+        "visible": true
+      },
+      {
+        "x": 77.48046875,
+        "y": 158,
+        "visible": true
+      },
+      {
+        "x": 77.48046875,
+        "y": 166,
+        "visible": true
+      },
+      {
+        "x": 77.48046875,
+        "y": 174,
+        "visible": true
+      },
+      {
+        "x": 77.48046875,
+        "y": 182,
+        "visible": true
+      },
+      {
+        "x": 77.48046875,
+        "y": 190,
+        "visible": true
+      },
+      {
+        "x": 107.80078125,
+        "y": 158,
+        "visible": true
+      },
+      {
+        "x": 107.80078125,
+        "y": 166,
+        "visible": true
+      },
+      {
+        "x": 107.80078125,
+        "y": 174,
+        "visible": true
+      },
+      {
+        "x": 107.80078125,
+        "y": 182,
+        "visible": true
+      },
+      {
+        "x": 107.80078125,
+        "y": 190,
+        "visible": true
+      },
+      {
+        "x": 138.12109375,
+        "y": 158,
+        "visible": true
+      },
+      {
+        "x": 138.12109375,
+        "y": 166,
+        "visible": true
+      },
+      {
+        "x": 138.12109375,
+        "y": 174,
+        "visible": true
+      },
+      {
+        "x": 138.12109375,
+        "y": 182,
+        "visible": true
+      },
+      {
+        "x": 138.12109375,
+        "y": 190,
+        "visible": true
+      },
+      {
+        "x": 168.44140625,
+        "y": 158,
+        "visible": true
+      },
+      {
+        "x": 168.44140625,
+        "y": 166,
+        "visible": true
+      },
+      {
+        "x": 168.44140625,
+        "y": 174,
+        "visible": true
+      },
+      {
+        "x": 168.44140625,
+        "y": 182,
+        "visible": true
+      },
+      {
+        "x": 168.44140625,
+        "y": 190,
+        "visible": true
+      }
+    ],
+    "visiblePoints": 25,
+    "tree": "- button \"Perform action\""
+  },
+  {
+    "key": "Enter",
+    "html": "<button class=\"_button_1ghph_1 _default_1ghph_21 _regular_1ghph_39\" type=\"button\">Perform action</button>",
+    "section": "Native loading contract",
+    "box": {
+      "x": 32,
+      "y": 154,
+      "width": 151.6015625,
+      "height": 40,
+      "top": 154,
+      "right": 183.6015625,
+      "bottom": 194,
+      "left": 32
+    },
+    "scrollY": 1171,
+    "innerWidth": 320,
+    "innerHeight": 228,
+    "dpr": 4,
+    "focusVisible": true,
+    "outline": "rgb(255, 233, 122) solid 2px",
+    "outlineOffset": "2px",
+    "outlineStyle": "solid",
+    "outlineWidth": "2px",
+    "boxShadow": "none",
+    "points": [
+      {
+        "x": 47.16015625,
+        "y": 158,
+        "visible": true
+      },
+      {
+        "x": 47.16015625,
+        "y": 166,
+        "visible": true
+      },
+      {
+        "x": 47.16015625,
+        "y": 174,
+        "visible": true
+      },
+      {
+        "x": 47.16015625,
+        "y": 182,
+        "visible": true
+      },
+      {
+        "x": 47.16015625,
+        "y": 190,
+        "visible": true
+      },
+      {
+        "x": 77.48046875,
+        "y": 158,
+        "visible": true
+      },
+      {
+        "x": 77.48046875,
+        "y": 166,
+        "visible": true
+      },
+      {
+        "x": 77.48046875,
+        "y": 174,
+        "visible": true
+      },
+      {
+        "x": 77.48046875,
+        "y": 182,
+        "visible": true
+      },
+      {
+        "x": 77.48046875,
+        "y": 190,
+        "visible": true
+      },
+      {
+        "x": 107.80078125,
+        "y": 158,
+        "visible": true
+      },
+      {
+        "x": 107.80078125,
+        "y": 166,
+        "visible": true
+      },
+      {
+        "x": 107.80078125,
+        "y": 174,
+        "visible": true
+      },
+      {
+        "x": 107.80078125,
+        "y": 182,
+        "visible": true
+      },
+      {
+        "x": 107.80078125,
+        "y": 190,
+        "visible": true
+      },
+      {
+        "x": 138.12109375,
+        "y": 158,
+        "visible": true
+      },
+      {
+        "x": 138.12109375,
+        "y": 166,
+        "visible": true
+      },
+      {
+        "x": 138.12109375,
+        "y": 174,
+        "visible": true
+      },
+      {
+        "x": 138.12109375,
+        "y": 182,
+        "visible": true
+      },
+      {
+        "x": 138.12109375,
+        "y": 190,
+        "visible": true
+      },
+      {
+        "x": 168.44140625,
+        "y": 158,
+        "visible": true
+      },
+      {
+        "x": 168.44140625,
+        "y": 166,
+        "visible": true
+      },
+      {
+        "x": 168.44140625,
+        "y": 174,
+        "visible": true
+      },
+      {
+        "x": 168.44140625,
+        "y": 182,
+        "visible": true
+      },
+      {
+        "x": 168.44140625,
+        "y": 190,
+        "visible": true
+      }
+    ],
+    "visiblePoints": 25,
+    "tree": "- button \"Perform action\""
+  },
+  {
+    "key": "Space",
+    "html": "<button class=\"_button_1ghph_1 _default_1ghph_21 _regular_1ghph_39\" type=\"button\">Perform action</button>",
+    "section": "Native loading contract",
+    "box": {
+      "x": 32,
+      "y": 154,
+      "width": 151.6015625,
+      "height": 40,
+      "top": 154,
+      "right": 183.6015625,
+      "bottom": 194,
+      "left": 32
+    },
+    "scrollY": 1171,
+    "innerWidth": 320,
+    "innerHeight": 228,
+    "dpr": 4,
+    "focusVisible": true,
+    "outline": "rgb(255, 233, 122) solid 2px",
+    "outlineOffset": "2px",
+    "outlineStyle": "solid",
+    "outlineWidth": "2px",
+    "boxShadow": "none",
+    "points": [
+      {
+        "x": 47.16015625,
+        "y": 158,
+        "visible": true
+      },
+      {
+        "x": 47.16015625,
+        "y": 166,
+        "visible": true
+      },
+      {
+        "x": 47.16015625,
+        "y": 174,
+        "visible": true
+      },
+      {
+        "x": 47.16015625,
+        "y": 182,
+        "visible": true
+      },
+      {
+        "x": 47.16015625,
+        "y": 190,
+        "visible": true
+      },
+      {
+        "x": 77.48046875,
+        "y": 158,
+        "visible": true
+      },
+      {
+        "x": 77.48046875,
+        "y": 166,
+        "visible": true
+      },
+      {
+        "x": 77.48046875,
+        "y": 174,
+        "visible": true
+      },
+      {
+        "x": 77.48046875,
+        "y": 182,
+        "visible": true
+      },
+      {
+        "x": 77.48046875,
+        "y": 190,
+        "visible": true
+      },
+      {
+        "x": 107.80078125,
+        "y": 158,
+        "visible": true
+      },
+      {
+        "x": 107.80078125,
+        "y": 166,
+        "visible": true
+      },
+      {
+        "x": 107.80078125,
+        "y": 174,
+        "visible": true
+      },
+      {
+        "x": 107.80078125,
+        "y": 182,
+        "visible": true
+      },
+      {
+        "x": 107.80078125,
+        "y": 190,
+        "visible": true
+      },
+      {
+        "x": 138.12109375,
+        "y": 158,
+        "visible": true
+      },
+      {
+        "x": 138.12109375,
+        "y": 166,
+        "visible": true
+      },
+      {
+        "x": 138.12109375,
+        "y": 174,
+        "visible": true
+      },
+      {
+        "x": 138.12109375,
+        "y": 182,
+        "visible": true
+      },
+      {
+        "x": 138.12109375,
+        "y": 190,
+        "visible": true
+      },
+      {
+        "x": 168.44140625,
+        "y": 158,
+        "visible": true
+      },
+      {
+        "x": 168.44140625,
+        "y": 166,
+        "visible": true
+      },
+      {
+        "x": 168.44140625,
+        "y": 174,
+        "visible": true
+      },
+      {
+        "x": 168.44140625,
+        "y": 182,
+        "visible": true
+      },
+      {
+        "x": 168.44140625,
+        "y": 190,
+        "visible": true
+      }
+    ],
+    "visiblePoints": 25,
+    "tree": "- button \"Perform action\""
+  },
+  {
+    "key": "Tab",
+    "html": "<button class=\"_button_1ghph_1 _default_1ghph_21 _regular_1ghph_39 _loading_1ghph_45\" type=\"submit\" aria-busy=\"true\" aria-disabled=\"true\">Submit request</button>",
+    "section": "Native loading contract",
+    "box": {
+      "x": 32,
+      "y": 188.25,
+      "width": 151.6015625,
+      "height": 40,
+      "top": 188.25,
+      "right": 183.6015625,
+      "bottom": 228.25,
+      "left": 32
+    },
+    "scrollY": 1176.75,
+    "innerWidth": 320,
+    "innerHeight": 228,
+    "dpr": 4,
+    "focusVisible": true,
+    "outline": "rgb(255, 233, 122) solid 2px",
+    "outlineOffset": "2px",
+    "outlineStyle": "solid",
+    "outlineWidth": "2px",
+    "boxShadow": "none",
+    "points": [
+      {
+        "x": 47.16015625,
+        "y": 192.25,
+        "visible": true
+      },
+      {
+        "x": 47.16015625,
+        "y": 200.25,
+        "visible": true
+      },
+      {
+        "x": 47.16015625,
+        "y": 208.25,
+        "visible": true
+      },
+      {
+        "x": 47.16015625,
+        "y": 216.25,
+        "visible": true
+      },
+      {
+        "x": 47.16015625,
+        "y": 224.25,
+        "visible": true
+      },
+      {
+        "x": 77.48046875,
+        "y": 192.25,
+        "visible": true
+      },
+      {
+        "x": 77.48046875,
+        "y": 200.25,
+        "visible": true
+      },
+      {
+        "x": 77.48046875,
+        "y": 208.25,
+        "visible": true
+      },
+      {
+        "x": 77.48046875,
+        "y": 216.25,
+        "visible": true
+      },
+      {
+        "x": 77.48046875,
+        "y": 224.25,
+        "visible": true
+      },
+      {
+        "x": 107.80078125,
+        "y": 192.25,
+        "visible": true
+      },
+      {
+        "x": 107.80078125,
+        "y": 200.25,
+        "visible": true
+      },
+      {
+        "x": 107.80078125,
+        "y": 208.25,
+        "visible": true
+      },
+      {
+        "x": 107.80078125,
+        "y": 216.25,
+        "visible": true
+      },
+      {
+        "x": 107.80078125,
+        "y": 224.25,
+        "visible": true
+      },
+      {
+        "x": 138.12109375,
+        "y": 192.25,
+        "visible": true
+      },
+      {
+        "x": 138.12109375,
+        "y": 200.25,
+        "visible": true
+      },
+      {
+        "x": 138.12109375,
+        "y": 208.25,
+        "visible": true
+      },
+      {
+        "x": 138.12109375,
+        "y": 216.25,
+        "visible": true
+      },
+      {
+        "x": 138.12109375,
+        "y": 224.25,
+        "visible": true
+      },
+      {
+        "x": 168.44140625,
+        "y": 192.25,
+        "visible": true
+      },
+      {
+        "x": 168.44140625,
+        "y": 200.25,
+        "visible": true
+      },
+      {
+        "x": 168.44140625,
+        "y": 208.25,
+        "visible": true
+      },
+      {
+        "x": 168.44140625,
+        "y": 216.25,
+        "visible": true
+      },
+      {
+        "x": 168.44140625,
+        "y": 224.25,
+        "visible": true
+      }
+    ],
+    "visiblePoints": 25,
+    "tree": "- button \"Submit request\" [disabled]"
+  },
+  {
+    "key": "Enter",
+    "html": "<button class=\"_button_1ghph_1 _default_1ghph_21 _regular_1ghph_39 _loading_1ghph_45\" type=\"submit\" aria-busy=\"true\" aria-disabled=\"true\">Submit request</button>",
+    "section": "Native loading contract",
+    "box": {
+      "x": 32,
+      "y": 188.25,
+      "width": 151.6015625,
+      "height": 40,
+      "top": 188.25,
+      "right": 183.6015625,
+      "bottom": 228.25,
+      "left": 32
+    },
+    "scrollY": 1176.75,
+    "innerWidth": 320,
+    "innerHeight": 228,
+    "dpr": 4,
+    "focusVisible": true,
+    "outline": "rgb(255, 233, 122) solid 2px",
+    "outlineOffset": "2px",
+    "outlineStyle": "solid",
+    "outlineWidth": "2px",
+    "boxShadow": "none",
+    "points": [
+      {
+        "x": 47.16015625,
+        "y": 192.25,
+        "visible": true
+      },
+      {
+        "x": 47.16015625,
+        "y": 200.25,
+        "visible": true
+      },
+      {
+        "x": 47.16015625,
+        "y": 208.25,
+        "visible": true
+      },
+      {
+        "x": 47.16015625,
+        "y": 216.25,
+        "visible": true
+      },
+      {
+        "x": 47.16015625,
+        "y": 224.25,
+        "visible": true
+      },
+      {
+        "x": 77.48046875,
+        "y": 192.25,
+        "visible": true
+      },
+      {
+        "x": 77.48046875,
+        "y": 200.25,
+        "visible": true
+      },
+      {
+        "x": 77.48046875,
+        "y": 208.25,
+        "visible": true
+      },
+      {
+        "x": 77.48046875,
+        "y": 216.25,
+        "visible": true
+      },
+      {
+        "x": 77.48046875,
+        "y": 224.25,
+        "visible": true
+      },
+      {
+        "x": 107.80078125,
+        "y": 192.25,
+        "visible": true
+      },
+      {
+        "x": 107.80078125,
+        "y": 200.25,
+        "visible": true
+      },
+      {
+        "x": 107.80078125,
+        "y": 208.25,
+        "visible": true
+      },
+      {
+        "x": 107.80078125,
+        "y": 216.25,
+        "visible": true
+      },
+      {
+        "x": 107.80078125,
+        "y": 224.25,
+        "visible": true
+      },
+      {
+        "x": 138.12109375,
+        "y": 192.25,
+        "visible": true
+      },
+      {
+        "x": 138.12109375,
+        "y": 200.25,
+        "visible": true
+      },
+      {
+        "x": 138.12109375,
+        "y": 208.25,
+        "visible": true
+      },
+      {
+        "x": 138.12109375,
+        "y": 216.25,
+        "visible": true
+      },
+      {
+        "x": 138.12109375,
+        "y": 224.25,
+        "visible": true
+      },
+      {
+        "x": 168.44140625,
+        "y": 192.25,
+        "visible": true
+      },
+      {
+        "x": 168.44140625,
+        "y": 200.25,
+        "visible": true
+      },
+      {
+        "x": 168.44140625,
+        "y": 208.25,
+        "visible": true
+      },
+      {
+        "x": 168.44140625,
+        "y": 216.25,
+        "visible": true
+      },
+      {
+        "x": 168.44140625,
+        "y": 224.25,
+        "visible": true
+      }
+    ],
+    "visiblePoints": 25,
+    "tree": "- button \"Submit request\" [disabled]"
+  },
+  {
+    "key": "Space",
+    "html": "<button class=\"_button_1ghph_1 _default_1ghph_21 _regular_1ghph_39 _loading_1ghph_45\" type=\"submit\" aria-busy=\"true\" aria-disabled=\"true\">Submit request</button>",
+    "section": "Native loading contract",
+    "box": {
+      "x": 32,
+      "y": 188.25,
+      "width": 151.6015625,
+      "height": 40,
+      "top": 188.25,
+      "right": 183.6015625,
+      "bottom": 228.25,
+      "left": 32
+    },
+    "scrollY": 1176.75,
+    "innerWidth": 320,
+    "innerHeight": 228,
+    "dpr": 4,
+    "focusVisible": true,
+    "outline": "rgb(255, 233, 122) solid 2px",
+    "outlineOffset": "2px",
+    "outlineStyle": "solid",
+    "outlineWidth": "2px",
+    "boxShadow": "none",
+    "points": [
+      {
+        "x": 47.16015625,
+        "y": 192.25,
+        "visible": true
+      },
+      {
+        "x": 47.16015625,
+        "y": 200.25,
+        "visible": true
+      },
+      {
+        "x": 47.16015625,
+        "y": 208.25,
+        "visible": true
+      },
+      {
+        "x": 47.16015625,
+        "y": 216.25,
+        "visible": true
+      },
+      {
+        "x": 47.16015625,
+        "y": 224.25,
+        "visible": true
+      },
+      {
+        "x": 77.48046875,
+        "y": 192.25,
+        "visible": true
+      },
+      {
+        "x": 77.48046875,
+        "y": 200.25,
+        "visible": true
+      },
+      {
+        "x": 77.48046875,
+        "y": 208.25,
+        "visible": true
+      },
+      {
+        "x": 77.48046875,
+        "y": 216.25,
+        "visible": true
+      },
+      {
+        "x": 77.48046875,
+        "y": 224.25,
+        "visible": true
+      },
+      {
+        "x": 107.80078125,
+        "y": 192.25,
+        "visible": true
+      },
+      {
+        "x": 107.80078125,
+        "y": 200.25,
+        "visible": true
+      },
+      {
+        "x": 107.80078125,
+        "y": 208.25,
+        "visible": true
+      },
+      {
+        "x": 107.80078125,
+        "y": 216.25,
+        "visible": true
+      },
+      {
+        "x": 107.80078125,
+        "y": 224.25,
+        "visible": true
+      },
+      {
+        "x": 138.12109375,
+        "y": 192.25,
+        "visible": true
+      },
+      {
+        "x": 138.12109375,
+        "y": 200.25,
+        "visible": true
+      },
+      {
+        "x": 138.12109375,
+        "y": 208.25,
+        "visible": true
+      },
+      {
+        "x": 138.12109375,
+        "y": 216.25,
+        "visible": true
+      },
+      {
+        "x": 138.12109375,
+        "y": 224.25,
+        "visible": true
+      },
+      {
+        "x": 168.44140625,
+        "y": 192.25,
+        "visible": true
+      },
+      {
+        "x": 168.44140625,
+        "y": 200.25,
+        "visible": true
+      },
+      {
+        "x": 168.44140625,
+        "y": 208.25,
+        "visible": true
+      },
+      {
+        "x": 168.44140625,
+        "y": 216.25,
+        "visible": true
+      },
+      {
+        "x": 168.44140625,
+        "y": 224.25,
+        "visible": true
+      }
+    ],
+    "visiblePoints": 25,
+    "tree": "- button \"Submit request\" [disabled]"
+  },
+  {
+    "key": "Shift+Tab",
+    "html": "<button class=\"_button_1ghph_1 _default_1ghph_21 _regular_1ghph_39\" type=\"button\">Perform action</button>",
+    "section": "Native loading contract",
+    "box": {
+      "x": 32,
+      "y": 148.25,
+      "width": 151.6015625,
+      "height": 40,
+      "top": 148.25,
+      "right": 183.6015625,
+      "bottom": 188.25,
+      "left": 32
+    },
+    "scrollY": 1176.75,
+    "innerWidth": 320,
+    "innerHeight": 228,
+    "dpr": 4,
+    "focusVisible": true,
+    "outline": "rgb(255, 233, 122) solid 2px",
+    "outlineOffset": "2px",
+    "outlineStyle": "solid",
+    "outlineWidth": "2px",
+    "boxShadow": "none",
+    "points": [
+      {
+        "x": 47.16015625,
+        "y": 152.25,
+        "visible": true
+      },
+      {
+        "x": 47.16015625,
+        "y": 160.25,
+        "visible": true
+      },
+      {
+        "x": 47.16015625,
+        "y": 168.25,
+        "visible": true
+      },
+      {
+        "x": 47.16015625,
+        "y": 176.25,
+        "visible": true
+      },
+      {
+        "x": 47.16015625,
+        "y": 184.25,
+        "visible": true
+      },
+      {
+        "x": 77.48046875,
+        "y": 152.25,
+        "visible": true
+      },
+      {
+        "x": 77.48046875,
+        "y": 160.25,
+        "visible": true
+      },
+      {
+        "x": 77.48046875,
+        "y": 168.25,
+        "visible": true
+      },
+      {
+        "x": 77.48046875,
+        "y": 176.25,
+        "visible": true
+      },
+      {
+        "x": 77.48046875,
+        "y": 184.25,
+        "visible": true
+      },
+      {
+        "x": 107.80078125,
+        "y": 152.25,
+        "visible": true
+      },
+      {
+        "x": 107.80078125,
+        "y": 160.25,
+        "visible": true
+      },
+      {
+        "x": 107.80078125,
+        "y": 168.25,
+        "visible": true
+      },
+      {
+        "x": 107.80078125,
+        "y": 176.25,
+        "visible": true
+      },
+      {
+        "x": 107.80078125,
+        "y": 184.25,
+        "visible": true
+      },
+      {
+        "x": 138.12109375,
+        "y": 152.25,
+        "visible": true
+      },
+      {
+        "x": 138.12109375,
+        "y": 160.25,
+        "visible": true
+      },
+      {
+        "x": 138.12109375,
+        "y": 168.25,
+        "visible": true
+      },
+      {
+        "x": 138.12109375,
+        "y": 176.25,
+        "visible": true
+      },
+      {
+        "x": 138.12109375,
+        "y": 184.25,
+        "visible": true
+      },
+      {
+        "x": 168.44140625,
+        "y": 152.25,
+        "visible": true
+      },
+      {
+        "x": 168.44140625,
+        "y": 160.25,
+        "visible": true
+      },
+      {
+        "x": 168.44140625,
+        "y": 168.25,
+        "visible": true
+      },
+      {
+        "x": 168.44140625,
+        "y": 176.25,
+        "visible": true
+      },
+      {
+        "x": 168.44140625,
+        "y": 184.25,
+        "visible": true
+      }
+    ],
+    "visiblePoints": 25,
+    "tree": "- button \"Perform action\""
+  },
+  {
+    "key": "Shift+Tab",
+    "html": "<input type=\"checkbox\">",
+    "section": "Native loading contract",
+    "box": {
+      "x": 88.8984375,
+      "y": 131.25,
+      "width": 13,
+      "height": 13,
+      "top": 131.25,
+      "right": 101.8984375,
+      "bottom": 144.25,
+      "left": 88.8984375
+    },
+    "scrollY": 1176.75,
+    "innerWidth": 320,
+    "innerHeight": 228,
+    "dpr": 4,
+    "focusVisible": true,
+    "outline": "rgb(0, 95, 204) auto 1px",
+    "outlineOffset": "2px",
+    "outlineStyle": "auto",
+    "outlineWidth": "1px",
+    "boxShadow": "none",
+    "points": [
+      {
+        "x": 90.1984375,
+        "y": 132.55,
+        "visible": true
+      },
+      {
+        "x": 90.1984375,
+        "y": 135.15,
+        "visible": true
+      },
+      {
+        "x": 90.1984375,
+        "y": 137.75,
+        "visible": true
+      },
+      {
+        "x": 90.1984375,
+        "y": 140.35,
+        "visible": true
+      },
+      {
+        "x": 90.1984375,
+        "y": 142.95,
+        "visible": true
+      },
+      {
+        "x": 92.7984375,
+        "y": 132.55,
+        "visible": true
+      },
+      {
+        "x": 92.7984375,
+        "y": 135.15,
+        "visible": true
+      },
+      {
+        "x": 92.7984375,
+        "y": 137.75,
+        "visible": true
+      },
+      {
+        "x": 92.7984375,
+        "y": 140.35,
+        "visible": true
+      },
+      {
+        "x": 92.7984375,
+        "y": 142.95,
+        "visible": true
+      },
+      {
+        "x": 95.3984375,
+        "y": 132.55,
+        "visible": true
+      },
+      {
+        "x": 95.3984375,
+        "y": 135.15,
+        "visible": true
+      },
+      {
+        "x": 95.3984375,
+        "y": 137.75,
+        "visible": true
+      },
+      {
+        "x": 95.3984375,
+        "y": 140.35,
+        "visible": true
+      },
+      {
+        "x": 95.3984375,
+        "y": 142.95,
+        "visible": true
+      },
+      {
+        "x": 97.9984375,
+        "y": 132.55,
+        "visible": true
+      },
+      {
+        "x": 97.9984375,
+        "y": 135.15,
+        "visible": true
+      },
+      {
+        "x": 97.9984375,
+        "y": 137.75,
+        "visible": true
+      },
+      {
+        "x": 97.9984375,
+        "y": 140.35,
+        "visible": true
+      },
+      {
+        "x": 97.9984375,
+        "y": 142.95,
+        "visible": true
+      },
+      {
+        "x": 100.5984375,
+        "y": 132.55,
+        "visible": true
+      },
+      {
+        "x": 100.5984375,
+        "y": 135.15,
+        "visible": true
+      },
+      {
+        "x": 100.5984375,
+        "y": 137.75,
+        "visible": true
+      },
+      {
+        "x": 100.5984375,
+        "y": 140.35,
+        "visible": true
+      },
+      {
+        "x": 100.5984375,
+        "y": 142.95,
+        "visible": true
+      }
+    ],
+    "visiblePoints": 25,
+    "tree": "- checkbox \"Unavailable\""
+  },
+  {
+    "key": "Space",
+    "html": "<input type=\"checkbox\">",
+    "section": "Native loading contract",
+    "box": {
+      "x": 88.8984375,
+      "y": 131.25,
+      "width": 13,
+      "height": 13,
+      "top": 131.25,
+      "right": 101.8984375,
+      "bottom": 144.25,
+      "left": 88.8984375
+    },
+    "scrollY": 1176.75,
+    "innerWidth": 320,
+    "innerHeight": 228,
+    "dpr": 4,
+    "focusVisible": true,
+    "outline": "rgb(0, 95, 204) auto 1px",
+    "outlineOffset": "2px",
+    "outlineStyle": "auto",
+    "outlineWidth": "1px",
+    "boxShadow": "none",
+    "points": [
+      {
+        "x": 90.1984375,
+        "y": 132.55,
+        "visible": true
+      },
+      {
+        "x": 90.1984375,
+        "y": 135.15,
+        "visible": true
+      },
+      {
+        "x": 90.1984375,
+        "y": 137.75,
+        "visible": true
+      },
+      {
+        "x": 90.1984375,
+        "y": 140.35,
+        "visible": true
+      },
+      {
+        "x": 90.1984375,
+        "y": 142.95,
+        "visible": true
+      },
+      {
+        "x": 92.7984375,
+        "y": 132.55,
+        "visible": true
+      },
+      {
+        "x": 92.7984375,
+        "y": 135.15,
+        "visible": true
+      },
+      {
+        "x": 92.7984375,
+        "y": 137.75,
+        "visible": true
+      },
+      {
+        "x": 92.7984375,
+        "y": 140.35,
+        "visible": true
+      },
+      {
+        "x": 92.7984375,
+        "y": 142.95,
+        "visible": true
+      },
+      {
+        "x": 95.3984375,
+        "y": 132.55,
+        "visible": true
+      },
+      {
+        "x": 95.3984375,
+        "y": 135.15,
+        "visible": true
+      },
+      {
+        "x": 95.3984375,
+        "y": 137.75,
+        "visible": true
+      },
+      {
+        "x": 95.3984375,
+        "y": 140.35,
+        "visible": true
+      },
+      {
+        "x": 95.3984375,
+        "y": 142.95,
+        "visible": true
+      },
+      {
+        "x": 97.9984375,
+        "y": 132.55,
+        "visible": true
+      },
+      {
+        "x": 97.9984375,
+        "y": 135.15,
+        "visible": true
+      },
+      {
+        "x": 97.9984375,
+        "y": 137.75,
+        "visible": true
+      },
+      {
+        "x": 97.9984375,
+        "y": 140.35,
+        "visible": true
+      },
+      {
+        "x": 97.9984375,
+        "y": 142.95,
+        "visible": true
+      },
+      {
+        "x": 100.5984375,
+        "y": 132.55,
+        "visible": true
+      },
+      {
+        "x": 100.5984375,
+        "y": 135.15,
+        "visible": true
+      },
+      {
+        "x": 100.5984375,
+        "y": 137.75,
+        "visible": true
+      },
+      {
+        "x": 100.5984375,
+        "y": 140.35,
+        "visible": true
+      },
+      {
+        "x": 100.5984375,
+        "y": 142.95,
+        "visible": true
+      }
+    ],
+    "visiblePoints": 25,
+    "tree": "- checkbox \"Unavailable\" [checked]"
+  },
+  {
+    "key": "Tab",
+    "html": "<button class=\"_button_1ghph_1 _default_1ghph_21 _regular_1ghph_39\" type=\"button\">Perform action</button>",
+    "section": "Native loading contract",
+    "box": {
+      "x": 32,
+      "y": 148.25,
+      "width": 151.6015625,
+      "height": 40,
+      "top": 148.25,
+      "right": 183.6015625,
+      "bottom": 188.25,
+      "left": 32
+    },
+    "scrollY": 1176.75,
+    "innerWidth": 320,
+    "innerHeight": 228,
+    "dpr": 4,
+    "focusVisible": true,
+    "outline": "rgb(255, 233, 122) solid 2px",
+    "outlineOffset": "2px",
+    "outlineStyle": "solid",
+    "outlineWidth": "2px",
+    "boxShadow": "none",
+    "points": [
+      {
+        "x": 47.16015625,
+        "y": 152.25,
+        "visible": true
+      },
+      {
+        "x": 47.16015625,
+        "y": 160.25,
+        "visible": true
+      },
+      {
+        "x": 47.16015625,
+        "y": 168.25,
+        "visible": true
+      },
+      {
+        "x": 47.16015625,
+        "y": 176.25,
+        "visible": true
+      },
+      {
+        "x": 47.16015625,
+        "y": 184.25,
+        "visible": true
+      },
+      {
+        "x": 77.48046875,
+        "y": 152.25,
+        "visible": true
+      },
+      {
+        "x": 77.48046875,
+        "y": 160.25,
+        "visible": true
+      },
+      {
+        "x": 77.48046875,
+        "y": 168.25,
+        "visible": true
+      },
+      {
+        "x": 77.48046875,
+        "y": 176.25,
+        "visible": true
+      },
+      {
+        "x": 77.48046875,
+        "y": 184.25,
+        "visible": true
+      },
+      {
+        "x": 107.80078125,
+        "y": 152.25,
+        "visible": true
+      },
+      {
+        "x": 107.80078125,
+        "y": 160.25,
+        "visible": true
+      },
+      {
+        "x": 107.80078125,
+        "y": 168.25,
+        "visible": true
+      },
+      {
+        "x": 107.80078125,
+        "y": 176.25,
+        "visible": true
+      },
+      {
+        "x": 107.80078125,
+        "y": 184.25,
+        "visible": true
+      },
+      {
+        "x": 138.12109375,
+        "y": 152.25,
+        "visible": true
+      },
+      {
+        "x": 138.12109375,
+        "y": 160.25,
+        "visible": true
+      },
+      {
+        "x": 138.12109375,
+        "y": 168.25,
+        "visible": true
+      },
+      {
+        "x": 138.12109375,
+        "y": 176.25,
+        "visible": true
+      },
+      {
+        "x": 138.12109375,
+        "y": 184.25,
+        "visible": true
+      },
+      {
+        "x": 168.44140625,
+        "y": 152.25,
+        "visible": true
+      },
+      {
+        "x": 168.44140625,
+        "y": 160.25,
+        "visible": true
+      },
+      {
+        "x": 168.44140625,
+        "y": 168.25,
+        "visible": true
+      },
+      {
+        "x": 168.44140625,
+        "y": 176.25,
+        "visible": true
+      },
+      {
+        "x": 168.44140625,
+        "y": 184.25,
+        "visible": true
+      }
+    ],
+    "visiblePoints": 25,
+    "tree": "- button \"Perform action\""
+  },
+  {
+    "key": "Tab",
+    "html": "<button class=\"_button_1ghph_1 _default_1ghph_21 _regular_1ghph_39 _loading_1ghph_45\" type=\"button\" aria-busy=\"true\" aria-disabled=\"true\">HTML action</button>",
+    "section": "Native loading contract",
+    "box": {
+      "x": 32,
+      "y": 94,
+      "width": 126.40234375,
+      "height": 40,
+      "top": 94,
+      "right": 158.40234375,
+      "bottom": 134,
+      "left": 32
+    },
+    "scrollY": 1361.5,
+    "innerWidth": 320,
+    "innerHeight": 228,
+    "dpr": 4,
+    "focusVisible": true,
+    "outline": "rgb(255, 233, 122) solid 2px",
+    "outlineOffset": "2px",
+    "outlineStyle": "solid",
+    "outlineWidth": "2px",
+    "boxShadow": "none",
+    "points": [
+      {
+        "x": 44.640234375,
+        "y": 98,
+        "visible": true
+      },
+      {
+        "x": 44.640234375,
+        "y": 106,
+        "visible": true
+      },
+      {
+        "x": 44.640234375,
+        "y": 114,
+        "visible": true
+      },
+      {
+        "x": 44.640234375,
+        "y": 122,
+        "visible": true
+      },
+      {
+        "x": 44.640234375,
+        "y": 130,
+        "visible": true
+      },
+      {
+        "x": 69.92070312499999,
+        "y": 98,
+        "visible": true
+      },
+      {
+        "x": 69.92070312499999,
+        "y": 106,
+        "visible": true
+      },
+      {
+        "x": 69.92070312499999,
+        "y": 114,
+        "visible": true
+      },
+      {
+        "x": 69.92070312499999,
+        "y": 122,
+        "visible": true
+      },
+      {
+        "x": 69.92070312499999,
+        "y": 130,
+        "visible": true
+      },
+      {
+        "x": 95.201171875,
+        "y": 98,
+        "visible": true
+      },
+      {
+        "x": 95.201171875,
+        "y": 106,
+        "visible": true
+      },
+      {
+        "x": 95.201171875,
+        "y": 114,
+        "visible": true
+      },
+      {
+        "x": 95.201171875,
+        "y": 122,
+        "visible": true
+      },
+      {
+        "x": 95.201171875,
+        "y": 130,
+        "visible": true
+      },
+      {
+        "x": 120.481640625,
+        "y": 98,
+        "visible": true
+      },
+      {
+        "x": 120.481640625,
+        "y": 106,
+        "visible": true
+      },
+      {
+        "x": 120.481640625,
+        "y": 114,
+        "visible": true
+      },
+      {
+        "x": 120.481640625,
+        "y": 122,
+        "visible": true
+      },
+      {
+        "x": 120.481640625,
+        "y": 130,
+        "visible": true
+      },
+      {
+        "x": 145.76210937500002,
+        "y": 98,
+        "visible": true
+      },
+      {
+        "x": 145.76210937500002,
+        "y": 106,
+        "visible": true
+      },
+      {
+        "x": 145.76210937500002,
+        "y": 114,
+        "visible": true
+      },
+      {
+        "x": 145.76210937500002,
+        "y": 122,
+        "visible": true
+      },
+      {
+        "x": 145.76210937500002,
+        "y": 130,
+        "visible": true
+      }
+    ],
+    "visiblePoints": 25,
+    "tree": "- button \"HTML action\" [disabled]"
+  },
+  {
+    "key": "Tab",
+    "html": "<a class=\"_button_1ghph_1 _default_1ghph_21 _regular_1ghph_39 _loading_1ghph_45\" role=\"link\" tabindex=\"0\" aria-disabled=\"true\" aria-busy=\"true\">Destination</a>",
+    "section": "Native loading contract",
+    "box": {
+      "x": 158.40234375,
+      "y": 94,
+      "width": 126.40234375,
+      "height": 40,
+      "top": 94,
+      "right": 284.8046875,
+      "bottom": 134,
+      "left": 158.40234375
+    },
+    "scrollY": 1361.5,
+    "innerWidth": 320,
+    "innerHeight": 228,
+    "dpr": 4,
+    "focusVisible": true,
+    "outline": "rgb(255, 233, 122) solid 2px",
+    "outlineOffset": "2px",
+    "outlineStyle": "solid",
+    "outlineWidth": "2px",
+    "boxShadow": "none",
+    "points": [
+      {
+        "x": 171.042578125,
+        "y": 98,
+        "visible": true
+      },
+      {
+        "x": 171.042578125,
+        "y": 106,
+        "visible": true
+      },
+      {
+        "x": 171.042578125,
+        "y": 114,
+        "visible": true
+      },
+      {
+        "x": 171.042578125,
+        "y": 122,
+        "visible": true
+      },
+      {
+        "x": 171.042578125,
+        "y": 130,
+        "visible": true
+      },
+      {
+        "x": 196.323046875,
+        "y": 98,
+        "visible": true
+      },
+      {
+        "x": 196.323046875,
+        "y": 106,
+        "visible": true
+      },
+      {
+        "x": 196.323046875,
+        "y": 114,
+        "visible": true
+      },
+      {
+        "x": 196.323046875,
+        "y": 122,
+        "visible": true
+      },
+      {
+        "x": 196.323046875,
+        "y": 130,
+        "visible": true
+      },
+      {
+        "x": 221.603515625,
+        "y": 98,
+        "visible": true
+      },
+      {
+        "x": 221.603515625,
+        "y": 106,
+        "visible": true
+      },
+      {
+        "x": 221.603515625,
+        "y": 114,
+        "visible": true
+      },
+      {
+        "x": 221.603515625,
+        "y": 122,
+        "visible": true
+      },
+      {
+        "x": 221.603515625,
+        "y": 130,
+        "visible": true
+      },
+      {
+        "x": 246.883984375,
+        "y": 98,
+        "visible": true
+      },
+      {
+        "x": 246.883984375,
+        "y": 106,
+        "visible": true
+      },
+      {
+        "x": 246.883984375,
+        "y": 114,
+        "visible": true
+      },
+      {
+        "x": 246.883984375,
+        "y": 122,
+        "visible": true
+      },
+      {
+        "x": 246.883984375,
+        "y": 130,
+        "visible": true
+      },
+      {
+        "x": 272.164453125,
+        "y": 98,
+        "visible": true
+      },
+      {
+        "x": 272.164453125,
+        "y": 106,
+        "visible": true
+      },
+      {
+        "x": 272.164453125,
+        "y": 114,
+        "visible": true
+      },
+      {
+        "x": 272.164453125,
+        "y": 122,
+        "visible": true
+      },
+      {
+        "x": 272.164453125,
+        "y": 130,
+        "visible": true
+      }
+    ],
+    "visiblePoints": 25,
+    "tree": "- link \"Destination\" [disabled]"
+  },
+  {
+    "key": "Enter",
+    "html": "<a class=\"_button_1ghph_1 _default_1ghph_21 _regular_1ghph_39 _loading_1ghph_45\" role=\"link\" tabindex=\"0\" aria-disabled=\"true\" aria-busy=\"true\">Destination</a>",
+    "section": "Native loading contract",
+    "box": {
+      "x": 158.40234375,
+      "y": 94,
+      "width": 126.40234375,
+      "height": 40,
+      "top": 94,
+      "right": 284.8046875,
+      "bottom": 134,
+      "left": 158.40234375
+    },
+    "scrollY": 1361.5,
+    "innerWidth": 320,
+    "innerHeight": 228,
+    "dpr": 4,
+    "focusVisible": true,
+    "outline": "rgb(255, 233, 122) solid 2px",
+    "outlineOffset": "2px",
+    "outlineStyle": "solid",
+    "outlineWidth": "2px",
+    "boxShadow": "none",
+    "points": [
+      {
+        "x": 171.042578125,
+        "y": 98,
+        "visible": true
+      },
+      {
+        "x": 171.042578125,
+        "y": 106,
+        "visible": true
+      },
+      {
+        "x": 171.042578125,
+        "y": 114,
+        "visible": true
+      },
+      {
+        "x": 171.042578125,
+        "y": 122,
+        "visible": true
+      },
+      {
+        "x": 171.042578125,
+        "y": 130,
+        "visible": true
+      },
+      {
+        "x": 196.323046875,
+        "y": 98,
+        "visible": true
+      },
+      {
+        "x": 196.323046875,
+        "y": 106,
+        "visible": true
+      },
+      {
+        "x": 196.323046875,
+        "y": 114,
+        "visible": true
+      },
+      {
+        "x": 196.323046875,
+        "y": 122,
+        "visible": true
+      },
+      {
+        "x": 196.323046875,
+        "y": 130,
+        "visible": true
+      },
+      {
+        "x": 221.603515625,
+        "y": 98,
+        "visible": true
+      },
+      {
+        "x": 221.603515625,
+        "y": 106,
+        "visible": true
+      },
+      {
+        "x": 221.603515625,
+        "y": 114,
+        "visible": true
+      },
+      {
+        "x": 221.603515625,
+        "y": 122,
+        "visible": true
+      },
+      {
+        "x": 221.603515625,
+        "y": 130,
+        "visible": true
+      },
+      {
+        "x": 246.883984375,
+        "y": 98,
+        "visible": true
+      },
+      {
+        "x": 246.883984375,
+        "y": 106,
+        "visible": true
+      },
+      {
+        "x": 246.883984375,
+        "y": 114,
+        "visible": true
+      },
+      {
+        "x": 246.883984375,
+        "y": 122,
+        "visible": true
+      },
+      {
+        "x": 246.883984375,
+        "y": 130,
+        "visible": true
+      },
+      {
+        "x": 272.164453125,
+        "y": 98,
+        "visible": true
+      },
+      {
+        "x": 272.164453125,
+        "y": 106,
+        "visible": true
+      },
+      {
+        "x": 272.164453125,
+        "y": 114,
+        "visible": true
+      },
+      {
+        "x": 272.164453125,
+        "y": 122,
+        "visible": true
+      },
+      {
+        "x": 272.164453125,
+        "y": 130,
+        "visible": true
+      }
+    ],
+    "visiblePoints": 25,
+    "tree": "- link \"Destination\" [disabled]"
+  },
+  {
+    "key": "Tab",
+    "html": "<a role=\"link\" tabindex=\"0\" aria-disabled=\"true\" aria-busy=\"true\" class=\"_button_1ghph_1 _default_1ghph_21 _regular_1ghph_39 _loading_1ghph_45\">Pending link</a>",
+    "section": "Native loading contract",
+    "box": {
+      "x": 32,
+      "y": 174,
+      "width": 134.80078125,
+      "height": 40,
+      "top": 174,
+      "right": 166.80078125,
+      "bottom": 214,
+      "left": 32
+    },
+    "scrollY": 1361.5,
+    "innerWidth": 320,
+    "innerHeight": 228,
+    "dpr": 4,
+    "focusVisible": true,
+    "outline": "rgb(255, 233, 122) solid 2px",
+    "outlineOffset": "2px",
+    "outlineStyle": "solid",
+    "outlineWidth": "2px",
+    "boxShadow": "none",
+    "points": [
+      {
+        "x": 45.480078125,
+        "y": 178,
+        "visible": true
+      },
+      {
+        "x": 45.480078125,
+        "y": 186,
+        "visible": true
+      },
+      {
+        "x": 45.480078125,
+        "y": 194,
+        "visible": true
+      },
+      {
+        "x": 45.480078125,
+        "y": 202,
+        "visible": true
+      },
+      {
+        "x": 45.480078125,
+        "y": 210,
+        "visible": true
+      },
+      {
+        "x": 72.44023437499999,
+        "y": 178,
+        "visible": true
+      },
+      {
+        "x": 72.44023437499999,
+        "y": 186,
+        "visible": true
+      },
+      {
+        "x": 72.44023437499999,
+        "y": 194,
+        "visible": true
+      },
+      {
+        "x": 72.44023437499999,
+        "y": 202,
+        "visible": true
+      },
+      {
+        "x": 72.44023437499999,
+        "y": 210,
+        "visible": true
+      },
+      {
+        "x": 99.400390625,
+        "y": 178,
+        "visible": true
+      },
+      {
+        "x": 99.400390625,
+        "y": 186,
+        "visible": true
+      },
+      {
+        "x": 99.400390625,
+        "y": 194,
+        "visible": true
+      },
+      {
+        "x": 99.400390625,
+        "y": 202,
+        "visible": true
+      },
+      {
+        "x": 99.400390625,
+        "y": 210,
+        "visible": true
+      },
+      {
+        "x": 126.360546875,
+        "y": 178,
+        "visible": true
+      },
+      {
+        "x": 126.360546875,
+        "y": 186,
+        "visible": true
+      },
+      {
+        "x": 126.360546875,
+        "y": 194,
+        "visible": true
+      },
+      {
+        "x": 126.360546875,
+        "y": 202,
+        "visible": true
+      },
+      {
+        "x": 126.360546875,
+        "y": 210,
+        "visible": true
+      },
+      {
+        "x": 153.32070312500002,
+        "y": 178,
+        "visible": true
+      },
+      {
+        "x": 153.32070312500002,
+        "y": 186,
+        "visible": true
+      },
+      {
+        "x": 153.32070312500002,
+        "y": 194,
+        "visible": true
+      },
+      {
+        "x": 153.32070312500002,
+        "y": 202,
+        "visible": true
+      },
+      {
+        "x": 153.32070312500002,
+        "y": 210,
+        "visible": true
+      }
+    ],
+    "visiblePoints": 25,
+    "tree": "- link \"Pending link\" [disabled]"
+  },
+  {
+    "key": "Enter",
+    "html": "<a role=\"link\" tabindex=\"0\" aria-disabled=\"true\" aria-busy=\"true\" class=\"_button_1ghph_1 _default_1ghph_21 _regular_1ghph_39 _loading_1ghph_45\">Pending link</a>",
+    "section": "Native loading contract",
+    "box": {
+      "x": 32,
+      "y": 174,
+      "width": 134.80078125,
+      "height": 40,
+      "top": 174,
+      "right": 166.80078125,
+      "bottom": 214,
+      "left": 32
+    },
+    "scrollY": 1361.5,
+    "innerWidth": 320,
+    "innerHeight": 228,
+    "dpr": 4,
+    "focusVisible": true,
+    "outline": "rgb(255, 233, 122) solid 2px",
+    "outlineOffset": "2px",
+    "outlineStyle": "solid",
+    "outlineWidth": "2px",
+    "boxShadow": "none",
+    "points": [
+      {
+        "x": 45.480078125,
+        "y": 178,
+        "visible": true
+      },
+      {
+        "x": 45.480078125,
+        "y": 186,
+        "visible": true
+      },
+      {
+        "x": 45.480078125,
+        "y": 194,
+        "visible": true
+      },
+      {
+        "x": 45.480078125,
+        "y": 202,
+        "visible": true
+      },
+      {
+        "x": 45.480078125,
+        "y": 210,
+        "visible": true
+      },
+      {
+        "x": 72.44023437499999,
+        "y": 178,
+        "visible": true
+      },
+      {
+        "x": 72.44023437499999,
+        "y": 186,
+        "visible": true
+      },
+      {
+        "x": 72.44023437499999,
+        "y": 194,
+        "visible": true
+      },
+      {
+        "x": 72.44023437499999,
+        "y": 202,
+        "visible": true
+      },
+      {
+        "x": 72.44023437499999,
+        "y": 210,
+        "visible": true
+      },
+      {
+        "x": 99.400390625,
+        "y": 178,
+        "visible": true
+      },
+      {
+        "x": 99.400390625,
+        "y": 186,
+        "visible": true
+      },
+      {
+        "x": 99.400390625,
+        "y": 194,
+        "visible": true
+      },
+      {
+        "x": 99.400390625,
+        "y": 202,
+        "visible": true
+      },
+      {
+        "x": 99.400390625,
+        "y": 210,
+        "visible": true
+      },
+      {
+        "x": 126.360546875,
+        "y": 178,
+        "visible": true
+      },
+      {
+        "x": 126.360546875,
+        "y": 186,
+        "visible": true
+      },
+      {
+        "x": 126.360546875,
+        "y": 194,
+        "visible": true
+      },
+      {
+        "x": 126.360546875,
+        "y": 202,
+        "visible": true
+      },
+      {
+        "x": 126.360546875,
+        "y": 210,
+        "visible": true
+      },
+      {
+        "x": 153.32070312500002,
+        "y": 178,
+        "visible": true
+      },
+      {
+        "x": 153.32070312500002,
+        "y": 186,
+        "visible": true
+      },
+      {
+        "x": 153.32070312500002,
+        "y": 194,
+        "visible": true
+      },
+      {
+        "x": 153.32070312500002,
+        "y": 202,
+        "visible": true
+      },
+      {
+        "x": 153.32070312500002,
+        "y": 210,
+        "visible": true
+      }
+    ],
+    "visiblePoints": 25,
+    "tree": "- link \"Pending link\" [disabled]"
+  },
+  {
+    "key": "Shift+Tab",
+    "html": "<a class=\"_button_1ghph_1 _default_1ghph_21 _regular_1ghph_39 _loading_1ghph_45\" role=\"link\" tabindex=\"0\" aria-disabled=\"true\" aria-busy=\"true\">Destination</a>",
+    "section": "Native loading contract",
+    "box": {
+      "x": 158.40234375,
+      "y": 94,
+      "width": 126.40234375,
+      "height": 40,
+      "top": 94,
+      "right": 284.8046875,
+      "bottom": 134,
+      "left": 158.40234375
+    },
+    "scrollY": 1361.5,
+    "innerWidth": 320,
+    "innerHeight": 228,
+    "dpr": 4,
+    "focusVisible": true,
+    "outline": "rgb(255, 233, 122) solid 2px",
+    "outlineOffset": "2px",
+    "outlineStyle": "solid",
+    "outlineWidth": "2px",
+    "boxShadow": "none",
+    "points": [
+      {
+        "x": 171.042578125,
+        "y": 98,
+        "visible": true
+      },
+      {
+        "x": 171.042578125,
+        "y": 106,
+        "visible": true
+      },
+      {
+        "x": 171.042578125,
+        "y": 114,
+        "visible": true
+      },
+      {
+        "x": 171.042578125,
+        "y": 122,
+        "visible": true
+      },
+      {
+        "x": 171.042578125,
+        "y": 130,
+        "visible": true
+      },
+      {
+        "x": 196.323046875,
+        "y": 98,
+        "visible": true
+      },
+      {
+        "x": 196.323046875,
+        "y": 106,
+        "visible": true
+      },
+      {
+        "x": 196.323046875,
+        "y": 114,
+        "visible": true
+      },
+      {
+        "x": 196.323046875,
+        "y": 122,
+        "visible": true
+      },
+      {
+        "x": 196.323046875,
+        "y": 130,
+        "visible": true
+      },
+      {
+        "x": 221.603515625,
+        "y": 98,
+        "visible": true
+      },
+      {
+        "x": 221.603515625,
+        "y": 106,
+        "visible": true
+      },
+      {
+        "x": 221.603515625,
+        "y": 114,
+        "visible": true
+      },
+      {
+        "x": 221.603515625,
+        "y": 122,
+        "visible": true
+      },
+      {
+        "x": 221.603515625,
+        "y": 130,
+        "visible": true
+      },
+      {
+        "x": 246.883984375,
+        "y": 98,
+        "visible": true
+      },
+      {
+        "x": 246.883984375,
+        "y": 106,
+        "visible": true
+      },
+      {
+        "x": 246.883984375,
+        "y": 114,
+        "visible": true
+      },
+      {
+        "x": 246.883984375,
+        "y": 122,
+        "visible": true
+      },
+      {
+        "x": 246.883984375,
+        "y": 130,
+        "visible": true
+      },
+      {
+        "x": 272.164453125,
+        "y": 98,
+        "visible": true
+      },
+      {
+        "x": 272.164453125,
+        "y": 106,
+        "visible": true
+      },
+      {
+        "x": 272.164453125,
+        "y": 114,
+        "visible": true
+      },
+      {
+        "x": 272.164453125,
+        "y": 122,
+        "visible": true
+      },
+      {
+        "x": 272.164453125,
+        "y": 130,
+        "visible": true
+      }
+    ],
+    "visiblePoints": 25,
+    "tree": "- link \"Destination\" [disabled]"
+  },
+  {
+    "key": "Shift+Tab",
+    "html": "<button class=\"_button_1ghph_1 _default_1ghph_21 _regular_1ghph_39 _loading_1ghph_45\" type=\"button\" aria-busy=\"true\" aria-disabled=\"true\">HTML action</button>",
+    "section": "Native loading contract",
+    "box": {
+      "x": 32,
+      "y": 94,
+      "width": 126.40234375,
+      "height": 40,
+      "top": 94,
+      "right": 158.40234375,
+      "bottom": 134,
+      "left": 32
+    },
+    "scrollY": 1361.5,
+    "innerWidth": 320,
+    "innerHeight": 228,
+    "dpr": 4,
+    "focusVisible": true,
+    "outline": "rgb(255, 233, 122) solid 2px",
+    "outlineOffset": "2px",
+    "outlineStyle": "solid",
+    "outlineWidth": "2px",
+    "boxShadow": "none",
+    "points": [
+      {
+        "x": 44.640234375,
+        "y": 98,
+        "visible": true
+      },
+      {
+        "x": 44.640234375,
+        "y": 106,
+        "visible": true
+      },
+      {
+        "x": 44.640234375,
+        "y": 114,
+        "visible": true
+      },
+      {
+        "x": 44.640234375,
+        "y": 122,
+        "visible": true
+      },
+      {
+        "x": 44.640234375,
+        "y": 130,
+        "visible": true
+      },
+      {
+        "x": 69.92070312499999,
+        "y": 98,
+        "visible": true
+      },
+      {
+        "x": 69.92070312499999,
+        "y": 106,
+        "visible": true
+      },
+      {
+        "x": 69.92070312499999,
+        "y": 114,
+        "visible": true
+      },
+      {
+        "x": 69.92070312499999,
+        "y": 122,
+        "visible": true
+      },
+      {
+        "x": 69.92070312499999,
+        "y": 130,
+        "visible": true
+      },
+      {
+        "x": 95.201171875,
+        "y": 98,
+        "visible": true
+      },
+      {
+        "x": 95.201171875,
+        "y": 106,
+        "visible": true
+      },
+      {
+        "x": 95.201171875,
+        "y": 114,
+        "visible": true
+      },
+      {
+        "x": 95.201171875,
+        "y": 122,
+        "visible": true
+      },
+      {
+        "x": 95.201171875,
+        "y": 130,
+        "visible": true
+      },
+      {
+        "x": 120.481640625,
+        "y": 98,
+        "visible": true
+      },
+      {
+        "x": 120.481640625,
+        "y": 106,
+        "visible": true
+      },
+      {
+        "x": 120.481640625,
+        "y": 114,
+        "visible": true
+      },
+      {
+        "x": 120.481640625,
+        "y": 122,
+        "visible": true
+      },
+      {
+        "x": 120.481640625,
+        "y": 130,
+        "visible": true
+      },
+      {
+        "x": 145.76210937500002,
+        "y": 98,
+        "visible": true
+      },
+      {
+        "x": 145.76210937500002,
+        "y": 106,
+        "visible": true
+      },
+      {
+        "x": 145.76210937500002,
+        "y": 114,
+        "visible": true
+      },
+      {
+        "x": 145.76210937500002,
+        "y": 122,
+        "visible": true
+      },
+      {
+        "x": 145.76210937500002,
+        "y": 130,
+        "visible": true
+      }
+    ],
+    "visiblePoints": 25,
+    "tree": "- button \"HTML action\" [disabled]"
+  },
+  {
+    "key": "Shift+Tab",
+    "html": "<button class=\"_button_1ghph_1 _default_1ghph_21 _regular_1ghph_39\" type=\"button\">Perform action</button>",
+    "section": "Native loading contract",
+    "box": {
+      "x": 32,
+      "y": 0,
+      "width": 151.6015625,
+      "height": 40,
+      "top": 0,
+      "right": 183.6015625,
+      "bottom": 40,
+      "left": 32
+    },
+    "scrollY": 1325,
+    "innerWidth": 320,
+    "innerHeight": 228,
+    "dpr": 4,
+    "focusVisible": true,
+    "outline": "rgb(255, 233, 122) solid 2px",
+    "outlineOffset": "2px",
+    "outlineStyle": "solid",
+    "outlineWidth": "2px",
+    "boxShadow": "none",
+    "points": [
+      {
+        "x": 47.16015625,
+        "y": 4,
+        "visible": true
+      },
+      {
+        "x": 47.16015625,
+        "y": 12,
+        "visible": true
+      },
+      {
+        "x": 47.16015625,
+        "y": 20,
+        "visible": true
+      },
+      {
+        "x": 47.16015625,
+        "y": 28,
+        "visible": true
+      },
+      {
+        "x": 47.16015625,
+        "y": 36,
+        "visible": true
+      },
+      {
+        "x": 77.48046875,
+        "y": 4,
+        "visible": true
+      },
+      {
+        "x": 77.48046875,
+        "y": 12,
+        "visible": true
+      },
+      {
+        "x": 77.48046875,
+        "y": 20,
+        "visible": true
+      },
+      {
+        "x": 77.48046875,
+        "y": 28,
+        "visible": true
+      },
+      {
+        "x": 77.48046875,
+        "y": 36,
+        "visible": true
+      },
+      {
+        "x": 107.80078125,
+        "y": 4,
+        "visible": true
+      },
+      {
+        "x": 107.80078125,
+        "y": 12,
+        "visible": true
+      },
+      {
+        "x": 107.80078125,
+        "y": 20,
+        "visible": true
+      },
+      {
+        "x": 107.80078125,
+        "y": 28,
+        "visible": true
+      },
+      {
+        "x": 107.80078125,
+        "y": 36,
+        "visible": true
+      },
+      {
+        "x": 138.12109375,
+        "y": 4,
+        "visible": true
+      },
+      {
+        "x": 138.12109375,
+        "y": 12,
+        "visible": true
+      },
+      {
+        "x": 138.12109375,
+        "y": 20,
+        "visible": true
+      },
+      {
+        "x": 138.12109375,
+        "y": 28,
+        "visible": true
+      },
+      {
+        "x": 138.12109375,
+        "y": 36,
+        "visible": true
+      },
+      {
+        "x": 168.44140625,
+        "y": 4,
+        "visible": true
+      },
+      {
+        "x": 168.44140625,
+        "y": 12,
+        "visible": true
+      },
+      {
+        "x": 168.44140625,
+        "y": 20,
+        "visible": true
+      },
+      {
+        "x": 168.44140625,
+        "y": 28,
+        "visible": true
+      },
+      {
+        "x": 168.44140625,
+        "y": 36,
+        "visible": true
+      }
+    ],
+    "visiblePoints": 25,
+    "tree": "- button \"Perform action\""
+  },
+  {
+    "key": "Shift+Tab",
+    "html": "<input type=\"checkbox\">",
+    "section": "Native loading contract",
+    "box": {
+      "x": 88.8984375,
+      "y": 107.5,
+      "width": 13,
+      "height": 13,
+      "top": 107.5,
+      "right": 101.8984375,
+      "bottom": 120.5,
+      "left": 88.8984375
+    },
+    "scrollY": 1200.5,
+    "innerWidth": 320,
+    "innerHeight": 228,
+    "dpr": 4,
+    "focusVisible": true,
+    "outline": "rgb(0, 95, 204) auto 1px",
+    "outlineOffset": "2px",
+    "outlineStyle": "auto",
+    "outlineWidth": "1px",
+    "boxShadow": "none",
+    "points": [
+      {
+        "x": 90.1984375,
+        "y": 108.8,
+        "visible": true
+      },
+      {
+        "x": 90.1984375,
+        "y": 111.4,
+        "visible": true
+      },
+      {
+        "x": 90.1984375,
+        "y": 114,
+        "visible": true
+      },
+      {
+        "x": 90.1984375,
+        "y": 116.6,
+        "visible": true
+      },
+      {
+        "x": 90.1984375,
+        "y": 119.2,
+        "visible": true
+      },
+      {
+        "x": 92.7984375,
+        "y": 108.8,
+        "visible": true
+      },
+      {
+        "x": 92.7984375,
+        "y": 111.4,
+        "visible": true
+      },
+      {
+        "x": 92.7984375,
+        "y": 114,
+        "visible": true
+      },
+      {
+        "x": 92.7984375,
+        "y": 116.6,
+        "visible": true
+      },
+      {
+        "x": 92.7984375,
+        "y": 119.2,
+        "visible": true
+      },
+      {
+        "x": 95.3984375,
+        "y": 108.8,
+        "visible": true
+      },
+      {
+        "x": 95.3984375,
+        "y": 111.4,
+        "visible": true
+      },
+      {
+        "x": 95.3984375,
+        "y": 114,
+        "visible": true
+      },
+      {
+        "x": 95.3984375,
+        "y": 116.6,
+        "visible": true
+      },
+      {
+        "x": 95.3984375,
+        "y": 119.2,
+        "visible": true
+      },
+      {
+        "x": 97.9984375,
+        "y": 108.8,
+        "visible": true
+      },
+      {
+        "x": 97.9984375,
+        "y": 111.4,
+        "visible": true
+      },
+      {
+        "x": 97.9984375,
+        "y": 114,
+        "visible": true
+      },
+      {
+        "x": 97.9984375,
+        "y": 116.6,
+        "visible": true
+      },
+      {
+        "x": 97.9984375,
+        "y": 119.2,
+        "visible": true
+      },
+      {
+        "x": 100.5984375,
+        "y": 108.8,
+        "visible": true
+      },
+      {
+        "x": 100.5984375,
+        "y": 111.4,
+        "visible": true
+      },
+      {
+        "x": 100.5984375,
+        "y": 114,
+        "visible": true
+      },
+      {
+        "x": 100.5984375,
+        "y": 116.6,
+        "visible": true
+      },
+      {
+        "x": 100.5984375,
+        "y": 119.2,
+        "visible": true
+      }
+    ],
+    "visiblePoints": 25,
+    "tree": "- checkbox \"Unavailable\" [checked]"
+  },
+  {
+    "key": "Space",
+    "html": "<input type=\"checkbox\">",
+    "section": "Native loading contract",
+    "box": {
+      "x": 88.8984375,
+      "y": 107.5,
+      "width": 13,
+      "height": 13,
+      "top": 107.5,
+      "right": 101.8984375,
+      "bottom": 120.5,
+      "left": 88.8984375
+    },
+    "scrollY": 1200.5,
+    "innerWidth": 320,
+    "innerHeight": 228,
+    "dpr": 4,
+    "focusVisible": true,
+    "outline": "rgb(0, 95, 204) auto 1px",
+    "outlineOffset": "2px",
+    "outlineStyle": "auto",
+    "outlineWidth": "1px",
+    "boxShadow": "none",
+    "points": [
+      {
+        "x": 90.1984375,
+        "y": 108.8,
+        "visible": true
+      },
+      {
+        "x": 90.1984375,
+        "y": 111.4,
+        "visible": true
+      },
+      {
+        "x": 90.1984375,
+        "y": 114,
+        "visible": true
+      },
+      {
+        "x": 90.1984375,
+        "y": 116.6,
+        "visible": true
+      },
+      {
+        "x": 90.1984375,
+        "y": 119.2,
+        "visible": true
+      },
+      {
+        "x": 92.7984375,
+        "y": 108.8,
+        "visible": true
+      },
+      {
+        "x": 92.7984375,
+        "y": 111.4,
+        "visible": true
+      },
+      {
+        "x": 92.7984375,
+        "y": 114,
+        "visible": true
+      },
+      {
+        "x": 92.7984375,
+        "y": 116.6,
+        "visible": true
+      },
+      {
+        "x": 92.7984375,
+        "y": 119.2,
+        "visible": true
+      },
+      {
+        "x": 95.3984375,
+        "y": 108.8,
+        "visible": true
+      },
+      {
+        "x": 95.3984375,
+        "y": 111.4,
+        "visible": true
+      },
+      {
+        "x": 95.3984375,
+        "y": 114,
+        "visible": true
+      },
+      {
+        "x": 95.3984375,
+        "y": 116.6,
+        "visible": true
+      },
+      {
+        "x": 95.3984375,
+        "y": 119.2,
+        "visible": true
+      },
+      {
+        "x": 97.9984375,
+        "y": 108.8,
+        "visible": true
+      },
+      {
+        "x": 97.9984375,
+        "y": 111.4,
+        "visible": true
+      },
+      {
+        "x": 97.9984375,
+        "y": 114,
+        "visible": true
+      },
+      {
+        "x": 97.9984375,
+        "y": 116.6,
+        "visible": true
+      },
+      {
+        "x": 97.9984375,
+        "y": 119.2,
+        "visible": true
+      },
+      {
+        "x": 100.5984375,
+        "y": 108.8,
+        "visible": true
+      },
+      {
+        "x": 100.5984375,
+        "y": 111.4,
+        "visible": true
+      },
+      {
+        "x": 100.5984375,
+        "y": 114,
+        "visible": true
+      },
+      {
+        "x": 100.5984375,
+        "y": 116.6,
+        "visible": true
+      },
+      {
+        "x": 100.5984375,
+        "y": 119.2,
+        "visible": true
+      }
+    ],
+    "visiblePoints": 25,
+    "tree": "- checkbox \"Unavailable\""
+  },
+  {
+    "key": "Shift+Tab",
+    "html": "<input type=\"checkbox\">",
+    "section": "Native loading contract",
+    "box": {
+      "x": 36,
+      "y": 107.5,
+      "width": 13,
+      "height": 13,
+      "top": 107.5,
+      "right": 49,
+      "bottom": 120.5,
+      "left": 36
+    },
+    "scrollY": 1200.5,
+    "innerWidth": 320,
+    "innerHeight": 228,
+    "dpr": 4,
+    "focusVisible": true,
+    "outline": "rgb(0, 95, 204) auto 1px",
+    "outlineOffset": "2px",
+    "outlineStyle": "auto",
+    "outlineWidth": "1px",
+    "boxShadow": "none",
+    "points": [
+      {
+        "x": 37.3,
+        "y": 108.8,
+        "visible": true
+      },
+      {
+        "x": 37.3,
+        "y": 111.4,
+        "visible": true
+      },
+      {
+        "x": 37.3,
+        "y": 114,
+        "visible": true
+      },
+      {
+        "x": 37.3,
+        "y": 116.6,
+        "visible": true
+      },
+      {
+        "x": 37.3,
+        "y": 119.2,
+        "visible": true
+      },
+      {
+        "x": 39.9,
+        "y": 108.8,
+        "visible": true
+      },
+      {
+        "x": 39.9,
+        "y": 111.4,
+        "visible": true
+      },
+      {
+        "x": 39.9,
+        "y": 114,
+        "visible": true
+      },
+      {
+        "x": 39.9,
+        "y": 116.6,
+        "visible": true
+      },
+      {
+        "x": 39.9,
+        "y": 119.2,
+        "visible": true
+      },
+      {
+        "x": 42.5,
+        "y": 108.8,
+        "visible": true
+      },
+      {
+        "x": 42.5,
+        "y": 111.4,
+        "visible": true
+      },
+      {
+        "x": 42.5,
+        "y": 114,
+        "visible": true
+      },
+      {
+        "x": 42.5,
+        "y": 116.6,
+        "visible": true
+      },
+      {
+        "x": 42.5,
+        "y": 119.2,
+        "visible": true
+      },
+      {
+        "x": 45.1,
+        "y": 108.8,
+        "visible": true
+      },
+      {
+        "x": 45.1,
+        "y": 111.4,
+        "visible": true
+      },
+      {
+        "x": 45.1,
+        "y": 114,
+        "visible": true
+      },
+      {
+        "x": 45.1,
+        "y": 116.6,
+        "visible": true
+      },
+      {
+        "x": 45.1,
+        "y": 119.2,
+        "visible": true
+      },
+      {
+        "x": 47.7,
+        "y": 108.8,
+        "visible": true
+      },
+      {
+        "x": 47.7,
+        "y": 111.4,
+        "visible": true
+      },
+      {
+        "x": 47.7,
+        "y": 114,
+        "visible": true
+      },
+      {
+        "x": 47.7,
+        "y": 116.6,
+        "visible": true
+      },
+      {
+        "x": 47.7,
+        "y": 119.2,
+        "visible": true
+      }
+    ],
+    "visiblePoints": 25,
+    "tree": "- checkbox \"Busy\" [checked]"
+  },
+  {
+    "key": "Space",
+    "html": "<input type=\"checkbox\">",
+    "section": "Native loading contract",
+    "box": {
+      "x": 36,
+      "y": 107.5,
+      "width": 13,
+      "height": 13,
+      "top": 107.5,
+      "right": 49,
+      "bottom": 120.5,
+      "left": 36
+    },
+    "scrollY": 1200.5,
+    "innerWidth": 320,
+    "innerHeight": 228,
+    "dpr": 4,
+    "focusVisible": true,
+    "outline": "rgb(0, 95, 204) auto 1px",
+    "outlineOffset": "2px",
+    "outlineStyle": "auto",
+    "outlineWidth": "1px",
+    "boxShadow": "none",
+    "points": [
+      {
+        "x": 37.3,
+        "y": 108.8,
+        "visible": true
+      },
+      {
+        "x": 37.3,
+        "y": 111.4,
+        "visible": true
+      },
+      {
+        "x": 37.3,
+        "y": 114,
+        "visible": true
+      },
+      {
+        "x": 37.3,
+        "y": 116.6,
+        "visible": true
+      },
+      {
+        "x": 37.3,
+        "y": 119.2,
+        "visible": true
+      },
+      {
+        "x": 39.9,
+        "y": 108.8,
+        "visible": true
+      },
+      {
+        "x": 39.9,
+        "y": 111.4,
+        "visible": true
+      },
+      {
+        "x": 39.9,
+        "y": 114,
+        "visible": true
+      },
+      {
+        "x": 39.9,
+        "y": 116.6,
+        "visible": true
+      },
+      {
+        "x": 39.9,
+        "y": 119.2,
+        "visible": true
+      },
+      {
+        "x": 42.5,
+        "y": 108.8,
+        "visible": true
+      },
+      {
+        "x": 42.5,
+        "y": 111.4,
+        "visible": true
+      },
+      {
+        "x": 42.5,
+        "y": 114,
+        "visible": true
+      },
+      {
+        "x": 42.5,
+        "y": 116.6,
+        "visible": true
+      },
+      {
+        "x": 42.5,
+        "y": 119.2,
+        "visible": true
+      },
+      {
+        "x": 45.1,
+        "y": 108.8,
+        "visible": true
+      },
+      {
+        "x": 45.1,
+        "y": 111.4,
+        "visible": true
+      },
+      {
+        "x": 45.1,
+        "y": 114,
+        "visible": true
+      },
+      {
+        "x": 45.1,
+        "y": 116.6,
+        "visible": true
+      },
+      {
+        "x": 45.1,
+        "y": 119.2,
+        "visible": true
+      },
+      {
+        "x": 47.7,
+        "y": 108.8,
+        "visible": true
+      },
+      {
+        "x": 47.7,
+        "y": 111.4,
+        "visible": true
+      },
+      {
+        "x": 47.7,
+        "y": 114,
+        "visible": true
+      },
+      {
+        "x": 47.7,
+        "y": 116.6,
+        "visible": true
+      },
+      {
+        "x": 47.7,
+        "y": 119.2,
+        "visible": true
+      }
+    ],
+    "visiblePoints": 25,
+    "tree": "- checkbox \"Busy\""
+  },
+  {
+    "key": "Tab",
+    "html": "<input type=\"checkbox\">",
+    "section": "Native loading contract",
+    "box": {
+      "x": 88.8984375,
+      "y": 107.5,
+      "width": 13,
+      "height": 13,
+      "top": 107.5,
+      "right": 101.8984375,
+      "bottom": 120.5,
+      "left": 88.8984375
+    },
+    "scrollY": 1200.5,
+    "innerWidth": 320,
+    "innerHeight": 228,
+    "dpr": 4,
+    "focusVisible": true,
+    "outline": "rgb(0, 95, 204) auto 1px",
+    "outlineOffset": "2px",
+    "outlineStyle": "auto",
+    "outlineWidth": "1px",
+    "boxShadow": "none",
+    "points": [
+      {
+        "x": 90.1984375,
+        "y": 108.8,
+        "visible": true
+      },
+      {
+        "x": 90.1984375,
+        "y": 111.4,
+        "visible": true
+      },
+      {
+        "x": 90.1984375,
+        "y": 114,
+        "visible": true
+      },
+      {
+        "x": 90.1984375,
+        "y": 116.6,
+        "visible": true
+      },
+      {
+        "x": 90.1984375,
+        "y": 119.2,
+        "visible": true
+      },
+      {
+        "x": 92.7984375,
+        "y": 108.8,
+        "visible": true
+      },
+      {
+        "x": 92.7984375,
+        "y": 111.4,
+        "visible": true
+      },
+      {
+        "x": 92.7984375,
+        "y": 114,
+        "visible": true
+      },
+      {
+        "x": 92.7984375,
+        "y": 116.6,
+        "visible": true
+      },
+      {
+        "x": 92.7984375,
+        "y": 119.2,
+        "visible": true
+      },
+      {
+        "x": 95.3984375,
+        "y": 108.8,
+        "visible": true
+      },
+      {
+        "x": 95.3984375,
+        "y": 111.4,
+        "visible": true
+      },
+      {
+        "x": 95.3984375,
+        "y": 114,
+        "visible": true
+      },
+      {
+        "x": 95.3984375,
+        "y": 116.6,
+        "visible": true
+      },
+      {
+        "x": 95.3984375,
+        "y": 119.2,
+        "visible": true
+      },
+      {
+        "x": 97.9984375,
+        "y": 108.8,
+        "visible": true
+      },
+      {
+        "x": 97.9984375,
+        "y": 111.4,
+        "visible": true
+      },
+      {
+        "x": 97.9984375,
+        "y": 114,
+        "visible": true
+      },
+      {
+        "x": 97.9984375,
+        "y": 116.6,
+        "visible": true
+      },
+      {
+        "x": 97.9984375,
+        "y": 119.2,
+        "visible": true
+      },
+      {
+        "x": 100.5984375,
+        "y": 108.8,
+        "visible": true
+      },
+      {
+        "x": 100.5984375,
+        "y": 111.4,
+        "visible": true
+      },
+      {
+        "x": 100.5984375,
+        "y": 114,
+        "visible": true
+      },
+      {
+        "x": 100.5984375,
+        "y": 116.6,
+        "visible": true
+      },
+      {
+        "x": 100.5984375,
+        "y": 119.2,
+        "visible": true
+      }
+    ],
+    "visiblePoints": 25,
+    "tree": "- checkbox \"Unavailable\""
+  },
+  {
+    "key": "Tab",
+    "html": "<button class=\"_button_1ghph_1 _default_1ghph_21 _regular_1ghph_39\" type=\"button\">Perform action</button>",
+    "section": "Native loading contract",
+    "box": {
+      "x": 32,
+      "y": 124.5,
+      "width": 151.6015625,
+      "height": 40,
+      "top": 124.5,
+      "right": 183.6015625,
+      "bottom": 164.5,
+      "left": 32
+    },
+    "scrollY": 1200.5,
+    "innerWidth": 320,
+    "innerHeight": 228,
+    "dpr": 4,
+    "focusVisible": true,
+    "outline": "rgb(255, 233, 122) solid 2px",
+    "outlineOffset": "2px",
+    "outlineStyle": "solid",
+    "outlineWidth": "2px",
+    "boxShadow": "none",
+    "points": [
+      {
+        "x": 47.16015625,
+        "y": 128.5,
+        "visible": true
+      },
+      {
+        "x": 47.16015625,
+        "y": 136.5,
+        "visible": true
+      },
+      {
+        "x": 47.16015625,
+        "y": 144.5,
+        "visible": true
+      },
+      {
+        "x": 47.16015625,
+        "y": 152.5,
+        "visible": true
+      },
+      {
+        "x": 47.16015625,
+        "y": 160.5,
+        "visible": true
+      },
+      {
+        "x": 77.48046875,
+        "y": 128.5,
+        "visible": true
+      },
+      {
+        "x": 77.48046875,
+        "y": 136.5,
+        "visible": true
+      },
+      {
+        "x": 77.48046875,
+        "y": 144.5,
+        "visible": true
+      },
+      {
+        "x": 77.48046875,
+        "y": 152.5,
+        "visible": true
+      },
+      {
+        "x": 77.48046875,
+        "y": 160.5,
+        "visible": true
+      },
+      {
+        "x": 107.80078125,
+        "y": 128.5,
+        "visible": true
+      },
+      {
+        "x": 107.80078125,
+        "y": 136.5,
+        "visible": true
+      },
+      {
+        "x": 107.80078125,
+        "y": 144.5,
+        "visible": true
+      },
+      {
+        "x": 107.80078125,
+        "y": 152.5,
+        "visible": true
+      },
+      {
+        "x": 107.80078125,
+        "y": 160.5,
+        "visible": true
+      },
+      {
+        "x": 138.12109375,
+        "y": 128.5,
+        "visible": true
+      },
+      {
+        "x": 138.12109375,
+        "y": 136.5,
+        "visible": true
+      },
+      {
+        "x": 138.12109375,
+        "y": 144.5,
+        "visible": true
+      },
+      {
+        "x": 138.12109375,
+        "y": 152.5,
+        "visible": true
+      },
+      {
+        "x": 138.12109375,
+        "y": 160.5,
+        "visible": true
+      },
+      {
+        "x": 168.44140625,
+        "y": 128.5,
+        "visible": true
+      },
+      {
+        "x": 168.44140625,
+        "y": 136.5,
+        "visible": true
+      },
+      {
+        "x": 168.44140625,
+        "y": 144.5,
+        "visible": true
+      },
+      {
+        "x": 168.44140625,
+        "y": 152.5,
+        "visible": true
+      },
+      {
+        "x": 168.44140625,
+        "y": 160.5,
+        "visible": true
+      }
+    ],
+    "visiblePoints": 25,
+    "tree": "- button \"Perform action\""
+  },
+  {
+    "key": "Tab",
+    "html": "<button class=\"_button_1ghph_1 _default_1ghph_21 _regular_1ghph_39\" type=\"submit\">Submit request</button>",
+    "section": "Native loading contract",
+    "box": {
+      "x": 32,
+      "y": 164.5,
+      "width": 151.6015625,
+      "height": 40,
+      "top": 164.5,
+      "right": 183.6015625,
+      "bottom": 204.5,
+      "left": 32
+    },
+    "scrollY": 1200.5,
+    "innerWidth": 320,
+    "innerHeight": 228,
+    "dpr": 4,
+    "focusVisible": true,
+    "outline": "rgb(255, 233, 122) solid 2px",
+    "outlineOffset": "2px",
+    "outlineStyle": "solid",
+    "outlineWidth": "2px",
+    "boxShadow": "none",
+    "points": [
+      {
+        "x": 47.16015625,
+        "y": 168.5,
+        "visible": true
+      },
+      {
+        "x": 47.16015625,
+        "y": 176.5,
+        "visible": true
+      },
+      {
+        "x": 47.16015625,
+        "y": 184.5,
+        "visible": true
+      },
+      {
+        "x": 47.16015625,
+        "y": 192.5,
+        "visible": true
+      },
+      {
+        "x": 47.16015625,
+        "y": 200.5,
+        "visible": true
+      },
+      {
+        "x": 77.48046875,
+        "y": 168.5,
+        "visible": true
+      },
+      {
+        "x": 77.48046875,
+        "y": 176.5,
+        "visible": true
+      },
+      {
+        "x": 77.48046875,
+        "y": 184.5,
+        "visible": true
+      },
+      {
+        "x": 77.48046875,
+        "y": 192.5,
+        "visible": true
+      },
+      {
+        "x": 77.48046875,
+        "y": 200.5,
+        "visible": true
+      },
+      {
+        "x": 107.80078125,
+        "y": 168.5,
+        "visible": true
+      },
+      {
+        "x": 107.80078125,
+        "y": 176.5,
+        "visible": true
+      },
+      {
+        "x": 107.80078125,
+        "y": 184.5,
+        "visible": true
+      },
+      {
+        "x": 107.80078125,
+        "y": 192.5,
+        "visible": true
+      },
+      {
+        "x": 107.80078125,
+        "y": 200.5,
+        "visible": true
+      },
+      {
+        "x": 138.12109375,
+        "y": 168.5,
+        "visible": true
+      },
+      {
+        "x": 138.12109375,
+        "y": 176.5,
+        "visible": true
+      },
+      {
+        "x": 138.12109375,
+        "y": 184.5,
+        "visible": true
+      },
+      {
+        "x": 138.12109375,
+        "y": 192.5,
+        "visible": true
+      },
+      {
+        "x": 138.12109375,
+        "y": 200.5,
+        "visible": true
+      },
+      {
+        "x": 168.44140625,
+        "y": 168.5,
+        "visible": true
+      },
+      {
+        "x": 168.44140625,
+        "y": 176.5,
+        "visible": true
+      },
+      {
+        "x": 168.44140625,
+        "y": 184.5,
+        "visible": true
+      },
+      {
+        "x": 168.44140625,
+        "y": 192.5,
+        "visible": true
+      },
+      {
+        "x": 168.44140625,
+        "y": 200.5,
+        "visible": true
+      }
+    ],
+    "visiblePoints": 25,
+    "tree": "- button \"Submit request\""
+  },
+  {
+    "key": "Enter",
+    "html": "<button class=\"_button_1ghph_1 _default_1ghph_21 _regular_1ghph_39\" type=\"submit\">Submit request</button>",
+    "section": "Native loading contract",
+    "box": {
+      "x": 32,
+      "y": 164.5,
+      "width": 151.6015625,
+      "height": 40,
+      "top": 164.5,
+      "right": 183.6015625,
+      "bottom": 204.5,
+      "left": 32
+    },
+    "scrollY": 1200.5,
+    "innerWidth": 320,
+    "innerHeight": 228,
+    "dpr": 4,
+    "focusVisible": true,
+    "outline": "rgb(255, 233, 122) solid 2px",
+    "outlineOffset": "2px",
+    "outlineStyle": "solid",
+    "outlineWidth": "2px",
+    "boxShadow": "none",
+    "points": [
+      {
+        "x": 47.16015625,
+        "y": 168.5,
+        "visible": true
+      },
+      {
+        "x": 47.16015625,
+        "y": 176.5,
+        "visible": true
+      },
+      {
+        "x": 47.16015625,
+        "y": 184.5,
+        "visible": true
+      },
+      {
+        "x": 47.16015625,
+        "y": 192.5,
+        "visible": true
+      },
+      {
+        "x": 47.16015625,
+        "y": 200.5,
+        "visible": true
+      },
+      {
+        "x": 77.48046875,
+        "y": 168.5,
+        "visible": true
+      },
+      {
+        "x": 77.48046875,
+        "y": 176.5,
+        "visible": true
+      },
+      {
+        "x": 77.48046875,
+        "y": 184.5,
+        "visible": true
+      },
+      {
+        "x": 77.48046875,
+        "y": 192.5,
+        "visible": true
+      },
+      {
+        "x": 77.48046875,
+        "y": 200.5,
+        "visible": true
+      },
+      {
+        "x": 107.80078125,
+        "y": 168.5,
+        "visible": true
+      },
+      {
+        "x": 107.80078125,
+        "y": 176.5,
+        "visible": true
+      },
+      {
+        "x": 107.80078125,
+        "y": 184.5,
+        "visible": true
+      },
+      {
+        "x": 107.80078125,
+        "y": 192.5,
+        "visible": true
+      },
+      {
+        "x": 107.80078125,
+        "y": 200.5,
+        "visible": true
+      },
+      {
+        "x": 138.12109375,
+        "y": 168.5,
+        "visible": true
+      },
+      {
+        "x": 138.12109375,
+        "y": 176.5,
+        "visible": true
+      },
+      {
+        "x": 138.12109375,
+        "y": 184.5,
+        "visible": true
+      },
+      {
+        "x": 138.12109375,
+        "y": 192.5,
+        "visible": true
+      },
+      {
+        "x": 138.12109375,
+        "y": 200.5,
+        "visible": true
+      },
+      {
+        "x": 168.44140625,
+        "y": 168.5,
+        "visible": true
+      },
+      {
+        "x": 168.44140625,
+        "y": 176.5,
+        "visible": true
+      },
+      {
+        "x": 168.44140625,
+        "y": 184.5,
+        "visible": true
+      },
+      {
+        "x": 168.44140625,
+        "y": 192.5,
+        "visible": true
+      },
+      {
+        "x": 168.44140625,
+        "y": 200.5,
+        "visible": true
+      }
+    ],
+    "visiblePoints": 25,
+    "tree": "- button \"Submit request\""
+  },
+  {
+    "key": "Space",
+    "html": "<button class=\"_button_1ghph_1 _default_1ghph_21 _regular_1ghph_39\" type=\"submit\">Submit request</button>",
+    "section": "Native loading contract",
+    "box": {
+      "x": 32,
+      "y": 164.5,
+      "width": 151.6015625,
+      "height": 40,
+      "top": 164.5,
+      "right": 183.6015625,
+      "bottom": 204.5,
+      "left": 32
+    },
+    "scrollY": 1200.5,
+    "innerWidth": 320,
+    "innerHeight": 228,
+    "dpr": 4,
+    "focusVisible": true,
+    "outline": "rgb(255, 233, 122) solid 2px",
+    "outlineOffset": "2px",
+    "outlineStyle": "solid",
+    "outlineWidth": "2px",
+    "boxShadow": "none",
+    "points": [
+      {
+        "x": 47.16015625,
+        "y": 168.5,
+        "visible": true
+      },
+      {
+        "x": 47.16015625,
+        "y": 176.5,
+        "visible": true
+      },
+      {
+        "x": 47.16015625,
+        "y": 184.5,
+        "visible": true
+      },
+      {
+        "x": 47.16015625,
+        "y": 192.5,
+        "visible": true
+      },
+      {
+        "x": 47.16015625,
+        "y": 200.5,
+        "visible": true
+      },
+      {
+        "x": 77.48046875,
+        "y": 168.5,
+        "visible": true
+      },
+      {
+        "x": 77.48046875,
+        "y": 176.5,
+        "visible": true
+      },
+      {
+        "x": 77.48046875,
+        "y": 184.5,
+        "visible": true
+      },
+      {
+        "x": 77.48046875,
+        "y": 192.5,
+        "visible": true
+      },
+      {
+        "x": 77.48046875,
+        "y": 200.5,
+        "visible": true
+      },
+      {
+        "x": 107.80078125,
+        "y": 168.5,
+        "visible": true
+      },
+      {
+        "x": 107.80078125,
+        "y": 176.5,
+        "visible": true
+      },
+      {
+        "x": 107.80078125,
+        "y": 184.5,
+        "visible": true
+      },
+      {
+        "x": 107.80078125,
+        "y": 192.5,
+        "visible": true
+      },
+      {
+        "x": 107.80078125,
+        "y": 200.5,
+        "visible": true
+      },
+      {
+        "x": 138.12109375,
+        "y": 168.5,
+        "visible": true
+      },
+      {
+        "x": 138.12109375,
+        "y": 176.5,
+        "visible": true
+      },
+      {
+        "x": 138.12109375,
+        "y": 184.5,
+        "visible": true
+      },
+      {
+        "x": 138.12109375,
+        "y": 192.5,
+        "visible": true
+      },
+      {
+        "x": 138.12109375,
+        "y": 200.5,
+        "visible": true
+      },
+      {
+        "x": 168.44140625,
+        "y": 168.5,
+        "visible": true
+      },
+      {
+        "x": 168.44140625,
+        "y": 176.5,
+        "visible": true
+      },
+      {
+        "x": 168.44140625,
+        "y": 184.5,
+        "visible": true
+      },
+      {
+        "x": 168.44140625,
+        "y": 192.5,
+        "visible": true
+      },
+      {
+        "x": 168.44140625,
+        "y": 200.5,
+        "visible": true
+      }
+    ],
+    "visiblePoints": 25,
+    "tree": "- button \"Submit request\""
+  },
+  {
+    "key": "Tab",
+    "html": "<button class=\"_button_1ghph_1 _default_1ghph_21 _regular_1ghph_39\" type=\"button\">HTML action</button>",
+    "section": "Native loading contract",
+    "box": {
+      "x": 32,
+      "y": 94,
+      "width": 126.40234375,
+      "height": 40,
+      "top": 94,
+      "right": 158.40234375,
+      "bottom": 134,
+      "left": 32
+    },
+    "scrollY": 1361.5,
+    "innerWidth": 320,
+    "innerHeight": 228,
+    "dpr": 4,
+    "focusVisible": true,
+    "outline": "rgb(255, 233, 122) solid 2px",
+    "outlineOffset": "2px",
+    "outlineStyle": "solid",
+    "outlineWidth": "2px",
+    "boxShadow": "none",
+    "points": [
+      {
+        "x": 44.640234375,
+        "y": 98,
+        "visible": true
+      },
+      {
+        "x": 44.640234375,
+        "y": 106,
+        "visible": true
+      },
+      {
+        "x": 44.640234375,
+        "y": 114,
+        "visible": true
+      },
+      {
+        "x": 44.640234375,
+        "y": 122,
+        "visible": true
+      },
+      {
+        "x": 44.640234375,
+        "y": 130,
+        "visible": true
+      },
+      {
+        "x": 69.92070312499999,
+        "y": 98,
+        "visible": true
+      },
+      {
+        "x": 69.92070312499999,
+        "y": 106,
+        "visible": true
+      },
+      {
+        "x": 69.92070312499999,
+        "y": 114,
+        "visible": true
+      },
+      {
+        "x": 69.92070312499999,
+        "y": 122,
+        "visible": true
+      },
+      {
+        "x": 69.92070312499999,
+        "y": 130,
+        "visible": true
+      },
+      {
+        "x": 95.201171875,
+        "y": 98,
+        "visible": true
+      },
+      {
+        "x": 95.201171875,
+        "y": 106,
+        "visible": true
+      },
+      {
+        "x": 95.201171875,
+        "y": 114,
+        "visible": true
+      },
+      {
+        "x": 95.201171875,
+        "y": 122,
+        "visible": true
+      },
+      {
+        "x": 95.201171875,
+        "y": 130,
+        "visible": true
+      },
+      {
+        "x": 120.481640625,
+        "y": 98,
+        "visible": true
+      },
+      {
+        "x": 120.481640625,
+        "y": 106,
+        "visible": true
+      },
+      {
+        "x": 120.481640625,
+        "y": 114,
+        "visible": true
+      },
+      {
+        "x": 120.481640625,
+        "y": 122,
+        "visible": true
+      },
+      {
+        "x": 120.481640625,
+        "y": 130,
+        "visible": true
+      },
+      {
+        "x": 145.76210937500002,
+        "y": 98,
+        "visible": true
+      },
+      {
+        "x": 145.76210937500002,
+        "y": 106,
+        "visible": true
+      },
+      {
+        "x": 145.76210937500002,
+        "y": 114,
+        "visible": true
+      },
+      {
+        "x": 145.76210937500002,
+        "y": 122,
+        "visible": true
+      },
+      {
+        "x": 145.76210937500002,
+        "y": 130,
+        "visible": true
+      }
+    ],
+    "visiblePoints": 25,
+    "tree": "- button \"HTML action\""
+  },
+  {
+    "key": "Tab",
+    "html": "<a class=\"_button_1ghph_1 _default_1ghph_21 _regular_1ghph_39\" href=\"#destination\">Destination</a>",
+    "section": "Native loading contract",
+    "box": {
+      "x": 158.40234375,
+      "y": 94,
+      "width": 126.40234375,
+      "height": 40,
+      "top": 94,
+      "right": 284.8046875,
+      "bottom": 134,
+      "left": 158.40234375
+    },
+    "scrollY": 1361.5,
+    "innerWidth": 320,
+    "innerHeight": 228,
+    "dpr": 4,
+    "focusVisible": true,
+    "outline": "rgb(255, 233, 122) solid 2px",
+    "outlineOffset": "2px",
+    "outlineStyle": "solid",
+    "outlineWidth": "2px",
+    "boxShadow": "none",
+    "points": [
+      {
+        "x": 171.042578125,
+        "y": 98,
+        "visible": true
+      },
+      {
+        "x": 171.042578125,
+        "y": 106,
+        "visible": true
+      },
+      {
+        "x": 171.042578125,
+        "y": 114,
+        "visible": true
+      },
+      {
+        "x": 171.042578125,
+        "y": 122,
+        "visible": true
+      },
+      {
+        "x": 171.042578125,
+        "y": 130,
+        "visible": true
+      },
+      {
+        "x": 196.323046875,
+        "y": 98,
+        "visible": true
+      },
+      {
+        "x": 196.323046875,
+        "y": 106,
+        "visible": true
+      },
+      {
+        "x": 196.323046875,
+        "y": 114,
+        "visible": true
+      },
+      {
+        "x": 196.323046875,
+        "y": 122,
+        "visible": true
+      },
+      {
+        "x": 196.323046875,
+        "y": 130,
+        "visible": true
+      },
+      {
+        "x": 221.603515625,
+        "y": 98,
+        "visible": true
+      },
+      {
+        "x": 221.603515625,
+        "y": 106,
+        "visible": true
+      },
+      {
+        "x": 221.603515625,
+        "y": 114,
+        "visible": true
+      },
+      {
+        "x": 221.603515625,
+        "y": 122,
+        "visible": true
+      },
+      {
+        "x": 221.603515625,
+        "y": 130,
+        "visible": true
+      },
+      {
+        "x": 246.883984375,
+        "y": 98,
+        "visible": true
+      },
+      {
+        "x": 246.883984375,
+        "y": 106,
+        "visible": true
+      },
+      {
+        "x": 246.883984375,
+        "y": 114,
+        "visible": true
+      },
+      {
+        "x": 246.883984375,
+        "y": 122,
+        "visible": true
+      },
+      {
+        "x": 246.883984375,
+        "y": 130,
+        "visible": true
+      },
+      {
+        "x": 272.164453125,
+        "y": 98,
+        "visible": true
+      },
+      {
+        "x": 272.164453125,
+        "y": 106,
+        "visible": true
+      },
+      {
+        "x": 272.164453125,
+        "y": 114,
+        "visible": true
+      },
+      {
+        "x": 272.164453125,
+        "y": 122,
+        "visible": true
+      },
+      {
+        "x": 272.164453125,
+        "y": 130,
+        "visible": true
+      }
+    ],
+    "visiblePoints": 25,
+    "tree": "- link \"Destination\":\n  - /url: \"#destination\""
+  }
+]

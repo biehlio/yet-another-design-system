@@ -1,0 +1,140 @@
+{
+  "text": "{ Button, buttonVariants }",
+  "foreground": [
+    18,
+    18,
+    18,
+    255
+  ],
+  "background": [
+    238,
+    238,
+    226,
+    255
+  ],
+  "outline": [
+    18,
+    18,
+    18,
+    255
+  ],
+  "border": [
+    167,
+    173,
+    153,
+    255
+  ],
+  "layers": [
+    {
+      "tag": "HTML",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "BODY",
+      "background": "rgb(238, 238, 226)"
+    },
+    {
+      "tag": "DIV",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "MAIN",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "SECTION",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "DIV",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "SECTION",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "P",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "CODE",
+      "background": "rgba(0, 0, 0, 0)"
+    }
+  ],
+  "outside": [
+    238,
+    238,
+    226,
+    255
+  ],
+  "fontSize": 14,
+  "fontWeight": 400,
+  "outlineWidth": "3px",
+  "outlineOffset": "0px",
+  "focusVisible": false,
+  "box": {
+    "x": 346.8125,
+    "y": 200.4375,
+    "width": 219.15625,
+    "height": 16,
+    "top": 200.4375,
+    "right": 565.96875,
+    "bottom": 216.4375,
+    "left": 346.8125
+  },
+  "ratio": 16.024811982953157,
+  "required": 4.5,
+  "fragment": {
+    "box": {
+      "x": 346.8125,
+      "y": 200.4375,
+      "width": 50.578125,
+      "height": 16,
+      "top": 200.4375,
+      "right": 397.390625,
+      "bottom": 216.4375,
+      "left": 346.8125
+    },
+    "visible": true,
+    "top": "<code>{ Button, buttonVariants }</code>",
+    "scrollY": 1549
+  },
+  "screenshot": "installation-export-code.png",
+  "raster": {
+    "scale": 1,
+    "fragment": {
+      "x": 346.8125,
+      "y": 200.4375,
+      "width": 50.578125,
+      "height": 16,
+      "top": 200.4375,
+      "right": 397.390625,
+      "bottom": 216.4375,
+      "left": 346.8125
+    },
+    "foregroundDifference": 0,
+    "backgroundDifference": 0,
+    "foregroundPixel": {
+      "x": 365,
+      "y": 203,
+      "pixel": [
+        18,
+        18,
+        18,
+        255
+      ]
+    },
+    "backgroundPixel": {
+      "x": 347,
+      "y": 201,
+      "pixel": [
+        238,
+        238,
+        226,
+        255
+      ]
+    },
+    "outlineSamples": []
+  }
+}

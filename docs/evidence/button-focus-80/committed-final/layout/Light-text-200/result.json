@@ -1,0 +1,43 @@
+{
+  "chrome": "158.0.8127.108",
+  "testCase": {
+    "name": "text-200",
+    "zoom": 1,
+    "font": 32
+  },
+  "preferences": {
+    "zoom": 1,
+    "font": 32
+  },
+  "metrics": {
+    "outerWidth": 1280,
+    "innerWidth": 1280,
+    "innerHeight": 913,
+    "dpr": 1,
+    "visualViewportScale": 1,
+    "rootFont": "32px",
+    "buttonFont": "28px",
+    "scrollWidth": 1280
+  },
+  "theme": "Light",
+  "spacing": null,
+  "codeScroll": {
+    "width": 430,
+    "scrollWidth": 2505
+  },
+  "tableScroll": {
+    "width": 430,
+    "scrollWidth": 1216,
+    "keyboardScrollLeft": 786
+  },
+  "checks": [
+    "readable control labels",
+    "shared choice selection/name/restored focus",
+    "label edit/reset",
+    "expand/copy complete source",
+    "local code/table keyboard scrolling when needed",
+    "loading single activation/completion",
+    "page-section disclosure when present",
+    "200% sidebar text fit when applicable"
+  ]
+}

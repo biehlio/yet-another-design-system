@@ -1,6 +1,8 @@
 # Button focus and contrast — #80
 
-**Implementation ready for independent review, not accepted or closed.**
+**Both independent reviews approved; clean committed-revision checks passed.
+Parent final acceptance pending; not yet accepted or closed.**
+See [clean-commit evidence](evidence/button-focus-80/committed-final/README.md).
 The overall bounded Chrome audit in #77 remains **incomplete**. No #81 work,
 merge, push, PR, deployment or parent-issue edit is included. Documentation parity
 is equivalent reference-documentation coverage/usability, not identical styling,
@@ -9,13 +11,21 @@ API equivalence or accessibility acceptance.
 ## Provenance
 
 - Worktree/branch: `button-accessibility-audit`, `fix/button-accessibility-audit`.
-  Starting source/index were clean. Fixed baseline and unchanged HEAD:
+  Starting source/index were clean. Fixed baseline (the unchanged HEAD during
+  the original provisional work):
   **`3af9c00df1e9e8244614ea4b539bc41aebabbfd3`**, not moving master.
+- Clean tested implementation A is
+  **`f37f469d5ca56b9e36f1d5d529f2908e045c7952`**. All 1,139 reviewed paths,
+  contents and modes were preserved exactly before committing; both independent
+  reviews approved with no required fixes. A later approved evidence-only B adds
+  final logs/report, not runtime changes. Checks/release pins identify **A**, not B.
+  See [review/provenance record](evidence/button-focus-80/committed-final/reviews.md)
+  and the clean-commit evidence index for manifests and tree-parity proof.
 - #79 and #78 were closed with explicit maintainer acceptance before work began.
   [Issue/dependency snapshots](evidence/button-focus-80/blockers.json) retain that
   evidence. Unassigned #80 was claimed with `gh issue edit 80 --add-assignee @me`.
-- All candidate checks are **provisional working-tree results**, not clean-commit
-  results. Eight code/config/test paths have manifest identity (SHA-256)
+- The original candidate checks below are **provisional working-tree results**,
+  not clean-commit results. Separate clean-A results are retained in `committed-final/`. Eight code/config/test paths have manifest identity (SHA-256)
   **`48bd4c547929917253410d49742435aec7ee3ba7c436d3920132191113649925`**.
   [Manifest](evidence/button-focus-80/tested-code-manifest.json) and
   [complete JSON-encoded code diff](evidence/button-focus-80/tested-code.diff.json)
@@ -170,6 +180,28 @@ No claim covers arbitrary consumer backgrounds, overrides or every permutation.
 
 ## Serial validation and resources
 
+### Final clean committed implementation
+
+All **17 final clean-A commands passed serially once**, with clean worktree/index
+before and after each, no failures and no retry-to-green. They cover release build
+(lint, strict typecheck, six local/five release tests, export and all registry
+items), focus/contrast, #79 showcase layouts, fresh focus/layout and separate
+escaping consumers, shared choices/naming axe, Button docs/page/gallery/links,
+shared-shell Switch page, gallery/link installations, homepage and release check.
+No product/test/config source changed after review. All 16 sequential focus layouts,
+24 layout/text/spacing cases, both actual zoom levels and both themes passed.
+Each original contrast node has an explicit passing measured outcome; raw axe
+incompletes remain honestly retained, with no unresolved mapped outcome.
+
+[Clean-A commands, complete logs, per-case evidence, installed payload, release
+hashes and cleanup](evidence/button-focus-80/committed-final/README.md) are durable.
+The unchanged implementation A, evidence-only B distinction is intentional;
+B was not built/tested and does not replace the tested A revision pins.
+All owned browsers/static servers/consumer preview groups closed; final process
+inspection found no matching owned process. No unrelated process was stopped.
+
+### Historical provisional sequence
+
 **17 `candidate-*` commands passed serially once** against the same eight-file
 identity, with no failures or retry-to-green in that sequence:
 
@@ -215,9 +247,10 @@ YADS_BUTTON_FOCUS_EVIDENCE=/tmp/yads-a11y-ticket-80/rerun-consumer \
 The file-only reviewer bundle is `/tmp/yads-a11y-ticket-80/review/`: complete diff
 including new files, fixed baseline/HEAD, empty commit list, issues/blockers,
 standards and source/evidence handles. **Independent Standards and Spec reviews
-and parent acceptance remain required.** No current executed #80 contrast node
-is unresolved; the historical disclosure classification remains explicitly
-qualified for Spec review. This report does not accept #80 or the overall audit.
+approved the unchanged candidate; final parent acceptance remains required.**
+No current executed #80 contrast node is unresolved; the historical disclosure
+classification remains explicitly qualified and was approved with that limitation.
+This report does not itself accept #80 or the overall audit.
 
 Real screen readers/speech, other browsers, native Windows High Contrast,
 OS magnification, arbitrary consumer integration/CSS, production and published

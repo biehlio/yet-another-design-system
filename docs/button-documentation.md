@@ -31,8 +31,8 @@ tracks #78's reviewed, revision-specific accessibility results. The separate
 #79's independently reviewed implementation and clean committed-revision rendered
 checks, pending final parent acceptance.
 The [focus and contrast implementation report](button-focus-accessibility.md)
-records #80's provisional corrections, sequential keyboard evidence and resolved
-contrast unknowns, pending independent review and acceptance.
+records #80's independently reviewed corrections and clean committed-revision
+keyboard/contrast checks, pending final parent acceptance.
 Documentation parity does not establish accessibility acceptance or complete the
 bounded Chrome audit.
 
