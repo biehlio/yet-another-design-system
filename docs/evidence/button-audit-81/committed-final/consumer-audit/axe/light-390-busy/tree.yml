@@ -1,0 +1,56 @@
+- main:
+  - region "Variant and size matrix":
+    - heading "Variants and sizes" [level=2]
+    - button "default sm"
+    - button "default default"
+    - button "default lg"
+    - button "default icon action"
+    - button "secondary sm"
+    - button "secondary default"
+    - button "secondary lg"
+    - button "secondary icon action"
+    - button "outline sm"
+    - button "outline default"
+    - button "outline lg"
+    - button "outline icon action"
+    - button "ghost sm"
+    - button "ghost default"
+    - button "ghost lg"
+    - button "ghost icon action"
+    - button "link sm"
+    - button "link default"
+    - button "link lg"
+    - button "link icon action"
+    - button "destructive sm"
+    - button "destructive default"
+    - button "destructive lg"
+    - button "destructive icon action"
+  - region "Copied text example":
+    - button "Publish changes"
+  - region "Copied icon example":
+    - button "Publish changes" [disabled]
+  - region "Copied loading example":
+    - button "Save changes" [disabled]
+  - region "Copied loading action":
+    - button "Save changes"
+    - status: Ready to save.
+  - region "Copied fallback examples":
+    - button "Add item"
+    - button "Add item"
+    - button "Add item"
+    - button "Add item"
+    - button "Add item"
+    - button "Add item"
+  - region "Native loading contract":
+    - checkbox "Busy" [checked]
+    - text: Busy
+    - checkbox "Unavailable"
+    - text: Unavailable
+    - button "Perform action"
+    - button "Submit request" [disabled]
+    - status: "Clicks: 0; submissions: 0"
+    - button "HTML action" [disabled]
+    - link "Destination" [disabled]
+    - link "Unavailable link" [disabled]
+    - link "Pending link" [disabled]
+    - paragraph: Link destination

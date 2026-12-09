@@ -1,0 +1,156 @@
+{
+  "text": "className",
+  "foreground": [
+    238,
+    238,
+    226,
+    255
+  ],
+  "background": [
+    24,
+    25,
+    22,
+    255
+  ],
+  "outline": [
+    238,
+    238,
+    226,
+    255
+  ],
+  "border": [
+    85,
+    91,
+    72,
+    255
+  ],
+  "layers": [
+    {
+      "tag": "HTML",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "BODY",
+      "background": "rgb(24, 25, 22)"
+    },
+    {
+      "tag": "DIV",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "MAIN",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "SECTION",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "DIV",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "SECTION",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "DIV",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "TABLE",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "TBODY",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "TR",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "TH",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "CODE",
+      "background": "rgba(0, 0, 0, 0)"
+    }
+  ],
+  "outside": [
+    24,
+    25,
+    22,
+    255
+  ],
+  "fontSize": 12,
+  "fontWeight": 700,
+  "outlineWidth": "3px",
+  "outlineOffset": "0px",
+  "focusVisible": false,
+  "box": {
+    "x": 37,
+    "y": 199.6875,
+    "width": 65.03125,
+    "height": 14,
+    "top": 199.6875,
+    "right": 102.03125,
+    "bottom": 213.6875,
+    "left": 37
+  },
+  "ratio": 15.101980392286523,
+  "required": 4.5,
+  "fragment": {
+    "box": {
+      "x": 37,
+      "y": 199.6875,
+      "width": 43.359375,
+      "height": 14,
+      "top": 199.6875,
+      "right": 80.359375,
+      "bottom": 213.6875,
+      "left": 37
+    },
+    "visible": true,
+    "top": "<code>className</code>",
+    "scrollY": 14505
+  },
+  "screenshot": "contrast-11.png",
+  "raster": {
+    "scale": 1,
+    "fragment": {
+      "x": 37,
+      "y": 199.6875,
+      "width": 43.359375,
+      "height": 14,
+      "top": 199.6875,
+      "right": 80.359375,
+      "bottom": 213.6875,
+      "left": 37
+    },
+    "foregroundDifference": 0,
+    "backgroundDifference": 0,
+    "foregroundPixel": {
+      "x": 47,
+      "y": 202,
+      "pixel": [
+        238,
+        238,
+        226,
+        255
+      ]
+    },
+    "backgroundPixel": {
+      "x": 37,
+      "y": 200,
+      "pixel": [
+        24,
+        25,
+        22,
+        255
+      ]
+    },
+    "outlineSamples": []
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "html": "<input type=\"checkbox\">",
+  "section": "Native loading contract",
+  "box": {
+    "x": 88.8984375,
+    "y": 271.5,
+    "width": 13,
+    "height": 13,
+    "top": 271.5,
+    "right": 101.8984375,
+    "bottom": 284.5,
+    "left": 88.8984375
+  },
+  "scrollY": 517.5,
+  "innerWidth": 640,
+  "innerHeight": 456,
+  "dpr": 2,
+  "focusVisible": true,
+  "outline": "rgb(0, 95, 204) auto 1px",
+  "outlineOffset": "2px",
+  "outlineStyle": "auto",
+  "outlineWidth": "1px",
+  "boxShadow": "none",
+  "points": [
+    {
+      "x": 90.1984375,
+      "y": 272.8,
+      "visible": true
+    },
+    {
+      "x": 90.1984375,
+      "y": 275.4,
+      "visible": true
+    },
+    {
+      "x": 90.1984375,
+      "y": 278,
+      "visible": true
+    },
+    {
+      "x": 90.1984375,
+      "y": 280.6,
+      "visible": true
+    },
+    {
+      "x": 90.1984375,
+      "y": 283.2,
+      "visible": true
+    },
+    {
+      "x": 92.7984375,
+      "y": 272.8,
+      "visible": true
+    },
+    {
+      "x": 92.7984375,
+      "y": 275.4,
+      "visible": true
+    },
+    {
+      "x": 92.7984375,
+      "y": 278,
+      "visible": true
+    },
+    {
+      "x": 92.7984375,
+      "y": 280.6,
+      "visible": true
+    },
+    {
+      "x": 92.7984375,
+      "y": 283.2,
+      "visible": true
+    },
+    {
+      "x": 95.3984375,
+      "y": 272.8,
+      "visible": true
+    },
+    {
+      "x": 95.3984375,
+      "y": 275.4,
+      "visible": true
+    },
+    {
+      "x": 95.3984375,
+      "y": 278,
+      "visible": true
+    },
+    {
+      "x": 95.3984375,
+      "y": 280.6,
+      "visible": true
+    },
+    {
+      "x": 95.3984375,
+      "y": 283.2,
+      "visible": true
+    },
+    {
+      "x": 97.9984375,
+      "y": 272.8,
+      "visible": true
+    },
+    {
+      "x": 97.9984375,
+      "y": 275.4,
+      "visible": true
+    },
+    {
+      "x": 97.9984375,
+      "y": 278,
+      "visible": true
+    },
+    {
+      "x": 97.9984375,
+      "y": 280.6,
+      "visible": true
+    },
+    {
+      "x": 97.9984375,
+      "y": 283.2,
+      "visible": true
+    },
+    {
+      "x": 100.5984375,
+      "y": 272.8,
+      "visible": true
+    },
+    {
+      "x": 100.5984375,
+      "y": 275.4,
+      "visible": true
+    },
+    {
+      "x": 100.5984375,
+      "y": 278,
+      "visible": true
+    },
+    {
+      "x": 100.5984375,
+      "y": 280.6,
+      "visible": true
+    },
+    {
+      "x": 100.5984375,
+      "y": 283.2,
+      "visible": true
+    }
+  ],
+  "visiblePoints": 25,
+  "tree": "- checkbox \"Unavailable\""
+}

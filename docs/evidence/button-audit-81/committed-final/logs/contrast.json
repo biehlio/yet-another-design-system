@@ -1,0 +1,20 @@
+{
+  "label": "contrast",
+  "command": [
+    "node",
+    "tests/button-contrast-smoke.mjs",
+    "/tmp/yads-a11y-ticket-81/committed-final/contrast"
+  ],
+  "cwd": "/Users/mattbiehl/Documents/Mappings/yads-component-worktrees/button-accessibility-audit",
+  "base": "6d5573f3ab6ecace0f4b89abd899d677a8e9c72a",
+  "head": "be43731607b64a00aa7be02e699daeebe809e1d3",
+  "testIdentity": "822772e3f479926d3fb39eef0fa095cec9c39d03a1de2fc9bbeedef8ddefb6b7",
+  "start": "2026-12-09T03:59:00.955156+00:00",
+  "before": "",
+  "provenance": "Clean committed implementation A; local unpublished payload; no retry",
+  "exitCode": 0,
+  "stdout": "Measured 18 variant/state text and focus colors, plus an action icon\nLight: resolved 25 original incomplete content nodes through scrolling and rendered measurement\nMeasured 18 variant/state text and focus colors, plus an action icon\nDark: resolved 25 original incomplete content nodes through scrolling and rendered measurement\n",
+  "stderr": "",
+  "end": "2026-12-09T03:59:16.807753+00:00",
+  "after": ""
+}

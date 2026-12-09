@@ -1,0 +1,411 @@
+{
+  "status": "Clean-A technical verification complete; independent dispositions approved, final parent acceptance separate",
+  "criteriaScope": "Relevant WCAG2.2A/AA on bounded Chrome matrix, not general conformance",
+  "checks": [
+    {
+      "id": "accepted-prerequisites",
+      "criteria": [
+        "2.5.3",
+        "1.4.4",
+        "2.4.7"
+      ],
+      "outcome": "Accepted #78/#79/#80 closure comments read; src equals accepted80 implementation; current rendered regressions verify integration.",
+      "historicalProcedureReferences": [
+        "blockers.json",
+        "integrated-source.json"
+      ],
+      "proceduresAndEvidence": [
+        "summary.json",
+        "commands.jsonl",
+        "logs/",
+        "integrated-source.json"
+      ]
+    },
+    {
+      "id": "shared-choice-names",
+      "criteria": [
+        "2.5.3",
+        "4.1.2"
+      ],
+      "outcome": "27 pages50choices, both themes, object labels/change/reset/disabled/menu/deferred focus;20scoped scans zero violations/incompletes.",
+      "historicalProcedureReferences": [
+        "logs/corrected-final-shared-choices.json",
+        "candidate/naming-axe/"
+      ],
+      "proceduresAndEvidence": [
+        "summary.json",
+        "commands.jsonl",
+        "logs/",
+        "logs/shared-choices.json",
+        "naming-axe/"
+      ]
+    },
+    {
+      "id": "fresh-install-and-build",
+      "criteria": [
+        "4.1.2"
+      ],
+      "outcome": "Real pinned CLI local payload; isolated deps/TypeScript/Vite/Next-RSC; no site stylesheet or Tailwind. Not published GitHub delivery. All appropriate final checks were subsequently rerun at clean committed A; provisional identities remain historical.",
+      "historicalProcedureReferences": [
+        "logs/corrected-final-consumer.json",
+        "installed/",
+        "target-revision/summary.json"
+      ],
+      "proceduresAndEvidence": [
+        "summary.json",
+        "commands.jsonl",
+        "logs/",
+        "logs/consumer.json",
+        "installed/"
+      ]
+    },
+    {
+      "id": "variants-sizes-icons",
+      "criteria": [
+        "4.1.2",
+        "2.5.8"
+      ],
+      "outcome": "Six variants \u00d7 four sizes, both themes; meaningful icon names/decorative SVG; actual targets minimum40\u00d736 in recorded matrix.",
+      "historicalProcedureReferences": [
+        "candidate/consumer-layout/",
+        "candidate/consumer-focus/"
+      ],
+      "proceduresAndEvidence": [
+        "summary.json",
+        "commands.jsonl",
+        "logs/",
+        "consumer-layout/",
+        "consumer-focus/"
+      ]
+    },
+    {
+      "id": "native-form-keyboard",
+      "criteria": [
+        "2.1.1",
+        "2.1.2",
+        "4.1.2"
+      ],
+      "outcome": "Single Enter/Space counts; action vs explicit submit; native disabled skip; unchanged escaping contract separately installed.",
+      "historicalProcedureReferences": [
+        "candidate/consumer-focus/",
+        "candidate/consumer-layout/",
+        "logs/corrected-final-escaping-consumer.json"
+      ],
+      "proceduresAndEvidence": [
+        "summary.json",
+        "commands.jsonl",
+        "logs/",
+        "consumer-focus/",
+        "consumer-layout/",
+        "logs/escaping-consumer.json"
+      ]
+    },
+    {
+      "id": "loading-status-motion",
+      "criteria": [
+        "4.1.2",
+        "4.1.3"
+      ],
+      "outcome": "Busy/disabled/name/focus/width retention, duplicate suppression, status completion, reduced-motion animation absent; not spoken announcements.",
+      "historicalProcedureReferences": [
+        "candidate/showcase-focus/",
+        "candidate/consumer-focus/",
+        "logs/corrected-final-consumer.json"
+      ],
+      "proceduresAndEvidence": [
+        "summary.json",
+        "commands.jsonl",
+        "logs/",
+        "showcase-focus/",
+        "consumer-focus/",
+        "logs/consumer.json"
+      ]
+    },
+    {
+      "id": "composed-links",
+      "criteria": [
+        "2.1.1",
+        "4.1.2"
+      ],
+      "outcome": "Native link role/navigation, disabled/pending tab/activation, handler composition and restoration.",
+      "historicalProcedureReferences": [
+        "logs/corrected-final-links-consumer.json",
+        "logs/corrected-final-button-links.json",
+        "logs/corrected-final-links-storybook.json"
+      ],
+      "proceduresAndEvidence": [
+        "summary.json",
+        "commands.jsonl",
+        "logs/",
+        "logs/links-consumer.json",
+        "logs/button-links.json",
+        "logs/links-storybook.json"
+      ]
+    },
+    {
+      "id": "actual-browser-zoom",
+      "criteria": [
+        "1.4.4",
+        "1.4.10"
+      ],
+      "outcome": "Chrome preference200/400 verified by visible Settings, readback, fixed outer dimensions, inner/DPR/fonts; not page-scale/viewport substitution.",
+      "historicalProcedureReferences": [
+        "candidate/capture/",
+        "candidate/showcase-layout/",
+        "candidate/consumer-layout/"
+      ],
+      "proceduresAndEvidence": [
+        "summary.json",
+        "commands.jsonl",
+        "logs/",
+        "capture/",
+        "showcase-layout/",
+        "consumer-layout/"
+      ]
+    },
+    {
+      "id": "text-resize",
+      "criteria": [
+        "1.4.4"
+      ],
+      "outcome": "Separate Chrome font16\u219232 at100% zoom in both themes; root32/Button28, readable and operable.",
+      "historicalProcedureReferences": [
+        "candidate/showcase-layout/Light-text-200/",
+        "candidate/consumer-layout/light-text-200/"
+      ],
+      "proceduresAndEvidence": [
+        "summary.json",
+        "commands.jsonl",
+        "logs/",
+        "showcase-layout/Light-text-200/",
+        "consumer-layout/light-text-200/"
+      ]
+    },
+    {
+      "id": "spacing-and-reflow",
+      "criteria": [
+        "1.4.10",
+        "1.4.12"
+      ],
+      "outcome": "24layouts include exact four-property overrides; actual400 spacing supplementary; real local API/code keyboard scrolling with specific exceptions.",
+      "historicalProcedureReferences": [
+        "candidate/showcase-layout/",
+        "candidate/consumer-layout/"
+      ],
+      "proceduresAndEvidence": [
+        "summary.json",
+        "commands.jsonl",
+        "logs/",
+        "showcase-layout/",
+        "consumer-layout/"
+      ]
+    },
+    {
+      "id": "sequential-focus",
+      "criteria": [
+        "2.4.7",
+        "2.4.11",
+        "2.1.2"
+      ],
+      "outcome": "16layouts, actual order/hit-tests/painted screenshots, menus/disclosure/destination/loading/native transitions; no sampled entirely hidden control or trap. AA distinct from AAA.",
+      "historicalProcedureReferences": [
+        "candidate/showcase-focus/",
+        "candidate/consumer-focus/"
+      ],
+      "proceduresAndEvidence": [
+        "summary.json",
+        "commands.jsonl",
+        "logs/",
+        "showcase-focus/",
+        "consumer-focus/"
+      ]
+    },
+    {
+      "id": "original-contrast-unknowns",
+      "criteria": [
+        "1.4.3"
+      ],
+      "outcome": "25mapped content nodes/theme measured with actual backgrounds and corrected glyph mapping; light16.02 dark15.10; raw axe incompletes preserved, unresolved lists empty.",
+      "historicalProcedureReferences": [
+        "candidate/contrast/"
+      ],
+      "proceduresAndEvidence": [
+        "summary.json",
+        "commands.jsonl",
+        "logs/",
+        "contrast/"
+      ]
+    },
+    {
+      "id": "variant-and-ring-contrast",
+      "criteria": [
+        "1.4.3",
+        "1.4.11"
+      ],
+      "outcome": "Six variants \u00d7 normal/hover/focus \u00d7 both themes/seams; painted text/icon/ring and background layers; disabled exemption not generalized to active loading.",
+      "historicalProcedureReferences": [
+        "candidate/contrast/Light/variants/",
+        "candidate/contrast/Dark/variants/",
+        "candidate/consumer-focus/light-normal/variants/",
+        "candidate/consumer-focus/dark-normal/variants/"
+      ],
+      "proceduresAndEvidence": [
+        "summary.json",
+        "commands.jsonl",
+        "logs/",
+        "contrast/Light/variants/",
+        "contrast/Dark/variants/",
+        "consumer-focus/light-normal/variants/",
+        "consumer-focus/dark-normal/variants/"
+      ]
+    },
+    {
+      "id": "whole-page-axe",
+      "criteria": [
+        "WCAG2 A/AA",
+        "WCAG2.1 A/AA",
+        "WCAG2.2 AA"
+      ],
+      "outcome": "28showcase+20consumer explicit light/dark1440/390 dynamic-state scans. Consumer0/0. Showcase raw6rule instances12violation nodes146incomplete nodes;138contrast nodes measured8guard nodes ACT-qualified. Independent qualified classifications approved. All appropriate final checks were subsequently rerun at clean committed A; provisional identities remain historical.",
+      "historicalProcedureReferences": [
+        "candidate/showcase-audit/axe/",
+        "candidate/consumer-audit/axe/",
+        "summary.json",
+        "target-revision/summary.json"
+      ],
+      "proceduresAndEvidence": [
+        "summary.json",
+        "commands.jsonl",
+        "logs/",
+        "showcase-audit/axe/",
+        "consumer-audit/axe/",
+        "summary.json"
+      ]
+    },
+    {
+      "id": "lighthouse",
+      "criteria": [
+        "supporting automated evidence"
+      ],
+      "outcome": "Eight serial snapshots, no individual failed/error audits, label/name pass, score100; ten manual prompts not automated passes or acceptance gate. All appropriate final checks were subsequently rerun at clean committed A; provisional identities remain historical.",
+      "historicalProcedureReferences": [
+        "candidate/showcase-audit/lighthouse/",
+        "candidate/consumer-audit/lighthouse/",
+        "target-revision/summary.json"
+      ],
+      "proceduresAndEvidence": [
+        "summary.json",
+        "commands.jsonl",
+        "logs/",
+        "showcase-audit/lighthouse/",
+        "consumer-audit/lighthouse/"
+      ]
+    },
+    {
+      "id": "menu-hidden-focus-classification",
+      "criteria": [
+        "4.1.2",
+        "ACT6cfa84"
+      ],
+      "outcome": "All flagged nodes probed175desktop/172narrow pertheme; synchronous auto-redirect, timing/events, keyboard and cleanup prove ACT exception procedure. Independent Spec disposition accepted.",
+      "historicalProcedureReferences": [
+        "candidate/showcase-audit/axe/light-1440-menu-open/menu-focus.json",
+        "candidate/showcase-audit/axe/dark-390-menu-open/menu-focus.json",
+        "standards/external/aria-hidden-focus.html.json"
+      ],
+      "proceduresAndEvidence": [
+        "summary.json",
+        "commands.jsonl",
+        "logs/",
+        "showcase-audit/axe/light-1440-menu-open/menu-focus.json",
+        "showcase-audit/axe/dark-390-menu-open/menu-focus.json",
+        "showcase-audit/axe/light-1440-menu-open/menu-focus.json",
+        "showcase-audit/axe/dark-390-menu-open/menu-focus.json",
+        "reviews.md"
+      ]
+    },
+    {
+      "id": "sticky-target-classification",
+      "criteria": [
+        "2.5.8",
+        "2.4.11"
+      ],
+      "outcome": "Synchronized original-state replay matches raw40x15.8/16.8 at7227; 1040viewport-clipped samples hit summary, zeroCopy. Offscreen strip not pointer target; no size pass/overlay waiver. Real sequential arrival/painted focus and independent restored-state wheel/coordinateCopy preserve status/loading/fragment. Independent Spec explicitly accepted this node-specific disposition.",
+      "historicalProcedureReferences": [
+        "target-revision/summary.json",
+        "target-revision/showcase-audit/axe/light-390-completed/target-investigation.json",
+        "target-revision/showcase-audit/axe/dark-390-completed/target-investigation.json",
+        "target-revision/standards/"
+      ],
+      "proceduresAndEvidence": [
+        "summary.json",
+        "commands.jsonl",
+        "logs/",
+        "showcase-audit/axe/light-390-completed/target-investigation.json",
+        "showcase-audit/axe/dark-390-completed/target-investigation.json",
+        "reviews.md"
+      ]
+    },
+    {
+      "id": "capture-reliability",
+      "criteria": [
+        "evidence validity"
+      ],
+      "outcome": "Old width-only mapping invalidated; explicit CSS\u2192DIP bounds, actual browser zoom/device scale, PNG dimensions and known-position fill/glyph now independently verified. Natural old failure not deterministically reproduced; no fake red/green.",
+      "historicalProcedureReferences": [
+        "candidate/capture/",
+        "investigation/failed-unbounded-contrast/",
+        "investigation/failed-css-coordinate-capture/",
+        "logs/capture-dip-coordinate-correction.json"
+      ],
+      "proceduresAndEvidence": [
+        "summary.json",
+        "commands.jsonl",
+        "logs/",
+        "capture/"
+      ]
+    },
+    {
+      "id": "regressions-release",
+      "criteria": [
+        "revision-specific verification"
+      ],
+      "outcome": "All 23 appropriate final commands passed once serially at clean committed A, no retries or tested-code edits. Each command clean before/after; lint/types/local6/release5/export33/docs/native/registry/Storybook/landing/release checks retained.",
+      "historicalProcedureReferences": [
+        "commands.jsonl",
+        "logs/",
+        "tested-code-manifest.json",
+        "build-artifacts.json",
+        "target-revision/summary.json"
+      ],
+      "proceduresAndEvidence": [
+        "summary.json",
+        "commands.jsonl",
+        "logs/",
+        "commands.jsonl",
+        "logs/",
+        "build-artifacts.json"
+      ]
+    },
+    {
+      "id": "cleanup-and-limitations",
+      "criteria": [
+        "bounded scope"
+      ],
+      "outcome": "Only owned resources closed. Real speech/screen readers, other platforms, OS high contrast/magnification, arbitrary integrations, exhaustive permutations, production and published delivery excluded. Documentation parity distinct from accessibility acceptance.",
+      "historicalProcedureReferences": [
+        "cleanup.json",
+        "environment.json",
+        "../../button-accessibility-audit.md"
+      ],
+      "proceduresAndEvidence": [
+        "summary.json",
+        "commands.jsonl",
+        "logs/",
+        "cleanup.json",
+        "environment.json"
+      ]
+    }
+  ],
+  "testedImplementation": "be43731607b64a00aa7be02e699daeebe809e1d3"
+}

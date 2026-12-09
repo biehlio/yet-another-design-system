@@ -1,0 +1,44 @@
+{
+  "durable": "/Users/mattbiehl/Documents/Mappings/yads-component-worktrees/button-accessibility-audit/docs/evidence/button-audit-81/committed-final",
+  "commands": 23,
+  "fileCount": 2422,
+  "matrix": {
+    "buttons": 24,
+    "minWidth": 40,
+    "minHeight": 36
+  },
+  "variantContrast": {
+    "contrast/Light/variants": {
+      "measurements": 18,
+      "minimumTextRatio": 4.793287609787351,
+      "minimumFocusedRingRatio": 16.42860402642893
+    },
+    "contrast/Dark/variants": {
+      "measurements": 18,
+      "minimumTextRatio": 6.3523158540175535,
+      "minimumFocusedRingRatio": 13.575857959531538
+    },
+    "consumer-focus/light-normal/variants": {
+      "measurements": 18,
+      "minimumTextRatio": 4.734727366297491,
+      "minimumFocusedRingRatio": 16.894444207251517
+    },
+    "consumer-focus/dark-normal/variants": {
+      "measurements": 18,
+      "minimumTextRatio": 6.3523158540175535,
+      "minimumFocusedRingRatio": 16.169987081431486
+    }
+  },
+  "contrast": {
+    "Light": {
+      "nodes": 25,
+      "minimumRatio": 16.024811982953157,
+      "unresolved": []
+    },
+    "Dark": {
+      "nodes": 25,
+      "minimumRatio": 15.101980392286523,
+      "unresolved": []
+    }
+  }
+}

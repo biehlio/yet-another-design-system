@@ -1,0 +1,15 @@
+{
+  "procedure": "Direct image read plus machine-readable raw findings/outcomes and all command outputs inspected",
+  "imagesViewed": [
+    "capture/zoom-200/settings.png",
+    "capture/zoom-400/settings.png",
+    "showcase-audit/axe/light-390-completed/target-keyboard.png"
+  ],
+  "observations": [
+    "Chrome Settings visibly reads 200% and 400%, separately corroborated by preference readbacks and inner dimensions/DPR/unchanged fonts",
+    "Copy outline visible below sticky bar in the separate keyboard arrival state",
+    "All 48 whole-page scan outputs retain raw violations/incompletes plus separate qualified outcomes; no unresolved required node",
+    "All eight Lighthouse summaries inspected: no failed/error audits; ten manual prompts remain manual, not automated passes"
+  ],
+  "exclusions": "No actual speech or screen-reader operation, other platforms, OS magnification/high contrast, arbitrary integrations, deployment or published delivery"
+}

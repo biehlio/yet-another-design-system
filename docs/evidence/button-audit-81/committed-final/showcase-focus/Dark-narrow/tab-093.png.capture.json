@@ -1,0 +1,75 @@
+{
+  "metrics": {
+    "layoutViewport": {
+      "pageX": 0,
+      "pageY": 10906,
+      "clientWidth": 390,
+      "clientHeight": 900
+    },
+    "visualViewport": {
+      "offsetX": 0,
+      "offsetY": 0,
+      "pageX": 0,
+      "pageY": 10906,
+      "clientWidth": 390,
+      "clientHeight": 900,
+      "scale": 1,
+      "zoom": 1
+    },
+    "contentSize": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 16182
+    },
+    "cssLayoutViewport": {
+      "pageX": 0,
+      "pageY": 10906,
+      "clientWidth": 390,
+      "clientHeight": 900
+    },
+    "cssVisualViewport": {
+      "offsetX": 0,
+      "offsetY": 0,
+      "pageX": 0,
+      "pageY": 10906,
+      "clientWidth": 390,
+      "clientHeight": 900,
+      "scale": 1,
+      "zoom": 1
+    },
+    "cssContentSize": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 16182
+    }
+  },
+  "environment": {
+    "innerWidth": 390,
+    "innerHeight": 900,
+    "devicePixelRatio": 1,
+    "scrollX": 0,
+    "scrollY": 10906,
+    "visualViewportScale": 1
+  },
+  "cssBounds": {
+    "x": 0,
+    "y": 10906,
+    "width": 390,
+    "height": 900
+  },
+  "browserZoom": 1,
+  "clip": {
+    "x": 0,
+    "y": 10906,
+    "width": 390,
+    "height": 900,
+    "scale": 1
+  },
+  "raster": {
+    "width": 390,
+    "height": 900,
+    "scale": 1
+  }
+}

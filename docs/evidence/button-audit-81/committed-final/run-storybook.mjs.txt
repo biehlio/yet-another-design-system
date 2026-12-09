@@ -1,0 +1,9 @@
+import { pathToFileURL } from 'node:url';
+import { spawn } from 'node:child_process';
+const { serveInputArtifact } = await import(pathToFileURL(`${process.cwd()}/tests/helpers/input-static-server.mjs`));
+const site = await serveInputArtifact('storybook-static');
+try {
+  const child = spawn('node', [process.argv[2], site.url, ...process.argv.slice(3)], { stdio: 'inherit', env: process.env });
+  const code = await new Promise((resolve, reject) => { child.once('error', reject); child.once('exit', resolve); });
+  if (code) process.exitCode = code;
+} finally { await site.close(); }

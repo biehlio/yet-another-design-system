@@ -1,6 +1,19 @@
-# #81 provisional candidate evidence
+# #81 evidence index
 
-**Independent review and parent acceptance required. Overall audit not accepted.**
+**Final clean committed-candidate evidence is in
+[committed-final/](committed-final/README.md)**: tested implementation
+`be43731607b64a00aa7be02e699daeebe809e1d3`, all 23 appropriate final commands
+passed once serially, supplied independent Standards/Spec approvals retained.
+The separate final parent acceptance decision is recorded in #81, not implied by
+command success. No parent #77 modification, merge, push or deployment.
+
+## Historical provisional candidate evidence
+
+The text below preserves the earlier precommit status and artifacts as history;
+its pending-review/unchanged-HEAD statements are superseded by `committed-final/`,
+not claims about the final state. No historical result is relabeled a clean-A run.
+
+**At this historical point: independent review and parent acceptance required. Overall audit not accepted.**
 Read [the report](../../button-accessibility-audit.md), especially the revised
 original-state target proof and invalidated historical raster evidence.
 The supplied first Standards review approved; first Spec review accepted the

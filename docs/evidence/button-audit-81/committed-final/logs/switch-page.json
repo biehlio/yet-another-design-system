@@ -1,0 +1,20 @@
+{
+  "label": "switch-page",
+  "command": [
+    "node",
+    "/tmp/yads-a11y-ticket-81/run-owned.mjs",
+    "tests/switch-page-smoke.mjs"
+  ],
+  "cwd": "/Users/mattbiehl/Documents/Mappings/yads-component-worktrees/button-accessibility-audit",
+  "base": "6d5573f3ab6ecace0f4b89abd899d677a8e9c72a",
+  "head": "be43731607b64a00aa7be02e699daeebe809e1d3",
+  "testIdentity": "822772e3f479926d3fb39eef0fa095cec9c39d03a1de2fc9bbeedef8ddefb6b7",
+  "start": "2026-12-09T04:03:31.496747+00:00",
+  "before": "",
+  "provenance": "Clean committed implementation A; local unpublished payload; no retry",
+  "exitCode": 0,
+  "stdout": "Passed: every Switch heading/TOC target, passive active tracking, back/forward history, fresh fragments, all mobile keyboard destinations/Escape/focus, pinned resources, complete API/defaults/limits, contained text/source/table and integrated form/state/ID isolation in both themes at 1440/1024/768/390/320.\n",
+  "stderr": "",
+  "end": "2026-12-09T04:04:12.862429+00:00",
+  "after": ""
+}

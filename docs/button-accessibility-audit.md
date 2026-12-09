@@ -1,14 +1,98 @@
 # Button bounded Chrome audit — #81
 
-**Implementation ready for independent review, not audit acceptance.**
-[#81](https://github.com/biehlio/yet-another-design-system/issues/81) and parent
-[#77](https://github.com/biehlio/yet-another-design-system/issues/77) remain open.
-The bounded audit remains **incomplete pending review of the qualified findings
-below and a separate parent acceptance decision**. Successful command exits and
-Lighthouse scores do not resolve that gate. No general WCAG conformance,
-certification or legal-compliance claim is made.
+**Clean committed-candidate verification complete; independent Standards and Spec
+approved. Separate parent acceptance is required and is recorded in
+[#81](https://github.com/biehlio/yet-another-design-system/issues/81).**
+No command exit or Lighthouse score independently accepts the audit. Parent
+[#77](https://github.com/biehlio/yet-another-design-system/issues/77) was not
+edited/commented/closed. No general WCAG conformance, certification or
+legal-compliance claim is made.
 
-## Candidate and accepted prerequisites
+## Final committed candidate and evidence
+
+- Fixed baseline: **`6d5573f3ab6ecace0f4b89abd899d677a8e9c72a`**.
+- Clean tested implementation **A: `be43731607b64a00aa7be02e699daeebe809e1d3`**,
+  branch `fix/button-accessibility-audit`. All **4,142 reviewed changed paths,
+  blobs and modes** match A exactly. Complete reviewed diff SHA-256:
+  `4091b58327a9fae95282e2e63a634d1ce80ea6573fa3ebd89ca21a02a76c7399`.
+  [Canonical proof](evidence/button-audit-81/committed-final/reviewed-identity.json).
+- All **23 appropriate final commands passed once serially at clean A**, clean
+  before/after every command, with no failure, retry or tested-code change during
+  the sequence. Release build includes lint, strict typecheck, six local/five
+  release tests, production export and 33 registry items. Button docs/page,
+  gallery, links, shared-shell Switch, shared choices, naming axe, four fresh
+  consumers (including separate unchanged escaping-label coverage), landing
+  contracts/history, Storybook build/core/gallery/links and final release pin
+  check pass. [Exact commands](evidence/button-audit-81/committed-final/commands.jsonl)
+  and [complete logs](evidence/button-audit-81/committed-final/logs/).
+- This report's follow-up commit **B is documentation/evidence only**. Builds,
+  release/source/install pins and browser outcomes identify **A, not a built B**.
+  B is discoverable in the branch log by its `docs(button): record clean committed
+  audit validation (#81)` subject. All non-documentation objects/modes are
+  preserved; [runtime parity](evidence/button-audit-81/committed-final/runtime-tree-parity.json).
+  Earlier provisional results remain attributed to their actual manifests below.
+- [Final coverage inventory](evidence/button-audit-81/committed-final/coverage.json)
+  and [per-case summary](evidence/button-audit-81/committed-final/summary.json):
+  28 whole-showcase + 20 consumer axe scans, eight Lighthouse snapshots, 20 scoped
+  naming scans, 24 layout/text/spacing cases, 16 sequential-focus layouts and
+  individual rendered measurements for all original 25 contrast unknowns/theme.
+  Six variants × four sizes and representative native/loading/form/icon/link
+  cases pass in explicit light/dark; installed targets measure at least 40×36px.
+- Actual Chrome 200%/400% browser zoom is corroborated by **visible Settings
+  controls, preference readbacks and dimensions/DPR/unchanged fonts**, not
+  viewport/root-font/page-scale substitution. Separate font preference 16→32
+  and exact four-property spacing checks pass on both public seams. The capture
+  mapping invariant passes at actual 200%/400% and separate emulated 320px.
+- All original API/code contrast nodes have individual final rendered outcomes:
+  light minimum **16.02:1**, dark **15.10:1**, no unresolved nodes. Tested normal,
+  hover and focus contrast also passes; lowest tested text **4.73:1**. Painted
+  focus evidence and actual background layers are retained, not inferred solely
+  from styles. Raw axe incompletes remain raw, not renamed automated passes.
+- **Raw whole-page findings are preserved with qualified dispositions.** The
+  independent Spec review explicitly accepts the node-specific Copy-target
+  applicability conclusion: simultaneous replay/geometry at scrollY 7227 shows
+  the reported strip offscreen/covered, zero Copy hits in 1,040 clipped samples.
+  This is neither a zero-area size pass nor a sticky-overlay waiver. Separate
+  sequential keyboard visibility and restored-state wheel/coordinate-copy
+  recovery preserve completion/loading/fragment. Menu ACT focus-redirection
+  evidence also remains separate from raw automated flags. Final raw findings,
+  events, trees, geometry and screenshots reproduce the reviewed classifications;
+  no required unresolved outcome or verified in-scope defect remains.
+- Both supplied independent reviews found **no required fixes**; neither reviewer
+  ran commands or granted overall audit acceptance.
+  [Verbatim reviews and protocol authorization](evidence/button-audit-81/committed-final/reviews.md).
+  Separate parent acceptance/issue closure must follow these technical checks;
+  consult #81 for that later decision, not provisional historical status text.
+- Only test-owned resources were closed/awaited; supplementary
+  [process inspection](evidence/button-audit-81/committed-final/cleanup.json) found
+  no matching owned process. No unrelated process was stopped. No merge, push,
+  PR, deployment or parent modification occurred. The A/B handoff verifies a
+  clean worktree/index and no staged files.
+
+The existing production-built showcase and actual pinned shadcn@4.23.1 fresh
+standalone consumer remain the seams. Installed payload/source/config/lock and
+TypeScript/Vite/Next-RSC build manifests are retained, without the site stylesheet.
+This is **local unpublished payload verification**, not published GitHub delivery.
+[Final evidence/reproduction index](evidence/button-audit-81/committed-final/README.md).
+
+Real screen readers/spoken announcements, other browsers/mobile platforms,
+native Windows High Contrast/OS magnification, arbitrary consumer overrides and
+exhaustive permutations, deployment and published delivery remain **unverified**.
+Programmatic status/tree evidence is not speech; documentation parity still
+means reference-documentation coverage/usability, not visual/API equivalence or
+accessibility acceptance. No platform exclusion was used to waive a required
+Chrome check. Capture correction/failure history and superseded raster disclosure
+below are preserved, not silently replaced by the final green sequence.
+
+## Historical provisional evidence (before A)
+
+The remaining sections retain the precommit report and its original review-gate
+language as history. Their pending-review statements describe that earlier time,
+not the subsequent independent approvals and clean-A verification above. Historical
+`candidate/` and `target-revision/` paths are not relabeled clean-A results; final
+results are exclusively under `committed-final/`.
+
+### Candidate and accepted prerequisites
 
 - Worktree: `button-accessibility-audit`; branch `fix/button-accessibility-audit`.
   Starting source/index were clean. Fixed baseline and unchanged HEAD:
