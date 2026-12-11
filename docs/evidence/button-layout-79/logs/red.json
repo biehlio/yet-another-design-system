@@ -1,0 +1,3 @@
+{
+  "output": "node:internal/modules/run_main:107\n    triggerUncaughtException(\n    ^\n\nAssertionError [ERR_ASSERTION]: At 200% Chrome text size the full Dropdown Menu label must fit its navigation control: {\"textRight\":282.40625,\"boxRight\":208,\"textLeft\":64,\"boxLeft\":32}\n    at file:///Users/mattbiehl/Documents/Mappings/yads-component-worktrees/button-accessibility-audit/tests/button-layout-smoke.mjs:40:10 {\n  generatedMessage: false,\n  code: 'ERR_ASSERTION',\n  actual: false,\n  expected: true,\n  operator: '==',\n  diff: 'simple'\n}\n\nNode.js v24.10.0\n"
+}

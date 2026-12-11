@@ -1,0 +1,19 @@
+{
+  "history": [
+    "Initial whole-page scan found background aria-hidden-focus violations/two guards incomplete while menu open; retained. This is new whole-page coverage, not an earlier scoped-scan success attributed falsely.",
+    "Narrow menu-overlap contrast unknowns could not be measured under the covering popup; real Escape exposes the same background text. Raw unknowns and changed measurement context retained.",
+    "Sticky target-size raw finding investigated rather than erased by a top-of-page rescan or speculative UI change.",
+    "Target investigation initially matched two role=status elements; corrected to actual completion text. Full failing log preserved.",
+    "External pnpm-installed Lighthouse module dependency lookup initially used symlink entry location; corrected using realpath. Full failed command preserved.",
+    "First final sequence stopped at old unbounded screenshot scale500/320; all earlier results remain historical, not corrected-final results.",
+    "Isolated unchanged-helper run with added scale assertion passed; label capture-mapping-red is historical attempt name, NOT a red result or proof of old reliability.",
+    "External capture probe tried unsupported setViewportSize(null); original source and partial output retained; subsequent probe runs native zoom before viewport emulation. This investigation failure is not in the command-runner JSONL; tool transcript error is documented here, not hidden.",
+    "First explicit-bound correction incorrectly used CSS where CDP expects DIP coordinates at genuine zoom and produced blank screenshot; deterministic invariant failed. Corrected CSS-to-DIP bound conversion passes same invariant. Both source/pixel evidence and logs retained.",
+    "No product source changed. Corrected final sequence contains23 passing commands at one exact tested manifest. No behavioral command rerun under the same label or output directory.",
+    "First Spec review found target evidence partial; no verified WCAG failure asserted. Required-state evidence correction is isolated to two test helpers.",
+    "Synchronized probe disproves scroll-drift hypothesis: raw40x15.8/16.8 and zero viewport target hits coexist at7227. Full original target/summary/nav rectangles and targeted exact replay retained.",
+    "Live original-state evidence red fails despite later recovery; not a new product defect. First corrected attempt wrongly required box-shadow instead of existing painted outline; failure retained, corrected to existing outline-or-shadow contract.",
+    "After corrected green, rebuilt and reran four affected final commands serially at manifest822772e3f479926d3fb39eef0fa095cec9c39d03a1de2fc9bbeedef8ddefb6b7. Prior23 commands remain attributed to b6b020..., not relabeled current tests. No same-label reruns.",
+    "Review-correction collector first expected an axe/ prefix in the custom red runner output; that runner writes directly at its output root. Corrected only the archive source path and resumed with byte-equality checks for already-copied files. No product test rerun or result change."
+  ]
+}

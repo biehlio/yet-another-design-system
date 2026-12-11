@@ -1,0 +1,152 @@
+{
+  "text": "Default",
+  "foreground": [
+    250,
+    250,
+    250,
+    255
+  ],
+  "background": [
+    18,
+    18,
+    18,
+    255
+  ],
+  "outline": [
+    250,
+    250,
+    250,
+    255
+  ],
+  "border": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "layers": [
+    {
+      "tag": "HTML",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "BODY",
+      "background": "rgb(238, 238, 226)"
+    },
+    {
+      "tag": "DIV",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "MAIN",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "SECTION",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "DIV",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "DIV",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "SECTION",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "DIV",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "DIV",
+      "background": "rgba(229, 230, 216, 0.45)"
+    },
+    {
+      "tag": "DIV",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "BUTTON",
+      "background": "rgb(18, 18, 18)"
+    }
+  ],
+  "outside": [
+    234,
+    235,
+    221,
+    255
+  ],
+  "fontSize": 14,
+  "fontWeight": 500,
+  "outlineWidth": "3px",
+  "outlineOffset": "0px",
+  "focusVisible": false,
+  "box": {
+    "x": 41,
+    "y": 189.19921875,
+    "width": 92.80078125,
+    "height": 40,
+    "top": 189.19921875,
+    "right": 133.80078125,
+    "bottom": 229.19921875,
+    "left": 41
+  },
+  "ratio": 17.948158757186686,
+  "required": 4.5,
+  "fragment": {
+    "box": {
+      "x": 58,
+      "y": 199.94921875,
+      "width": 50.40234375,
+      "height": 18.5,
+      "top": 199.94921875,
+      "right": 108.40234375,
+      "bottom": 218.44921875,
+      "left": 58
+    },
+    "visible": true,
+    "top": "<button class=\"HjQxJG_button HjQxJG_default HjQxJG_regular\">Default</button>",
+    "scrollY": 2841.75
+  },
+  "screenshot": "default-button.png",
+  "raster": {
+    "scale": 4,
+    "fragment": {
+      "x": 58,
+      "y": 199.94921875,
+      "width": 50.40234375,
+      "height": 18.5,
+      "top": 199.94921875,
+      "right": 108.40234375,
+      "bottom": 218.44921875,
+      "left": 58
+    },
+    "foregroundDifference": 0,
+    "backgroundDifference": 0,
+    "foregroundPixel": {
+      "x": 237,
+      "y": 817,
+      "pixel": [
+        250,
+        250,
+        250,
+        255
+      ]
+    },
+    "backgroundPixel": {
+      "x": 232,
+      "y": 800,
+      "pixel": [
+        18,
+        18,
+        18,
+        255
+      ]
+    },
+    "outlineSamples": []
+  }
+}

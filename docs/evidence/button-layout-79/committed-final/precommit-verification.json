@@ -1,0 +1,10 @@
+{
+  "baseline": "b777cbd6b8fa0994fc03a6779dd88415bfd45ba0",
+  "headBeforeCommit": "b777cbd6b8fa0994fc03a6779dd88415bfd45ba0",
+  "reviewedDiffSha256": "e6f932dadc429664a0a1bc30cf35cdea51350fdede117c83f5d1a6200fcd774c",
+  "reviewedPaths": 258,
+  "exactDiffMatch": true,
+  "allReviewedFileContentsMatch": true,
+  "testedCodeManifestMatch": true,
+  "indexEmpty": true
+}

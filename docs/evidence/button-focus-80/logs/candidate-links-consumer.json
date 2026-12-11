@@ -1,0 +1,53 @@
+{
+  "label": "candidate-links-consumer",
+  "command": [
+    "node",
+    "/tmp/yads-a11y-ticket-80/run-owned.mjs",
+    "tests/button-links-registry-consumer.mjs"
+  ],
+  "root": "/Users/mattbiehl/Documents/Mappings/yads-component-worktrees/button-accessibility-audit",
+  "base": "3af9c00df1e9e8244614ea4b539bc41aebabbfd3",
+  "head": "3af9c00df1e9e8244614ea4b539bc41aebabbfd3",
+  "status": " M package.json\n M src/components/docs/documentation-page.module.css\n M src/components/docs/page-navigation.tsx\n M tests/button-registry-consumer.mjs\n?? tests/button-contrast-smoke.mjs\n?? tests/button-focus-smoke.mjs\n?? tests/helpers/button-contrast.mjs\n?? tests/helpers/button-focus.mjs\n",
+  "manifest": [
+    {
+      "path": "tests/button-contrast-smoke.mjs",
+      "sha256": "77cd2a614f971207ab9e7636a858cf680449c551c3f4b7e683d98990a525ff47"
+    },
+    {
+      "path": "tests/button-focus-smoke.mjs",
+      "sha256": "f96c73804c9d3d1e141dd0d443f52b659184ee568cf87bfec19bc33b33bfc681"
+    },
+    {
+      "path": "tests/helpers/button-contrast.mjs",
+      "sha256": "53ab64c8d7a9d06ecac16d156b5124a0a57229ed6602e6244c4fe308ec18a303"
+    },
+    {
+      "path": "tests/helpers/button-focus.mjs",
+      "sha256": "aa904d67147e50b00fe6c108f584ce84aa25a3aa86cf11222fd60000e9ebf9a9"
+    },
+    {
+      "path": "package.json",
+      "sha256": "e2414c31c5308886f67b207f60923d22694c58f06f1a472377804933ae4c232c"
+    },
+    {
+      "path": "src/components/docs/documentation-page.module.css",
+      "sha256": "68f1ace911610ced75aaeb34bcd55be26585a9d06adf45e784377ea138725d3c"
+    },
+    {
+      "path": "src/components/docs/page-navigation.tsx",
+      "sha256": "431657b305de587d00898ee1f2a2d66c7931d3db9881da9ee62a33489a6030bb"
+    },
+    {
+      "path": "tests/button-registry-consumer.mjs",
+      "sha256": "48dfcdd1a7c4fa6d0ccc30da8aee1e161ddaf1814277b75aee0f905beb438f38"
+    }
+  ],
+  "identity": "48bd4c547929917253410d49742435aec7ee3ba7c436d3920132191113649925",
+  "start": "2026-12-09T02:01:32.417Z",
+  "end": "2026-12-09T02:01:44.998Z",
+  "exitCode": 0,
+  "signal": null,
+  "stdout": "> pnpm exec shadcn build --output /var/folders/7g/zxgzrjpn70j3_lw4jz1t9mhc0000gn/T/yads-button-consumer-keV2PJ/registry (cwd: /Users/mattbiehl/Documents/Mappings/yads-component-worktrees/button-accessibility-audit)\n - Building aspect-ratio...\n- Building toggle-group...\n- Building toggle...\n- Building pagination...\n- Building breadcrumb...\n- Building collapsible...\n- Building separator...\n- Building table...\n- Building alert...\n- Building badge...\n- Building skeleton...\n- Building progress...\n- Building alert-dialog...\n- Building popover...\n- Building tooltip...\n- Building accordion...\n- Building button...\n- Building card...\n- Building switch...\n- Building dialog...\n- Building checkbox...\n- Building radio-group...\n- Building field...\n- Building input-group...\n- Building input...\n- Building textarea...\n- Building label...\n- Building dropdown-menu...\n- Building select...\n- Building native-select...\n- Building slider...\n- Building tabs...\n- Building avatar...\n✔ Building registry.\n\n> pnpm install --ignore-scripts (cwd: /var/folders/7g/zxgzrjpn70j3_lw4jz1t9mhc0000gn/T/yads-button-consumer-keV2PJ/consumer)\nProgress: resolved 1, reused 0, downloaded 0, added 0\nPackages: +39\n+++++++++++++++++++++++++++++++++++++++\nProgress: resolved 121, reused 41, downloaded 0, added 38\nProgress: resolved 121, reused 41, downloaded 0, added 39, done\n\ndependencies:\n+ react 19.3.1\n+ react-dom 19.3.1\n\ndevDependencies:\n+ @types/node 20.19.43 (26.6.11 is available)\n+ @types/react 19.3.3\n+ @types/react-dom 19.3.0\n+ next 16.4.6\n+ typescript 5.9.3 (7.0.2 is available)\n+ vite 7.3.8 (8.4.0 is available)\n\nDone in 2s using pnpm v10.30.3\n \n> shadcn@4.23.1 add http://127.0.0.1:53442/button.json --yes --cwd /var/folders/7g/zxgzrjpn70j3_lw4jz1t9mhc0000gn/T/yads-button-consumer-keV2PJ/consumer\n  - src/components/ui/yads-button.tsx\n  - src/components/ui/yads-button-client.tsx\n  - src/components/ui/yads-button-variants.ts\n  - src/components/ui/button.module.css\n\n- Checking registry.\n✔ Checking registry.\n- Installing dependencies.\n- Installing dependencies.\n✔ Installing dependencies.\n- Updating files.\n✔ Created 4 files:\n\n> pnpm exec tsc --noEmit (cwd: /var/folders/7g/zxgzrjpn70j3_lw4jz1t9mhc0000gn/T/yads-button-consumer-keV2PJ/consumer)\n \n> pnpm exec vite build (cwd: /var/folders/7g/zxgzrjpn70j3_lw4jz1t9mhc0000gn/T/yads-button-consumer-keV2PJ/consumer)\nvite v7.3.8 building client environment for production...\ntransforming...\n✓ 60 modules transformed.\nrendering chunks...\ncomputing gzip size...\ndist/index.html                                                     0.38 kB │ gzip:  0.27 kB\ndist/assets/jetbrains-mono-vietnamese-wght-normal-Bt-aOZkq.woff2    7.50 kB\ndist/assets/jetbrains-mono-greek-wght-normal-Bw9x6K1M.woff2         9.00 kB\ndist/assets/jetbrains-mono-cyrillic-wght-normal-D73BlboJ.woff2     12.11 kB\ndist/assets/jetbrains-mono-latin-ext-wght-normal-DBQx-q_a.woff2    15.20 kB\ndist/assets/jetbrains-mono-latin-wght-normal-B9CIFXIH.woff2        40.40 kB\ndist/assets/index-BwAIhd7N.css                                      9.48 kB │ gzip:  4.34 kB\ndist/assets/index-CGOb8C-p.js                                     244.18 kB │ gzip: 77.02 kB\n✓ built in 542ms\n src/button-loading-links.tsx (1:0): Module level directives cause errors when bundled, \"use client\" in \"src/button-loading-links.tsx\" was ignored.\nsrc/components/ui/yads-label.tsx (1:0): Module level directives cause errors when bundled, \"use client\" in \"src/components/ui/yads-label.tsx\" was ignored.\nsrc/components/ui/yads-checkbox.tsx (1:0): Module level directives cause errors when bundled, \"use client\" in \"src/components/ui/yads-checkbox.tsx\" was ignored.\nnode_modules/.pnpm/@radix-ui+react-checkbox@1.4.4_@types+react-dom@19.3.0_@types+react@19.3.3__@types+reac_fcfd000765d6b12a2e77c7e2df72814b/node_modules/@radix-ui/react-checkbox/dist/index.mjs (1:0): Module level directives cause errors when bundled, \"use client\" in \"node_modules/.pnpm/@radix-ui+react-checkbox@1.4.4_@types+react-dom@19.3.0_@types+react@19.3.3__@types+reac_fcfd000765d6b12a2e77c7e2df72814b/node_modules/@radix-ui/react-checkbox/dist/index.mjs\" was ignored.\nsrc/components/ui/yads-button-client.tsx (1:0): Module level directives cause errors when bundled, \"use client\" in \"src/components/ui/yads-button-client.tsx\" was ignored.\nnode_modules/.pnpm/@radix-ui+react-presence@1.1.13_@types+react-dom@19.3.0_@types+react@19.3.3__@types+rea_a4c92967fe197faac3d37aa46c6d4227/node_modules/@radix-ui/react-presence/dist/index.mjs (1:0): Module level directives cause errors when bundled, \"use client\" in \"node_modules/.pnpm/@radix-ui+react-presence@1.1.13_@types+react-dom@19.3.0_@types+react@19.3.3__@types+rea_a4c92967fe197faac3d37aa46c6d4227/node_modules/@radix-ui/react-presence/dist/index.mjs\" was ignored.\nnode_modules/.pnpm/@radix-ui+react-primitive@2.2.3_@types+react-dom@19.3.0_@types+react@19.3.3__@types+rea_483c3123dd91dd125be68213fbf47ad0/node_modules/@radix-ui/react-primitive/dist/index.mjs (1:0): Module level directives cause errors when bundled, \"use client\" in \"node_modules/.pnpm/@radix-ui+react-primitive@2.2.3_@types+react-dom@19.3.0_@types+react@19.3.3__@types+rea_483c3123dd91dd125be68213fbf47ad0/node_modules/@radix-ui/react-primitive/dist/index.mjs\" was ignored.\n\nPassed: both actual collapsed clipboard modules, real shadcn LOCAL registry add, fresh TypeScript/Vite consumer, link pointer/keyboard behavior and light/dark scoped styling with consumer Tailwind utilities (no site stylesheet)\n",
+  "stderr": ""
+}

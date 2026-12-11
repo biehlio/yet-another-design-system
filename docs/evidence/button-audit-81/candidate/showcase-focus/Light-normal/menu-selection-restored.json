@@ -1,0 +1,153 @@
+{
+  "html": "<button class=\"HjQxJG_button HjQxJG_outline HjQxJG_regular mt-2 w-full !justify-between\" type=\"button\" aria-label=\"Variant: secondary\" data-value=\"secondary\" id=\"radix-_R_haqaav5utb_\" aria-haspopup=\"menu\" aria-expanded=\"false\" data-state=\"closed\">secondary<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-chevron-down\" aria-hidden=\"true\"><path d=\"m6 9 6 6 6-6\"></path></svg></button>",
+  "section": "button-playground",
+  "box": {
+    "x": 313,
+    "y": 744.5,
+    "width": 335,
+    "height": 40,
+    "top": 744.5,
+    "right": 648,
+    "bottom": 784.5,
+    "left": 313
+  },
+  "scrollY": 0,
+  "innerWidth": 1280,
+  "innerHeight": 913,
+  "dpr": 1,
+  "focusVisible": true,
+  "outline": "rgb(18, 18, 18) solid 2px",
+  "outlineOffset": "3px",
+  "outlineStyle": "solid",
+  "outlineWidth": "2px",
+  "boxShadow": "none",
+  "points": [
+    {
+      "x": 346.5,
+      "y": 748.5,
+      "visible": true
+    },
+    {
+      "x": 346.5,
+      "y": 756.5,
+      "visible": true
+    },
+    {
+      "x": 346.5,
+      "y": 764.5,
+      "visible": true
+    },
+    {
+      "x": 346.5,
+      "y": 772.5,
+      "visible": true
+    },
+    {
+      "x": 346.5,
+      "y": 780.5,
+      "visible": true
+    },
+    {
+      "x": 413.5,
+      "y": 748.5,
+      "visible": true
+    },
+    {
+      "x": 413.5,
+      "y": 756.5,
+      "visible": true
+    },
+    {
+      "x": 413.5,
+      "y": 764.5,
+      "visible": true
+    },
+    {
+      "x": 413.5,
+      "y": 772.5,
+      "visible": true
+    },
+    {
+      "x": 413.5,
+      "y": 780.5,
+      "visible": true
+    },
+    {
+      "x": 480.5,
+      "y": 748.5,
+      "visible": true
+    },
+    {
+      "x": 480.5,
+      "y": 756.5,
+      "visible": true
+    },
+    {
+      "x": 480.5,
+      "y": 764.5,
+      "visible": true
+    },
+    {
+      "x": 480.5,
+      "y": 772.5,
+      "visible": true
+    },
+    {
+      "x": 480.5,
+      "y": 780.5,
+      "visible": true
+    },
+    {
+      "x": 547.5,
+      "y": 748.5,
+      "visible": true
+    },
+    {
+      "x": 547.5,
+      "y": 756.5,
+      "visible": true
+    },
+    {
+      "x": 547.5,
+      "y": 764.5,
+      "visible": true
+    },
+    {
+      "x": 547.5,
+      "y": 772.5,
+      "visible": true
+    },
+    {
+      "x": 547.5,
+      "y": 780.5,
+      "visible": true
+    },
+    {
+      "x": 614.5,
+      "y": 748.5,
+      "visible": true
+    },
+    {
+      "x": 614.5,
+      "y": 756.5,
+      "visible": true
+    },
+    {
+      "x": 614.5,
+      "y": 764.5,
+      "visible": true
+    },
+    {
+      "x": 614.5,
+      "y": 772.5,
+      "visible": true
+    },
+    {
+      "x": 614.5,
+      "y": 780.5,
+      "visible": true
+    }
+  ],
+  "visiblePoints": 25,
+  "tree": "- 'button \"Variant: secondary\"': secondary"
+}

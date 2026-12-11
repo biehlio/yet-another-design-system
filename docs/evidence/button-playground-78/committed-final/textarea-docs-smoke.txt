@@ -1,0 +1,8 @@
+revision: 8904f100d6ce226b9fd1883e6e89ef155d8c1cdb
+status-before: clean
+command: node tests/textarea-docs-smoke.mjs
+started: 2026-12-09T00:20:37.075Z
+Passed: Textarea documentation, playground/copy/states, labels/errors, native forms/reset, sizing/customization and light/dark responsive navigation.
+
+exit-code: 0
+finished: 2026-12-09T00:20:40.155Z

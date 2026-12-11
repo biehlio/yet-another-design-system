@@ -1,0 +1,150 @@
+{
+  "raw": {
+    "any": [
+      {
+        "id": "target-size",
+        "data": {
+          "messageKey": "partiallyObscured",
+          "minSize": 24,
+          "width": 40,
+          "height": 15.8
+        },
+        "relatedNodes": [
+          {
+            "html": "<summary>On this page <span>Static loading</span></summary>",
+            "target": [
+              "summary"
+            ]
+          }
+        ],
+        "impact": "serious",
+        "message": "Target has insufficient size because it is partially obscured (smallest space is 40px by 15.8px, should be at least 24px by 24px)"
+      },
+      {
+        "id": "target-offset",
+        "data": {
+          "closestOffset": 16.8,
+          "minOffset": 24
+        },
+        "relatedNodes": [
+          {
+            "html": "<summary>On this page <span>Static loading</span></summary>",
+            "target": [
+              "summary"
+            ]
+          }
+        ],
+        "impact": "serious",
+        "message": "Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 16.8px instead of at least 24px."
+      }
+    ],
+    "all": [],
+    "none": [],
+    "impact": "serious",
+    "html": "<button class=\"HjQxJG_button HjQxJG_ghost HjQxJG_icon\" type=\"button\" aria-label=\"Copy sample\" title=\"Copy sample\">",
+    "target": [
+      "#loading > .U60b7W_frame > .U60b7W_toolbar > .HjQxJG_ghost[aria-label=\"Copy sample\"][title=\"Copy sample\"]"
+    ],
+    "failureSummary": "Fix any of the following:\n  Target has insufficient size because it is partially obscured (smallest space is 40px by 15.8px, should be at least 24px by 24px)\n  Target has insufficient space to its closest neighbors. Safe clickable space has a diameter of 16.8px instead of at least 24px."
+  },
+  "before": {
+    "html": "<button class=\"HjQxJG_button HjQxJG_ghost HjQxJG_icon\" type=\"button\" aria-label=\"Copy sample\" title=\"Copy sample\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-copy\" aria-hidden=\"true\"><rect width=\"14\" height=\"14\" x=\"8\" y=\"8\" rx=\"2\" ry=\"2\"></rect><path d=\"M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2\"></path></svg></button>",
+    "box": {
+      "x": 309,
+      "y": -14.8125,
+      "width": 40,
+      "height": 40,
+      "top": -14.8125,
+      "right": 349,
+      "bottom": 25.1875,
+      "left": 309
+    },
+    "scrollY": 7227,
+    "innerWidth": 390,
+    "innerHeight": 1000,
+    "visiblePixels": 0,
+    "exposedWidth": 0,
+    "exposedHeight": 0,
+    "cover": "<summary>On this page <span>Static loading</span></summary>",
+    "stickyAncestors": [
+      {
+        "html": "<nav aria-label=\"Page sections\" class=\"d6ZTiW_mobileNavigation\"><details><summary>On this page <span>Static loading</span></summary><ol><li><a href=\"#button-introduction\">Introduction</a></li><li><a href=\"#button-playground\">Usage playground</a></li><li><a href=\"#button-installation\">Installation</a></li><li><a href=\"#button-variants\">Variants</a></li><li><a href=\"#button-sizes\">Sizes</a></li><li><a href=\"#button-icons\">Leading and trailing icons</a></li><li><a href=\"#button-icon-only\">Icon only",
+        "position": "sticky",
+        "box": {
+          "x": 24,
+          "y": 0,
+          "width": 342,
+          "height": 44,
+          "top": 0,
+          "right": 366,
+          "bottom": 44,
+          "left": 24
+        }
+      }
+    ]
+  },
+  "keyboard": [
+    "- link \"Interactive loading\":\n  - /url: \"#loading-action\"",
+    "- region \"React sample\":\n  - code: \"import { Button } from \\\"@/components/ui/yads-button\\\"; export default function Example() { return <Button loading>Save changes</Button>; }\"",
+    "- button \"Copy sample\""
+  ],
+  "keyboardArrival": {
+    "html": "<button class=\"HjQxJG_button HjQxJG_ghost HjQxJG_icon\" type=\"button\" aria-label=\"Copy sample\" title=\"Copy sample\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-copy\" aria-hidden=\"true\"><rect width=\"14\" height=\"14\" x=\"8\" y=\"8\" rx=\"2\" ry=\"2\"></rect><path d=\"M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2\"></path></svg></button>",
+    "box": {
+      "x": 309,
+      "y": 35.1875,
+      "width": 40,
+      "height": 40,
+      "top": 35.1875,
+      "right": 349,
+      "bottom": 75.1875,
+      "left": 309
+    },
+    "scrollY": 7177,
+    "innerWidth": 390,
+    "innerHeight": 1000,
+    "visiblePixels": 1240,
+    "exposedWidth": 40,
+    "exposedHeight": 31,
+    "cover": "<summary>On this page <span>Static loading</span></summary>",
+    "stickyAncestors": [
+      {
+        "html": "<nav aria-label=\"Page sections\" class=\"d6ZTiW_mobileNavigation\"><details><summary>On this page <span>Static loading</span></summary><ol><li><a href=\"#button-introduction\">Introduction</a></li><li><a href=\"#button-playground\">Usage playground</a></li><li><a href=\"#button-installation\">Installation</a></li><li><a href=\"#button-variants\">Variants</a></li><li><a href=\"#button-sizes\">Sizes</a></li><li><a href=\"#button-icons\">Leading and trailing icons</a></li><li><a href=\"#button-icon-only\">Icon only",
+        "position": "sticky",
+        "box": {
+          "x": 24,
+          "y": 0,
+          "width": 342,
+          "height": 44,
+          "top": 0,
+          "right": 366,
+          "bottom": 44,
+          "left": 24
+        }
+      }
+    ]
+  },
+  "revealed": {
+    "html": "<button class=\"HjQxJG_button HjQxJG_ghost HjQxJG_icon\" type=\"button\" aria-label=\"Copy sample\" title=\"Copy sample\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-copy\" aria-hidden=\"true\"><rect width=\"14\" height=\"14\" x=\"8\" y=\"8\" rx=\"2\" ry=\"2\"></rect><path d=\"M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2\"></path></svg></button>",
+    "box": {
+      "x": 309,
+      "y": 275.1875,
+      "width": 40,
+      "height": 40,
+      "top": 275.1875,
+      "right": 349,
+      "bottom": 315.1875,
+      "left": 309
+    },
+    "scrollY": 6937,
+    "innerWidth": 390,
+    "innerHeight": 1000,
+    "visiblePixels": 1600,
+    "exposedWidth": 40,
+    "exposedHeight": 40,
+    "cover": "<button class=\"HjQxJG_button HjQxJG_ghost HjQxJG_icon\" type=\"button\" aria-label=\"Copy sample\" title=\"Copy sample\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-copy\" aria-hidden=\"true\"><rect width=\"14\" height=\"14\" x=\"8\" y=\"8\" rx=\"2\" ry=\"2\"></rect><path d=\"M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2\"></path></svg></button>",
+    "stickyAncestors": []
+  },
+  "copiedSource": "import { Button } from \"@/components/ui/yads-button\";\n\nexport default function Example() {\n  return <Button loading>Save changes</Button>;\n}\n",
+  "completedStatus": "Changes saved. Completed saves: 1."
+}

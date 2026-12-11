@@ -33,6 +33,7 @@
   outline: none;
 }
 .content section:focus-visible > h2,
+.content section:focus-visible > div:first-child > h2,
 .content header:focus-visible > h1 {
   outline: 2px solid currentColor;
   outline-offset: 4px;

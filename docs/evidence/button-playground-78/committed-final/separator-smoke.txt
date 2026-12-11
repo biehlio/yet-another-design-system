@@ -1,0 +1,9 @@
+revision: 8904f100d6ce226b9fd1883e6e89ef155d8c1cdb
+status-before: clean
+command: node tests/separator-smoke.mjs
+started: 2026-12-09T00:22:52.246Z
+Separator built showcase: http://127.0.0.1:64996
+Passed Separator isolated registry/discovery, pinned command/resources/clipboard, four orientation/meaning states, decorative/semantic role/orientation/dimensions, customization, navigation/fragments/API and light/dark 1440/1024/768/390/320px layouts.
+
+exit-code: 0
+finished: 2026-12-09T00:22:58.406Z

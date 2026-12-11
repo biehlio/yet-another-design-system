@@ -1,0 +1,15 @@
+{
+  "productChecksRerun": false,
+  "sourceChangesAfterReview": false,
+  "notes": [
+    {
+      "kind": "external read-only summary inspection",
+      "error": "A one-off Python ratio-summary query read variant entries using ratio, but their established key is textRatio; it stopped with KeyError before writing anything.",
+      "correction": "Read textRatio (variant measurements) and ratio (original-node outcomes) according to their distinct existing output schemas. No test or evidence artifact was altered or rerun."
+    },
+    {
+      "kind": "report text edit",
+      "note": "One inapplicable no-op replacement was not found; the five intended report updates applied. No product/test/config file changed."
+    }
+  ]
+}

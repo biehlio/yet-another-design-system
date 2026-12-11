@@ -1,0 +1,3 @@
+{
+  "output": "node:internal/modules/run_main:107\n    triggerUncaughtException(\n    ^\n\npage.waitForFunction: Timeout 30000ms exceeded.\n    at /Users/mattbiehl/Documents/Mappings/yads-component-worktrees/button-accessibility-audit/tests/button-layout-smoke.mjs:74:22 {\n  log: [],\n  name: 'TimeoutError'\n}\n\nNode.js v24.10.0\n"
+}

@@ -1,0 +1,16 @@
+import { spawnSync, execFileSync } from 'node:child_process';
+import { mkdirSync, writeFileSync, appendFileSync, readFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
+const root = process.cwd(), output='/tmp/yads-a11y-ticket-80';
+const [label,...command]=process.argv.slice(2);
+mkdirSync(`${output}/logs`,{recursive:true});
+const git=(...args)=>execFileSync('git',args,{encoding:'utf8'});
+const files=git('ls-files','--modified','--others','--exclude-standard').trim().split('\n').filter(Boolean).filter(p=>!p.startsWith('docs/evidence/'));
+const manifest=files.map(path=>({path,sha256:createHash('sha256').update(readFileSync(path)).digest('hex')}));
+const record={label,command,root,base:readFileSync(`${output}/base-sha.txt`,'utf8').trim(),head:git('rev-parse','HEAD').trim(),status:git('status','--porcelain'),manifest,identity:createHash('sha256').update(JSON.stringify(manifest)).digest('hex'),start:new Date().toISOString()};
+const result=spawnSync(command[0],command.slice(1),{encoding:'utf8',maxBuffer:30_000_000,timeout:1_200_000});
+Object.assign(record,{end:new Date().toISOString(),exitCode:result.status,signal:result.signal,error:result.error?.message});
+writeFileSync(`${output}/logs/${label}.json`,JSON.stringify({...record,stdout:result.stdout,stderr:result.stderr},null,2)+'\n');
+appendFileSync(`${output}/commands.jsonl`,JSON.stringify(record)+'\n');
+console.log(result.stdout,result.stderr);console.log(JSON.stringify(record));
+process.exit(result.status??1);

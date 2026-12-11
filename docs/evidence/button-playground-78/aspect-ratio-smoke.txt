@@ -1,0 +1,3 @@
+> node tests/aspect-ratio-smoke.mjs
+Aspect Ratio showcase: http://127.0.0.1:63691
+Passed isolated one-file registry, discovery/pins/clipboard, ratio dimensions/default/dynamic/custom validation/parent resize/media fit/alt, native child interactions and unclipped focus, API/navigation/fragments and light/dark 1440/1024/768/390/320 layouts.

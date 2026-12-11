@@ -1,0 +1,3 @@
+> node tests/avatar-smoke.mjs
+Avatar built showcase: http://127.0.0.1:63585
+Passed Avatar registry closure, discovery, pinned install/resources/clipboard, success/loading/error/source recovery/stale cancellation/delay, meaningful/decorative names, cropping/sizing, navigation/API and light/dark 1440/1024/768/390/320px layouts.

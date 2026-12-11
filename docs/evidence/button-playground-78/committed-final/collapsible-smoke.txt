@@ -1,0 +1,9 @@
+revision: 8904f100d6ce226b9fd1883e6e89ef155d8c1cdb
+status-before: clean
+command: node tests/collapsible-smoke.mjs
+started: 2026-12-09T00:23:03.860Z
+Collapsible built showcase: http://127.0.0.1:65042
+Passed Collapsible isolated registry/discovery, pinned command/resources/clipboard, controlled/uncontrolled/disabled/Enter/Space/associations/mounting/focus/reduced motion, customization, navigation/fragments/API and light/dark 1440/1024/768/390/320px layouts.
+
+exit-code: 0
+finished: 2026-12-09T00:23:09.182Z

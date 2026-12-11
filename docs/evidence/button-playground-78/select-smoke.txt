@@ -1,0 +1,3 @@
+> node tests/select-smoke.mjs
+Select built showcase: http://127.0.0.1:63441
+Passed Select manifest isolation, pinned delivery, clipboard, keyboard/typeahead/focus, groups/disabled/invalid, controlled and uncontrolled form/reset, refs, portal themes, documentation navigation and 1440/1024/768/390/320 light/dark layouts.

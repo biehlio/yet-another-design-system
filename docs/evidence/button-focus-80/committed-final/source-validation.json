@@ -1,0 +1,14 @@
+{
+  "time": "2026-12-09T02:39:14.689294+00:00",
+  "implementation": "f37f469d5ca56b9e36f1d5d529f2908e045c7952",
+  "branch": "fix/button-accessibility-audit",
+  "evidenceOnlyPathCount": 1217,
+  "allEvidencePathsInDocs": true,
+  "nonDocumentationObjectCount": 698,
+  "allNonDocumentationBlobsAndModesMatchImplementationA": true,
+  "all17FinalCommandsCleanBeforeAfterAtA": true,
+  "noFailuresOrHiddenRetries": true,
+  "noStagedFilesAtInspection": true,
+  "reviewedSourceUnchanged": true,
+  "note": "Final committed B tree/path/mode parity and index/worktree cleanliness are independently verified after committing. B contains evidence/docs only and is not presented as a tested revision."
+}

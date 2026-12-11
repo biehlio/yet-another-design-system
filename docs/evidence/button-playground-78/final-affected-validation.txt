@@ -1,0 +1,113 @@
+
+> node tests/switch-docs-smoke.mjs http://127.0.0.1:63258
+Passed: controlled Switch playground, direct/checked controls, disabled label, configuration/source, escaping, fallback naming, keyboard expansion/copy failure and reset.
+
+> node tests/switch-page-smoke.mjs http://127.0.0.1:63267
+Passed: every Switch heading/TOC target, passive active tracking, back/forward history, fresh fragments, all mobile keyboard destinations/Escape/focus, pinned resources, complete API/defaults/limits, contained text/source/table and integrated form/state/ID isolation in both themes at 1440/1024/768/390/320.
+
+> node tests/switch-smoke.mjs http://127.0.0.1:63359
+Passed: Switch manifest, pinned copy, snippet, label, keyboard, focus, disabled states, scoped styles and light/dark previews at 1440/390.
+
+> node tests/checkbox-smoke.mjs http://127.0.0.1:63366
+Passed: Checkbox manifest, clipboard modules, playground, native labels/Space/Enter, all states, form validation/submission/reset, scoped light/dark styles, resources and responsive navigation at 1440/1024/768/390/320.
+
+> node tests/input-smoke.mjs
+Input built showcase: http://127.0.0.1:63378
+Passed Input manifest/source isolation, discovery, pinned command/complete clipboard examples, native label/focus/controlled states, validation and uncontrolled form submit/reset, resources/API/navigation/fragments and light/dark 1440/1024/768/390/320 layouts.
+
+> node tests/textarea-docs-smoke.mjs
+Passed: Textarea documentation, playground/copy/states, labels/errors, native forms/reset, sizing/customization and light/dark responsive navigation.
+
+> node tests/native-select-smoke.mjs
+NativeSelect built showcase: http://127.0.0.1:63402
+Passed NativeSelect manifest/source isolation, discovery, pinned command/complete clipboard examples, native label/focus/controlled states, disabled groups/options, validation, numeric size/multiple and uncontrolled form submit/reset, resources/API/navigation/fragments and light/dark 1440/1024/768/390/320 layouts.
+
+> node tests/input-group-smoke.mjs
+Input Group docs: http://127.0.0.1:63415
+Passed Input Group registry/source audit, discovery, pinned clipboard command, complete samples, editing/actions/focus/states/native form/reset, navigation/API and light/dark 1440/1024/768/390/320 layouts.
+
+> node tests/field-smoke.mjs
+Field built documentation: http://127.0.0.1:63422
+Passed Field source/registry isolation, discovery/resources, pinned command and complete clipboard samples, native labels/helper/errors/fieldset/legend, keyboard/focus/checkbox, form constraints/submit/reset, responsive layouts and navigation at light/dark 1440/1024/768/390/320.
+
+> node tests/radio-group-smoke.mjs
+Radio Group built docs: http://127.0.0.1:63429
+Passed Radio Group discovery, pinned installation/resources, controlled states, labels/help/errors, form/reset, complete samples, shared navigation and light/dark responsive docs.
+
+> node tests/select-smoke.mjs
+Select built showcase: http://127.0.0.1:63441
+Passed Select manifest isolation, pinned delivery, clipboard, keyboard/typeahead/focus, groups/disabled/invalid, controlled and uncontrolled form/reset, refs, portal themes, documentation navigation and 1440/1024/768/390/320 light/dark layouts.
+
+> node tests/slider-smoke.mjs
+Slider built documentation: http://127.0.0.1:63455
+Passed Slider registry isolation, docs discovery/pinned commands/resources/clipboard, controlled state/range/vertical, help/error associations, form/reset and both-theme desktop/mobile navigation/layout.
+
+> node tests/accordion-smoke.mjs
+Accordion built showcase: http://127.0.0.1:63467
+Passed Accordion registry closure/isolation, discovery, pinned command/clipboard, all modes/disabled/keyboard/focus/associations/reduced motion, complete examples, API/navigation/fragments and light/dark 1440/1024/768/390/320 layouts.
+
+> node tests/tabs-smoke.mjs
+Tabs built showcase: http://127.0.0.1:63474
+Passed Tabs manifest/isolation, discovery, clipboard/resources, controlled playground, all orientation/activation keyboard modes, disabled/roving/associations, default unmount + forceMount retention/forms, API/navigation and light/dark 1440/1024/768/390/320 layouts.
+
+> node tests/popover-smoke.mjs
+Popover built showcase: http://127.0.0.1:63489
+Passed isolated manifest, discovery/pinned resources/install clipboard, complete source frames, interactive keyboard/focus/return/Escape/outside/modal trap, controlled local form, four preferred sides, touch activation, navigation/fragments/API, reduced-motion and light/dark 1440/1024/768/390/320 layouts.
+
+> node tests/tooltip-smoke.mjs
+Tooltip built showcase: http://127.0.0.1:63514
+Passed Tooltip isolated manifest, discovery/resources/pinned clipboard, all source frames, hover delay/keyboard/description/Escape/blur/click/pointer transit, controlled/provider timing, four sides, touch limitation, navigation/fragments/API and reduced-motion light/dark 1440/1024/768/390/320 layouts.
+
+> node tests/badge-smoke.mjs
+Badge built showcase: http://127.0.0.1:63543
+Passed Badge registry isolation, discovery, pinned install/resources, five complete clipboard modules, variants/icons/counts/wrapping/link keyboard/focus, customization, navigation/fragments/API and light/dark 1440/1024/768/390/320px layouts.
+
+> node tests/alert-smoke.mjs
+Alert built showcase: http://127.0.0.1:63550
+Passed Alert isolation/discovery, pinned install/resources/copy, all variant/role/content/icon controls, escaped/long titles, form constraints/Enter/reset, customization, navigation/API/fragments and light/dark 1440/1024/768/390/320px layouts. DOM semantics only; no screen-reader announcement claims.
+
+> node tests/progress-smoke.mjs
+Progress built showcase: http://127.0.0.1:63557
+Passed Progress isolated registry, discovery, pinned install/resources/clipboard modules, all playground states/maxima, value/ARIA/fill semantics, customization, navigation/fragments/API, motion and light/dark 1440/1024/768/390/320px layouts.
+
+> node tests/table-smoke.mjs
+Table built showcase: http://127.0.0.1:63574
+Passed Table registry isolation, discovery, pinned install/resources, four complete clipboard modules, all data/footer states, native headers/spans/caption/footer/refs/events/link focus/scrolling, customization/navigation/fragments/API and light/dark 1440/1024/768/390/320px layouts.
+
+> node tests/avatar-smoke.mjs
+Avatar built showcase: http://127.0.0.1:63585
+Passed Avatar registry closure, discovery, pinned install/resources/clipboard, success/loading/error/source recovery/stale cancellation/delay, meaningful/decorative names, cropping/sizing, navigation/API and light/dark 1440/1024/768/390/320px layouts.
+
+> node tests/skeleton-smoke.mjs
+Skeleton built showcase: http://127.0.0.1:63619
+Passed Skeleton isolated registry, discovery, pinned install/resources/clipboard, composed sizing, loading replacement/region/status/decorative semantics, customization, navigation/fragments/API, reduced motion and light/dark 1440/1024/768/390/320px layouts.
+
+> node tests/separator-smoke.mjs
+Separator built showcase: http://127.0.0.1:63630
+Passed Separator isolated registry/discovery, pinned command/resources/clipboard, four orientation/meaning states, decorative/semantic role/orientation/dimensions, customization, navigation/fragments/API and light/dark 1440/1024/768/390/320px layouts.
+
+> node tests/breadcrumb-smoke.mjs
+Breadcrumb built showcase: http://127.0.0.1:63646
+Passed Breadcrumb registry isolation, discovery, pinned install/resources, four complete clipboard modules, nav/ordered-list/current-page/decorative semantics, native link keyboard/focus, long content, customization, navigation/fragments/API and light/dark 1440/1024/768/390/320px layouts.
+
+> node tests/collapsible-smoke.mjs
+Collapsible built showcase: http://127.0.0.1:63653
+Passed Collapsible isolated registry/discovery, pinned command/resources/clipboard, controlled/uncontrolled/disabled/Enter/Space/associations/mounting/focus/reduced motion, customization, navigation/fragments/API and light/dark 1440/1024/768/390/320px layouts.
+
+> node tests/toggle-smoke.mjs
+Toggle built showcase: http://127.0.0.1:63660
+Passed Toggle isolated registry/discovery, pinned command/resources/clipboard, controlled/uncontrolled/disabled/Enter/Space/aria-pressed/focus/reduced motion, customization, navigation/fragments/API and light/dark 1440/1024/768/390/320px layouts.
+
+> node tests/toggle-group-smoke.mjs
+Toggle Group built showcase: http://127.0.0.1:63673
+Passed Toggle Group isolated registry/discovery, pinned command/resources/clipboard, controlled/uncontrolled/disabled/Enter/Space/aria-pressed/focus/reduced motion, customization, navigation/fragments/API and light/dark 1440/1024/768/390/320px layouts.
+
+> node tests/aspect-ratio-smoke.mjs
+Aspect Ratio showcase: http://127.0.0.1:63691
+Passed isolated one-file registry, discovery/pins/clipboard, ratio dimensions/default/dynamic/custom validation/parent resize/media fit/alt, native child interactions and unclipped focus, API/navigation/fragments and light/dark 1440/1024/768/390/320 layouts.
+
+> node tests/storybook-smoke.mjs http://127.0.0.1:63700
+Passed: 34 stories in both themes, play functions, props/controls, theme toolbar, autodocs isolation and desktop/mobile previews.
+
+> node tests/textarea-storybook.mjs
+Passed: eleven Textarea stories, all play functions and isolated light/dark styles at desktop/mobile widths.

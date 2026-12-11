@@ -1,0 +1,7 @@
+import { Button, buttonVariants } from '@/components/ui/yads-button';
+export default function Page() {
+  return <main>
+    <Button loading>Server loading</Button>
+    <a href="#destination" className={buttonVariants({ variant: 'outline' })}>Server composed link</a>
+  </main>;
+}

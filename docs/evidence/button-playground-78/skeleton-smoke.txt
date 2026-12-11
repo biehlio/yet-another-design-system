@@ -1,0 +1,3 @@
+> node tests/skeleton-smoke.mjs
+Skeleton built showcase: http://127.0.0.1:63619
+Passed Skeleton isolated registry, discovery, pinned install/resources/clipboard, composed sizing, loading replacement/region/status/decorative semantics, customization, navigation/fragments/API, reduced motion and light/dark 1440/1024/768/390/320px layouts.

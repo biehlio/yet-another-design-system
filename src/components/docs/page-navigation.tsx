@@ -82,7 +82,12 @@ export function PageNavigation({ sections }: { sections: readonly [PageSection, 
 
   return <>
     <nav aria-label="Page sections" className={styles.mobileNavigation}>
-      <details ref={menu} onKeyDown={(event) => {
+      <details ref={menu} onBlur={(event) => {
+        // A sticky disclosure must not cover content reached by Tab/Shift+Tab.
+        if (!event.currentTarget.contains(event.relatedTarget)) {
+          event.currentTarget.open = false;
+        }
+      }} onKeyDown={(event) => {
         if (event.key === 'Escape' && menu.current?.open) {
           menu.current.open = false;
           summary.current?.focus();

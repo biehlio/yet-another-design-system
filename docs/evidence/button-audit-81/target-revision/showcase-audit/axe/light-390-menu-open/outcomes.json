@@ -1,0 +1,1236 @@
+{
+  "chrome": "158.0.8127.108",
+  "axe": {
+    "name": "axe-core",
+    "version": "4.14.1"
+  },
+  "theme": "light",
+  "width": 390,
+  "state": "menu-open",
+  "tags": [
+    "wcag2a",
+    "wcag2aa",
+    "wcag21a",
+    "wcag21aa",
+    "wcag22aa"
+  ],
+  "violations": [
+    {
+      "id": "aria-hidden-focus",
+      "impact": "serious",
+      "tags": [
+        "cat.name-role-value",
+        "wcag2a",
+        "wcag412",
+        "TTv5",
+        "TT6.a",
+        "EN-301-549",
+        "EN-9.4.1.2",
+        "RGAAv4",
+        "RGAA-10.8.1"
+      ],
+      "description": "Ensure aria-hidden elements are not focusable nor contain focusable elements",
+      "help": "ARIA hidden element must not be focusable or contain focusable elements",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-hidden-focus?application=axeAPI",
+      "nodes": [
+        {
+          "any": [],
+          "all": [
+            {
+              "id": "focusable-not-tabbable",
+              "data": null,
+              "relatedNodes": [
+                {
+                  "html": "<a href=\"#main-content\" class=\"sr-only z-50 bg-background p-3 focus:not-sr-only focus:absolute focus:left-4 focus:top-4\" data-aria-hidden=\"true\" aria-hidden=\"true\">Skip to content</a>",
+                  "target": [
+                    ".z-50"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Focusable content should have tabindex=\"-1\", be removed from the DOM, or not be hidden with aria-hidden"
+            }
+          ],
+          "none": [],
+          "impact": "serious",
+          "html": "<a href=\"#main-content\" class=\"sr-only z-50 bg-background p-3 focus:not-sr-only focus:absolute focus:left-4 focus:top-4\" data-aria-hidden=\"true\" aria-hidden=\"true\">Skip to content</a>",
+          "target": [
+            ".z-50"
+          ],
+          "failureSummary": "Fix all of the following:\n  Focusable content should have tabindex=\"-1\", be removed from the DOM, or not be hidden with aria-hidden"
+        },
+        {
+          "any": [],
+          "all": [
+            {
+              "id": "focusable-disabled",
+              "data": null,
+              "relatedNodes": [
+                {
+                  "html": "<button class=\"HjQxJG_button HjQxJG_ghost HjQxJG_icon\" type=\"button\" id=\"radix-_R_cptb_\" aria-haspopup=\"menu\" aria-expanded=\"false\" data-state=\"closed\">",
+                  "target": [
+                    "#radix-_R_cptb_"
+                  ]
+                },
+                {
+                  "html": "<button class=\"HjQxJG_button HjQxJG_ghost HjQxJG_icon h-11 w-11\" type=\"button\" aria-label=\"Open navigation\" aria-expanded=\"false\">",
+                  "target": [
+                    ".h-11"
+                  ]
+                },
+                {
+                  "html": "<button class=\"HjQxJG_button HjQxJG_default HjQxJG_regular\">Add item</button>",
+                  "target": [
+                    "#button-playground > .U60b7W_frame > .U60b7W_preview[aria-label=\"Live preview\"][role=\"region\"] > .HjQxJG_default.HjQxJG_regular.HjQxJG_button"
+                  ]
+                },
+                {
+                  "html": "<button class=\"HjQxJG_button HjQxJG...\" type=\"button\" aria-label=\"Variant: default\" data-value=\"default\" id=\"radix-_R_haqaav5utb_\" aria-haspopup=\"menu\" aria-expanded=\"true\" data-state=\"open\" aria-controls=\"radix-_R_haqaav5utbH...\" data-radix-popper-si...=\"bottom\" data-radix-popper-al...=\"start\">",
+                  "target": [
+                    "#radix-_R_haqaav5utb_"
+                  ]
+                },
+                {
+                  "html": "<button class=\"HjQxJG_button HjQxJG_outline HjQxJG_regular mt-2 w-full !justify-between\" type=\"button\" aria-label=\"Size: default\" data-value=\"default\" id=\"radix-_R_iaqaav5utb_\" aria-haspopup=\"menu\" aria-expanded=\"false\" data-state=\"closed\">",
+                  "target": [
+                    "#radix-_R_iaqaav5utb_"
+                  ]
+                },
+                {
+                  "html": "<input class=\"_7BXsdW_input mt-2 w-full\" value=\"Add item\" style=\"\">",
+                  "target": [
+                    "input"
+                  ]
+                },
+                {
+                  "html": "<button class=\"HjQxJG_button HjQxJG_outline HjQxJG_regular mt-2 w-full !justify-between\" type=\"button\" aria-label=\"Icon placement: None\" data-value=\"none\" id=\"radix-_R_kaqaav5utb_\" aria-haspopup=\"menu\" aria-expanded=\"false\" data-state=\"closed\">",
+                  "target": [
+                    "#radix-_R_kaqaav5utb_"
+                  ]
+                },
+                {
+                  "html": "<button type=\"button\" role=\"checkbox\" aria-checked=\"false\" data-state=\"unchecked\" value=\"on\" class=\"qBMkKa_checkbox\"></button>",
+                  "target": [
+                    ".gap-x-6 > label:nth-child(1) > .qBMkKa_checkbox[role=\"checkbox\"][value=\"on\"]"
+                  ]
+                },
+                {
+                  "html": "<button type=\"button\" role=\"checkbox\" aria-checked=\"false\" data-state=\"unchecked\" value=\"on\" class=\"qBMkKa_checkbox\"></button>",
+                  "target": [
+                    "label:nth-child(2) > .qBMkKa_checkbox[role=\"checkbox\"][value=\"on\"]"
+                  ]
+                },
+                {
+                  "html": "<button type=\"button\" role=\"checkbox\" aria-checked=\"false\" data-state=\"unchecked\" value=\"on\" class=\"qBMkKa_checkbox\"></button>",
+                  "target": [
+                    "label:nth-child(3) > .qBMkKa_checkbox[role=\"checkbox\"][value=\"on\"]"
+                  ]
+                },
+                {
+                  "html": "<button class=\"HjQxJG_button HjQxJG_ghost HjQxJG_regular ml-auto\" type=\"button\">Reset playground</button>",
+                  "target": [
+                    ".ml-auto"
+                  ]
+                },
+                {
+                  "html": "<button class=\"HjQxJG_button HjQxJG_ghost HjQxJG_icon\" type=\"button\" aria-label=\"Copy sample\" title=\"Copy sample\">",
+                  "target": [
+                    "#button-playground > .U60b7W_frame > .U60b7W_toolbar > .HjQxJG_ghost[aria-label=\"Copy sample\"][title=\"Copy sample\"]"
+                  ]
+                },
+                {
+                  "html": "<button class=\"HjQxJG_button HjQxJG_ghost HjQxJG_icon\" type=\"button\" aria-label=\"Expand sample\" title=\"Expand sample\" aria-expanded=\"false\" aria-controls=\"_R_aaav5utb_\">",
+                  "target": [
+                    "button[aria-controls=\"_R_aaav5utb_\"]"
+                  ]
+                },
+                {
+                  "html": "<button class=\"HjQxJG_button HjQxJG_ghost HjQxJG_regular\" type=\"button\">Copy command</button>",
+                  "target": [
+                    ".space-y-2 > .HjQxJG_regular.HjQxJG_ghost[type=\"button\"]"
+                  ]
+                },
+                {
+                  "html": "<button class=\"HjQxJG_button HjQxJG_default HjQxJG_regular\">Default</button>",
+                  "target": [
+                    "#button-variants > .U60b7W_frame > .U60b7W_preview[aria-label=\"Live preview\"][role=\"region\"] > .flex-wrap.gap-4.w-full > .HjQxJG_default.HjQxJG_regular.HjQxJG_button"
+                  ]
+                },
+                {
+                  "html": "<button class=\"HjQxJG_button HjQxJG_secondary HjQxJG_regular\">Secondary</button>",
+                  "target": [
+                    "#button-variants > .U60b7W_frame > .U60b7W_preview[aria-label=\"Live preview\"][role=\"region\"] > .flex-wrap.gap-4.w-full > .HjQxJG_secondary.HjQxJG_regular.HjQxJG_button"
+                  ]
+                },
+                {
+                  "html": "<button class=\"HjQxJG_button HjQxJG_outline HjQxJG_regular\">Outline</button>",
+                  "target": [
+                    "#button-variants > .U60b7W_frame > .U60b7W_preview[aria-label=\"Live preview\"][role=\"region\"] > .flex-wrap.gap-4.w-full > .HjQxJG_outline.HjQxJG_regular.HjQxJG_button"
+                  ]
+                },
+                {
+                  "html": "<button class=\"HjQxJG_button HjQxJG_ghost HjQxJG_regular\">Ghost</button>",
+                  "target": [
+                    ".flex-wrap.gap-4.w-full > .HjQxJG_regular.HjQxJG_ghost.HjQxJG_button"
+                  ]
+                },
+                {
+                  "html": "<button class=\"HjQxJG_button HjQxJG_link HjQxJG_regular\">Link</button>",
+                  "target": [
+                    ".HjQxJG_link"
+                  ]
+                },
+                {
+                  "html": "<button class=\"HjQxJG_button HjQxJG_destructive HjQxJG_regular\">Destructive</button>",
+                  "target": [
+                    ".HjQxJG_destructive"
+                  ]
+                },
+                {
+                  "html": "<button class=\"HjQxJG_button HjQxJG_ghost HjQxJG_icon\" type=\"button\" aria-label=\"Copy sample\" title=\"Copy sample\">",
+                  "target": [
+                    "#button-variants > .U60b7W_frame > .U60b7W_toolbar > .HjQxJG_ghost[aria-label=\"Copy sample\"][title=\"Copy sample\"]"
+                  ]
+                },
+                {
+                  "html": "<button class=\"HjQxJG_button HjQxJG_ghost HjQxJG_icon\" type=\"button\" aria-label=\"Expand sample\" title=\"Expand sample\" aria-expanded=\"false\" aria-controls=\"_R_1iiav5utb_\">",
+                  "target": [
+                    "button[aria-controls=\"_R_1iiav5utb_\"]"
+                  ]
+                },
+                {
+                  "html": "<button class=\"HjQxJG_button HjQxJG_default HjQxJG_small\">Small</button>",
+                  "target": [
+                    ".HjQxJG_small"
+                  ]
+                },
+                {
+                  "html": "<button class=\"HjQxJG_button HjQxJG_default HjQxJG_regular\">Default</button>",
+                  "target": [
+                    "#button-sizes > .U60b7W_frame > .U60b7W_preview[aria-label=\"Live preview\"][role=\"region\"] > .flex-wrap.gap-4.w-full > .HjQxJG_default.HjQxJG_regular.HjQxJG_button"
+                  ]
+                },
+                {
+                  "html": "<button class=\"HjQxJG_button HjQxJG_default HjQxJG_large\">Large</button>",
+                  "target": [
+                    ".HjQxJG_large.HjQxJG_default.HjQxJG_button"
+                  ]
+                },
+                {
+                  "html": "<button class=\"HjQxJG_button HjQxJG_default HjQxJG_icon\" aria-label=\"Add item\"><svg aria-hidden=\"true\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M12 5v14M5 12h14\"></path></svg></button>",
+                  "target": [
+                    ".HjQxJG_default.HjQxJG_icon[aria-label=\"Add item\"]"
+                  ]
+                },
+                {
+                  "html": "<button class=\"HjQxJG_button HjQxJG_ghost HjQxJG_icon\" type=\"button\" aria-label=\"Copy sample\" title=\"Copy sample\">",
+                  "target": [
+                    "#button-sizes > .U60b7W_frame > .U60b7W_toolbar > .HjQxJG_ghost[aria-label=\"Copy sample\"][title=\"Copy sample\"]"
+                  ]
+                },
+                {
+                  "html": "<button class=\"HjQxJG_button HjQxJG_ghost HjQxJG_icon\" type=\"button\" aria-label=\"Expand sample\" title=\"Expand sample\" aria-expanded=\"false\" aria-controls=\"_R_1kiav5utb_\">",
+                  "target": [
+                    "button[aria-controls=\"_R_1kiav5utb_\"]"
+                  ]
+                },
+                {
+                  "html": "<button class=\"HjQxJG_button HjQxJG_secondary HjQxJG_regular\"><svg aria-hidden=\"true\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M12 5v14M5 12h14\"></path></svg>Add item</button>",
+                  "target": [
+                    "#button-icons > .U60b7W_frame > .U60b7W_preview[aria-label=\"Live preview\"][role=\"region\"] > .flex-wrap.gap-4.w-full > .HjQxJG_secondary.HjQxJG_regular.HjQxJG_button"
+                  ]
+                },
+                {
+                  "html": "<button class=\"HjQxJG_button HjQxJG_outline HjQxJG_regular\">Continue<svg aria-hidden=\"true\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M12 5v14M5 12h14\"></path></svg></button>",
+                  "target": [
+                    "#button-icons > .U60b7W_frame > .U60b7W_preview[aria-label=\"Live preview\"][role=\"region\"] > .flex-wrap.gap-4.w-full > .HjQxJG_outline.HjQxJG_regular.HjQxJG_button"
+                  ]
+                },
+                {
+                  "html": "<button class=\"HjQxJG_button HjQxJG_ghost HjQxJG_icon\" type=\"button\" aria-label=\"Copy sample\" title=\"Copy sample\">",
+                  "target": [
+                    "#button-icons > .U60b7W_frame > .U60b7W_toolbar > .HjQxJG_ghost[aria-label=\"Copy sample\"][title=\"Copy sample\"]"
+                  ]
+                },
+                {
+                  "html": "<button class=\"HjQxJG_button HjQxJG_ghost HjQxJG_icon\" type=\"button\" aria-label=\"Expand sample\" title=\"Expand sample\" aria-expanded=\"false\" aria-controls=\"_R_1miav5utb_\">",
+                  "target": [
+                    "button[aria-controls=\"_R_1miav5utb_\"]"
+                  ]
+                },
+                {
+                  "html": "<button class=\"HjQxJG_button HjQxJG_outline HjQxJG_icon\" aria-label=\"Add item\"><svg aria-hidden=\"true\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M12 5v14M5 12h14\"></path></svg></button>",
+                  "target": [
+                    ".U60b7W_preview[aria-label=\"Live preview\"][role=\"region\"] > .HjQxJG_outline.HjQxJG_icon[aria-label=\"Add item\"]"
+                  ]
+                },
+                {
+                  "html": "<button class=\"HjQxJG_button HjQxJG_ghost HjQxJG_icon\" type=\"button\" aria-label=\"Copy sample\" title=\"Copy sample\">",
+                  "target": [
+                    "#button-icon-only > .U60b7W_frame > .U60b7W_toolbar > .HjQxJG_ghost[aria-label=\"Copy sample\"][title=\"Copy sample\"]"
+                  ]
+                },
+                {
+                  "html": "<button class=\"HjQxJG_button HjQxJG_ghost HjQxJG_icon\" type=\"button\" aria-label=\"Expand sample\" title=\"Expand sample\" aria-expanded=\"false\" aria-controls=\"_R_1oiav5utb_\">",
+                  "target": [
+                    "button[aria-controls=\"_R_1oiav5utb_\"]"
+                  ]
+                },
+                {
+                  "html": "<button class=\"HjQxJG_button HjQxJG_secondary HjQxJG_regular w-full\">Create account</button>",
+                  "target": [
+                    ".HjQxJG_secondary.w-full.HjQxJG_regular"
+                  ]
+                },
+                {
+                  "html": "<button class=\"HjQxJG_button HjQxJG_ghost HjQxJG_icon\" type=\"button\" aria-label=\"Copy sample\" title=\"Copy sample\">",
+                  "target": [
+                    "#button-full-width > .U60b7W_frame > .U60b7W_toolbar > .HjQxJG_ghost[aria-label=\"Copy sample\"][title=\"Copy sample\"]"
+                  ]
+                },
+                {
+                  "html": "<button class=\"HjQxJG_button HjQxJG_ghost HjQxJG_icon\" type=\"button\" aria-label=\"Expand sample\" title=\"Expand sample\" aria-expanded=\"false\" aria-controls=\"_R_1qiav5utb_\">",
+                  "target": [
+                    "button[aria-controls=\"_R_1qiav5utb_\"]"
+                  ]
+                },
+                {
+                  "html": "<button class=\"HjQxJG_button HjQxJG_ghost HjQxJG_icon\" type=\"button\" aria-label=\"Copy sample\" title=\"Copy sample\">",
+                  "target": [
+                    "#button-disabled > .U60b7W_frame > .U60b7W_toolbar > .HjQxJG_ghost[aria-label=\"Copy sample\"][title=\"Copy sample\"]"
+                  ]
+                },
+                {
+                  "html": "<button class=\"HjQxJG_button HjQxJG_ghost HjQxJG_icon\" type=\"button\" aria-label=\"Expand sample\" title=\"Expand sample\" aria-expanded=\"false\" aria-controls=\"_R_1siav5utb_\">",
+                  "target": [
+                    "button[aria-controls=\"_R_1siav5utb_\"]"
+                  ]
+                },
+                {
+                  "html": "<button class=\"HjQxJG_button HjQxJG_default HjQxJG_regular HjQxJG_loading\" aria-busy=\"true\" aria-disabled=\"true\">Save changes</button>",
+                  "target": [
+                    ".U60b7W_preview[aria-label=\"Live preview\"][role=\"region\"] > .HjQxJG_loading.HjQxJG_default.HjQxJG_regular"
+                  ]
+                },
+                {
+                  "html": "<button class=\"HjQxJG_button HjQxJG_ghost HjQxJG_icon\" type=\"button\" aria-label=\"Copy sample\" title=\"Copy sample\">",
+                  "target": [
+                    "#loading > .U60b7W_frame > .U60b7W_toolbar > .HjQxJG_ghost[aria-label=\"Copy sample\"][title=\"Copy sample\"]"
+                  ]
+                },
+                {
+                  "html": "<button class=\"HjQxJG_button HjQxJG_default HjQxJG_regular\" type=\"button\">Save changes</button>",
+                  "target": [
+                    ".HjQxJG_default.HjQxJG_regular[type=\"button\"]"
+                  ]
+                },
+                {
+                  "html": "<button class=\"HjQxJG_button HjQxJG_ghost HjQxJG_icon\" type=\"button\" aria-label=\"Copy sample\" title=\"Copy sample\">",
+                  "target": [
+                    "#loading-action > .U60b7W_frame > .U60b7W_toolbar > .HjQxJG_ghost[aria-label=\"Copy sample\"][title=\"Copy sample\"]"
+                  ]
+                },
+                {
+                  "html": "<button class=\"HjQxJG_button HjQxJG_ghost HjQxJG_icon\" type=\"button\" aria-label=\"Expand sample\" title=\"Expand sample\" aria-expanded=\"false\" aria-controls=\"_R_smav5utb_\">",
+                  "target": [
+                    "button[aria-controls=\"_R_smav5utb_\"]"
+                  ]
+                },
+                {
+                  "html": "<button class=\"HjQxJG_button HjQxJG_ghost HjQxJG_icon\" type=\"button\" aria-label=\"Copy sample\" title=\"Copy sample\">",
+                  "target": [
+                    "#button-links > .U60b7W_frame > .U60b7W_toolbar > .HjQxJG_ghost[aria-label=\"Copy sample\"][title=\"Copy sample\"]"
+                  ]
+                },
+                {
+                  "html": "<button class=\"HjQxJG_button HjQxJG_ghost HjQxJG_icon\" type=\"button\" aria-label=\"Expand sample\" title=\"Expand sample\" aria-expanded=\"false\" aria-controls=\"_R_qqav5utb_\">",
+                  "target": [
+                    "button[aria-controls=\"_R_qqav5utb_\"]"
+                  ]
+                },
+                {
+                  "html": "<button type=\"button\" role=\"checkbox\" aria-checked=\"true\" data-state=\"checked\" value=\"on\" class=\"qBMkKa_checkbox\">",
+                  "target": [
+                    ".qBMkKa_checkbox[role=\"checkbox\"][data-state=\"checked\"]"
+                  ]
+                },
+                {
+                  "html": "<button class=\"HjQxJG_button HjQxJG_ghost HjQxJG_icon\" type=\"button\" aria-label=\"Copy sample\" title=\"Copy sample\">",
+                  "target": [
+                    "#button-loading-links > .U60b7W_frame > .U60b7W_toolbar > .HjQxJG_ghost[aria-label=\"Copy sample\"][title=\"Copy sample\"]"
+                  ]
+                },
+                {
+                  "html": "<button class=\"HjQxJG_button HjQxJG_ghost HjQxJG_icon\" type=\"button\" aria-label=\"Expand sample\" title=\"Expand sample\" aria-expanded=\"false\" aria-controls=\"_R_sqav5utb_\">",
+                  "target": [
+                    "button[aria-controls=\"_R_sqav5utb_\"]"
+                  ]
+                },
+                {
+                  "html": "<button class=\"HjQxJG_button HjQxJG_outline HjQxJG_regular yads-custom-action\" type=\"button\">Custom action</button>",
+                  "target": [
+                    ".yads-custom-action"
+                  ]
+                },
+                {
+                  "html": "<button class=\"HjQxJG_button HjQxJG_ghost HjQxJG_icon\" type=\"button\" aria-label=\"Copy sample\" title=\"Copy sample\">",
+                  "target": [
+                    "#button-customization > .U60b7W_frame > .U60b7W_toolbar > .HjQxJG_ghost[aria-label=\"Copy sample\"][title=\"Copy sample\"]"
+                  ]
+                },
+                {
+                  "html": "<button class=\"HjQxJG_button HjQxJG_ghost HjQxJG_icon\" type=\"button\" aria-label=\"Expand sample\" title=\"Expand sample\" aria-expanded=\"false\" aria-controls=\"_R_quav5utb_\">",
+                  "target": [
+                    "button[aria-controls=\"_R_quav5utb_\"]"
+                  ]
+                },
+                {
+                  "html": "<button type=\"button\" class=\"HjQxJG_button HjQxJG_secondary HjQxJG_large yads-composed-action\">Compose styles</button>",
+                  "target": [
+                    ".yads-composed-action"
+                  ]
+                },
+                {
+                  "html": "<button class=\"HjQxJG_button HjQxJG_ghost HjQxJG_icon\" type=\"button\" aria-label=\"Copy sample\" title=\"Copy sample\">",
+                  "target": [
+                    "#button-composition > .U60b7W_frame > .U60b7W_toolbar > .HjQxJG_ghost[aria-label=\"Copy sample\"][title=\"Copy sample\"]"
+                  ]
+                },
+                {
+                  "html": "<button class=\"HjQxJG_button HjQxJG_ghost HjQxJG_icon\" type=\"button\" aria-label=\"Expand sample\" title=\"Expand sample\" aria-expanded=\"false\" aria-controls=\"_R_suav5utb_\">",
+                  "target": [
+                    "button[aria-controls=\"_R_suav5utb_\"]"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Focusable content should be disabled, be removed from the DOM, or not be hidden with aria-hidden"
+            },
+            {
+              "id": "focusable-not-tabbable",
+              "data": null,
+              "relatedNodes": [
+                {
+                  "html": "<a class=\"text-sm font-semibold\" href=\"/\"><p class=\"text-xl font-bold leading-tight\">yet-another<br><span class=\"text-xs font-medium uppercase tracking-tighter opacity-75\">design system</span></p></a>",
+                  "target": [
+                    ".z-20 > .font-semibold.text-sm[href=\"/\"]"
+                  ]
+                },
+                {
+                  "html": "<summary>On this page <span>Introduction</span></summary>",
+                  "target": [
+                    "summary"
+                  ]
+                },
+                {
+                  "html": "<a href=\"#button-introduction\">Button</a>",
+                  "target": [
+                    "#button-title > a[href$=\"#button-introduction\"]"
+                  ]
+                },
+                {
+                  "html": "<a href=\"https://github.com/biehlio/yet-another-design-system/blob/6d5573f3ab6ecace0f4b89abd899d677a8e9c72a/README.md#storybook-reference\">Storybook setup</a>",
+                  "target": [
+                    ".d6ZTiW_resources > a:nth-child(1)"
+                  ]
+                },
+                {
+                  "html": "<a href=\"https://github.com/biehlio/yet-another-design-system/blob/6d5573f3ab6ecace0f4b89abd899d677a8e9c72a/src/components/ui/yads-button-client.tsx\">Component source</a>",
+                  "target": [
+                    ".d6ZTiW_resources > a:nth-child(2)"
+                  ]
+                },
+                {
+                  "html": "<a href=\"https://github.com/biehlio/yet-another-design-system/blob/6d5573f3ab6ecace0f4b89abd899d677a8e9c72a/src/components/ui/button.module.css\">Style source</a>",
+                  "target": [
+                    ".d6ZTiW_resources > a:nth-child(3)"
+                  ]
+                },
+                {
+                  "html": "<a href=\"#button-playground\" class=\"underline-offset-4 hover:underline\">Usage playground</a>",
+                  "target": [
+                    ".underline-offset-4.hover\\:underline[href$=\"#button-playground\"]"
+                  ]
+                },
+                {
+                  "html": "<div id=\"_R_aaav5utb_\" role=\"region\" aria-label=\"React sample\" tabindex=\"0\" class=\"U60b7W_source\">",
+                  "target": [
+                    "#_R_aaav5utb_"
+                  ]
+                },
+                {
+                  "html": "<a href=\"#button-installation\" class=\"underline-offset-4 hover:underline\">Installation</a>",
+                  "target": [
+                    ".underline-offset-4.hover\\:underline[href$=\"#button-installation\"]"
+                  ]
+                },
+                {
+                  "html": "<a href=\"#button-variants\" class=\"underline-offset-4 hover:underline\">Variants</a>",
+                  "target": [
+                    ".underline-offset-4.hover\\:underline[href$=\"#button-variants\"]"
+                  ]
+                },
+                {
+                  "html": "<div id=\"_R_1iiav5utb_\" role=\"region\" aria-label=\"React sample\" tabindex=\"0\" class=\"U60b7W_source\">",
+                  "target": [
+                    "#_R_1iiav5utb_"
+                  ]
+                },
+                {
+                  "html": "<a href=\"#button-sizes\" class=\"underline-offset-4 hover:underline\">Sizes</a>",
+                  "target": [
+                    ".underline-offset-4.hover\\:underline[href$=\"#button-sizes\"]"
+                  ]
+                },
+                {
+                  "html": "<div id=\"_R_1kiav5utb_\" role=\"region\" aria-label=\"React sample\" tabindex=\"0\" class=\"U60b7W_source\">",
+                  "target": [
+                    "#_R_1kiav5utb_"
+                  ]
+                },
+                {
+                  "html": "<a href=\"#button-icons\" class=\"underline-offset-4 hover:underline\">Leading and trailing icons</a>",
+                  "target": [
+                    ".underline-offset-4.hover\\:underline[href$=\"#button-icons\"]"
+                  ]
+                },
+                {
+                  "html": "<div id=\"_R_1miav5utb_\" role=\"region\" aria-label=\"React sample\" tabindex=\"0\" class=\"U60b7W_source\">",
+                  "target": [
+                    "#_R_1miav5utb_"
+                  ]
+                },
+                {
+                  "html": "<a href=\"#button-icon-only\" class=\"underline-offset-4 hover:underline\">Icon only</a>",
+                  "target": [
+                    ".underline-offset-4.hover\\:underline[href$=\"#button-icon-only\"]"
+                  ]
+                },
+                {
+                  "html": "<div id=\"_R_1oiav5utb_\" role=\"region\" aria-label=\"React sample\" tabindex=\"0\" class=\"U60b7W_source\">",
+                  "target": [
+                    "#_R_1oiav5utb_"
+                  ]
+                },
+                {
+                  "html": "<a href=\"#button-full-width\" class=\"underline-offset-4 hover:underline\">Full width</a>",
+                  "target": [
+                    ".underline-offset-4.hover\\:underline[href$=\"#button-full-width\"]"
+                  ]
+                },
+                {
+                  "html": "<div id=\"_R_1qiav5utb_\" role=\"region\" aria-label=\"React sample\" tabindex=\"0\" class=\"U60b7W_source\">",
+                  "target": [
+                    "#_R_1qiav5utb_"
+                  ]
+                },
+                {
+                  "html": "<a href=\"#button-disabled\" class=\"underline-offset-4 hover:underline\">Disabled</a>",
+                  "target": [
+                    ".underline-offset-4.hover\\:underline[href$=\"#button-disabled\"]"
+                  ]
+                },
+                {
+                  "html": "<div id=\"_R_1siav5utb_\" role=\"region\" aria-label=\"React sample\" tabindex=\"0\" class=\"U60b7W_source\">",
+                  "target": [
+                    "#_R_1siav5utb_"
+                  ]
+                },
+                {
+                  "html": "<a href=\"#loading\" class=\"underline-offset-4 hover:underline\">Static loading</a>",
+                  "target": [
+                    ".underline-offset-4.hover\\:underline[href$=\"#loading\"]"
+                  ]
+                },
+                {
+                  "html": "<a href=\"#button-loading-links\" class=\"underline\">Pending links</a>",
+                  "target": [
+                    ".underline"
+                  ]
+                },
+                {
+                  "html": "<div id=\"_R_12mav5utb_\" role=\"region\" aria-label=\"React sample\" tabindex=\"0\" class=\"U60b7W_source\">",
+                  "target": [
+                    "#_R_12mav5utb_"
+                  ]
+                },
+                {
+                  "html": "<a href=\"#loading-action\" class=\"underline-offset-4 hover:underline\">Interactive loading</a>",
+                  "target": [
+                    ".underline-offset-4.hover\\:underline[href$=\"#loading-action\"]"
+                  ]
+                },
+                {
+                  "html": "<div id=\"_R_smav5utb_\" role=\"region\" aria-label=\"React sample\" tabindex=\"0\" class=\"U60b7W_source\">",
+                  "target": [
+                    "#_R_smav5utb_"
+                  ]
+                },
+                {
+                  "html": "<a href=\"#button-links\" class=\"underline-offset-4 hover:underline\">Link composition</a>",
+                  "target": [
+                    ".underline-offset-4.hover\\:underline[href$=\"#button-links\"]"
+                  ]
+                },
+                {
+                  "html": "<a href=\"#button-link-destination\" class=\"HjQxJG_button HjQxJG_default HjQxJG_regular\">Visit destination</a>",
+                  "target": [
+                    "a[href$=\"#button-link-destination\"]"
+                  ]
+                },
+                {
+                  "html": "<div id=\"_R_qqav5utb_\" role=\"region\" aria-label=\"React sample\" tabindex=\"0\" class=\"U60b7W_source\">",
+                  "target": [
+                    "#_R_qqav5utb_"
+                  ]
+                },
+                {
+                  "html": "<a href=\"#button-loading-links\" class=\"underline-offset-4 hover:underline\">Pending links</a>",
+                  "target": [
+                    ".underline-offset-4.hover\\:underline[href$=\"#button-loading-links\"]"
+                  ]
+                },
+                {
+                  "html": "<a role=\"link\" tabindex=\"0\" aria-disabled=\"true\" aria-busy=\"true\" class=\"HjQxJG_button HjQxJG_default HjQxJG_regular HjQxJG_loading\">Continue to destination</a>",
+                  "target": [
+                    ".HjQxJG_loading.HjQxJG_default[role=\"link\"]"
+                  ]
+                },
+                {
+                  "html": "<div id=\"_R_sqav5utb_\" role=\"region\" aria-label=\"React sample\" tabindex=\"0\" class=\"U60b7W_source\">",
+                  "target": [
+                    "#_R_sqav5utb_"
+                  ]
+                },
+                {
+                  "html": "<a href=\"#button-customization\" class=\"underline-offset-4 hover:underline\">className customization</a>",
+                  "target": [
+                    ".underline-offset-4.hover\\:underline[href$=\"#button-customization\"]"
+                  ]
+                },
+                {
+                  "html": "<div id=\"_R_quav5utb_\" role=\"region\" aria-label=\"React sample\" tabindex=\"0\" class=\"U60b7W_source\">",
+                  "target": [
+                    "#_R_quav5utb_"
+                  ]
+                },
+                {
+                  "html": "<a href=\"#button-composition\" class=\"underline-offset-4 hover:underline\">buttonVariants composition</a>",
+                  "target": [
+                    ".underline-offset-4.hover\\:underline[href$=\"#button-composition\"]"
+                  ]
+                },
+                {
+                  "html": "<div id=\"_R_suav5utb_\" role=\"region\" aria-label=\"React sample\" tabindex=\"0\" class=\"U60b7W_source\">",
+                  "target": [
+                    "#_R_suav5utb_"
+                  ]
+                },
+                {
+                  "html": "<a href=\"#button-accessibility\">Accessibility</a>",
+                  "target": [
+                    "#button-accessibility-title > a[href$=\"#button-accessibility\"]"
+                  ]
+                },
+                {
+                  "html": "<a href=\"#loading-action\">Interactive loading</a>",
+                  "target": [
+                    "p > a[href$=\"#loading-action\"]"
+                  ]
+                },
+                {
+                  "html": "<a href=\"#button-loading-links\">Pending links</a>",
+                  "target": [
+                    "#button-accessibility > p > a[href$=\"#button-loading-links\"]"
+                  ]
+                },
+                {
+                  "html": "<a href=\"#button-api\">API reference</a>",
+                  "target": [
+                    "#button-api-title > a[href$=\"#button-api\"]"
+                  ]
+                },
+                {
+                  "html": "<div class=\"d6ZTiW_tableScroll\" role=\"region\" aria-label=\"Button props\" tabindex=\"0\">",
+                  "target": [
+                    ".d6ZTiW_tableScroll"
+                  ]
+                },
+                {
+                  "html": "<a href=\"#button-composition\">buttonVariants composition</a>",
+                  "target": [
+                    "p:nth-child(9) > a[href$=\"#button-composition\"]"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Focusable content should have tabindex=\"-1\", be removed from the DOM, or not be hidden with aria-hidden"
+            }
+          ],
+          "none": [],
+          "impact": "serious",
+          "html": "<div class=\"mx-auto flex min-h-[calc(100svh-4rem)] w-full max-w-7xl flex-1 flex-col md:flex-row\" data-aria-hidden=\"true\" aria-hidden=\"true\">",
+          "target": [
+            ".mx-auto"
+          ],
+          "failureSummary": "Fix all of the following:\n  Focusable content should be disabled, be removed from the DOM, or not be hidden with aria-hidden\n  Focusable content should have tabindex=\"-1\", be removed from the DOM, or not be hidden with aria-hidden"
+        }
+      ]
+    }
+  ],
+  "incomplete": [
+    {
+      "id": "aria-hidden-focus",
+      "impact": "serious",
+      "tags": [
+        "cat.name-role-value",
+        "wcag2a",
+        "wcag412",
+        "TTv5",
+        "TT6.a",
+        "EN-301-549",
+        "EN-9.4.1.2",
+        "RGAAv4",
+        "RGAA-10.8.1"
+      ],
+      "description": "Ensure aria-hidden elements are not focusable nor contain focusable elements",
+      "help": "ARIA hidden element must not be focusable or contain focusable elements",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-hidden-focus?application=axeAPI",
+      "nodes": [
+        {
+          "any": [],
+          "all": [
+            {
+              "id": "focusable-not-tabbable",
+              "data": null,
+              "relatedNodes": [
+                {
+                  "html": "<span data-radix-focus-guard=\"\" tabindex=\"0\" data-aria-hidden=\"true\" aria-hidden=\"true\" style=\"outline: none; opacity: 0; position: fixed; pointer-events: none;\"></span>",
+                  "target": [
+                    "span[data-radix-focus-guard=\"\"][data-aria-hidden=\"true\"][aria-hidden=\"true\"]:nth-child(1)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Check if the focusable elements immediately move the focus indicator"
+            }
+          ],
+          "none": [],
+          "impact": "serious",
+          "html": "<span data-radix-focus-guard=\"\" tabindex=\"0\" data-aria-hidden=\"true\" aria-hidden=\"true\" style=\"outline: none; opacity: 0; position: fixed; pointer-events: none;\"></span>",
+          "target": [
+            "span[data-radix-focus-guard=\"\"][data-aria-hidden=\"true\"][aria-hidden=\"true\"]:nth-child(1)"
+          ],
+          "failureSummary": "Fix all of the following:\n  Check if the focusable elements immediately move the focus indicator"
+        },
+        {
+          "any": [],
+          "all": [
+            {
+              "id": "focusable-not-tabbable",
+              "data": null,
+              "relatedNodes": [
+                {
+                  "html": "<span data-radix-focus-guard=\"\" tabindex=\"0\" data-aria-hidden=\"true\" aria-hidden=\"true\" style=\"outline: none; opacity: 0; position: fixed; pointer-events: none;\"></span>",
+                  "target": [
+                    "span[data-radix-focus-guard=\"\"][data-aria-hidden=\"true\"][aria-hidden=\"true\"]:nth-child(13)"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Check if the focusable elements immediately move the focus indicator"
+            }
+          ],
+          "none": [],
+          "impact": "serious",
+          "html": "<span data-radix-focus-guard=\"\" tabindex=\"0\" data-aria-hidden=\"true\" aria-hidden=\"true\" style=\"outline: none; opacity: 0; position: fixed; pointer-events: none;\"></span>",
+          "target": [
+            "span[data-radix-focus-guard=\"\"][data-aria-hidden=\"true\"][aria-hidden=\"true\"]:nth-child(13)"
+          ],
+          "failureSummary": "Fix all of the following:\n  Check if the focusable elements immediately move the focus indicator"
+        }
+      ]
+    },
+    {
+      "id": "color-contrast",
+      "impact": "serious",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "ACT",
+        "RGAAv4",
+        "RGAA-3.2.1"
+      ],
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+      "nodes": [
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "10.5pt (14px)",
+                "fontWeight": "normal",
+                "messageKey": "bgOverlap",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [],
+              "impact": "serious",
+              "message": "Element's background color could not be determined because it is overlapped by another element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<a href=\"https://github.com/biehlio/yet-another-design-system/blob/6d5573f3ab6ecace0f4b89abd899d677a8e9c72a/README.md#storybook-reference\">Storybook setup</a>",
+          "target": [
+            ".d6ZTiW_resources > a:nth-child(1)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "10.5pt (14px)",
+                "fontWeight": "normal",
+                "messageKey": "bgOverlap",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [],
+              "impact": "serious",
+              "message": "Element's background color could not be determined because it is overlapped by another element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<a href=\"https://github.com/biehlio/yet-another-design-system/blob/6d5573f3ab6ecace0f4b89abd899d677a8e9c72a/src/components/ui/yads-button-client.tsx\">Component source</a>",
+          "target": [
+            ".d6ZTiW_resources > a:nth-child(2)"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+        }
+      ]
+    }
+  ],
+  "outcomes": [
+    {
+      "rule": "aria-hidden-focus",
+      "outcome": "ACT focusable exception demonstrated in Chrome",
+      "source": "https://www.w3.org/WAI/standards-guidelines/act/rules/6cfa84/#focusable",
+      "evidence": "menu-focus.json",
+      "targets": [
+        ".z-50",
+        ".mx-auto",
+        "#radix-_R_cptb_",
+        ".h-11",
+        "#button-playground > .U60b7W_frame > .U60b7W_preview[aria-label=\"Live preview\"][role=\"region\"] > .HjQxJG_default.HjQxJG_regular.HjQxJG_button",
+        "#radix-_R_haqaav5utb_",
+        "#radix-_R_iaqaav5utb_",
+        "input",
+        "#radix-_R_kaqaav5utb_",
+        ".gap-x-6 > label:nth-child(1) > .qBMkKa_checkbox[role=\"checkbox\"][value=\"on\"]",
+        "label:nth-child(2) > .qBMkKa_checkbox[role=\"checkbox\"][value=\"on\"]",
+        "label:nth-child(3) > .qBMkKa_checkbox[role=\"checkbox\"][value=\"on\"]",
+        ".ml-auto",
+        "#button-playground > .U60b7W_frame > .U60b7W_toolbar > .HjQxJG_ghost[aria-label=\"Copy sample\"][title=\"Copy sample\"]",
+        "button[aria-controls=\"_R_aaav5utb_\"]",
+        ".space-y-2 > .HjQxJG_regular.HjQxJG_ghost[type=\"button\"]",
+        "#button-variants > .U60b7W_frame > .U60b7W_preview[aria-label=\"Live preview\"][role=\"region\"] > .flex-wrap.gap-4.w-full > .HjQxJG_default.HjQxJG_regular.HjQxJG_button",
+        "#button-variants > .U60b7W_frame > .U60b7W_preview[aria-label=\"Live preview\"][role=\"region\"] > .flex-wrap.gap-4.w-full > .HjQxJG_secondary.HjQxJG_regular.HjQxJG_button",
+        "#button-variants > .U60b7W_frame > .U60b7W_preview[aria-label=\"Live preview\"][role=\"region\"] > .flex-wrap.gap-4.w-full > .HjQxJG_outline.HjQxJG_regular.HjQxJG_button",
+        ".flex-wrap.gap-4.w-full > .HjQxJG_regular.HjQxJG_ghost.HjQxJG_button",
+        ".HjQxJG_link",
+        ".HjQxJG_destructive",
+        "#button-variants > .U60b7W_frame > .U60b7W_toolbar > .HjQxJG_ghost[aria-label=\"Copy sample\"][title=\"Copy sample\"]",
+        "button[aria-controls=\"_R_1iiav5utb_\"]",
+        ".HjQxJG_small",
+        "#button-sizes > .U60b7W_frame > .U60b7W_preview[aria-label=\"Live preview\"][role=\"region\"] > .flex-wrap.gap-4.w-full > .HjQxJG_default.HjQxJG_regular.HjQxJG_button",
+        ".HjQxJG_large.HjQxJG_default.HjQxJG_button",
+        ".HjQxJG_default.HjQxJG_icon[aria-label=\"Add item\"]",
+        "#button-sizes > .U60b7W_frame > .U60b7W_toolbar > .HjQxJG_ghost[aria-label=\"Copy sample\"][title=\"Copy sample\"]",
+        "button[aria-controls=\"_R_1kiav5utb_\"]",
+        "#button-icons > .U60b7W_frame > .U60b7W_preview[aria-label=\"Live preview\"][role=\"region\"] > .flex-wrap.gap-4.w-full > .HjQxJG_secondary.HjQxJG_regular.HjQxJG_button",
+        "#button-icons > .U60b7W_frame > .U60b7W_preview[aria-label=\"Live preview\"][role=\"region\"] > .flex-wrap.gap-4.w-full > .HjQxJG_outline.HjQxJG_regular.HjQxJG_button",
+        "#button-icons > .U60b7W_frame > .U60b7W_toolbar > .HjQxJG_ghost[aria-label=\"Copy sample\"][title=\"Copy sample\"]",
+        "button[aria-controls=\"_R_1miav5utb_\"]",
+        ".U60b7W_preview[aria-label=\"Live preview\"][role=\"region\"] > .HjQxJG_outline.HjQxJG_icon[aria-label=\"Add item\"]",
+        "#button-icon-only > .U60b7W_frame > .U60b7W_toolbar > .HjQxJG_ghost[aria-label=\"Copy sample\"][title=\"Copy sample\"]",
+        "button[aria-controls=\"_R_1oiav5utb_\"]",
+        ".HjQxJG_secondary.w-full.HjQxJG_regular",
+        "#button-full-width > .U60b7W_frame > .U60b7W_toolbar > .HjQxJG_ghost[aria-label=\"Copy sample\"][title=\"Copy sample\"]",
+        "button[aria-controls=\"_R_1qiav5utb_\"]",
+        "#button-disabled > .U60b7W_frame > .U60b7W_toolbar > .HjQxJG_ghost[aria-label=\"Copy sample\"][title=\"Copy sample\"]",
+        "button[aria-controls=\"_R_1siav5utb_\"]",
+        ".U60b7W_preview[aria-label=\"Live preview\"][role=\"region\"] > .HjQxJG_loading.HjQxJG_default.HjQxJG_regular",
+        "#loading > .U60b7W_frame > .U60b7W_toolbar > .HjQxJG_ghost[aria-label=\"Copy sample\"][title=\"Copy sample\"]",
+        ".HjQxJG_default.HjQxJG_regular[type=\"button\"]",
+        "#loading-action > .U60b7W_frame > .U60b7W_toolbar > .HjQxJG_ghost[aria-label=\"Copy sample\"][title=\"Copy sample\"]",
+        "button[aria-controls=\"_R_smav5utb_\"]",
+        "#button-links > .U60b7W_frame > .U60b7W_toolbar > .HjQxJG_ghost[aria-label=\"Copy sample\"][title=\"Copy sample\"]",
+        "button[aria-controls=\"_R_qqav5utb_\"]",
+        ".qBMkKa_checkbox[role=\"checkbox\"][data-state=\"checked\"]",
+        "#button-loading-links > .U60b7W_frame > .U60b7W_toolbar > .HjQxJG_ghost[aria-label=\"Copy sample\"][title=\"Copy sample\"]",
+        "button[aria-controls=\"_R_sqav5utb_\"]",
+        ".yads-custom-action",
+        "#button-customization > .U60b7W_frame > .U60b7W_toolbar > .HjQxJG_ghost[aria-label=\"Copy sample\"][title=\"Copy sample\"]",
+        "button[aria-controls=\"_R_quav5utb_\"]",
+        ".yads-composed-action",
+        "#button-composition > .U60b7W_frame > .U60b7W_toolbar > .HjQxJG_ghost[aria-label=\"Copy sample\"][title=\"Copy sample\"]",
+        "button[aria-controls=\"_R_suav5utb_\"]",
+        ".z-20 > .font-semibold.text-sm[href=\"/\"]",
+        "summary",
+        "#button-title > a[href$=\"#button-introduction\"]",
+        ".d6ZTiW_resources > a:nth-child(1)",
+        ".d6ZTiW_resources > a:nth-child(2)",
+        ".d6ZTiW_resources > a:nth-child(3)",
+        ".underline-offset-4.hover\\:underline[href$=\"#button-playground\"]",
+        "#_R_aaav5utb_",
+        ".underline-offset-4.hover\\:underline[href$=\"#button-installation\"]",
+        ".underline-offset-4.hover\\:underline[href$=\"#button-variants\"]",
+        "#_R_1iiav5utb_",
+        ".underline-offset-4.hover\\:underline[href$=\"#button-sizes\"]",
+        "#_R_1kiav5utb_",
+        ".underline-offset-4.hover\\:underline[href$=\"#button-icons\"]",
+        "#_R_1miav5utb_",
+        ".underline-offset-4.hover\\:underline[href$=\"#button-icon-only\"]",
+        "#_R_1oiav5utb_",
+        ".underline-offset-4.hover\\:underline[href$=\"#button-full-width\"]",
+        "#_R_1qiav5utb_",
+        ".underline-offset-4.hover\\:underline[href$=\"#button-disabled\"]",
+        "#_R_1siav5utb_",
+        ".underline-offset-4.hover\\:underline[href$=\"#loading\"]",
+        ".underline",
+        "#_R_12mav5utb_",
+        ".underline-offset-4.hover\\:underline[href$=\"#loading-action\"]",
+        "#_R_smav5utb_",
+        ".underline-offset-4.hover\\:underline[href$=\"#button-links\"]",
+        "a[href$=\"#button-link-destination\"]",
+        "#_R_qqav5utb_",
+        ".underline-offset-4.hover\\:underline[href$=\"#button-loading-links\"]",
+        ".HjQxJG_loading.HjQxJG_default[role=\"link\"]",
+        "#_R_sqav5utb_",
+        ".underline-offset-4.hover\\:underline[href$=\"#button-customization\"]",
+        "#_R_quav5utb_",
+        ".underline-offset-4.hover\\:underline[href$=\"#button-composition\"]",
+        "#_R_suav5utb_",
+        "#button-accessibility-title > a[href$=\"#button-accessibility\"]",
+        "p > a[href$=\"#loading-action\"]",
+        "#button-accessibility > p > a[href$=\"#button-loading-links\"]",
+        "#button-api-title > a[href$=\"#button-api\"]",
+        ".d6ZTiW_tableScroll",
+        "p:nth-child(9) > a[href$=\"#button-composition\"]",
+        "span[data-radix-focus-guard=\"\"][data-aria-hidden=\"true\"][aria-hidden=\"true\"]:nth-child(1)",
+        "span[data-radix-focus-guard=\"\"][data-aria-hidden=\"true\"][aria-hidden=\"true\"]:nth-child(13)"
+      ],
+      "probes": 172
+    },
+    {
+      "rule": "color-contrast",
+      "target": [
+        ".d6ZTiW_resources > a:nth-child(1)"
+      ],
+      "outcome": "pass",
+      "measurementContext": "Same background text exposed by real Escape dismissal of covering menu; no color/content changes",
+      "measurement": {
+        "text": "Storybook setup",
+        "foreground": [
+          18,
+          18,
+          18,
+          255
+        ],
+        "background": [
+          238,
+          238,
+          226,
+          255
+        ],
+        "outline": [
+          18,
+          18,
+          18,
+          255
+        ],
+        "border": [
+          167,
+          173,
+          153,
+          255
+        ],
+        "layers": [
+          {
+            "tag": "HTML",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "BODY",
+            "background": "rgb(238, 238, 226)"
+          },
+          {
+            "tag": "DIV",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "MAIN",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "SECTION",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "DIV",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "HEADER",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "NAV",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "A",
+            "background": "rgba(0, 0, 0, 0)"
+          }
+        ],
+        "outside": [
+          238,
+          238,
+          226,
+          255
+        ],
+        "fontSize": 14,
+        "fontWeight": 400,
+        "outlineWidth": "3px",
+        "outlineOffset": "0px",
+        "focusVisible": false,
+        "box": {
+          "x": 24,
+          "y": 199,
+          "width": 126,
+          "height": 21,
+          "top": 199,
+          "right": 150,
+          "bottom": 220,
+          "left": 24
+        },
+        "ratio": 16.024811982953157,
+        "required": 4.5,
+        "fragment": {
+          "box": {
+            "x": 24,
+            "y": 200,
+            "width": 50.40625,
+            "height": 18,
+            "top": 200,
+            "right": 74.40625,
+            "bottom": 218,
+            "left": 24
+          },
+          "visible": true,
+          "top": "<a href=\"https://github.com/biehlio/yet-another-design-system/blob/6d5573f3ab6ecace0f4b89abd899d677a8e9c72a/README.md#storybook-reference\">Storybook setup</a>",
+          "scrollY": 217
+        },
+        "screenshot": "contrast-0.png",
+        "raster": {
+          "scale": 1,
+          "fragment": {
+            "x": 24,
+            "y": 200,
+            "width": 50.40625,
+            "height": 18,
+            "top": 200,
+            "right": 74.40625,
+            "bottom": 218,
+            "left": 24
+          },
+          "foregroundDifference": 0,
+          "backgroundDifference": 0,
+          "foregroundPixel": {
+            "x": 51,
+            "y": 207,
+            "pixel": [
+              18,
+              18,
+              18,
+              255
+            ]
+          },
+          "backgroundPixel": {
+            "x": 24,
+            "y": 200,
+            "pixel": [
+              238,
+              238,
+              226,
+              255
+            ]
+          },
+          "outlineSamples": []
+        }
+      }
+    },
+    {
+      "rule": "color-contrast",
+      "target": [
+        ".d6ZTiW_resources > a:nth-child(2)"
+      ],
+      "outcome": "pass",
+      "measurementContext": "Same background text exposed by real Escape dismissal of covering menu; no color/content changes",
+      "measurement": {
+        "text": "Component source",
+        "foreground": [
+          18,
+          18,
+          18,
+          255
+        ],
+        "background": [
+          238,
+          238,
+          226,
+          255
+        ],
+        "outline": [
+          18,
+          18,
+          18,
+          255
+        ],
+        "border": [
+          167,
+          173,
+          153,
+          255
+        ],
+        "layers": [
+          {
+            "tag": "HTML",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "BODY",
+            "background": "rgb(238, 238, 226)"
+          },
+          {
+            "tag": "DIV",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "MAIN",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "SECTION",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "DIV",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "HEADER",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "NAV",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          {
+            "tag": "A",
+            "background": "rgba(0, 0, 0, 0)"
+          }
+        ],
+        "outside": [
+          238,
+          238,
+          226,
+          255
+        ],
+        "fontSize": 14,
+        "fontWeight": 400,
+        "outlineWidth": "3px",
+        "outlineOffset": "0px",
+        "focusVisible": false,
+        "box": {
+          "x": 174,
+          "y": 199,
+          "width": 134.40625,
+          "height": 21,
+          "top": 199,
+          "right": 308.40625,
+          "bottom": 220,
+          "left": 174
+        },
+        "ratio": 16.024811982953157,
+        "required": 4.5,
+        "fragment": {
+          "box": {
+            "x": 174,
+            "y": 200,
+            "width": 50.40625,
+            "height": 18,
+            "top": 200,
+            "right": 224.40625,
+            "bottom": 218,
+            "left": 174
+          },
+          "visible": true,
+          "top": "<a href=\"https://github.com/biehlio/yet-another-design-system/blob/6d5573f3ab6ecace0f4b89abd899d677a8e9c72a/src/components/ui/yads-button-client.tsx\">Component source</a>",
+          "scrollY": 217
+        },
+        "screenshot": "contrast-1.png",
+        "raster": {
+          "scale": 1,
+          "fragment": {
+            "x": 174,
+            "y": 200,
+            "width": 50.40625,
+            "height": 18,
+            "top": 200,
+            "right": 224.40625,
+            "bottom": 218,
+            "left": 174
+          },
+          "foregroundDifference": 0,
+          "backgroundDifference": 0,
+          "foregroundPixel": {
+            "x": 184,
+            "y": 208,
+            "pixel": [
+              18,
+              18,
+              18,
+              255
+            ]
+          },
+          "backgroundPixel": {
+            "x": 174,
+            "y": 200,
+            "pixel": [
+              238,
+              238,
+              226,
+              255
+            ]
+          },
+          "outlineSamples": []
+        }
+      }
+    }
+  ],
+  "unresolved": []
+}

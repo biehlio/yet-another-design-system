@@ -1,0 +1,10 @@
+{
+  "base": "3af9c00df1e9e8244614ea4b539bc41aebabbfd3",
+  "head": "3af9c00df1e9e8244614ea4b539bc41aebabbfd3",
+  "commits": [],
+  "changedFiles": 1139,
+  "diffBytes": 62183325,
+  "diffSha256": "7f14fc43869610addd479b6d12bf5f6edca62361228bfd32293b4f81b12287e4",
+  "noStagedFiles": true,
+  "readOnly": true
+}

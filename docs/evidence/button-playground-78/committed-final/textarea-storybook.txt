@@ -1,0 +1,8 @@
+revision: 8904f100d6ce226b9fd1883e6e89ef155d8c1cdb
+status-before: clean
+command: node tests/textarea-storybook.mjs
+started: 2026-12-09T00:24:06.299Z
+Passed: eleven Textarea stories, all play functions and isolated light/dark styles at desktop/mobile widths.
+
+exit-code: 0
+finished: 2026-12-09T00:24:13.301Z

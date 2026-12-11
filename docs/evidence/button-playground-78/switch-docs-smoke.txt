@@ -1,0 +1,2 @@
+> node tests/switch-docs-smoke.mjs http://127.0.0.1:63258
+Passed: controlled Switch playground, direct/checked controls, disabled label, configuration/source, escaping, fallback naming, keyboard expansion/copy failure and reset.

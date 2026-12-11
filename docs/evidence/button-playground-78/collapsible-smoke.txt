@@ -1,0 +1,3 @@
+> node tests/collapsible-smoke.mjs
+Collapsible built showcase: http://127.0.0.1:63653
+Passed Collapsible isolated registry/discovery, pinned command/resources/clipboard, controlled/uncontrolled/disabled/Enter/Space/associations/mounting/focus/reduced motion, customization, navigation/fragments/API and light/dark 1440/1024/768/390/320px layouts.

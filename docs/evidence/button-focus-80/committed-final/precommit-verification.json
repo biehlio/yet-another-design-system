@@ -1,0 +1,12 @@
+{
+  "implementation": "f37f469d5ca56b9e36f1d5d529f2908e045c7952",
+  "reviewedDiffSha256": "7f14fc43869610addd479b6d12bf5f6edca62361228bfd32293b4f81b12287e4",
+  "reviewedFileCount": 1139,
+  "allReviewedBlobsPathsModesPreserved": true,
+  "initialState": {
+    "head": "f37f469d5ca56b9e36f1d5d529f2908e045c7952",
+    "branch": "fix/button-accessibility-audit",
+    "status": "",
+    "staged": ""
+  }
+}

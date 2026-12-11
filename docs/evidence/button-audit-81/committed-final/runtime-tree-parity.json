@@ -1,0 +1,11 @@
+{
+  "testedImplementation": "be43731607b64a00aa7be02e699daeebe809e1d3",
+  "evidenceCommit": "The B commit containing this document; identify by git log subject docs(button): record clean committed audit validation (#81)",
+  "nonDocumentationObjectCount": 703,
+  "allNonDocumentationObjectsAndModesIdentical": true,
+  "noProductSourceChange": true,
+  "reviewedChangedPathCount": 4142,
+  "allReviewedAPathsBlobsModesPreserved": true,
+  "buildReleaseInstallAndBrowserPins": "A only, not a built B",
+  "note": "Verified against full staged evidence-only tree before B commit; final branch SHA and clean status recorded in #81 handoff/closure."
+}

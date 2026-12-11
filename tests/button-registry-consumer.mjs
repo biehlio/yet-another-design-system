@@ -1,4 +1,8 @@
 import { choosePlaygroundOption } from './helpers/playground-choice.mjs';
+import { verifyInstalledButtonLayouts } from './helpers/button-layout.mjs';
+import { verifyInstalledButtonFocus } from './helpers/button-focus.mjs';
+import { setChromeTextSettings } from './helpers/button-layout.mjs';
+import { auditButtonPage, auditButtonLighthouse } from './helpers/button-audit.mjs';
 import assert from 'node:assert/strict';
 import { execFile, spawn } from 'node:child_process';
 import { cp, mkdir, mkdtemp, readFile, rename, rm, writeFile } from 'node:fs/promises';
@@ -9,6 +13,10 @@ import { promisify } from 'node:util';
 import { chromium } from 'playwright-core';
 
 const demo = process.argv[2];
+// The ordinary-label layout mode is separate from the unchanged escaping probe.
+const layoutEvidence = process.env.YADS_BUTTON_LAYOUT_EVIDENCE;
+const focusEvidence = process.env.YADS_BUTTON_FOCUS_EVIDENCE;
+const auditEvidence = process.env.YADS_BUTTON_AUDIT_EVIDENCE;
 // An explicit revision exercises the published GitHub address, not local payloads.
 const publishedRevision = process.argv[3];
 if (publishedRevision) assert.match(publishedRevision, /^[a-f0-9]{40}$/);
@@ -48,11 +56,19 @@ try {
     join(consumer, 'src/main.tsx.template'),
     join(consumer, 'src/main.tsx'),
   );
-  browser = await chromium.launch({ channel: 'chrome' });
-  const context = await browser.newContext({
-    permissions: ['clipboard-read', 'clipboard-write'],
-    reducedMotion: 'reduce',
-  });
+  let context;
+  if (layoutEvidence || focusEvidence || auditEvidence) {
+    context = await chromium.launchPersistentContext(join(scratch, 'chrome-profile'), {
+      channel: 'chrome', viewport: null, args: ['--window-size=1280,1000'],
+      permissions: ['clipboard-read', 'clipboard-write'], reducedMotion: 'reduce',
+    });
+    browser = context;
+  } else {
+    browser = await chromium.launch({ channel: 'chrome' });
+    context = await browser.newContext({
+      permissions: ['clipboard-read', 'clipboard-write'], reducedMotion: 'reduce',
+    });
+  }
   const docs = await context.newPage();
   await docs.goto(new URL('/button/', demo).href);
   if (publishedRevision) {
@@ -60,7 +76,7 @@ try {
       `pnpm dlx shadcn@4.23.1 add biehlio/yet-another-design-system/button#${publishedRevision}`);
   }
   const playground = docs.getByRole('region', { name: 'Usage playground' });
-  const label = 'Ship "quoted" <tag> {value} & \\ path ` ${safe} \u2028';
+  const label = layoutEvidence || focusEvidence || auditEvidence ? 'Publish changes' : 'Ship "quoted" <tag> {value} & \\ path ` ${safe} \u2028';
   await playground.getByLabel('Label', { exact: true }).fill(label);
   await choosePlaygroundOption(playground, 'Variant', 'outline');
   await choosePlaygroundOption(playground, 'Size', 'lg');
@@ -178,7 +194,7 @@ export default function Page() {
       String(port),
       '--strictPort',
     ],
-    { cwd: consumer, stdio: 'pipe' },
+    { cwd: consumer, stdio: 'pipe', detached: true },
   );
   let serverOutput = '';
   vite.stdout.on('data', (chunk) => {
@@ -293,10 +309,8 @@ export default function Page() {
       theme,
     );
     await page.waitForFunction(
-      ({ color }) =>
-        getComputedStyle(document.querySelector('button')).backgroundColor ===
-        color,
-      { color: theme === 'dark' ? 'rgb(32, 34, 29)' : 'rgb(247, 247, 239)' },
+      ({ element, color }) => getComputedStyle(element).backgroundColor === color,
+      { element: await text.elementHandle(), color: theme === 'dark' ? 'rgb(32, 34, 29)' : 'rgb(247, 247, 239)' },
     );
     assert.match(
       await text.evaluate((el) => getComputedStyle(el).fontFamily),
@@ -307,14 +321,36 @@ export default function Page() {
       fullPage: true,
     });
   }
+  if (layoutEvidence) {
+    const settings = await context.newPage();
+    await settings.goto('chrome://settings/appearance');
+    await verifyInstalledButtonLayouts(page, settings, layoutEvidence);
+  }
+  if (focusEvidence) {
+    const settings = await context.newPage();
+    await settings.goto('chrome://settings/appearance');
+    await verifyInstalledButtonFocus(page, settings, focusEvidence);
+  }
+  if (auditEvidence) {
+    const settings = await context.newPage();
+    await settings.goto('chrome://settings/appearance');
+    await setChromeTextSettings(settings, { zoom: 1, font: 16 });
+    await auditButtonPage(page, url, join(auditEvidence, 'axe'));
+    await browser.close();
+    await auditButtonLighthouse(url, join(auditEvidence, 'lighthouse'));
+  }
   assert.deepEqual(errors, []);
   passed = true;
   console.log(
-    `Passed: ${publishedRevision ? `GitHub-pinned revision ${publishedRevision}` : 'LOCAL registry payload (not a published GitHub install)'} → real shadcn@4.23.1 add → fresh consumer dependencies, TypeScript, Vite + Next/RSC production builds (server-safe buttonVariants) and rendered copied text/icon/static-loading/interactive-loading examples, native loading/disabled/form behavior and enabled asChild in both themes (consumer Tailwind utilities; no site stylesheet).`,
+    `Passed: ${publishedRevision ? `GitHub-pinned revision ${publishedRevision}` : 'LOCAL registry payload (not a published GitHub install)'} → real shadcn@4.23.1 add → fresh consumer dependencies, TypeScript, Vite + Next/RSC production builds (server-safe buttonVariants) and rendered copied text/icon/static-loading/interactive-loading examples, native loading/disabled/form behavior and enabled asChild in both themes (no Tailwind or site stylesheet).`,
   );
 } finally {
-  vite?.kill('SIGTERM');
-  registry.close();
+  if (vite && vite.exitCode === null) {
+    const exited = new Promise(resolve => vite.once('exit', resolve));
+    process.kill(-vite.pid, 'SIGTERM');
+    await exited;
+  }
+  await new Promise(resolve => registry.close(resolve));
   await browser?.close();
   if (passed && !process.env.YADS_KEEP_CONSUMER)
     await rm(scratch, { recursive: true, force: true });

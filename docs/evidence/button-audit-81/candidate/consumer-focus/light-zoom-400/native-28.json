@@ -1,0 +1,153 @@
+{
+  "html": "<button class=\"_button_1ghph_1 _default_1ghph_21 _regular_1ghph_39\" type=\"submit\">Submit request</button>",
+  "section": "Native loading contract",
+  "box": {
+    "x": 32,
+    "y": 164.5,
+    "width": 151.6015625,
+    "height": 40,
+    "top": 164.5,
+    "right": 183.6015625,
+    "bottom": 204.5,
+    "left": 32
+  },
+  "scrollY": 1200.5,
+  "innerWidth": 320,
+  "innerHeight": 228,
+  "dpr": 4,
+  "focusVisible": true,
+  "outline": "rgb(10, 10, 10) solid 2px",
+  "outlineOffset": "2px",
+  "outlineStyle": "solid",
+  "outlineWidth": "2px",
+  "boxShadow": "none",
+  "points": [
+    {
+      "x": 47.16015625,
+      "y": 168.5,
+      "visible": true
+    },
+    {
+      "x": 47.16015625,
+      "y": 176.5,
+      "visible": true
+    },
+    {
+      "x": 47.16015625,
+      "y": 184.5,
+      "visible": true
+    },
+    {
+      "x": 47.16015625,
+      "y": 192.5,
+      "visible": true
+    },
+    {
+      "x": 47.16015625,
+      "y": 200.5,
+      "visible": true
+    },
+    {
+      "x": 77.48046875,
+      "y": 168.5,
+      "visible": true
+    },
+    {
+      "x": 77.48046875,
+      "y": 176.5,
+      "visible": true
+    },
+    {
+      "x": 77.48046875,
+      "y": 184.5,
+      "visible": true
+    },
+    {
+      "x": 77.48046875,
+      "y": 192.5,
+      "visible": true
+    },
+    {
+      "x": 77.48046875,
+      "y": 200.5,
+      "visible": true
+    },
+    {
+      "x": 107.80078125,
+      "y": 168.5,
+      "visible": true
+    },
+    {
+      "x": 107.80078125,
+      "y": 176.5,
+      "visible": true
+    },
+    {
+      "x": 107.80078125,
+      "y": 184.5,
+      "visible": true
+    },
+    {
+      "x": 107.80078125,
+      "y": 192.5,
+      "visible": true
+    },
+    {
+      "x": 107.80078125,
+      "y": 200.5,
+      "visible": true
+    },
+    {
+      "x": 138.12109375,
+      "y": 168.5,
+      "visible": true
+    },
+    {
+      "x": 138.12109375,
+      "y": 176.5,
+      "visible": true
+    },
+    {
+      "x": 138.12109375,
+      "y": 184.5,
+      "visible": true
+    },
+    {
+      "x": 138.12109375,
+      "y": 192.5,
+      "visible": true
+    },
+    {
+      "x": 138.12109375,
+      "y": 200.5,
+      "visible": true
+    },
+    {
+      "x": 168.44140625,
+      "y": 168.5,
+      "visible": true
+    },
+    {
+      "x": 168.44140625,
+      "y": 176.5,
+      "visible": true
+    },
+    {
+      "x": 168.44140625,
+      "y": 184.5,
+      "visible": true
+    },
+    {
+      "x": 168.44140625,
+      "y": 192.5,
+      "visible": true
+    },
+    {
+      "x": 168.44140625,
+      "y": 200.5,
+      "visible": true
+    }
+  ],
+  "visiblePoints": 25,
+  "tree": "- button \"Submit request\""
+}

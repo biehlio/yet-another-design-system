@@ -1,0 +1,176 @@
+{
+  "html": "<a href=\"#button-variants\">Variants</a>",
+  "section": "button",
+  "box": {
+    "x": 33,
+    "y": 260,
+    "width": 324,
+    "height": 34,
+    "top": 260,
+    "right": 357,
+    "bottom": 294,
+    "left": 33
+  },
+  "scrollY": 0,
+  "innerWidth": 390,
+  "innerHeight": 900,
+  "dpr": 1,
+  "focusVisible": true,
+  "outline": "rgb(18, 18, 18) solid 2px",
+  "outlineOffset": "3px",
+  "boxShadow": "none",
+  "points": [
+    {
+      "x": 65.4,
+      "y": 263.4,
+      "visible": true,
+      "top": "<a href=\"#button-variants\">Variants</a>"
+    },
+    {
+      "x": 65.4,
+      "y": 270.2,
+      "visible": true,
+      "top": "<a href=\"#button-variants\">Variants</a>"
+    },
+    {
+      "x": 65.4,
+      "y": 277,
+      "visible": true,
+      "top": "<a href=\"#button-variants\">Variants</a>"
+    },
+    {
+      "x": 65.4,
+      "y": 283.8,
+      "visible": true,
+      "top": "<a href=\"#button-variants\">Variants</a>"
+    },
+    {
+      "x": 65.4,
+      "y": 290.6,
+      "visible": true,
+      "top": "<a href=\"#button-variants\">Variants</a>"
+    },
+    {
+      "x": 130.2,
+      "y": 263.4,
+      "visible": true,
+      "top": "<a href=\"#button-variants\">Variants</a>"
+    },
+    {
+      "x": 130.2,
+      "y": 270.2,
+      "visible": true,
+      "top": "<a href=\"#button-variants\">Variants</a>"
+    },
+    {
+      "x": 130.2,
+      "y": 277,
+      "visible": true,
+      "top": "<a href=\"#button-variants\">Variants</a>"
+    },
+    {
+      "x": 130.2,
+      "y": 283.8,
+      "visible": true,
+      "top": "<a href=\"#button-variants\">Variants</a>"
+    },
+    {
+      "x": 130.2,
+      "y": 290.6,
+      "visible": true,
+      "top": "<a href=\"#button-variants\">Variants</a>"
+    },
+    {
+      "x": 195,
+      "y": 263.4,
+      "visible": true,
+      "top": "<a href=\"#button-variants\">Variants</a>"
+    },
+    {
+      "x": 195,
+      "y": 270.2,
+      "visible": true,
+      "top": "<a href=\"#button-variants\">Variants</a>"
+    },
+    {
+      "x": 195,
+      "y": 277,
+      "visible": true,
+      "top": "<a href=\"#button-variants\">Variants</a>"
+    },
+    {
+      "x": 195,
+      "y": 283.8,
+      "visible": true,
+      "top": "<a href=\"#button-variants\">Variants</a>"
+    },
+    {
+      "x": 195,
+      "y": 290.6,
+      "visible": true,
+      "top": "<a href=\"#button-variants\">Variants</a>"
+    },
+    {
+      "x": 259.79999999999995,
+      "y": 263.4,
+      "visible": true,
+      "top": "<a href=\"#button-variants\">Variants</a>"
+    },
+    {
+      "x": 259.79999999999995,
+      "y": 270.2,
+      "visible": true,
+      "top": "<a href=\"#button-variants\">Variants</a>"
+    },
+    {
+      "x": 259.79999999999995,
+      "y": 277,
+      "visible": true,
+      "top": "<a href=\"#button-variants\">Variants</a>"
+    },
+    {
+      "x": 259.79999999999995,
+      "y": 283.8,
+      "visible": true,
+      "top": "<a href=\"#button-variants\">Variants</a>"
+    },
+    {
+      "x": 259.79999999999995,
+      "y": 290.6,
+      "visible": true,
+      "top": "<a href=\"#button-variants\">Variants</a>"
+    },
+    {
+      "x": 324.6,
+      "y": 263.4,
+      "visible": true,
+      "top": "<a href=\"#button-variants\">Variants</a>"
+    },
+    {
+      "x": 324.6,
+      "y": 270.2,
+      "visible": true,
+      "top": "<a href=\"#button-variants\">Variants</a>"
+    },
+    {
+      "x": 324.6,
+      "y": 277,
+      "visible": true,
+      "top": "<a href=\"#button-variants\">Variants</a>"
+    },
+    {
+      "x": 324.6,
+      "y": 283.8,
+      "visible": true,
+      "top": "<a href=\"#button-variants\">Variants</a>"
+    },
+    {
+      "x": 324.6,
+      "y": 290.6,
+      "visible": true,
+      "top": "<a href=\"#button-variants\">Variants</a>"
+    }
+  ],
+  "visiblePoints": 25,
+  "tree": "- link \"Variants\":\n  - /url: \"#button-variants\""
+}

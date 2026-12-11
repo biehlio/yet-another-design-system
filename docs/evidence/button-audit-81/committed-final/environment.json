@@ -1,0 +1,13 @@
+{
+  "platform": "macOS-26.5.2-arm64-arm-64bit-Mach-O",
+  "node": "v24.10.0",
+  "pnpm": "10.30.3",
+  "chrome": "158.0.8127.108",
+  "playwright": "1.65.2",
+  "axe": "4.14.1",
+  "lighthouse": "13.7.0",
+  "shadcn": "4.23.1",
+  "next": "16.4.6",
+  "mode": "Installed headless Google Chrome; Settings preference zoom not page-scale/viewport substitution",
+  "time": "2026-12-09T04:08:26.420147+00:00"
+}

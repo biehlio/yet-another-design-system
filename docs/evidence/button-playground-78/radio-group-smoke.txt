@@ -1,0 +1,3 @@
+> node tests/radio-group-smoke.mjs
+Radio Group built docs: http://127.0.0.1:63429
+Passed Radio Group discovery, pinned installation/resources, controlled states, labels/help/errors, form/reset, complete samples, shared navigation and light/dark responsive docs.

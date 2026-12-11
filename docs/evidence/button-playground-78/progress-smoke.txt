@@ -1,0 +1,3 @@
+> node tests/progress-smoke.mjs
+Progress built showcase: http://127.0.0.1:63557
+Passed Progress isolated registry, discovery, pinned install/resources/clipboard modules, all playground states/maxima, value/ARIA/fill semantics, customization, navigation/fragments/API, motion and light/dark 1440/1024/768/390/320px layouts.

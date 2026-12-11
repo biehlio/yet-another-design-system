@@ -1,0 +1,20 @@
+{
+  "label": "focus",
+  "command": [
+    "node",
+    "tests/button-focus-smoke.mjs",
+    "/tmp/yads-a11y-ticket-81/committed-final/showcase-focus"
+  ],
+  "cwd": "/Users/mattbiehl/Documents/Mappings/yads-component-worktrees/button-accessibility-audit",
+  "base": "6d5573f3ab6ecace0f4b89abd899d677a8e9c72a",
+  "head": "be43731607b64a00aa7be02e699daeebe809e1d3",
+  "testIdentity": "822772e3f479926d3fb39eef0fa095cec9c39d03a1de2fc9bbeedef8ddefb6b7",
+  "start": "2026-12-09T03:57:53.365240+00:00",
+  "before": "",
+  "provenance": "Clean committed implementation A; local unpublished payload; no retry",
+  "exitCode": 0,
+  "stdout": "Sequential traversal: 148 focused controls; loading, menu selection/dismissal; returned to first control\nSequential traversal: 148 focused controls; loading, menu selection/dismissal; returned to first control\nSequential traversal: 99 focused controls; loading, menu selection/dismissal; returned to first control\nSequential traversal: 99 focused controls; loading, menu selection/dismissal; returned to first control\nSequential traversal: 99 focused controls; loading, menu selection/dismissal; returned to first control\nSequential traversal: 99 focused controls; loading, menu selection/dismissal; returned to first control\nSequential traversal: 99 focused controls; loading, menu selection/dismissal; returned to first control\nSequential traversal: 99 focused controls; loading, menu selection/dismissal; returned to first control\n",
+  "stderr": "",
+  "end": "2026-12-09T03:59:00.883830+00:00",
+  "after": ""
+}

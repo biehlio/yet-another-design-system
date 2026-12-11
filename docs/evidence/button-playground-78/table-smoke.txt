@@ -1,0 +1,3 @@
+> node tests/table-smoke.mjs
+Table built showcase: http://127.0.0.1:63574
+Passed Table registry isolation, discovery, pinned install/resources, four complete clipboard modules, all data/footer states, native headers/spans/caption/footer/refs/events/link focus/scrolling, customization/navigation/fragments/API and light/dark 1440/1024/768/390/320px layouts.

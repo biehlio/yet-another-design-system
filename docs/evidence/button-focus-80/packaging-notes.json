@@ -1,0 +1,8 @@
+{
+  "notes": [
+    "The first external environment collector tried require(\"shadcn/package.json\") and failed ERR_PACKAGE_PATH_NOT_EXPORTED before writing its output. Corrected it to read the physical installed package manifest. No product/test changes or behavioral rerun resulted.",
+    "Native per-step JSON copies are omitted only where native-transitions.json retains every field plus its initiating key; packaging asserts field equality before removing these duplicate copies.",
+    "Earlier final-* command names are historical earlier-candidate results, superseded by candidate-* and restored-candidate-*; their manifests identify their actual source.",
+    "The installed-source collector omitted vite.config.mjs from its explicit copy list before scratch cleanup. Its unchanged setup source is retained separately as installed/fixture-vite.config.mjs.txt (source handle: tests/fixtures/button-registry/vite.config.mjs); this is identified as fixture source, not a recovered installed-file snapshot. The test copies the fixture and does not rewrite this configuration. Actual compiled dist/out hashes remain retained."
+  ]
+}

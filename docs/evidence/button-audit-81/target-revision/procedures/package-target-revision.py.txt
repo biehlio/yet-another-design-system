@@ -1,0 +1,106 @@
+import pathlib,json,subprocess,hashlib,shutil,re,datetime,os
+root=pathlib.Path.cwd();tmp=pathlib.Path('/tmp/yads-a11y-ticket-81');dest=root/'docs/evidence/button-audit-81';rev=dest/'target-revision';base=(tmp/'base-sha.txt').read_text().strip()
+def git(*a):return subprocess.check_output(['git',*a],text=True)
+def dump(path,data):path.parent.mkdir(parents=True,exist_ok=True);path.write_text(json.dumps(data,indent=2)+'\n')
+def copy(src,path):
+ path.parent.mkdir(parents=True,exist_ok=True)
+ if src.is_dir():
+  for item in src.rglob('*'):
+   if item.is_file():copy(item,path/item.relative_to(src))
+ else:
+  if path.exists():assert path.read_bytes()==src.read_bytes(),path
+  else:shutil.copy2(src,path)
+def hashes(directory):return [{'path':str(p.relative_to(directory)),'sha256':hashlib.sha256(p.read_bytes()).hexdigest(),'bytes':p.stat().st_size} for p in sorted(directory.rglob('*')) if p.is_file()]
+assert git('rev-parse','HEAD').strip()==base and git('branch','--show-current').strip()=='fix/button-accessibility-audit'
+assert not git('diff','--cached','--name-only') and not git('diff',base,'--','src')
+# Resume the disclosed partial collector pass; existing copied bytes must match.
+copy(tmp/'target-revision',rev)
+labels=['target-revision-release-build','target-revision-showcase-audit','target-revision-consumer','target-revision-release-check']
+records=[json.loads((tmp/'logs'/f'{label}.json').read_text()) for label in labels]
+assert all(r['exitCode']==0 for r in records)
+identity=records[0]['workingTreeIdentity'];assert all(r['workingTreeIdentity']==identity for r in records)
+manifest=records[0]['manifest'];assert all(hashlib.sha256((root/f['path']).read_bytes()).hexdigest()==f['sha256'] for f in manifest)
+dump(rev/'tested-code-manifest.json',{'base':base,'head':base,'workingTreeIdentity':identity,'cleanCommitResult':False,'files':manifest})
+prior=json.loads((dest/'tested-code-manifest.json').read_text());old={x['path']:x['sha256'] for x in prior['files']};new={x['path']:x['sha256'] for x in manifest}
+changed=[p for p in sorted(set(old)|set(new)) if old.get(p)!=new.get(p)];assert changed==['tests/helpers/button-audit.mjs','tests/helpers/button-target-audit.mjs']
+# Include every tracked/untracked non-doc source change, not a HEAD-only diff.
+paths=[p for p in git('diff','--name-only',base).splitlines() if not p.startswith('docs/')]
+newpaths=[p for p in git('ls-files','--others','--exclude-standard').splitlines() if not p.startswith('docs/')]
+diff=git('diff','--binary',base,'--',*paths)
+for p in newpaths:
+ r=subprocess.run(['git','diff','--no-index','--binary','--','/dev/null',p],capture_output=True,text=True);assert r.returncode==1;diff+=r.stdout
+ dump(rev/'source'/f'{p}.json',{'path':p,'content':(root/p).read_text(),'sha256':new[p]})
+dump(rev/'tested-code.diff.json',{'base':base,'sha256':hashlib.sha256(diff.encode()).hexdigest(),'diff':diff})
+for p in changed:copy(root/p,rev/'source'/(p+'.txt'))
+copy(tmp/'commands.jsonl',dest/'commands.jsonl')
+for log in (tmp/'logs').glob('target-*.json'):copy(log,dest/'logs'/log.name)
+for name in ['issue-revision.json','parent-revision.json','blocker-78-revision.json','blocker-79-revision.json','blocker-80-revision.json']:copy(tmp/name,rev/'issues'/name)
+# Retain the relevant full red/probe outputs; other scan states are already in
+# the complete prior/current audit archives and every run's full log.
+copy(tmp/'target-synchronized-probe/scan-14.json',rev/'investigation/synchronized-probe/scan-14.json')
+copy(tmp/'target-synchronized-probe/scan-14.png',rev/'investigation/synchronized-probe/scan-14.png')
+for name in ['target-evidence-red','target-evidence-green','target-evidence-corrected-green']:
+ source=tmp/name/('light-390-completed' if name=='target-evidence-red' else 'axe/light-390-completed')
+ copy(source,rev/'investigation'/name/'light-390-completed')
+copy(tmp/'target-evidence-corrected-green/axe/dark-390-completed',rev/'investigation/target-evidence-corrected-green/dark-390-completed')
+# Reconstruct and hash-verify the exact two intermediate helper sources.
+original=(tmp/'review/source/tests/helpers/button-target-audit.mjs').read_text()
+red=original.replace('  assert.ok(result.before.box.width >= 24 && result.before.box.height >= 24);',"  assert.ok(result.before.exposedWidth >= 24 && result.before.exposedHeight >= 24,\n    'Required original-state target evidence is not established by later keyboard/scroll recovery');\n  assert.ok(result.before.box.width >= 24 && result.before.box.height >= 24);")
+current=(root/'tests/helpers/button-target-audit.mjs').read_text()
+failed=current.replace("  assert.ok(result.keyboardFocus.focusVisible && result.keyboardFocus.visiblePoints > 0 &&\n    ((result.keyboardFocus.outlineStyle !== 'none' && parseFloat(result.keyboardFocus.outlineWidth) > 0) || result.keyboardFocus.boxShadow !== 'none'),", "  assert.ok(result.keyboardFocus.focusVisible && result.keyboardFocus.visiblePoints > 0 && result.keyboardFocus.boxShadow !== 'none',")
+for label,content in [('target-evidence-red',red),('target-evidence-green',failed)]:
+ log=json.loads((tmp/'logs'/f'{label}.json').read_text());expected=next(x['sha256'] for x in log['manifest'] if x['path']=='tests/helpers/button-target-audit.mjs');assert hashlib.sha256(content.encode()).hexdigest()==expected
+ (rev/'investigation'/label/'button-target-audit.mjs.txt').write_text(content)
+for name in ['target-probe.mjs','run-target-red.mjs','run.py','run-owned.mjs','package-target-revision.py']:copy(tmp/name,rev/'procedures'/(name+'.txt'))
+for path,url in [('target-guidance.html','https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html'),('wcag22-revision.html','https://www.w3.org/TR/WCAG22/')]:
+ text=(tmp/path).read_text();assert 'dfn-target' in text
+ dump(rev/'standards'/(path+'.json'),{'url':url,'fetched':datetime.datetime.now(datetime.timezone.utc).isoformat(),'sha256':hashlib.sha256(text.encode()).hexdigest(),'content':text})
+axe=root/'node_modules/axe-core/axe.js';lines=axe.read_text().splitlines();dump(rev/'standards/axe-target-size-source.json',{'path':str(axe),'version':'4.14.1','sha256':hashlib.sha256(axe.read_bytes()).hexdigest(),'startLine':30052,'endLine':30257,'content':'\n'.join(lines[30051:30257]),'interpretation':'The helper subtracts obscuring rectangles from the complete DOM rectangle without clipping the resulting top strip to the viewport. Compare raw15.8 with summary.top minus Copy.top. This is diagnostic corroboration, not a product-internal test API.'})
+log=records[2]['stdout'];consumer=pathlib.Path(re.search(r'Consumer evidence retained: (.+)',log).group(1))
+# Retain source/config/payload and build manifests under both requested /tmp root
+# and durable repo, without archiving node_modules or changing the consumer.
+copy(consumer/'registry/button.json',rev/'installed/button.json')
+for name in ['src','app','package.json','pnpm-lock.yaml','components.json','tsconfig.json','vite.config.mjs','index.html','next.config.mjs']:
+ if (consumer/'consumer'/name).exists():copy(consumer/'consumer'/name,rev/'installed/consumer'/name)
+for p in (rev/'installed/consumer').rglob('*'):
+ if p.is_file():p.rename(p.with_name(p.name+'.txt'))
+dump(rev/'installed/build-artifacts.json',{'originalTemporaryConsumer':str(consumer),'dist':hashes(consumer/'consumer/dist'),'out':hashes(consumer/'consumer/out')})
+dump(rev/'build-artifacts.json',{'base':base,'workingTreeIdentity':identity,'release':json.loads((root/'out/release.json').read_text()),'out':hashes(root/'out'),'note':'HEAD-pinned product source unchanged; uncommitted tests attributed only to exact manifest, no published install or deployment.'})
+scans={};lighthouse={}
+for seam in ['showcase-audit','consumer-audit']:
+ scans[seam]=[]
+ for p in sorted((rev/seam/'axe').glob('*/outcomes.json')):
+  r=json.loads(p.read_text());assert not r['unresolved'];scans[seam].append({'case':p.parent.name,'rawViolations':[{'rule':x['id'],'nodes':len(x['nodes'])} for x in r['violations']],'rawIncomplete':[{'rule':x['id'],'nodes':len(x['nodes'])} for x in r['incomplete']],'contrastMeasurements':sum('measurement' in x for x in r['outcomes']),'dispositions':[x for x in r['outcomes'] if 'measurement' not in x],'unresolved':r['unresolved']})
+ lighthouse[seam]=[]
+ for p in sorted((rev/seam/'lighthouse').glob('*/summary.json')):
+  r=json.loads(p.read_text());assert not r['failures'];lighthouse[seam].append({'case':p.parent.name,'score':r['score'],'failures':r['failures'],'manual':[x['id'] for x in r['manual']]})
+assert len(scans['showcase-audit'])==28 and len(scans['consumer-audit'])==20
+nodes={}
+for theme in ['light','dark']:
+ r=json.loads((rev/f'showcase-audit/axe/{theme}-390-completed/target-investigation.json').read_text());g=r['scanGeometry']['before'];assert g==r['scanGeometry']['after']==r['replay']['before']==r['replay']['after']==r['pointerStart'];assert g['scrollY']==7227 and g['exposedSamples']==0 and g['sampleCount']==1040
+ nodes[theme]={'scrollY':g['scrollY'],'box':g['box'],'summary':g['summary'],'navigation':g['navigation'],'viewport':g['viewport'],'sampleCount':g['sampleCount'],'exposedSamples':g['exposedSamples'],'duringScrollSamples':r['replay']['scrollPositions'],'keyboard':{'scrollY':r['keyboardArrival']['scrollY'],'sampledWidth':r['keyboardArrival']['exposedWidth'],'sampledHeight':r['keyboardArrival']['exposedHeight'],'visibleFocusPoints':r['keyboardFocus']['visiblePoints'],'outline':r['keyboardFocus']['outline']},'pointer':{'scrollY':r['revealed']['scrollY'],'sampledWidth':r['revealed']['exposedWidth'],'sampledHeight':r['revealed']['exposedHeight']},'stateBefore':r['stateBefore'],'stateAfter':r['stateAfter']}
+processes=[];parents={}
+for line in subprocess.check_output(['ps','-axo','pid=,ppid=,command='],text=True).splitlines():
+ p=line.strip().split(None,2)
+ if len(p)==3:processes.append((int(p[0]),int(p[1]),p[2]));parents[int(p[0])]=int(p[1])
+ancestors=set();pid=os.getpid()
+while pid and pid not in ancestors:ancestors.add(pid);pid=parents.get(pid,0)
+matched=[{'pid':pid,'ppid':ppid,'command':args} for pid,ppid,args in processes if pid not in ancestors and (re.search(r'--user-data-dir=\S*yads-button-(focus|layout|consumer|capture)-',args) or re.search(r'yads-button-consumer-[^/]+/consumer/.+vite',args) or re.search(r'node (tests/button-audit-smoke.mjs|/tmp/yads-a11y-ticket-81/(run-owned|target-probe|run-target-red).mjs)',args))]
+dump(rev/'cleanup.json',{'time':datetime.datetime.now(datetime.timezone.utc).isoformat(),'matchingOwnedProcesses':matched,'noMatchingOwnedProcesses':not matched,'processesStopped':[],'note':'Serial owned Chrome/static-server flows use finally cleanup; consumer preview process group awaited. No unrelated process stopped. Ancestors excluded.'});assert not matched
+summary={'base':base,'head':base,'branch':git('branch','--show-current').strip(),'status':'Correction ready for independent Spec review; bounded audit incomplete pending node-specific applicability acceptance and parent decision','workingTreeIdentity':identity,'previousWorkingTreeIdentity':prior['workingTreeIdentity'],'changedNonDocumentationFilesSincePrior':changed,'noProductSourceDiff':not git('diff',base,'--','src'),'manifest':'tested-code-manifest.json','diff':'tested-code.diff.json','commands':[{k:r[k] for k in ['label','command','exitCode','start','end','workingTreeIdentity']} for r in records],'axe':scans,'lighthouse':lighthouse,'targetNodes':nodes,'targetDisposition':'No exposed pointer region in the exact reproduced flagged state; raw mathematical strip is offscreen/covered, not a size pass; no sticky-overlay exception invoked','reviewGate':'Independent Spec reviewer must explicitly accept this node-specific applicability resolution, otherwise obtain qualified assistance or correct a verified defect. No acceptance from command success.','priorEvidence':'../candidate/ retains original23-command identity and unaffected product checks. Original recoverability-only target disposition superseded.'}
+dump(rev/'summary.json',summary)
+# Add newest pointers without silently replacing historical source identities.
+s=json.loads((dest/'summary.json').read_text());s['reviewCorrection']={'latest':'target-revision/summary.json','note':'This root summary retains prior23-command identity. Target classification superseded; latest scans/fresh-consumer/release checks have their own exact manifest.'};dump(dest/'summary.json',s)
+c=json.loads((dest/'coverage.json').read_text())
+for check in c['checks']:
+ if check['id']=='sticky-target-classification':
+  check['proceduresAndEvidence']=['target-revision/summary.json','target-revision/showcase-audit/axe/light-390-completed/target-investigation.json','target-revision/showcase-audit/axe/dark-390-completed/target-investigation.json','target-revision/standards/']
+  check['outcome']='Synchronized original-state replay matches raw40x15.8/16.8 at7227; 1040viewport-clipped samples hit summary, zeroCopy. Offscreen strip not pointer target; no size pass/overlay waiver. Real sequential arrival/painted focus and independent restored-state wheel/coordinateCopy preserve status/loading/fragment. Definite node-specific disposition pending explicit Spec acceptance.'
+ if check['id'] in ['whole-page-axe','lighthouse','fresh-install-and-build','regressions-release']:
+  check['proceduresAndEvidence'].append('target-revision/summary.json');check['outcome']+=' Review correction reruns affected checks at separately pinned current test identity; earlier identity retained, product unchanged.'
+dump(dest/'coverage.json',c)
+p=json.loads((dest/'packaging-notes.json').read_text());p['history'] += ['First Spec review found target evidence partial; no verified WCAG failure asserted. Required-state evidence correction is isolated to two test helpers.','Synchronized probe disproves scroll-drift hypothesis: raw40x15.8/16.8 and zero viewport target hits coexist at7227. Full original target/summary/nav rectangles and targeted exact replay retained.','Live original-state evidence red fails despite later recovery; not a new product defect. First corrected attempt wrongly required box-shadow instead of existing painted outline; failure retained, corrected to existing outline-or-shadow contract.','After corrected green, rebuilt and reran four affected final commands serially at manifest822772e3f479926d3fb39eef0fa095cec9c39d03a1de2fc9bbeedef8ddefb6b7. Prior23 commands remain attributed to b6b020..., not relabeled current tests. No same-label reruns.'];p['history'].append('Review-correction collector first expected an axe/ prefix in the custom red runner output; that runner writes directly at its output root. Corrected only the archive source path and resumed with byte-equality checks for already-copied files. No product test rerun or result change.');dump(dest/'packaging-notes.json',p)
+scope=json.loads((dest/'scope-decisions.json').read_text());scope['decisions'].append({'topic':'Required target evidence correction','direction':'Supervisor approved developing zero-exposed-pointer-region classification for independent Spec review, not final acceptance. Preserve original raw data and synchronized7227 before/during/after state, full rectangles/viewport bounds, complete in-viewport cell hit-tests and exact targeted40x15.8/16.8 replay. Not a blanket sticky-overlay exception or size pass for zero-hit state. Separately prove keyboard focus/activation and ordinary pointer reveal with preserved loading/status/fragment. Qualified assistance if review cannot resolve. No product changes absent verified defect.'});dump(dest/'scope-decisions.json',scope)
+# Copy durable review correction back under the requested ticket root too.
+copy(rev,tmp/'target-revision-durable')
+print(json.dumps({'identity':identity,'changedNonDocSincePrior':changed,'axeScans':{k:len(v) for k,v in scans.items()},'lighthouseSnapshots':sum(map(len,lighthouse.values())),'noMatchingOwnedProcesses':not matched,'durableFiles':len(hashes(rev))},indent=2))

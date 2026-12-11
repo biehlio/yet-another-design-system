@@ -1,0 +1,5 @@
+{
+  "path": "tests/button-audit-smoke.mjs",
+  "content": "import assert from 'node:assert/strict';\nimport { join } from 'node:path';\nimport { chromium } from 'playwright-core';\nimport { serveInputArtifact } from './helpers/input-static-server.mjs';\nimport { auditButtonPage, auditButtonLighthouse } from './helpers/button-audit.mjs';\n\nconst output = process.argv[2];\nassert.ok(output, 'Pass an evidence output directory');\nconst site = await serveInputArtifact('out');\nlet browser;\ntry {\n  browser = await chromium.launch({ channel: 'chrome' });\n  const page = await browser.newPage({ reducedMotion: 'reduce', permissions: ['clipboard-read', 'clipboard-write'] });\n  await auditButtonPage(page, `${site.url}/button/`, join(output, 'axe'), { showcase: true });\n  await browser.close();\n  await auditButtonLighthouse(`${site.url}/button/`, join(output, 'lighthouse'), { showcase: true });\n} finally { await browser?.close(); await site.close(); }\n",
+  "sha256": "a9101a25c7fec4a72300f926fd8e2647d99d694bdd83a532336f8c074fb1a013"
+}

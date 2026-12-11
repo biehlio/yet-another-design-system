@@ -1,0 +1,8 @@
+{
+  "package.json": "4410a824c9eb5c377246e2dcb74f3fe6f7e502c5faa85334d82c39116d5c49ee",
+  "src/components/ui/sidebar.tsx": "8d7475a9d7d8dcc29bcde5e194fa93fca8910595b92d7fc6c6eeb040a3541b80",
+  "tests/button-layout-smoke.mjs": "e0a3015fd79fafebc177ee394e21316d42ebc89baaad2cd608ba1f98e006bbf3",
+  "tests/button-registry-consumer.mjs": "c92e82534d7a0a8410b171a26998b95a8538298c3df6a61b9b6c2eb04c394c1e",
+  "tests/fixtures/button-registry/src/main.tsx.template": "308adf6cb33be865839e3b5dc6d05997ea8db73da4b46c9d64a12d077327723d",
+  "tests/helpers/button-layout.mjs": "2667236476179a2eb59e5157fb736cab842ed79e53ac5783ea36513cba528a07"
+}

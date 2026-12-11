@@ -1,0 +1,82 @@
+START storybook-build: pnpm build-storybook
+END storybook-build: 0
+START playground-choice-smoke: node tests/playground-choice-smoke.mjs
+END playground-choice-smoke: 0
+START button-docs-smoke: node tests/button-docs-smoke.mjs http://127.0.0.1:64270
+END button-docs-smoke: 0
+START button-page-smoke: node tests/button-page-smoke.mjs http://127.0.0.1:64290
+END button-page-smoke: 0
+START button-gallery-smoke: node tests/button-gallery-smoke.mjs http://127.0.0.1:64313
+END button-gallery-smoke: 0
+START button-links-smoke: node tests/button-links-smoke.mjs http://127.0.0.1:64320
+END button-links-smoke: 0
+START button-registry-consumer: node tests/button-registry-consumer.mjs http://127.0.0.1:64327
+END button-registry-consumer: 0
+START button-gallery-registry-consumer: node tests/button-gallery-registry-consumer.mjs http://127.0.0.1:64366
+END button-gallery-registry-consumer: 0
+START button-links-registry-consumer: node tests/button-links-registry-consumer.mjs http://127.0.0.1:64423
+END button-links-registry-consumer: 0
+START switch-docs-smoke: node tests/switch-docs-smoke.mjs http://127.0.0.1:64497
+END switch-docs-smoke: 0
+START switch-page-smoke: node tests/switch-page-smoke.mjs http://127.0.0.1:64504
+END switch-page-smoke: 0
+START switch-smoke: node tests/switch-smoke.mjs http://127.0.0.1:64644
+END switch-smoke: 0
+START checkbox-smoke: node tests/checkbox-smoke.mjs http://127.0.0.1:64653
+END checkbox-smoke: 0
+START input-smoke: node tests/input-smoke.mjs
+END input-smoke: 0
+START textarea-docs-smoke: node tests/textarea-docs-smoke.mjs
+END textarea-docs-smoke: 0
+START native-select-smoke: node tests/native-select-smoke.mjs
+END native-select-smoke: 0
+START input-group-smoke: node tests/input-group-smoke.mjs
+END input-group-smoke: 0
+START field-smoke: node tests/field-smoke.mjs
+END field-smoke: 0
+START radio-group-smoke: node tests/radio-group-smoke.mjs
+END radio-group-smoke: 0
+START select-smoke: node tests/select-smoke.mjs
+END select-smoke: 0
+START slider-smoke: node tests/slider-smoke.mjs
+END slider-smoke: 0
+START accordion-smoke: node tests/accordion-smoke.mjs
+END accordion-smoke: 0
+START tabs-smoke: node tests/tabs-smoke.mjs
+END tabs-smoke: 0
+START popover-smoke: node tests/popover-smoke.mjs
+END popover-smoke: 0
+START tooltip-smoke: node tests/tooltip-smoke.mjs
+END tooltip-smoke: 0
+START badge-smoke: node tests/badge-smoke.mjs
+END badge-smoke: 0
+START alert-smoke: node tests/alert-smoke.mjs
+END alert-smoke: 0
+START progress-smoke: node tests/progress-smoke.mjs
+END progress-smoke: 0
+START table-smoke: node tests/table-smoke.mjs
+END table-smoke: 0
+START avatar-smoke: node tests/avatar-smoke.mjs
+END avatar-smoke: 0
+START skeleton-smoke: node tests/skeleton-smoke.mjs
+END skeleton-smoke: 0
+START separator-smoke: node tests/separator-smoke.mjs
+END separator-smoke: 0
+START breadcrumb-smoke: node tests/breadcrumb-smoke.mjs
+END breadcrumb-smoke: 0
+START collapsible-smoke: node tests/collapsible-smoke.mjs
+END collapsible-smoke: 0
+START toggle-smoke: node tests/toggle-smoke.mjs
+END toggle-smoke: 0
+START toggle-group-smoke: node tests/toggle-group-smoke.mjs
+END toggle-group-smoke: 0
+START aspect-ratio-smoke: node tests/aspect-ratio-smoke.mjs
+END aspect-ratio-smoke: 0
+START storybook-smoke: node tests/storybook-smoke.mjs http://127.0.0.1:65086
+END storybook-smoke: 0
+START textarea-storybook: node tests/textarea-storybook.mjs
+END textarea-storybook: 0
+START playground-choice-a11y: node tests/playground-choice-a11y.mjs /tmp/yads-a11y-ticket-78/committed-final/axe
+END playground-choice-a11y: 0
+START lighthouse: node /tmp/yads-a11y-ticket-78/committed-final/lighthouse.mjs
+END lighthouse: 0

@@ -1,0 +1,140 @@
+{
+  "text": "Component source",
+  "foreground": [
+    18,
+    18,
+    18,
+    255
+  ],
+  "background": [
+    238,
+    238,
+    226,
+    255
+  ],
+  "outline": [
+    18,
+    18,
+    18,
+    255
+  ],
+  "border": [
+    167,
+    173,
+    153,
+    255
+  ],
+  "layers": [
+    {
+      "tag": "HTML",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "BODY",
+      "background": "rgb(238, 238, 226)"
+    },
+    {
+      "tag": "DIV",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "MAIN",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "SECTION",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "DIV",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "HEADER",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "NAV",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "A",
+      "background": "rgba(0, 0, 0, 0)"
+    }
+  ],
+  "outside": [
+    238,
+    238,
+    226,
+    255
+  ],
+  "fontSize": 14,
+  "fontWeight": 400,
+  "outlineWidth": "3px",
+  "outlineOffset": "0px",
+  "focusVisible": false,
+  "box": {
+    "x": 174,
+    "y": 199,
+    "width": 134.40625,
+    "height": 21,
+    "top": 199,
+    "right": 308.40625,
+    "bottom": 220,
+    "left": 174
+  },
+  "ratio": 16.024811982953157,
+  "required": 4.5,
+  "fragment": {
+    "box": {
+      "x": 174,
+      "y": 200,
+      "width": 50.40625,
+      "height": 18,
+      "top": 200,
+      "right": 224.40625,
+      "bottom": 218,
+      "left": 174
+    },
+    "visible": true,
+    "top": "<a href=\"https://github.com/biehlio/yet-another-design-system/blob/6d5573f3ab6ecace0f4b89abd899d677a8e9c72a/src/components/ui/yads-button-client.tsx\">Component source</a>",
+    "scrollY": 217
+  },
+  "screenshot": "contrast-1.png",
+  "raster": {
+    "scale": 1,
+    "fragment": {
+      "x": 174,
+      "y": 200,
+      "width": 50.40625,
+      "height": 18,
+      "top": 200,
+      "right": 224.40625,
+      "bottom": 218,
+      "left": 174
+    },
+    "foregroundDifference": 0,
+    "backgroundDifference": 0,
+    "foregroundPixel": {
+      "x": 184,
+      "y": 208,
+      "pixel": [
+        18,
+        18,
+        18,
+        255
+      ]
+    },
+    "backgroundPixel": {
+      "x": 174,
+      "y": 200,
+      "pixel": [
+        238,
+        238,
+        226,
+        255
+      ]
+    },
+    "outlineSamples": []
+  }
+}

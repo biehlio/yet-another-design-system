@@ -1,0 +1,54 @@
+import subprocess, pathlib, json, datetime, hashlib, os, sys
+root=pathlib.Path('/Users/mattbiehl/Documents/Mappings/yads-component-worktrees/button-accessibility-audit')
+out=pathlib.Path('/tmp/yads-a11y-ticket-80/committed-validation')
+A='f37f469d5ca56b9e36f1d5d529f2908e045c7952'
+def git(*args): return subprocess.check_output(['git',*args],cwd=root,text=True)
+def state():
+ s={'head':git('rev-parse','HEAD').strip(),'branch':git('branch','--show-current').strip(),'status':git('status','--porcelain'),'staged':git('diff','--cached','--name-only')}
+ assert s=={'head':A,'branch':'fix/button-accessibility-audit','status':'','staged':''}, s
+ return s
+review=json.loads((out/'reviewed-files.json').read_text())
+for f in review['files']:
+ assert git('rev-parse',f"{A}:{f['path']}").strip()==f['gitBlob']
+ assert git('ls-tree',A,'--',f['path']).split()[0]==f['mode']
+(out/'precommit-verification.json').write_text(json.dumps({'implementation':A,'reviewedDiffSha256':review['diffSha256'],'reviewedFileCount':len(review['files']),'allReviewedBlobsPathsModesPreserved':True,'initialState':state()},indent=2)+'\n')
+(out/'logs').mkdir(exist_ok=True)
+owned=['node','/tmp/yads-a11y-ticket-80/run-owned.mjs']
+checks=[
+ ('release-build',['pnpm','release:build']),
+ ('focus',['node','tests/button-focus-smoke.mjs',str(out/'showcase')]),
+ ('contrast',['node','tests/button-contrast-smoke.mjs',str(out/'contrast')]),
+ ('layout',['node','tests/button-layout-smoke.mjs',str(out/'layout')]),
+ ('consumer',['env',f'YADS_BUTTON_FOCUS_EVIDENCE={out}/consumer-focus',f'YADS_BUTTON_LAYOUT_EVIDENCE={out}/consumer-layout','YADS_KEEP_CONSUMER=1',*owned,'tests/button-registry-consumer.mjs']),
+ ('escaping-consumer',[*owned,'tests/button-registry-consumer.mjs']),
+ ('shared-choices',['node','tests/playground-choice-smoke.mjs']),
+ ('naming-axe',['node','tests/playground-choice-a11y.mjs',str(out/'naming-axe')]),
+ ('button-docs',[*owned,'tests/button-docs-smoke.mjs']),
+ ('button-page',[*owned,'tests/button-page-smoke.mjs']),
+ ('button-gallery',[*owned,'tests/button-gallery-smoke.mjs']),
+ ('button-links',[*owned,'tests/button-links-smoke.mjs']),
+ ('switch-page',[*owned,'tests/switch-page-smoke.mjs']),
+ ('gallery-consumer',[*owned,'tests/button-gallery-registry-consumer.mjs']),
+ ('links-consumer',[*owned,'tests/button-links-registry-consumer.mjs']),
+ ('landing',['pnpm','test:landing']),
+ ('release-check',['pnpm','release:check']),
+]
+for label,cmd in checks:
+ path=out/'logs'/f'{label}.json'
+ assert not path.exists(),f'Refusing hidden retry/overwrite: {path}'
+ record={'label':label,'command':cmd,'cwd':str(root),'implementation':A,'start':datetime.datetime.now(datetime.timezone.utc).isoformat(),'before':state()}
+ print(f'START {label}',flush=True)
+ try:
+  p=subprocess.run(cmd,cwd=root,capture_output=True,text=True,timeout=1200)
+  record.update(exitCode=p.returncode,stdout=p.stdout,stderr=p.stderr)
+ except Exception as e:
+  record.update(exitCode=None,error=repr(e))
+ record['end']=datetime.datetime.now(datetime.timezone.utc).isoformat()
+ record['after']={'head':git('rev-parse','HEAD').strip(),'branch':git('branch','--show-current').strip(),'status':git('status','--porcelain'),'staged':git('diff','--cached','--name-only')}
+ path.write_text(json.dumps(record,indent=2)+'\n')
+ with (out/'commands.jsonl').open('a') as f: f.write(json.dumps({k:v for k,v in record.items() if k not in ['stdout','stderr']})+'\n')
+ if record['exitCode']!=0:
+  print(json.dumps(record,indent=2),flush=True);sys.exit(1)
+ state()
+ print(f'PASS {label} {record["end"]}',flush=True)
+print('ALL 17 clean committed-A checks passed once, serially',flush=True)

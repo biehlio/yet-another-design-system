@@ -1,0 +1,8 @@
+revision: 8904f100d6ce226b9fd1883e6e89ef155d8c1cdb
+status-before: clean
+command: node tests/button-docs-smoke.mjs http://127.0.0.1:64270
+started: 2026-12-09T00:18:05.687Z
+Passed: Button controls/source/reset, loading focus/busy/name/repeat suppression/completion/dimensions/reduced motion, full clipboard copy, expand/collapse keyboard, escaping, blank-label fallback names (#20), icons, failure feedback, installation, light/dark and narrow layouts
+
+exit-code: 0
+finished: 2026-12-09T00:18:17.177Z

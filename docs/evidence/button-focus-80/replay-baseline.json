@@ -1,0 +1,15 @@
+{
+  "base": "3af9c00df1e9e8244614ea4b539bc41aebabbfd3",
+  "start": "2026-12-09T02:04:43.687218+00:00",
+  "saved": {
+    "src/components/docs/page-navigation.tsx": "431657b305de587d00898ee1f2a2d66c7931d3db9881da9ee62a33489a6030bb",
+    "src/components/docs/documentation-page.module.css": "68f1ace911610ced75aaeb34bcd55be26585a9d06adf45e784377ea138725d3c"
+  },
+  "purpose": "Read-only rendered inspection of original user-opened disclosure reveal; temporary baseline source replay, no new fix or acceptance claim",
+  "productSourceMatchesBase": true,
+  "restored": {
+    "src/components/docs/page-navigation.tsx": "431657b305de587d00898ee1f2a2d66c7931d3db9881da9ee62a33489a6030bb",
+    "src/components/docs/documentation-page.module.css": "68f1ace911610ced75aaeb34bcd55be26585a9d06adf45e784377ea138725d3c"
+  },
+  "end": "2026-12-09T02:04:53.004295+00:00"
+}

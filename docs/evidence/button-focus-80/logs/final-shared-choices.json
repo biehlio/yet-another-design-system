@@ -1,0 +1,48 @@
+{
+  "label": "final-shared-choices",
+  "command": [
+    "node",
+    "tests/playground-choice-smoke.mjs"
+  ],
+  "root": "/Users/mattbiehl/Documents/Mappings/yads-component-worktrees/button-accessibility-audit",
+  "base": "3af9c00df1e9e8244614ea4b539bc41aebabbfd3",
+  "head": "3af9c00df1e9e8244614ea4b539bc41aebabbfd3",
+  "status": " M package.json\n M src/components/docs/page-navigation.tsx\n M tests/button-registry-consumer.mjs\n?? tests/button-contrast-smoke.mjs\n?? tests/button-focus-smoke.mjs\n?? tests/helpers/button-contrast.mjs\n?? tests/helpers/button-focus.mjs\n",
+  "manifest": [
+    {
+      "path": "tests/button-contrast-smoke.mjs",
+      "sha256": "77cd2a614f971207ab9e7636a858cf680449c551c3f4b7e683d98990a525ff47"
+    },
+    {
+      "path": "tests/button-focus-smoke.mjs",
+      "sha256": "f96c73804c9d3d1e141dd0d443f52b659184ee568cf87bfec19bc33b33bfc681"
+    },
+    {
+      "path": "tests/helpers/button-contrast.mjs",
+      "sha256": "53ab64c8d7a9d06ecac16d156b5124a0a57229ed6602e6244c4fe308ec18a303"
+    },
+    {
+      "path": "tests/helpers/button-focus.mjs",
+      "sha256": "5124e68640dbcc84b03443e99a06c9307812744ea7acc10fdf12aed5ef755501"
+    },
+    {
+      "path": "package.json",
+      "sha256": "e2414c31c5308886f67b207f60923d22694c58f06f1a472377804933ae4c232c"
+    },
+    {
+      "path": "src/components/docs/page-navigation.tsx",
+      "sha256": "431657b305de587d00898ee1f2a2d66c7931d3db9881da9ee62a33489a6030bb"
+    },
+    {
+      "path": "tests/button-registry-consumer.mjs",
+      "sha256": "48dfcdd1a7c4fa6d0ccc30da8aee1e161ddaf1814277b75aee0f905beb438f38"
+    }
+  ],
+  "identity": "8f32a5c146b7595336fe49d02a2e037f6856741a39209c7f8db465570f10421e",
+  "start": "2026-12-09T01:47:39.008Z",
+  "end": "2026-12-09T01:48:12.857Z",
+  "exitCode": 0,
+  "signal": null,
+  "stdout": "Passed Light/button: Variant, Size, Icon placement initial/changed/reset names, checked selection, Enter/Space/Escape, restored focus\nPassed Light/switch: Label position initial/changed/reset names, checked selection, Enter/Space/Escape, restored focus\nPassed Light/checkbox: State initial/changed/reset names, checked selection, Enter/Space/Escape, restored focus\nPassed Light/input: Field state initial/changed/reset names, checked selection, Enter/Space/Escape, restored focus\nPassed Light/textarea: Field state initial/changed/reset names, checked selection, Enter/Space/Escape, restored focus\nPassed Light/native-select: Field state initial/changed/reset names, checked selection, Enter/Space/Escape, restored focus\nPassed Light/input-group: Field state initial/changed/reset names, checked selection, Enter/Space/Escape, restored focus\nPassed Light/field: Orientation initial/changed/reset names, checked selection, Enter/Space/Escape, restored focus\nPassed Light/radio-group: Orientation, Group state initial/changed/reset names, checked selection, Enter/Space/Escape, restored focus\nPassed Light/select: Select state initial/changed/reset names, checked selection, Enter/Space/Escape, restored focus\nPassed Light/slider: Thumbs, Orientation, Availability initial/changed/reset names, checked selection, Enter/Space/Escape, restored focus\nPassed Light/accordion: Expansion mode, Single collapse, Availability initial/changed/reset names, checked selection, Enter/Space/Escape, restored focus\nPassed Light/tabs: Orientation, Activation mode, Access tab initial/changed/reset names, checked selection, Enter/Space/Escape, restored focus\nPassed Light/popover: Side, Mode initial/changed/reset names, checked selection, Enter/Space/Escape, restored focus\nPassed Light/tooltip: Side, Hover delay initial/changed/reset names, checked selection, Enter/Space/Escape, restored focus\nPassed Light/badge: Variant initial/changed/reset names, checked selection, Enter/Space/Escape, restored focus\nPassed Light/alert: Variant, Semantics, Content initial/changed/reset names, checked selection, Enter/Space/Escape, restored focus\nPassed Light/progress: Value, Maximum initial/changed/reset names, checked selection, Enter/Space/Escape, restored focus\nPassed Light/table: Data initial/changed/reset names, checked selection, Enter/Space/Escape, restored focus\nPassed Light/avatar: Fallback delay, Identity initial/changed/reset names, checked selection, Enter/Space/Escape, restored focus\nPassed Light/skeleton: Preview state initial/changed/reset names, checked selection, Enter/Space/Escape, restored focus\nPassed Light/separator: Orientation, Meaning initial/changed/reset names, checked selection, Enter/Space/Escape, restored focus\nPassed Light/breadcrumb: Separator initial/changed/reset names, checked selection, Enter/Space/Escape, restored focus\nPassed Light/collapsible: Availability, Mounting initial/changed/reset names, checked selection, Enter/Space/Escape, restored focus\nPassed Light/toggle: Availability, Label initial/changed/reset names, checked selection, Enter/Space/Escape, restored focus\nPassed Light/toggle-group: Selection, Availability, Orientation, Direction initial/changed/reset names, checked selection, Enter/Space/Escape, restored focus\nPassed Light/aspect-ratio: Ratio, Parent width, Media fit initial/changed/reset names, checked selection, Enter/Space/Escape, restored focus\nPassed Dark/button: Variant, Size, Icon placement initial/changed/reset names, checked selection, Enter/Space/Escape, restored focus\nPassed Dark/switch: Label position initial/changed/reset names, checked selection, Enter/Space/Escape, restored focus\nPassed Dark/checkbox: State initial/changed/reset names, checked selection, Enter/Space/Escape, restored focus\nPassed Dark/input: Field state initial/changed/reset names, checked selection, Enter/Space/Escape, restored focus\nPassed Dark/textarea: Field state initial/changed/reset names, checked selection, Enter/Space/Escape, restored focus\nPassed Dark/native-select: Field state initial/changed/reset names, checked selection, Enter/Space/Escape, restored focus\nPassed Dark/input-group: Field state initial/changed/reset names, checked selection, Enter/Space/Escape, restored focus\nPassed Dark/field: Orientation initial/changed/reset names, checked selection, Enter/Space/Escape, restored focus\nPassed Dark/radio-group: Orientation, Group state initial/changed/reset names, checked selection, Enter/Space/Escape, restored focus\nPassed Dark/select: Select state initial/changed/reset names, checked selection, Enter/Space/Escape, restored focus\nPassed Dark/slider: Thumbs, Orientation, Availability initial/changed/reset names, checked selection, Enter/Space/Escape, restored focus\nPassed Dark/accordion: Expansion mode, Single collapse, Availability initial/changed/reset names, checked selection, Enter/Space/Escape, restored focus\nPassed Dark/tabs: Orientation, Activation mode, Access tab initial/changed/reset names, checked selection, Enter/Space/Escape, restored focus\nPassed Dark/popover: Side, Mode initial/changed/reset names, checked selection, Enter/Space/Escape, restored focus\nPassed Dark/tooltip: Side, Hover delay initial/changed/reset names, checked selection, Enter/Space/Escape, restored focus\nPassed Dark/badge: Variant initial/changed/reset names, checked selection, Enter/Space/Escape, restored focus\nPassed Dark/alert: Variant, Semantics, Content initial/changed/reset names, checked selection, Enter/Space/Escape, restored focus\nPassed Dark/progress: Value, Maximum initial/changed/reset names, checked selection, Enter/Space/Escape, restored focus\nPassed Dark/table: Data initial/changed/reset names, checked selection, Enter/Space/Escape, restored focus\nPassed Dark/avatar: Fallback delay, Identity initial/changed/reset names, checked selection, Enter/Space/Escape, restored focus\nPassed Dark/skeleton: Preview state initial/changed/reset names, checked selection, Enter/Space/Escape, restored focus\nPassed Dark/separator: Orientation, Meaning initial/changed/reset names, checked selection, Enter/Space/Escape, restored focus\nPassed Dark/breadcrumb: Separator initial/changed/reset names, checked selection, Enter/Space/Escape, restored focus\nPassed Dark/collapsible: Availability, Mounting initial/changed/reset names, checked selection, Enter/Space/Escape, restored focus\nPassed Dark/toggle: Availability, Label initial/changed/reset names, checked selection, Enter/Space/Escape, restored focus\nPassed Dark/toggle-group: Selection, Availability, Orientation, Direction initial/changed/reset names, checked selection, Enter/Space/Escape, restored focus\nPassed Dark/aspect-ratio: Ratio, Parent width, Media fit initial/changed/reset names, checked selection, Enter/Space/Escape, restored focus\nPassed 27 built-page consumers / 50 shared choices in both themes; Button disabled/icon names at desktop and narrow widths\n",
+  "stderr": ""
+}

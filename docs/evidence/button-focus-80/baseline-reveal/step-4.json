@@ -1,0 +1,178 @@
+{
+  "html": "<a href=\"#button-introduction\">Button</a>",
+  "section": "button-introduction",
+  "box": {
+    "x": 24,
+    "y": 158,
+    "width": 165.609375,
+    "height": 63,
+    "top": 158,
+    "right": 189.609375,
+    "bottom": 221,
+    "left": 24
+  },
+  "scrollY": 40,
+  "innerWidth": 390,
+  "innerHeight": 900,
+  "dpr": 1,
+  "focusVisible": true,
+  "outline": "rgb(0, 95, 204) auto 1px",
+  "outlineOffset": "1px",
+  "outlineStyle": "auto",
+  "outlineWidth": "1px",
+  "boxShadow": "none",
+  "points": [
+    {
+      "x": 40.5609375,
+      "y": 164.3,
+      "visible": false,
+      "top": "<a href=\"#button-variants\">Variants</a>"
+    },
+    {
+      "x": 40.5609375,
+      "y": 176.9,
+      "visible": false,
+      "top": "<a href=\"#button-sizes\">Sizes</a>"
+    },
+    {
+      "x": 40.5609375,
+      "y": 189.5,
+      "visible": false,
+      "top": "<a href=\"#button-sizes\">Sizes</a>"
+    },
+    {
+      "x": 40.5609375,
+      "y": 202.1,
+      "visible": false,
+      "top": "<a href=\"#button-sizes\">Sizes</a>"
+    },
+    {
+      "x": 40.5609375,
+      "y": 214.7,
+      "visible": false,
+      "top": "<a href=\"#button-icons\">Leading and trailing icons</a>"
+    },
+    {
+      "x": 73.6828125,
+      "y": 164.3,
+      "visible": false,
+      "top": "<a href=\"#button-variants\">Variants</a>"
+    },
+    {
+      "x": 73.6828125,
+      "y": 176.9,
+      "visible": false,
+      "top": "<a href=\"#button-sizes\">Sizes</a>"
+    },
+    {
+      "x": 73.6828125,
+      "y": 189.5,
+      "visible": false,
+      "top": "<a href=\"#button-sizes\">Sizes</a>"
+    },
+    {
+      "x": 73.6828125,
+      "y": 202.1,
+      "visible": false,
+      "top": "<a href=\"#button-sizes\">Sizes</a>"
+    },
+    {
+      "x": 73.6828125,
+      "y": 214.7,
+      "visible": false,
+      "top": "<a href=\"#button-icons\">Leading and trailing icons</a>"
+    },
+    {
+      "x": 106.8046875,
+      "y": 164.3,
+      "visible": false,
+      "top": "<a href=\"#button-variants\">Variants</a>"
+    },
+    {
+      "x": 106.8046875,
+      "y": 176.9,
+      "visible": false,
+      "top": "<a href=\"#button-sizes\">Sizes</a>"
+    },
+    {
+      "x": 106.8046875,
+      "y": 189.5,
+      "visible": false,
+      "top": "<a href=\"#button-sizes\">Sizes</a>"
+    },
+    {
+      "x": 106.8046875,
+      "y": 202.1,
+      "visible": false,
+      "top": "<a href=\"#button-sizes\">Sizes</a>"
+    },
+    {
+      "x": 106.8046875,
+      "y": 214.7,
+      "visible": false,
+      "top": "<a href=\"#button-icons\">Leading and trailing icons</a>"
+    },
+    {
+      "x": 139.9265625,
+      "y": 164.3,
+      "visible": false,
+      "top": "<a href=\"#button-variants\">Variants</a>"
+    },
+    {
+      "x": 139.9265625,
+      "y": 176.9,
+      "visible": false,
+      "top": "<a href=\"#button-sizes\">Sizes</a>"
+    },
+    {
+      "x": 139.9265625,
+      "y": 189.5,
+      "visible": false,
+      "top": "<a href=\"#button-sizes\">Sizes</a>"
+    },
+    {
+      "x": 139.9265625,
+      "y": 202.1,
+      "visible": false,
+      "top": "<a href=\"#button-sizes\">Sizes</a>"
+    },
+    {
+      "x": 139.9265625,
+      "y": 214.7,
+      "visible": false,
+      "top": "<a href=\"#button-icons\">Leading and trailing icons</a>"
+    },
+    {
+      "x": 173.0484375,
+      "y": 164.3,
+      "visible": false,
+      "top": "<a href=\"#button-variants\">Variants</a>"
+    },
+    {
+      "x": 173.0484375,
+      "y": 176.9,
+      "visible": false,
+      "top": "<a href=\"#button-sizes\">Sizes</a>"
+    },
+    {
+      "x": 173.0484375,
+      "y": 189.5,
+      "visible": false,
+      "top": "<a href=\"#button-sizes\">Sizes</a>"
+    },
+    {
+      "x": 173.0484375,
+      "y": 202.1,
+      "visible": false,
+      "top": "<a href=\"#button-sizes\">Sizes</a>"
+    },
+    {
+      "x": 173.0484375,
+      "y": 214.7,
+      "visible": false,
+      "top": "<a href=\"#button-icons\">Leading and trailing icons</a>"
+    }
+  ],
+  "visiblePoints": 0,
+  "tree": "- link \"Button\":\n  - /url: \"#button-introduction\""
+}

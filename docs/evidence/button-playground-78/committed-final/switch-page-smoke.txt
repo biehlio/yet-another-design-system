@@ -1,0 +1,8 @@
+revision: 8904f100d6ce226b9fd1883e6e89ef155d8c1cdb
+status-before: clean
+command: node tests/switch-page-smoke.mjs http://127.0.0.1:64504
+started: 2026-12-09T00:19:38.251Z
+Passed: every Switch heading/TOC target, passive active tracking, back/forward history, fresh fragments, all mobile keyboard destinations/Escape/focus, pinned resources, complete API/defaults/limits, contained text/source/table and integrated form/state/ID isolation in both themes at 1440/1024/768/390/320.
+
+exit-code: 0
+finished: 2026-12-09T00:20:22.891Z

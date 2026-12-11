@@ -1,0 +1,153 @@
+{
+  "html": "<a href=\"#button-installation\">Installation</a>",
+  "section": "button",
+  "box": {
+    "x": 33,
+    "y": 194.25,
+    "width": 254,
+    "height": 34,
+    "top": 194.25,
+    "right": 287,
+    "bottom": 228.25,
+    "left": 33
+  },
+  "scrollY": 31.75,
+  "innerWidth": 320,
+  "innerHeight": 228,
+  "dpr": 4,
+  "focusVisible": true,
+  "outline": "rgb(238, 238, 226) solid 2px",
+  "outlineOffset": "3px",
+  "outlineStyle": "solid",
+  "outlineWidth": "2px",
+  "boxShadow": "none",
+  "points": [
+    {
+      "x": 58.400000000000006,
+      "y": 197.65,
+      "visible": true
+    },
+    {
+      "x": 58.400000000000006,
+      "y": 204.45,
+      "visible": true
+    },
+    {
+      "x": 58.400000000000006,
+      "y": 211.25,
+      "visible": true
+    },
+    {
+      "x": 58.400000000000006,
+      "y": 218.05,
+      "visible": true
+    },
+    {
+      "x": 58.400000000000006,
+      "y": 224.85,
+      "visible": true
+    },
+    {
+      "x": 109.2,
+      "y": 197.65,
+      "visible": true
+    },
+    {
+      "x": 109.2,
+      "y": 204.45,
+      "visible": true
+    },
+    {
+      "x": 109.2,
+      "y": 211.25,
+      "visible": true
+    },
+    {
+      "x": 109.2,
+      "y": 218.05,
+      "visible": true
+    },
+    {
+      "x": 109.2,
+      "y": 224.85,
+      "visible": true
+    },
+    {
+      "x": 160,
+      "y": 197.65,
+      "visible": true
+    },
+    {
+      "x": 160,
+      "y": 204.45,
+      "visible": true
+    },
+    {
+      "x": 160,
+      "y": 211.25,
+      "visible": true
+    },
+    {
+      "x": 160,
+      "y": 218.05,
+      "visible": true
+    },
+    {
+      "x": 160,
+      "y": 224.85,
+      "visible": true
+    },
+    {
+      "x": 210.79999999999998,
+      "y": 197.65,
+      "visible": true
+    },
+    {
+      "x": 210.79999999999998,
+      "y": 204.45,
+      "visible": true
+    },
+    {
+      "x": 210.79999999999998,
+      "y": 211.25,
+      "visible": true
+    },
+    {
+      "x": 210.79999999999998,
+      "y": 218.05,
+      "visible": true
+    },
+    {
+      "x": 210.79999999999998,
+      "y": 224.85,
+      "visible": true
+    },
+    {
+      "x": 261.6,
+      "y": 197.65,
+      "visible": true
+    },
+    {
+      "x": 261.6,
+      "y": 204.45,
+      "visible": true
+    },
+    {
+      "x": 261.6,
+      "y": 211.25,
+      "visible": true
+    },
+    {
+      "x": 261.6,
+      "y": 218.05,
+      "visible": true
+    },
+    {
+      "x": 261.6,
+      "y": 224.85,
+      "visible": true
+    }
+  ],
+  "visiblePoints": 25,
+  "tree": "- link \"Installation\":\n  - /url: \"#button-installation\""
+}

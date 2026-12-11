@@ -1,0 +1,9 @@
+revision: 8904f100d6ce226b9fd1883e6e89ef155d8c1cdb
+status-before: clean
+command: node tests/progress-smoke.mjs
+started: 2026-12-09T00:22:20.464Z
+Progress built showcase: http://127.0.0.1:64865
+Passed Progress isolated registry, discovery, pinned install/resources/clipboard modules, all playground states/maxima, value/ARIA/fill semantics, customization, navigation/fragments/API, motion and light/dark 1440/1024/768/390/320px layouts.
+
+exit-code: 0
+finished: 2026-12-09T00:22:28.021Z

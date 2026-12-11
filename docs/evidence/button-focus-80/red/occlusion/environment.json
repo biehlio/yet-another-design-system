@@ -1,0 +1,21 @@
+{
+  "chrome": "158.0.8127.108",
+  "theme": "Light",
+  "testCase": {
+    "name": "narrow",
+    "zoom": 1,
+    "font": 16,
+    "width": 390
+  },
+  "preferences": {
+    "zoom": 1,
+    "font": 16
+  },
+  "metrics": {
+    "outerWidth": 1280,
+    "innerWidth": 390,
+    "dpr": 1,
+    "scale": 1,
+    "font": "16px"
+  }
+}

@@ -1,0 +1,2 @@
+> node tests/textarea-docs-smoke.mjs
+Passed: Textarea documentation, playground/copy/states, labels/errors, native forms/reset, sizing/customization and light/dark responsive navigation.

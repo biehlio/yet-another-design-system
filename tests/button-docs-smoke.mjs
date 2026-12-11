@@ -1,4 +1,4 @@
-import { choosePlaygroundOption } from './helpers/playground-choice.mjs';
+import { choosePlaygroundOption, playgroundChoice } from './helpers/playground-choice.mjs';
 import assert from 'node:assert/strict';
 import { chromium } from 'playwright-core';
 
@@ -50,13 +50,11 @@ try {
     'Add item',
   );
   assert.equal(
-    await playground
-      .getByRole('button', { name: 'Variant', exact: true }).getAttribute('data-value'),
+    await playgroundChoice(playground, 'Variant').getAttribute('data-value'),
     'default',
   );
   assert.equal(
-    await playground
-      .getByRole('button', { name: 'Size', exact: true }).getAttribute('data-value'),
+    await playgroundChoice(playground, 'Size').getAttribute('data-value'),
     'default',
   );
   await preview
@@ -144,8 +142,7 @@ try {
   );
   assert.equal(await loadingControl.isChecked(), false);
   assert.equal(
-    await playground
-      .getByRole('button', { name: 'Icon placement', exact: true }).getAttribute('data-value'),
+    await playgroundChoice(playground, 'Icon placement').getAttribute('data-value'),
     'none',
   );
   for (const [variant, background] of [
@@ -176,8 +173,7 @@ try {
       size === 'sm' ? 36 : size === 'lg' ? 44 : 40,
     );
     assert.equal(
-      await playground
-        .getByRole('button', { name: 'Icon placement', exact: true })
+      await playgroundChoice(playground, 'Icon placement')
         .isDisabled(),
       size === 'icon',
     );

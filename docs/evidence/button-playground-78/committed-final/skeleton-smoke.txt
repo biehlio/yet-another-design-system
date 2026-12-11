@@ -1,0 +1,9 @@
+revision: 8904f100d6ce226b9fd1883e6e89ef155d8c1cdb
+status-before: clean
+command: node tests/skeleton-smoke.mjs
+started: 2026-12-09T00:22:47.418Z
+Skeleton built showcase: http://127.0.0.1:64919
+Passed Skeleton isolated registry, discovery, pinned install/resources/clipboard, composed sizing, loading replacement/region/status/decorative semantics, customization, navigation/fragments/API, reduced motion and light/dark 1440/1024/768/390/320px layouts.
+
+exit-code: 0
+finished: 2026-12-09T00:22:52.225Z

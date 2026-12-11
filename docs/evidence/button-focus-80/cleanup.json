@@ -1,0 +1,14 @@
+{
+  "time": "2026-12-09T02:09:42.875915+00:00",
+  "matchingProcesses": [],
+  "noMatchingTestOwnedProcesses": true,
+  "processesStoppedByCollector": [],
+  "note": "Each test closes its owned browser/server in finally; consumer preview process groups are terminated and awaited. No unrelated processes stopped. Ancestors excluded from this supplementary inspection.",
+  "removedOwnedScratchDirectories": [
+    "/var/folders/7g/zxgzrjpn70j3_lw4jz1t9mhc0000gn/T/yads-button-consumer-1eq2ON",
+    "/var/folders/7g/zxgzrjpn70j3_lw4jz1t9mhc0000gn/T/yads-button-consumer-Pm2MmH",
+    "/var/folders/7g/zxgzrjpn70j3_lw4jz1t9mhc0000gn/T/yads-button-consumer-jajP2R",
+    "/var/folders/7g/zxgzrjpn70j3_lw4jz1t9mhc0000gn/T/yads-button-consumer-ntDjHo"
+  ],
+  "retainedConsumerSource": "installed/consumer/ (archival .txt suffix), installed/button.json, installed/built-artifacts.json"
+}

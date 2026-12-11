@@ -1,0 +1,46 @@
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Variant must include its visible default selection: - region "Usage playground":
+  - heading "Usage playground" [level=2]:
+    - link "Usage playground":
+      - /url: "#button-playground"
+  - text: Configure. Preview. Copy.
+  - region "Live preview":
+    - button "Add item"
+  - text: Variant
+  - button "Variant": default
+  - text: Size
+  - button "Size": default
+  - text: Label
+  - textbox "Label": Add item
+  - text: Icon placement
+  - button "Icon placement": None
+  - paragraph: Icon-only buttons use the label as their accessible name (or “Add item” when blank). Empty or whitespace-only labels always fall back to “Add item”, including leading/trailing icons and no icon. The icon size always displays only an icon.
+  - checkbox "Disabled"
+  - text: Disabled
+  - checkbox "Loading"
+  - text: Loading
+  - checkbox "Full width"
+  - text: Full width
+  - button "Reset playground"
+  - text: React / TSX
+  - button "Copy sample"
+  - region "React sample":
+    - code: "import { Button } from \"@/components/ui/yads-button\"; export default function Example() { return ( <Button variant=\"default\""
+  - button "Expand sample"
+  - status
+
+0 !== 1
+
+    at file:///Users/mattbiehl/Documents/Mappings/yads-component-worktrees/button-accessibility-audit/tests/playground-choice-smoke.mjs:15:10 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: 0,
+  expected: 1,
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.10.0

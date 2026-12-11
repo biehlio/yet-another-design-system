@@ -1,0 +1,8 @@
+- 'menu "Variant: default"':
+  - group:
+    - menuitemradio "default" [checked]
+    - menuitemradio "secondary"
+    - menuitemradio "outline"
+    - menuitemradio "ghost"
+    - menuitemradio "link"
+    - menuitemradio "destructive"

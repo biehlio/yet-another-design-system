@@ -1,0 +1,6 @@
+
+> yet-another-design-system@0.1.0 typecheck /Users/mattbiehl/Documents/Mappings/yads-component-worktrees/button-accessibility-audit
+> next typegen && tsc --noEmit
+
+Generating route types...
+✓ Types generated successfully

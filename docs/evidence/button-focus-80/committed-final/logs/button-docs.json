@@ -1,0 +1,27 @@
+{
+  "label": "button-docs",
+  "command": [
+    "node",
+    "/tmp/yads-a11y-ticket-80/run-owned.mjs",
+    "tests/button-docs-smoke.mjs"
+  ],
+  "cwd": "/Users/mattbiehl/Documents/Mappings/yads-component-worktrees/button-accessibility-audit",
+  "implementation": "f37f469d5ca56b9e36f1d5d529f2908e045c7952",
+  "start": "2026-12-09T02:32:25.108921+00:00",
+  "before": {
+    "head": "f37f469d5ca56b9e36f1d5d529f2908e045c7952",
+    "branch": "fix/button-accessibility-audit",
+    "status": "",
+    "staged": ""
+  },
+  "exitCode": 0,
+  "stdout": "Passed: Button controls/source/reset, loading focus/busy/name/repeat suppression/completion/dimensions/reduced motion, full clipboard copy, expand/collapse keyboard, escaping, blank-label fallback names (#20), icons, failure feedback, installation, light/dark and narrow layouts\n",
+  "stderr": "",
+  "end": "2026-12-09T02:32:36.349828+00:00",
+  "after": {
+    "head": "f37f469d5ca56b9e36f1d5d529f2908e045c7952",
+    "branch": "fix/button-accessibility-audit",
+    "status": "",
+    "staged": ""
+  }
+}

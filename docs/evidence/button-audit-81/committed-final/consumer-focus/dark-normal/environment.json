@@ -1,0 +1,22 @@
+{
+  "chrome": "158.0.8127.108",
+  "theme": "dark",
+  "testCase": {
+    "name": "normal",
+    "zoom": 1,
+    "font": 16
+  },
+  "preferences": {
+    "zoom": 1,
+    "font": 16
+  },
+  "selectedZoom": "100%",
+  "metrics": {
+    "outerWidth": 1280,
+    "innerWidth": 1280,
+    "dpr": 1,
+    "scale": 1,
+    "font": "16px",
+    "buttonFont": "14px"
+  }
+}

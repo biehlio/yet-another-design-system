@@ -1,0 +1,175 @@
+{
+  "html": "<a class=\"text-sm font-semibold\" href=\"/\"><p class=\"text-xl font-bold leading-tight\">yet-another<br><span class=\"text-xs font-medium uppercase tracking-tighter opacity-75\">design system</span></p></a>",
+  "box": {
+    "x": 16,
+    "y": 16,
+    "width": 132,
+    "height": 50,
+    "top": 16,
+    "right": 148,
+    "bottom": 66,
+    "left": 16
+  },
+  "scrollY": 0,
+  "innerWidth": 390,
+  "innerHeight": 900,
+  "dpr": 1,
+  "focusVisible": true,
+  "outline": "rgb(0, 95, 204) auto 1px",
+  "outlineOffset": "1px",
+  "boxShadow": "none",
+  "points": [
+    {
+      "x": 29.200000000000003,
+      "y": 21,
+      "visible": true,
+      "top": "<p class=\"text-xl font-bold leading-tight\">yet-another<br><span class=\"text-xs font-medium uppercase tracking-tighter opacity-75\">design system</span></p>"
+    },
+    {
+      "x": 29.200000000000003,
+      "y": 31,
+      "visible": true,
+      "top": "<p class=\"text-xl font-bold leading-tight\">yet-another<br><span class=\"text-xs font-medium uppercase tracking-tighter opacity-75\">design system</span></p>"
+    },
+    {
+      "x": 29.200000000000003,
+      "y": 41,
+      "visible": true,
+      "top": "<p class=\"text-xl font-bold leading-tight\">yet-another<br><span class=\"text-xs font-medium uppercase tracking-tighter opacity-75\">design system</span></p>"
+    },
+    {
+      "x": 29.200000000000003,
+      "y": 51,
+      "visible": true,
+      "top": "<span class=\"text-xs font-medium uppercase tracking-tighter opacity-75\">design system</span>"
+    },
+    {
+      "x": 29.200000000000003,
+      "y": 61,
+      "visible": true,
+      "top": "<span class=\"text-xs font-medium uppercase tracking-tighter opacity-75\">design system</span>"
+    },
+    {
+      "x": 55.6,
+      "y": 21,
+      "visible": true,
+      "top": "<p class=\"text-xl font-bold leading-tight\">yet-another<br><span class=\"text-xs font-medium uppercase tracking-tighter opacity-75\">design system</span></p>"
+    },
+    {
+      "x": 55.6,
+      "y": 31,
+      "visible": true,
+      "top": "<p class=\"text-xl font-bold leading-tight\">yet-another<br><span class=\"text-xs font-medium uppercase tracking-tighter opacity-75\">design system</span></p>"
+    },
+    {
+      "x": 55.6,
+      "y": 41,
+      "visible": true,
+      "top": "<p class=\"text-xl font-bold leading-tight\">yet-another<br><span class=\"text-xs font-medium uppercase tracking-tighter opacity-75\">design system</span></p>"
+    },
+    {
+      "x": 55.6,
+      "y": 51,
+      "visible": true,
+      "top": "<span class=\"text-xs font-medium uppercase tracking-tighter opacity-75\">design system</span>"
+    },
+    {
+      "x": 55.6,
+      "y": 61,
+      "visible": true,
+      "top": "<span class=\"text-xs font-medium uppercase tracking-tighter opacity-75\">design system</span>"
+    },
+    {
+      "x": 82,
+      "y": 21,
+      "visible": true,
+      "top": "<p class=\"text-xl font-bold leading-tight\">yet-another<br><span class=\"text-xs font-medium uppercase tracking-tighter opacity-75\">design system</span></p>"
+    },
+    {
+      "x": 82,
+      "y": 31,
+      "visible": true,
+      "top": "<p class=\"text-xl font-bold leading-tight\">yet-another<br><span class=\"text-xs font-medium uppercase tracking-tighter opacity-75\">design system</span></p>"
+    },
+    {
+      "x": 82,
+      "y": 41,
+      "visible": true,
+      "top": "<p class=\"text-xl font-bold leading-tight\">yet-another<br><span class=\"text-xs font-medium uppercase tracking-tighter opacity-75\">design system</span></p>"
+    },
+    {
+      "x": 82,
+      "y": 51,
+      "visible": true,
+      "top": "<span class=\"text-xs font-medium uppercase tracking-tighter opacity-75\">design system</span>"
+    },
+    {
+      "x": 82,
+      "y": 61,
+      "visible": true,
+      "top": "<span class=\"text-xs font-medium uppercase tracking-tighter opacity-75\">design system</span>"
+    },
+    {
+      "x": 108.39999999999999,
+      "y": 21,
+      "visible": true,
+      "top": "<p class=\"text-xl font-bold leading-tight\">yet-another<br><span class=\"text-xs font-medium uppercase tracking-tighter opacity-75\">design system</span></p>"
+    },
+    {
+      "x": 108.39999999999999,
+      "y": 31,
+      "visible": true,
+      "top": "<p class=\"text-xl font-bold leading-tight\">yet-another<br><span class=\"text-xs font-medium uppercase tracking-tighter opacity-75\">design system</span></p>"
+    },
+    {
+      "x": 108.39999999999999,
+      "y": 41,
+      "visible": true,
+      "top": "<p class=\"text-xl font-bold leading-tight\">yet-another<br><span class=\"text-xs font-medium uppercase tracking-tighter opacity-75\">design system</span></p>"
+    },
+    {
+      "x": 108.39999999999999,
+      "y": 51,
+      "visible": true,
+      "top": "<p class=\"text-xl font-bold leading-tight\">yet-another<br><span class=\"text-xs font-medium uppercase tracking-tighter opacity-75\">design system</span></p>"
+    },
+    {
+      "x": 108.39999999999999,
+      "y": 61,
+      "visible": true,
+      "top": "<p class=\"text-xl font-bold leading-tight\">yet-another<br><span class=\"text-xs font-medium uppercase tracking-tighter opacity-75\">design system</span></p>"
+    },
+    {
+      "x": 134.8,
+      "y": 21,
+      "visible": true,
+      "top": "<p class=\"text-xl font-bold leading-tight\">yet-another<br><span class=\"text-xs font-medium uppercase tracking-tighter opacity-75\">design system</span></p>"
+    },
+    {
+      "x": 134.8,
+      "y": 31,
+      "visible": true,
+      "top": "<p class=\"text-xl font-bold leading-tight\">yet-another<br><span class=\"text-xs font-medium uppercase tracking-tighter opacity-75\">design system</span></p>"
+    },
+    {
+      "x": 134.8,
+      "y": 41,
+      "visible": true,
+      "top": "<p class=\"text-xl font-bold leading-tight\">yet-another<br><span class=\"text-xs font-medium uppercase tracking-tighter opacity-75\">design system</span></p>"
+    },
+    {
+      "x": 134.8,
+      "y": 51,
+      "visible": true,
+      "top": "<p class=\"text-xl font-bold leading-tight\">yet-another<br><span class=\"text-xs font-medium uppercase tracking-tighter opacity-75\">design system</span></p>"
+    },
+    {
+      "x": 134.8,
+      "y": 61,
+      "visible": true,
+      "top": "<p class=\"text-xl font-bold leading-tight\">yet-another<br><span class=\"text-xs font-medium uppercase tracking-tighter opacity-75\">design system</span></p>"
+    }
+  ],
+  "visiblePoints": 25,
+  "tree": "- link \"yet-another design system\":\n  - /url: /\n  - paragraph: yet-another design system"
+}

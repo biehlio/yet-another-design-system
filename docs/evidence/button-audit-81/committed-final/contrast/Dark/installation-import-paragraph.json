@@ -1,0 +1,136 @@
+{
+  "text": "Run this revision-pinned GitHub command in a project configured for shadcn. It installs yads-button, its internal modules and scoped stylesheet, Radix Slot, class-variance-authority and JetBrains Mono. Import { Button, buttonVariants } from @/components/ui/yads-button (adjust the alias to your project). No separate theme install is needed.",
+  "foreground": [
+    238,
+    238,
+    226,
+    255
+  ],
+  "background": [
+    24,
+    25,
+    22,
+    255
+  ],
+  "outline": [
+    238,
+    238,
+    226,
+    255
+  ],
+  "border": [
+    85,
+    91,
+    72,
+    255
+  ],
+  "layers": [
+    {
+      "tag": "HTML",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "BODY",
+      "background": "rgb(24, 25, 22)"
+    },
+    {
+      "tag": "DIV",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "MAIN",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "SECTION",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "DIV",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "SECTION",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "P",
+      "background": "rgba(0, 0, 0, 0)"
+    }
+  ],
+  "outside": [
+    24,
+    25,
+    22,
+    255
+  ],
+  "fontSize": 14,
+  "fontWeight": 400,
+  "outlineWidth": "3px",
+  "outlineOffset": "0px",
+  "focusVisible": false,
+  "box": {
+    "x": 288,
+    "y": 198.1875,
+    "width": 571.1875,
+    "height": 136.5,
+    "top": 198.1875,
+    "right": 859.1875,
+    "bottom": 334.6875,
+    "left": 288
+  },
+  "ratio": 15.101980392286523,
+  "required": 4.5,
+  "fragment": {
+    "box": {
+      "x": 288,
+      "y": 200.1875,
+      "width": 50.40625,
+      "height": 18,
+      "top": 200.1875,
+      "right": 338.40625,
+      "bottom": 218.1875,
+      "left": 288
+    },
+    "visible": true,
+    "top": "<p class=\"text-sm leading-relaxed\">Run this revision-pinned GitHub command in a project configured for shadcn. It installs <code>yads-button</code>, its internal modules and scoped stylesheet, Radix Slot, class-variance-authority and JetBrains Mono. Import <code>{ Button, buttonVariants }</code> fro",
+    "scrollY": 1480
+  },
+  "screenshot": "installation-import-paragraph.png",
+  "raster": {
+    "scale": 1,
+    "fragment": {
+      "x": 288,
+      "y": 200.1875,
+      "width": 50.40625,
+      "height": 18,
+      "top": 200.1875,
+      "right": 338.40625,
+      "bottom": 218.1875,
+      "left": 288
+    },
+    "foregroundDifference": 0,
+    "backgroundDifference": 0,
+    "foregroundPixel": {
+      "x": 294,
+      "y": 205,
+      "pixel": [
+        238,
+        238,
+        226,
+        255
+      ]
+    },
+    "backgroundPixel": {
+      "x": 288,
+      "y": 201,
+      "pixel": [
+        24,
+        25,
+        22,
+        255
+      ]
+    },
+    "outlineSamples": []
+  }
+}

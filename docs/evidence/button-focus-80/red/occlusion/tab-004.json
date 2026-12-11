@@ -1,0 +1,176 @@
+{
+  "html": "<summary>On this page <span>Introduction</span></summary>",
+  "section": "button",
+  "box": {
+    "x": 25,
+    "y": 107,
+    "width": 340,
+    "height": 42,
+    "top": 107,
+    "right": 365,
+    "bottom": 149,
+    "left": 25
+  },
+  "scrollY": 0,
+  "innerWidth": 390,
+  "innerHeight": 900,
+  "dpr": 1,
+  "focusVisible": true,
+  "outline": "rgb(18, 18, 18) solid 2px",
+  "outlineOffset": "3px",
+  "boxShadow": "none",
+  "points": [
+    {
+      "x": 59,
+      "y": 111.2,
+      "visible": true,
+      "top": "<summary>On this page <span>Introduction</span></summary>"
+    },
+    {
+      "x": 59,
+      "y": 119.6,
+      "visible": true,
+      "top": "<summary>On this page <span>Introduction</span></summary>"
+    },
+    {
+      "x": 59,
+      "y": 128,
+      "visible": true,
+      "top": "<summary>On this page <span>Introduction</span></summary>"
+    },
+    {
+      "x": 59,
+      "y": 136.4,
+      "visible": true,
+      "top": "<summary>On this page <span>Introduction</span></summary>"
+    },
+    {
+      "x": 59,
+      "y": 144.8,
+      "visible": true,
+      "top": "<summary>On this page <span>Introduction</span></summary>"
+    },
+    {
+      "x": 127,
+      "y": 111.2,
+      "visible": true,
+      "top": "<summary>On this page <span>Introduction</span></summary>"
+    },
+    {
+      "x": 127,
+      "y": 119.6,
+      "visible": true,
+      "top": "<summary>On this page <span>Introduction</span></summary>"
+    },
+    {
+      "x": 127,
+      "y": 128,
+      "visible": true,
+      "top": "<summary>On this page <span>Introduction</span></summary>"
+    },
+    {
+      "x": 127,
+      "y": 136.4,
+      "visible": true,
+      "top": "<summary>On this page <span>Introduction</span></summary>"
+    },
+    {
+      "x": 127,
+      "y": 144.8,
+      "visible": true,
+      "top": "<summary>On this page <span>Introduction</span></summary>"
+    },
+    {
+      "x": 195,
+      "y": 111.2,
+      "visible": true,
+      "top": "<summary>On this page <span>Introduction</span></summary>"
+    },
+    {
+      "x": 195,
+      "y": 119.6,
+      "visible": true,
+      "top": "<span>Introduction</span>"
+    },
+    {
+      "x": 195,
+      "y": 128,
+      "visible": true,
+      "top": "<span>Introduction</span>"
+    },
+    {
+      "x": 195,
+      "y": 136.4,
+      "visible": true,
+      "top": "<summary>On this page <span>Introduction</span></summary>"
+    },
+    {
+      "x": 195,
+      "y": 144.8,
+      "visible": true,
+      "top": "<summary>On this page <span>Introduction</span></summary>"
+    },
+    {
+      "x": 263,
+      "y": 111.2,
+      "visible": true,
+      "top": "<summary>On this page <span>Introduction</span></summary>"
+    },
+    {
+      "x": 263,
+      "y": 119.6,
+      "visible": true,
+      "top": "<summary>On this page <span>Introduction</span></summary>"
+    },
+    {
+      "x": 263,
+      "y": 128,
+      "visible": true,
+      "top": "<summary>On this page <span>Introduction</span></summary>"
+    },
+    {
+      "x": 263,
+      "y": 136.4,
+      "visible": true,
+      "top": "<summary>On this page <span>Introduction</span></summary>"
+    },
+    {
+      "x": 263,
+      "y": 144.8,
+      "visible": true,
+      "top": "<summary>On this page <span>Introduction</span></summary>"
+    },
+    {
+      "x": 331,
+      "y": 111.2,
+      "visible": true,
+      "top": "<summary>On this page <span>Introduction</span></summary>"
+    },
+    {
+      "x": 331,
+      "y": 119.6,
+      "visible": true,
+      "top": "<summary>On this page <span>Introduction</span></summary>"
+    },
+    {
+      "x": 331,
+      "y": 128,
+      "visible": true,
+      "top": "<summary>On this page <span>Introduction</span></summary>"
+    },
+    {
+      "x": 331,
+      "y": 136.4,
+      "visible": true,
+      "top": "<summary>On this page <span>Introduction</span></summary>"
+    },
+    {
+      "x": 331,
+      "y": 144.8,
+      "visible": true,
+      "top": "<summary>On this page <span>Introduction</span></summary>"
+    }
+  ],
+  "visiblePoints": 25,
+  "tree": "- text: On this page Introduction"
+}

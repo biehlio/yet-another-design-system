@@ -120,7 +120,7 @@ export const Playground: Story = {
     await userEvent.clear(field);
     await userEvent.type(field, 'First{Enter}Second');
     await expect(field).toHaveValue('First\nSecond');
-    await userEvent.click(canvas.getByRole('button', { name: 'Field state' }));
+    await userEvent.click(canvas.getByRole('button', { name: /(?=.*\bField state\b)(?=.*\bEditable\b)/ }));
     await userEvent.click(within(canvasElement.ownerDocument.body).getByRole('menuitemradio', { name: 'Read only' }));
     await userEvent.type(field, 'ignored');
     await expect(field).toHaveValue('First\nSecond');

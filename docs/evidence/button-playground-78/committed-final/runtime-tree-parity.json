@@ -1,0 +1,11 @@
+{
+  "testedCommitA": "8904f100d6ce226b9fd1883e6e89ef155d8c1cdb",
+  "comparison": "A versus evidence-commit index and working files; all non-doc tracked paths",
+  "nonDocumentationPathCount": 692,
+  "canonicalPathModeObjectSha256": "75e2978d43eebd48e1e97075e06b6700c2797b880f8117884613b130323bd372",
+  "identical": true,
+  "runtimeTree": "58157d17e24d3500fd72e7d0bab8d30ab1dbd6f3",
+  "testTree": "cf32006237989a4c4e08ecc4b729c74094b0ade3",
+  "scriptsTree": "1cf8e8de7c94b41a44128d7c17ffe39cbe34666e",
+  "note": "B commit identity and post-commit parity/clean checks are recorded externally in the acceptance request; no runtime result is attributed to B."
+}

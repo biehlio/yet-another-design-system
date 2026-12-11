@@ -1,0 +1,20 @@
+{"theme":"Light","width":1440,"state":"initial","violations":[],"incomplete":[]}
+{"theme":"Light","width":1440,"state":"changed","violations":[],"incomplete":[]}
+{"theme":"Light","width":1440,"state":"disabled","violations":[],"incomplete":[]}
+{"theme":"Light","width":1440,"state":"reset","violations":[],"incomplete":[]}
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+locator.ariaSnapshot: Timeout 30000ms exceeded.
+Call log:
+[2m  - waiting for getByRole('region', { name: 'Usage playground', exact: true })[22m
+
+    at /Users/mattbiehl/Documents/Mappings/yads-component-worktrees/button-accessibility-audit/tests/playground-choice-a11y.mjs:40:99 {
+  log: [
+    "  - waiting for getByRole('region', { name: 'Usage playground', exact: true })"
+  ],
+  name: 'TimeoutError'
+}
+
+Node.js v24.10.0

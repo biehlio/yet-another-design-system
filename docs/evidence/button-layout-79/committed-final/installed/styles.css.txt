@@ -1,0 +1,4 @@
+/* No Tailwind or site styles: the installed Button must stand on its own. */
+body { margin: 2rem; background: #eeeede; color: #121212; }
+.dark body { background: #0c0a09; color: #fafaf7; }
+main { max-width: 36rem; }

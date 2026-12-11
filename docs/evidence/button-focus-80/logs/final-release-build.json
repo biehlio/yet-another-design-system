@@ -1,0 +1,48 @@
+{
+  "label": "final-release-build",
+  "command": [
+    "pnpm",
+    "release:build"
+  ],
+  "root": "/Users/mattbiehl/Documents/Mappings/yads-component-worktrees/button-accessibility-audit",
+  "base": "3af9c00df1e9e8244614ea4b539bc41aebabbfd3",
+  "head": "3af9c00df1e9e8244614ea4b539bc41aebabbfd3",
+  "status": " M package.json\n M src/components/docs/page-navigation.tsx\n M tests/button-registry-consumer.mjs\n?? tests/button-contrast-smoke.mjs\n?? tests/button-focus-smoke.mjs\n?? tests/helpers/button-contrast.mjs\n?? tests/helpers/button-focus.mjs\n",
+  "manifest": [
+    {
+      "path": "tests/button-contrast-smoke.mjs",
+      "sha256": "77cd2a614f971207ab9e7636a858cf680449c551c3f4b7e683d98990a525ff47"
+    },
+    {
+      "path": "tests/button-focus-smoke.mjs",
+      "sha256": "f96c73804c9d3d1e141dd0d443f52b659184ee568cf87bfec19bc33b33bfc681"
+    },
+    {
+      "path": "tests/helpers/button-contrast.mjs",
+      "sha256": "53ab64c8d7a9d06ecac16d156b5124a0a57229ed6602e6244c4fe308ec18a303"
+    },
+    {
+      "path": "tests/helpers/button-focus.mjs",
+      "sha256": "5124e68640dbcc84b03443e99a06c9307812744ea7acc10fdf12aed5ef755501"
+    },
+    {
+      "path": "package.json",
+      "sha256": "e2414c31c5308886f67b207f60923d22694c58f06f1a472377804933ae4c232c"
+    },
+    {
+      "path": "src/components/docs/page-navigation.tsx",
+      "sha256": "431657b305de587d00898ee1f2a2d66c7931d3db9881da9ee62a33489a6030bb"
+    },
+    {
+      "path": "tests/button-registry-consumer.mjs",
+      "sha256": "48dfcdd1a7c4fa6d0ccc30da8aee1e161ddaf1814277b75aee0f905beb438f38"
+    }
+  ],
+  "identity": "8f32a5c146b7595336fe49d02a2e037f6856741a39209c7f8db465570f10421e",
+  "start": "2026-12-09T01:44:20.361Z",
+  "end": "2026-12-09T01:44:34.005Z",
+  "exitCode": 0,
+  "signal": null,
+  "stdout": "\n> yet-another-design-system@0.1.0 release:build /Users/mattbiehl/Documents/Mappings/yads-component-worktrees/button-accessibility-audit\n> node scripts/release.mjs build\n\n\n> yet-another-design-system@0.1.0 lint /Users/mattbiehl/Documents/Mappings/yads-component-worktrees/button-accessibility-audit\n> eslint .\n\n\n> yet-another-design-system@0.1.0 typecheck /Users/mattbiehl/Documents/Mappings/yads-component-worktrees/button-accessibility-audit\n> next typegen && tsc --noEmit\n\nGenerating route types...\n✓ Types generated successfully\n\n> yet-another-design-system@0.1.0 test:local /Users/mattbiehl/Documents/Mappings/yads-component-worktrees/button-accessibility-audit\n> node --test tests/dev-local.test.mjs\n\n✔ local env is private and stable, and preserves existing settings (3.634792ms)\n✔ occupied IPv4 and IPv6 ports are skipped; reservations stay distinct and release (8.18025ms)\n✔ a fallback cannot steal another service’s available preferred port (1.111333ms)\nfailure stopped (7).\nworker stopped (SIGTERM).\nmissing: spawn /var/folders/7g/zxgzrjpn70j3_lw4jz1t9mhc0000gn/T/yads-process-ruwg7z/missing-command ENOENT\n✔ a failed launcher stops its sibling and its descendant process (1031.736958ms)\n✔ launcher selects free ports and serves all three URLs without touching another listener (448.584334ms)\n✔ Ctrl-C on the coordinator stops all children (50.98825ms)\nℹ tests 6\nℹ suites 0\nℹ pass 6\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 1578.97975\n\n> yet-another-design-system@0.1.0 test:release /Users/mattbiehl/Documents/Mappings/yads-component-worktrees/button-accessibility-audit\n> node --test tests/release.test.mjs\n\n✔ release check accepts matching pins and rejects a stale export or missing 404 (111.631833ms)\n✔ a failed verifier invocation invalidates an earlier success report (187.090208ms)\n✔ Pages metadata cannot relabel a different checked-out revision (33.667666ms)\n✔ production builds require approval of the exact candidate SHA (32.559166ms)\n✔ build refuses an alternate output directory before deleting anything (22.697834ms)\nℹ tests 5\nℹ suites 0\nℹ pass 5\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 430.345125\n\n> yet-another-design-system@0.1.0 build /Users/mattbiehl/Documents/Mappings/yads-component-worktrees/button-accessibility-audit\n> next build\n\n▲ Next.js 16.4.6 (Turbopack)\n✓ Running next.config.mjs took 18ms\n\n  Creating an optimized production build ...\n✓ Compiled successfully in 648ms\n  Running TypeScript ...\n  Finished TypeScript in 1119ms ...\n  Collecting page data using 5 workers ...\n  Generating static pages using 5 workers (0/38) ...\n  Generating static pages using 5 workers (9/38) \r\n  Generating static pages using 5 workers (18/38) \r\n  Generating static pages using 5 workers (28/38) \r\n✓ Generating static pages using 5 workers (38/38) in 472ms\n  Finalizing page optimization ...\n\nRoute (app)\n┌ ○ /_not-found\n└   /[[...slug]]\n  ├ ● /\n  ├ ● /colors\n  ├ ● /accordion\n  └ ● [+32 more paths]\n\n\n○  (Static)  prerendered as static content\n●  (SSG)     prerendered as static HTML (uses generateStaticParams)\n\nRelease export verified: 3af9c00df1e9e8244614ea4b539bc41aebabbfd3\n",
+  "stderr": "- Building aspect-ratio...\n- Building toggle-group...\n- Building toggle...\n- Building pagination...\n- Building breadcrumb...\n- Building collapsible...\n- Building separator...\n- Building table...\n- Building alert...\n- Building badge...\n- Building skeleton...\n- Building progress...\n- Building alert-dialog...\n- Building popover...\n- Building tooltip...\n- Building accordion...\n- Building button...\n- Building card...\n- Building switch...\n- Building dialog...\n- Building checkbox...\n- Building radio-group...\n- Building field...\n- Building input-group...\n- Building input...\n- Building textarea...\n- Building label...\n- Building dropdown-menu...\n- Building select...\n- Building native-select...\n- Building slider...\n- Building tabs...\n- Building avatar...\n✔ Building registry.\n"
+}

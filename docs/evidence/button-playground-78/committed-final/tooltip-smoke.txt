@@ -1,0 +1,9 @@
+revision: 8904f100d6ce226b9fd1883e6e89ef155d8c1cdb
+status-before: clean
+command: node tests/tooltip-smoke.mjs
+started: 2026-12-09T00:21:42.963Z
+Tooltip built showcase: http://127.0.0.1:64808
+Passed Tooltip isolated manifest, discovery/resources/pinned clipboard, all source frames, hover delay/keyboard/description/Escape/blur/click/pointer transit, controlled/provider timing, four sides, touch limitation, navigation/fragments/API and reduced-motion light/dark 1440/1024/768/390/320 layouts.
+
+exit-code: 0
+finished: 2026-12-09T00:22:03.233Z

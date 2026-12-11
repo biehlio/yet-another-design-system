@@ -1,4 +1,4 @@
-import { choosePlaygroundOption } from './helpers/playground-choice.mjs';
+import { choosePlaygroundOption, playgroundChoice } from './helpers/playground-choice.mjs';
 import assert from 'node:assert/strict';
 import { chromium } from 'playwright-core';
 
@@ -113,8 +113,7 @@ try {
     'Receive updates about your account.',
   );
   assert.equal(
-    await playground
-      .getByRole('button', { name: 'Label position' }).getAttribute('data-value'),
+    await playgroundChoice(playground, 'Label position').getAttribute('data-value'),
     'end',
   );
   assert.equal(await toggle.getAttribute('aria-checked'), 'false');

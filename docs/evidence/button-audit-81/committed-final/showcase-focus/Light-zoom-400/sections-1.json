@@ -1,0 +1,153 @@
+{
+  "html": "<a href=\"#button-playground\">Usage playground</a>",
+  "section": "button",
+  "box": {
+    "x": 33,
+    "y": 192,
+    "width": 254,
+    "height": 34,
+    "top": 192,
+    "right": 287,
+    "bottom": 226,
+    "left": 33
+  },
+  "scrollY": 0,
+  "innerWidth": 320,
+  "innerHeight": 228,
+  "dpr": 4,
+  "focusVisible": true,
+  "outline": "rgb(18, 18, 18) solid 2px",
+  "outlineOffset": "3px",
+  "outlineStyle": "solid",
+  "outlineWidth": "2px",
+  "boxShadow": "none",
+  "points": [
+    {
+      "x": 58.400000000000006,
+      "y": 195.4,
+      "visible": true
+    },
+    {
+      "x": 58.400000000000006,
+      "y": 202.2,
+      "visible": true
+    },
+    {
+      "x": 58.400000000000006,
+      "y": 209,
+      "visible": true
+    },
+    {
+      "x": 58.400000000000006,
+      "y": 215.8,
+      "visible": true
+    },
+    {
+      "x": 58.400000000000006,
+      "y": 222.6,
+      "visible": true
+    },
+    {
+      "x": 109.2,
+      "y": 195.4,
+      "visible": true
+    },
+    {
+      "x": 109.2,
+      "y": 202.2,
+      "visible": true
+    },
+    {
+      "x": 109.2,
+      "y": 209,
+      "visible": true
+    },
+    {
+      "x": 109.2,
+      "y": 215.8,
+      "visible": true
+    },
+    {
+      "x": 109.2,
+      "y": 222.6,
+      "visible": true
+    },
+    {
+      "x": 160,
+      "y": 195.4,
+      "visible": true
+    },
+    {
+      "x": 160,
+      "y": 202.2,
+      "visible": true
+    },
+    {
+      "x": 160,
+      "y": 209,
+      "visible": true
+    },
+    {
+      "x": 160,
+      "y": 215.8,
+      "visible": true
+    },
+    {
+      "x": 160,
+      "y": 222.6,
+      "visible": true
+    },
+    {
+      "x": 210.79999999999998,
+      "y": 195.4,
+      "visible": true
+    },
+    {
+      "x": 210.79999999999998,
+      "y": 202.2,
+      "visible": true
+    },
+    {
+      "x": 210.79999999999998,
+      "y": 209,
+      "visible": true
+    },
+    {
+      "x": 210.79999999999998,
+      "y": 215.8,
+      "visible": true
+    },
+    {
+      "x": 210.79999999999998,
+      "y": 222.6,
+      "visible": true
+    },
+    {
+      "x": 261.6,
+      "y": 195.4,
+      "visible": true
+    },
+    {
+      "x": 261.6,
+      "y": 202.2,
+      "visible": true
+    },
+    {
+      "x": 261.6,
+      "y": 209,
+      "visible": true
+    },
+    {
+      "x": 261.6,
+      "y": 215.8,
+      "visible": true
+    },
+    {
+      "x": 261.6,
+      "y": 222.6,
+      "visible": true
+    }
+  ],
+  "visiblePoints": 25,
+  "tree": "- link \"Usage playground\":\n  - /url: \"#button-playground\""
+}

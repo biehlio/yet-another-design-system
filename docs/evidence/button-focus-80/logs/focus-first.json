@@ -1,0 +1,30 @@
+{
+  "label": "focus-first",
+  "command": [
+    "node",
+    "tests/button-focus-smoke.mjs",
+    "/tmp/yads-a11y-ticket-80/focus-first",
+    "--first-slice"
+  ],
+  "root": "/Users/mattbiehl/Documents/Mappings/yads-component-worktrees/button-accessibility-audit",
+  "base": "3af9c00df1e9e8244614ea4b539bc41aebabbfd3",
+  "head": "3af9c00df1e9e8244614ea4b539bc41aebabbfd3",
+  "status": "?? tests/button-focus-smoke.mjs\n?? tests/helpers/button-focus.mjs\n",
+  "manifest": [
+    {
+      "path": "tests/button-focus-smoke.mjs",
+      "sha256": "9cfe8d04413ff3eab9f6778c896f74ef2640c524c1614500829282376981183f"
+    },
+    {
+      "path": "tests/helpers/button-focus.mjs",
+      "sha256": "986d8580da2797ed9f6cf8f07174ad751be40eae0beb2276e231e2504f02d466"
+    }
+  ],
+  "identity": "0a427a67fa88371fe291d6c22665c2cfd1cd3bdbf7c4f7aa643f4ea7cc13e036",
+  "start": "2026-12-09T01:28:30.480Z",
+  "end": "2026-12-09T01:29:03.511Z",
+  "exitCode": 1,
+  "signal": null,
+  "stdout": "",
+  "stderr": "node:internal/modules/run_main:107\n    triggerUncaughtException(\n    ^\n\nlocator.elementHandle: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('button', { name: 'Variant: secondary', exact: true })\u001b[22m\n\n    at traverseButtonFocus (/Users/mattbiehl/Documents/Mappings/yads-component-worktrees/button-accessibility-audit/tests/helpers/button-focus.mjs:65:95)\n    at async file:///Users/mattbiehl/Documents/Mappings/yads-component-worktrees/button-accessibility-audit/tests/button-focus-smoke.mjs:48:9 {\n  log: [\n    \"  - waiting for getByRole('button', { name: 'Variant: secondary', exact: true })\"\n  ],\n  name: 'TimeoutError'\n}\n\nNode.js v24.10.0\n"
+}

@@ -1,0 +1,7 @@
+{
+  "time": "2026-12-09T03:45:18.663787+00:00",
+  "matchingOwnedProcesses": [],
+  "noMatchingOwnedProcesses": true,
+  "processesStopped": [],
+  "note": "Serial owned Chrome/static-server flows use finally cleanup; consumer preview process group awaited. No unrelated process stopped. Ancestors excluded."
+}

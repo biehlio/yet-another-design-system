@@ -1,0 +1,27 @@
+{
+  "implementation": "f37f469d5ca56b9e36f1d5d529f2908e045c7952",
+  "method": "Worker viewed the actual final PNG images through the image-read tool, after all final checks; no new browser/server or test was started.",
+  "images": [
+    {
+      "path": "showcase/Light-zoom-400/settings.png",
+      "observation": "Chrome Settings visibly shows selected 400%; independently recorded metrics/readback remain the zoom proof."
+    },
+    {
+      "path": "showcase/Light-zoom-400/sections-tab-exit.png",
+      "observation": "Disclosure is collapsed; keyboard-arrived Button heading link and blue painted focus indicator remain visible under sticky navigation."
+    },
+    {
+      "path": "showcase/Dark-zoom-400/sections-destination.png",
+      "observation": "Keyboard-selected Usage playground destination has a clearly painted light rectangular heading indicator, clear of sticky navigation."
+    },
+    {
+      "path": "contrast/Light/api-type-4.png",
+      "observation": "Mapped API default text is rendered on the actual uniform light table background, below sticky navigation."
+    },
+    {
+      "path": "consumer-focus/light-zoom-400/tab-025.png",
+      "observation": "Installed pending/loading example has visible label, spinner and painted focus indicator in independent consumer styles."
+    }
+  ],
+  "limitations": "Selected images corroborate specific outcomes, not universal conformance. Per-node/flow data and all screenshots are retained. No speech, other-browser, published-delivery or arbitrary-style claim."
+}

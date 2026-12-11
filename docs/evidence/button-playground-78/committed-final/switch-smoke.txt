@@ -1,0 +1,8 @@
+revision: 8904f100d6ce226b9fd1883e6e89ef155d8c1cdb
+status-before: clean
+command: node tests/switch-smoke.mjs http://127.0.0.1:64644
+started: 2026-12-09T00:20:22.911Z
+Passed: Switch manifest, pinned copy, snippet, label, keyboard, focus, disabled states, scoped styles and light/dark previews at 1440/390.
+
+exit-code: 0
+finished: 2026-12-09T00:20:26.646Z

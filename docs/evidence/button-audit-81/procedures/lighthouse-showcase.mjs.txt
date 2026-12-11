@@ -1,0 +1,6 @@
+import { pathToFileURL } from 'node:url';
+const { serveInputArtifact } = await import(pathToFileURL(`${process.cwd()}/tests/helpers/input-static-server.mjs`));
+const { auditButtonLighthouse } = await import(pathToFileURL(`${process.cwd()}/tests/helpers/button-audit.mjs`));
+const site = await serveInputArtifact('out');
+try { await auditButtonLighthouse(`${site.url}/button/`, '/tmp/yads-a11y-ticket-81/lighthouse-corrected', { showcase: true }); }
+finally { await site.close(); }

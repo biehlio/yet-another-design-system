@@ -1,0 +1,50 @@
+import pathlib,subprocess,json,datetime,sys,hashlib,os
+root=pathlib.Path('/Users/mattbiehl/Documents/Mappings/yads-component-worktrees/button-accessibility-audit');out=pathlib.Path('/tmp/yads-a11y-ticket-81');dest=out/'committed-final';A='be43731607b64a00aa7be02e699daeebe809e1d3'
+def git(*a):return subprocess.check_output(['git',*a],cwd=root,text=True)
+assert pathlib.Path.cwd()==root
+assert git('rev-parse','HEAD').strip()==A and not git('status','--porcelain')
+proof=json.loads((dest/'reviewed-identity.json').read_text())
+rows=git('ls-files','--stage').splitlines();assert all(x in rows for x in proof['canonicalReviewedPathBlobModeRows'])
+(dest/'implementation-sha.txt').write_text(A+'\n')
+owned=['node',str(out/'run-owned.mjs')];lh=f'YADS_LIGHTHOUSE_MODULE={out}/tools/node_modules/lighthouse/core/index.js'
+checks=[
+('release-build',['pnpm','release:build']),
+('capture',['node','tests/button-capture-smoke.mjs',str(dest/'capture')]),
+('showcase-audit',['env',lh,'node','tests/button-audit-smoke.mjs',str(dest/'showcase-audit')]),
+('focus',['node','tests/button-focus-smoke.mjs',str(dest/'showcase-focus')]),
+('contrast',['node','tests/button-contrast-smoke.mjs',str(dest/'contrast')]),
+('layout',['node','tests/button-layout-smoke.mjs',str(dest/'showcase-layout')]),
+('consumer',['env',lh,f'YADS_BUTTON_LAYOUT_EVIDENCE={dest}/consumer-layout',f'YADS_BUTTON_FOCUS_EVIDENCE={dest}/consumer-focus',f'YADS_BUTTON_AUDIT_EVIDENCE={dest}/consumer-audit','YADS_KEEP_CONSUMER=1',*owned,'tests/button-registry-consumer.mjs']),
+('escaping-consumer',[*owned,'tests/button-registry-consumer.mjs']),
+('shared-choices',['node','tests/playground-choice-smoke.mjs']),
+('naming-axe',['node','tests/playground-choice-a11y.mjs',str(dest/'naming-axe')]),
+('button-docs',[*owned,'tests/button-docs-smoke.mjs']),
+('button-page',[*owned,'tests/button-page-smoke.mjs']),
+('button-gallery',[*owned,'tests/button-gallery-smoke.mjs']),
+('button-links',[*owned,'tests/button-links-smoke.mjs']),
+('switch-page',[*owned,'tests/switch-page-smoke.mjs']),
+('gallery-consumer',[*owned,'tests/button-gallery-registry-consumer.mjs']),
+('links-consumer',[*owned,'tests/button-links-registry-consumer.mjs']),
+('landing',['pnpm','test:landing']),
+('storybook-build',['pnpm','build-storybook']),
+('storybook',['node',str(out/'run-storybook.mjs'),'tests/storybook-smoke.mjs']),
+('gallery-storybook',['node',str(out/'run-storybook.mjs'),'tests/button-gallery-storybook.mjs']),
+('links-storybook',['node',str(out/'run-storybook.mjs'),'tests/button-links-storybook.mjs']),
+('release-check',['pnpm','release:check']),
+]
+(dest/'logs').mkdir(exist_ok=True)
+for label,cmd in checks:
+ path=dest/'logs'/f'{label}.json';assert not path.exists(),path
+ assert git('rev-parse','HEAD').strip()==A and not git('status','--porcelain')
+ r={'label':label,'command':cmd,'cwd':str(root),'base':proof['baseline'],'head':A,'testIdentity':proof['testIdentity'],'start':datetime.datetime.now(datetime.timezone.utc).isoformat(),'before':git('status','--porcelain'),'provenance':'Clean committed implementation A; local unpublished payload; no retry'}
+ print('START',label,flush=True)
+ try:
+  p=subprocess.run(cmd,cwd=root,capture_output=True,text=True,timeout=1800);r.update(exitCode=p.returncode,stdout=p.stdout,stderr=p.stderr)
+ except Exception as e:r.update(exitCode=None,error=repr(e))
+ r.update(end=datetime.datetime.now(datetime.timezone.utc).isoformat(),after=git('status','--porcelain'))
+ path.write_text(json.dumps(r,indent=2)+'\n')
+ with (dest/'commands.jsonl').open('a') as f:f.write(json.dumps({k:v for k,v in r.items() if k not in ['stdout','stderr']})+'\n')
+ print('END',label,r['exitCode'],flush=True)
+ if r['exitCode']!=0 or r['after']:
+  print(r.get('stdout','')[-8000:]);print(r.get('stderr','')[-8000:]);print('STOP BLOCKED',flush=True);sys.exit(1)
+print('ALL 23 clean committed-A commands passed once serially; parent acceptance pending',flush=True)

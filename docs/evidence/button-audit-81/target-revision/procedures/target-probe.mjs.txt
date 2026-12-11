@@ -1,0 +1,34 @@
+import { chromium } from '/Users/mattbiehl/Documents/Mappings/yads-component-worktrees/button-accessibility-audit/node_modules/playwright-core/index.mjs';
+import { serveInputArtifact } from '/Users/mattbiehl/Documents/Mappings/yads-component-worktrees/button-accessibility-audit/tests/helpers/input-static-server.mjs';
+import { auditButtonPage } from '/Users/mattbiehl/Documents/Mappings/yads-component-worktrees/button-accessibility-audit/tests/helpers/button-audit.mjs';
+import { mkdir, writeFile } from 'node:fs/promises';
+const output = '/tmp/yads-a11y-ticket-81/target-synchronized-probe';await mkdir(output,{recursive:true});
+const site = await serveInputArtifact('out');let browser;
+try {
+ browser=await chromium.launch({channel:'chrome'}); const page=await browser.newPage({reducedMotion:'reduce',permissions:['clipboard-read','clipboard-write']});
+ await page.addInitScript(() => {
+  window.targetSamples = []; let last='';
+  function sample() {
+   const target=document.querySelector('#loading button[aria-label="Copy sample"]');
+   const nav=document.querySelector('nav[aria-label="Page sections"] summary');
+   if(target && nav) { const box=target.getBoundingClientRect().toJSON(), cover=nav.getBoundingClientRect().toJSON();const key=JSON.stringify({box,cover,scrollY});
+    if(key!==last) {last=key;window.targetSamples.push({time:performance.now(),box,cover,scrollY});}
+   }
+   requestAnimationFrame(sample);
+  }requestAnimationFrame(sample);
+ });
+ const original=page.evaluate.bind(page);let count=0;
+ page.evaluate=async (fn,...args)=>{
+  if(String(fn).includes('window.axe.run')) {
+   count++;
+   await original(()=>{window.scanStart={time:performance.now(),scrollY};});
+   const result=await original(fn,...args);
+   const evidence=await original(()=>({start:window.scanStart,end:{time:performance.now(),scrollY},samples:window.targetSamples}));
+   await writeFile(`${output}/scan-${count}.json`,JSON.stringify({evidence,targetRule:[...result.violations,...result.incomplete,...result.passes].find(x=>x.id==='target-size')},null,2));
+   if(result.violations.some(x=>x.id==='target-size')) {await page.screenshot({path:`${output}/scan-${count}.png`});throw new Error('Probe stopped at target-size finding; synchronized samples retained');}
+   return result;
+  }
+  return original(fn,...args);
+ };
+ await auditButtonPage(page,`${site.url}/button/`,`${output}/audit`,{showcase:true});
+}finally{await browser?.close();await site.close();}

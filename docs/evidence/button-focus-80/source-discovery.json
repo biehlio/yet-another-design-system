@@ -1,0 +1,48 @@
+{
+  "lsp": "No LSP provider/tool is available in this worker; direct source and TypeScript AST inspection used, with strict typecheck",
+  "typescript": "5.9.3",
+  "sources": [
+    {
+      "path": "src/components/docs/page-navigation.tsx",
+      "functions": [
+        {
+          "name": "PageNavigation",
+          "line": 9
+        },
+        {
+          "name": "update",
+          "line": 19
+        },
+        {
+          "name": "schedule",
+          "line": 31
+        }
+      ],
+      "parseDiagnostics": []
+    },
+    {
+      "path": "src/components/docs/documentation-page.tsx",
+      "functions": [
+        {
+          "name": "DocumentationPage",
+          "line": 6
+        }
+      ],
+      "parseDiagnostics": []
+    },
+    {
+      "path": "src/components/button-playground.tsx",
+      "functions": [
+        {
+          "name": "AddIcon",
+          "line": 41
+        },
+        {
+          "name": "ButtonPlayground",
+          "line": 57
+        }
+      ],
+      "parseDiagnostics": []
+    }
+  ]
+}

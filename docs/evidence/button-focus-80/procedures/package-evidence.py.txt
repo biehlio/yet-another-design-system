@@ -1,0 +1,77 @@
+import pathlib, subprocess, json, shutil, hashlib, datetime, re, os
+root=pathlib.Path.cwd();tmp=pathlib.Path('/tmp/yads-a11y-ticket-80');dest=tmp/'durable'
+assert str(root)=='/Users/mattbiehl/Documents/Mappings/yads-component-worktrees/button-accessibility-audit'
+assert subprocess.check_output(['git','branch','--show-current'],text=True).strip()=='fix/button-accessibility-audit'
+base=(tmp/'base-sha.txt').read_text().strip();dest.mkdir(exist_ok=True)
+def dump(path,value):
+ p=dest/path;p.parent.mkdir(parents=True,exist_ok=True);p.write_text(json.dumps(value,indent=2)+'\n')
+def copy(source,target):
+ p=dest/target;p.parent.mkdir(parents=True,exist_ok=True)
+ if source.is_dir():shutil.copytree(source,p,dirs_exist_ok=True)
+ else:shutil.copy2(source,p)
+for name in ['base-sha.txt','issue.json','parent.json','blockers.json','dependencies.json','commands.jsonl','source-discovery.json','replay-baseline.json']:
+ copy(tmp/name,name)
+copy(tmp/'logs','logs')
+for path,target in [('restored/showcase','showcase'),('restored/contrast','contrast'),('candidate/consumer-focus','consumer-focus'),('candidate/layout','layout'),('candidate/consumer-layout','consumer-layout'),('candidate/naming-axe','naming-axe'),('sections-red/Light-narrow','red/occlusion'),('destination-red/Light-narrow','red/destination'),('reveal-probe','baseline-reveal')]:copy(tmp/path,target)
+# Retain complete transition data once rather than duplicating each native step.
+for directory in (dest/'consumer-focus').iterdir():
+ if directory.is_dir():
+  trace=directory/'native-transitions.json'
+  if trace.exists():
+   steps=json.loads(trace.read_text())
+   for p in directory.glob('native-*.json'):
+    if re.fullmatch(r'native-\d+\.json',p.name):
+     index=int(p.stem.split('-')[1]);v=json.loads(p.read_text());assert all(steps[index][k]==value for k,value in v.items());p.unlink()
+for p in (tmp/'standards').glob('*.json'):copy(p,pathlib.Path('standards')/p.name)
+standards=['AGENTS.md','CONTEXT.md','docs/agents/domain.md','docs/agents/issue-tracker.md','docs/agents/triage-labels.md','README.md','docs/button-documentation.md','docs/button-parity-verification.md','docs/cloudflare-release.md','.prettierrc','eslint.config.mjs','tsconfig.json']
+dump(pathlib.Path('standards/baseline-project.json'),{'base':base,'adrDirectory':'absent','sources':[{'path':p,'content':subprocess.check_output(['git','show',f'{base}:{p}'],text=True)} for p in standards]})
+skills=['implement/SKILL.md','tdd/SKILL.md','tdd/tests.md','tdd/mocking.md','accessibility/SKILL.md','accessibility/references/WCAG.md','code-review/SKILL.md','design-taste-frontend/SKILL.md']
+dump(pathlib.Path('standards/skills.json'),{'precedence':'User serial/no-spawn/no-commit/no-closure instructions override skill orchestration defaults. Design-taste consulted only for minimal existing UI correction, not a redesign.','sources':[{'path':str(pathlib.Path.home()/'.agents/skills'/p),'content':(pathlib.Path.home()/'.agents/skills'/p).read_text()} for p in skills]})
+original=json.loads(pathlib.Path('/tmp/yads-button-a11y.OkfpXI/results.json').read_text())
+dump(pathlib.Path('original-unknowns.json'),{'revision':original['revision'],'browser':original['browser'],'scans':[{'kind':s['kind'],'theme':s['theme'],'width':s['width'],'incomplete':s['incomplete']} for s in original['scans'] if s.get('incomplete')]})
+records=[json.loads(l) for l in (tmp/'commands.jsonl').read_text().splitlines()]
+final=[r for r in records if r['label'].startswith('candidate-')];restored=[r for r in records if r['label'].startswith('restored-candidate-')]
+assert len(final)==17 and all(r['exitCode']==0 for r in final+restored)
+identity=final[0]['identity'];assert all(r['identity']==identity for r in final+restored)
+manifest=final[0]['manifest']
+for f in manifest:assert hashlib.sha256((root/f['path']).read_bytes()).hexdigest()==f['sha256']
+dump(pathlib.Path('tested-code-manifest.json'),{'base':base,'head':subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip(),'workingTreeIdentity':identity,'cleanCommitResult':False,'files':manifest})
+tracked=subprocess.check_output(['git','diff','--binary',base,'--',*[f['path'] for f in manifest]],text=True)
+for f in manifest:
+ if subprocess.run(['git','ls-files','--error-unmatch',f['path']],capture_output=True).returncode:
+  diff=subprocess.run(['git','diff','--no-index','--binary','--','/dev/null',f['path']],capture_output=True,text=True);assert diff.returncode==1;tracked+=diff.stdout
+# JSON encoding preserves patch bytes without introducing context whitespace errors.
+dump(pathlib.Path('tested-code.diff.json'),{'base':base,'sha256':hashlib.sha256(tracked.encode()).hexdigest(),'diff':tracked})
+for name in ['run.mjs','run-owned.mjs','reveal-probe.mjs','replay-baseline.py','package-evidence.py']:
+ copy(tmp/name,pathlib.Path('procedures')/(name+'.txt'))
+consumer=pathlib.Path('/var/folders/7g/zxgzrjpn70j3_lw4jz1t9mhc0000gn/T/yads-button-consumer-Pm2MmH')
+for p in ['src','app','package.json','pnpm-lock.yaml','components.json','tsconfig.json','vite.config.ts','index.html','next.config.mjs']:
+ if (consumer/'consumer'/p).exists():copy(consumer/'consumer'/p,pathlib.Path('installed/consumer')/p)
+copy(consumer/'registry/button.json','installed/button.json')
+def filemanifest(directory):
+ return [{'path':str(p.relative_to(directory)),'sha256':hashlib.sha256(p.read_bytes()).hexdigest(),'bytes':p.stat().st_size} for p in sorted(directory.rglob('*')) if p.is_file()]
+dump(pathlib.Path('installed/built-artifacts.json'),{'dist':filemanifest(consumer/'consumer/dist'),'out':filemanifest(consumer/'consumer/out')})
+dump(pathlib.Path('build-artifacts.json'),{'base':base,'workingTreeIdentity':identity,'warning':'Provisional working-tree build. Release/install/source pins name HEAD, not uncommitted changes. No published installation verified.','release':json.loads((root/'out/release.json').read_text()),'files':filemanifest(root/'out')})
+# Corroborate cleanup without matching the collector shell or stopping anything.
+lines=subprocess.check_output(['ps','-axo','pid=,ppid=,command='],text=True).splitlines();processes=[];parents={}
+for line in lines:
+ p=line.strip().split(None,2)
+ if len(p)==3:processes.append((int(p[0]),int(p[1]),p[2]));parents[int(p[0])]=int(p[1])
+ancestors=set();pid=os.getpid()
+while pid and pid not in ancestors:ancestors.add(pid);pid=parents.get(pid,0)
+matched=[{'pid':pid,'ppid':ppid,'command':args} for pid,ppid,args in processes if pid not in ancestors and (re.search(r'--user-data-dir=\S*yads-button-(focus|layout|consumer)-',args) or re.search(r'yads-button-consumer-[^/]+/consumer/.+vite',args))]
+dump(pathlib.Path('cleanup.json'),{'time':datetime.datetime.now(datetime.timezone.utc).isoformat(),'matchingProcesses':matched,'noMatchingTestOwnedProcesses':not matched,'processesStoppedByCollector':[],'note':'Each test closes its owned browser/server in finally; consumer preview process groups are terminated and awaited. No unrelated processes stopped. Ancestors excluded from this supplementary inspection.'})
+assert not matched
+summary={'base':base,'workingTreeIdentity':identity,'candidateCommands':[{'label':r['label'],'exitCode':r['exitCode'],'start':r['start'],'end':r['end']} for r in final], 'restoredCommands':[r['label'] for r in restored], 'focus':{},'contrast':{}}
+for seam in ['showcase','consumer-focus']:
+ summary['focus'][seam]={}
+ for d in sorted((dest/seam).iterdir()):
+  if d.is_dir() and (d/'order.json').exists():
+   r=json.loads((d/'order.json').read_text());summary['focus'][seam][d.name]={'controls':len(r),'entirelyObscured':sum(not n['visiblePoints'] for n in r),'partiallySampledVisible':sum(0<n['visiblePoints']<25 for n in r)}
+for theme in ['Light','Dark']:
+ outcomes=json.loads((dest/'contrast'/theme/'outcomes.json').read_text());summary['contrast'][theme]={'resolvedNodes':len(outcomes),'minimumTextRatio':min(n['ratio'] for n in outcomes),'unresolved':json.loads((dest/'contrast'/theme/'unresolved.json').read_text())}
+dump(pathlib.Path('summary.json'),summary)
+print(json.dumps({'durable':str(dest),'files':len(list(dest.rglob('*'))),'identity':identity},indent=2))
+# Archival source only: do not let the root TS/ESLint globs compile a second app.
+for p in (dest/'installed/consumer').rglob('*'):
+ if p.is_file() and not p.name.endswith('.txt'):p.rename(p.with_name(p.name+'.txt'))

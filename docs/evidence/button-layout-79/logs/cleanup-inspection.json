@@ -1,0 +1,5 @@
+{
+  "command": "ps -axo pid,ppid,pgid,command | grep -E yads-button-consumer-|yads-button-layout-|yads-79-|vite preview|http.server (filtered without grep)",
+  "output": "",
+  "result": "No matching test-owned processes remained. No unrelated processes stopped."
+}

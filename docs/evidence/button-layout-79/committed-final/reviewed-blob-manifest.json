@@ -1,0 +1,1554 @@
+{
+  "commit": "c58e6215a919294f7ba1ed47700686a72a30cc82",
+  "reviewedDiffSha256": "e6f932dadc429664a0a1bc30cf35cdea51350fdede117c83f5d1a6200fcd774c",
+  "files": [
+    {
+      "path": "docs/button-documentation.md",
+      "mode": "100644",
+      "blob": "49d995fc9d2d26c4a78fff3572710462e9fa311b",
+      "sha256": "b9c7a8554d9bc5c8f010db4b56082e42f8532bd56308d940865feb93395313b5"
+    },
+    {
+      "path": "docs/button-layout-accessibility.md",
+      "mode": "100644",
+      "blob": "67a10c13f37a6f184a7f7db5444b99b7299d3104",
+      "sha256": "0de888c7c179f9668e9dfa1b607dd59836e776a660e6ef1164ba5635a52eeee7"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/README.md",
+      "mode": "100644",
+      "blob": "bbffe1a1d458a3178df18db996ad7864530d10a8",
+      "sha256": "d91cc2a80f45a0a47fe9d9e4871fbdb8c2b65e96da6dad35bade88d4407d6e3a"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/axe/Dark-1440-changed.json",
+      "mode": "100644",
+      "blob": "a7f5ed655b97c8850f8f3e624d06cf69c2901cac",
+      "sha256": "b7c234dcd495928170f843a5c402f2b94b727e7e28b73273510c2a9b5009c084"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/axe/Dark-1440-disabled.json",
+      "mode": "100644",
+      "blob": "aa5aad97e837a9bf1cb1ed6bc033b4cfaa56bf28",
+      "sha256": "cb8a88885a875d42bd3684d0bedb1f636160079e743c8ecae97a42231e3d7192"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/axe/Dark-1440-disabled.png",
+      "mode": "100644",
+      "blob": "2714907e834965e3704bd53c5c712834c949dc26",
+      "sha256": "ab6bb0e18759302a5d444aab0f31d11b53686464be11b8d6ba1cfe8d6a8e008f"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/axe/Dark-1440-initial.json",
+      "mode": "100644",
+      "blob": "cdaf51bf3896f895c0de837e9ba66756ebf8ad3e",
+      "sha256": "36bf2da6cdaa772ceae5256282e5226e0a9e083ab7574919eed59e81959e8ab4"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/axe/Dark-1440-initial.png",
+      "mode": "100644",
+      "blob": "1cab67d9b68f6b303decf1c741e8387c0bd45ce8",
+      "sha256": "5ce649abd8fac845cc0c3f2cbf8f8fa55befb9ea950a2c101c7a406471d68189"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/axe/Dark-1440-open.json",
+      "mode": "100644",
+      "blob": "eb8b61f661ba6e82ca5810da6ccfb9c47864d978",
+      "sha256": "1b2b1258f966a687cab1fc8d07f398fa91465d964ffc64624b86fd38a08e8f3c"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/axe/Dark-1440-reset.json",
+      "mode": "100644",
+      "blob": "fa1fa51c3d19e6a579ea007d04149991746b2744",
+      "sha256": "21e26dbe1cf7afcfbc0c5f08e7889de5e155d51eb3448d53980bd955b0463714"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/axe/Dark-390-changed.json",
+      "mode": "100644",
+      "blob": "1ef8e65494cbc391d3068554208ccff5e5f1ca8c",
+      "sha256": "4f33f0f61fb2467ddba118438a78d14505ef484d300b72482c0edc844e90c103"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/axe/Dark-390-disabled.json",
+      "mode": "100644",
+      "blob": "5f2c6ab4feb43b89bb7643f153d0cac8a14bfc1e",
+      "sha256": "c732dc05cdab3937e4256ab3021ab65d976e077374dbc727ccda814d7cff5168"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/axe/Dark-390-disabled.png",
+      "mode": "100644",
+      "blob": "77425346a5cb90de2a7f6c2dbe8d2c548a076fdf",
+      "sha256": "f72296dad2482b8a78cbaaf7bd653a0f39b7ee37beff36dd287f1ce2f89e4084"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/axe/Dark-390-initial.json",
+      "mode": "100644",
+      "blob": "8785810daf619df27d14cca1a820be8d4f2ba91b",
+      "sha256": "25cd70e6b90c8a52d32f479cbc6bd73c5412a02358c8f7eab5d2c57edf12f4ac"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/axe/Dark-390-initial.png",
+      "mode": "100644",
+      "blob": "183202d7d57ebab8ea1628c32f6a89fbeb99317d",
+      "sha256": "f0bbaa7b5b2cb0b9b3b7b567edd70febaa169f6aa472577c41759a221bf3e157"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/axe/Dark-390-open.json",
+      "mode": "100644",
+      "blob": "3fe25ff6466955f652d359015628b81401d45db1",
+      "sha256": "ea1ca86519fa6023208ba1c6874ce9590110ca1f622072606a5b6cb1748d250f"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/axe/Dark-390-reset.json",
+      "mode": "100644",
+      "blob": "bbffe1b8b86e2b481d1d03f6ae445fbf61506ff4",
+      "sha256": "29537efd1b1a69e5aa0a6ac226dc5b137f83d92be10bd76e51eed9dd6b03453f"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/axe/Light-1440-changed.json",
+      "mode": "100644",
+      "blob": "cf8f76e2cdca9f9cb1b04514a370ba60b9520bcd",
+      "sha256": "8d2e6f509e52b49e668c0108e63e5a565c7d45fb9a7127582d0810881106ea50"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/axe/Light-1440-disabled.json",
+      "mode": "100644",
+      "blob": "c57a509bf816558c3524fb416e49e1fafe3f6f91",
+      "sha256": "f89f34464715f21e910109fb5338e440c4a3855caf04f27c54291f94554e169b"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/axe/Light-1440-disabled.png",
+      "mode": "100644",
+      "blob": "8d5f1daa5b2fa095548b8cea3039a1d7ab626b78",
+      "sha256": "72eedd613738757a8b420625a9fc6feb097cde6d88a0fd261a36ffa4b6a227e2"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/axe/Light-1440-initial.json",
+      "mode": "100644",
+      "blob": "74323a235cd89bff6270d007bb73cfe8eae3aa99",
+      "sha256": "702a6b47b7d8585498bbbb63be1ade26e7b1223e9e09f6da74e1739f1bcede44"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/axe/Light-1440-initial.png",
+      "mode": "100644",
+      "blob": "2d5e26524fd6aa771a43c81499e6d4427ac052ac",
+      "sha256": "9c53806f8719d3a549649a586a04f3c7e583781a3d506d54865ee11b6c976674"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/axe/Light-1440-open.json",
+      "mode": "100644",
+      "blob": "0b62c427bc2f289d5c3b5b6845bc789a179177ee",
+      "sha256": "bfa40bb4555dcc7e98c63fc8ed8f8d8b4be98f2b55e16f17fa2c269b7605096c"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/axe/Light-1440-reset.json",
+      "mode": "100644",
+      "blob": "3fbcb9176fa944df974bd3bab990538eb3df3730",
+      "sha256": "85c359ef884cad40acd200510bf96ab3bbd2c343c7bf1bc48276755046b26723"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/axe/Light-390-changed.json",
+      "mode": "100644",
+      "blob": "2f21225e875c02363ae5a2360b800168b09b3c6c",
+      "sha256": "6edda20b4628dc5960d47929f1d1693807dbf52f3b73337e23403487789d68d0"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/axe/Light-390-disabled.json",
+      "mode": "100644",
+      "blob": "d2c97141e0879c918bbe72359ccda08baa9f5b5b",
+      "sha256": "d8d08e80fdca3b19a28281c26b4b6511abc0c049d4a96e3d8b75562e317722c0"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/axe/Light-390-disabled.png",
+      "mode": "100644",
+      "blob": "dcaef4798cc9364cbd7f375f6787ecb74a5f9fdf",
+      "sha256": "17ddf5ac490d78bab4ac0bd4c94178eaf5597f1b135e22f05e355cc678373031"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/axe/Light-390-initial.json",
+      "mode": "100644",
+      "blob": "e1ab918d95da9aaba7ca385c9b421e0d5f838584",
+      "sha256": "9e0c7b2247f310173f61eed702ff73220a1ad1550714e9158714fd2469328d6e"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/axe/Light-390-initial.png",
+      "mode": "100644",
+      "blob": "a83af1a0583f648ecdce6770197129d902d1ccb0",
+      "sha256": "9ed877fb02703a33a72d572a304bfc7ea856c154c587d24b410eafafdbe51723"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/axe/Light-390-open.json",
+      "mode": "100644",
+      "blob": "a9e564753f85f840c89dd963dc69c6c65a586c23",
+      "sha256": "b3571ccd7b4fb5637d571f26cbe7e9882092cea944c6412f2bc47873d5ff178a"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/axe/Light-390-reset.json",
+      "mode": "100644",
+      "blob": "d4c9f3416cc74c8508737740f878d37655e8a5a8",
+      "sha256": "1acc2bcf2479bd49807c729083c1ba60d26105b9d93603caec55896ec0fbbca4"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/base-sha.txt",
+      "mode": "100644",
+      "blob": "687a3126576f81119c645b627aae91b60d977484",
+      "sha256": "f343638921c4d28f151eda615719ad8546c84ec22e9d6d0f1a123606a0d2fc66"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/blockers.json",
+      "mode": "100644",
+      "blob": "2ed3d4b2efb0492c302e63eec42c98b5ce2a2953",
+      "sha256": "3abde9e5202119518a2ca10433d8029af0a489b87a960ad06bc0f1372a51b31e"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/chromium-settings-private.idl.txt",
+      "mode": "100644",
+      "blob": "c7e7c3dc03818694fc58e6b579c00ea7415e5172",
+      "sha256": "a7f3d6048c06cdf061ccd52f557541afaebacdd65023f20830f6145a280f7e4d"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/commands.jsonl",
+      "mode": "100644",
+      "blob": "74edef9f4b2cc1a2c7c7384c42c1e140e103e7cc",
+      "sha256": "9e68e8679214280ed29ba7753ad3b6af46709f8fab4393c5dd6edea97f68319d"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/consumer/dark-normal/loading-complete.png",
+      "mode": "100644",
+      "blob": "d9d69ff39bb37721514e6ad1e7b610cadefbb293",
+      "sha256": "950d051be3cb5384871f6aca663145865ab1c0c8506b462441ea58187c8792ee"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/consumer/dark-normal/matrix.png",
+      "mode": "100644",
+      "blob": "436b754f02fbf4747e523e69978457595dad4ead",
+      "sha256": "bca9046bd821d3c63d97e5e716baaf52ed9dfe74db8c4e76a206f94f708fa03e"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/consumer/dark-normal/native-links-form.png",
+      "mode": "100644",
+      "blob": "d9d69ff39bb37721514e6ad1e7b610cadefbb293",
+      "sha256": "950d051be3cb5384871f6aca663145865ab1c0c8506b462441ea58187c8792ee"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/consumer/dark-normal/result.json",
+      "mode": "100644",
+      "blob": "bc96547983a0bed4a8bb8d9e82a764b258084245",
+      "sha256": "57ed07f40c13898e91ba16d047335c559f9db9e4abe664965f7e6b6ccec1700e"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/consumer/dark-normal/tree.yml",
+      "mode": "100644",
+      "blob": "c6aac17922df602f1544d9b45fa90051f7068079",
+      "sha256": "6849eee3d9ae31169ce84caf5a08887433cadb03bc00fb9e57ee34dfeb761311"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/consumer/dark-spacing/loading-complete.png",
+      "mode": "100644",
+      "blob": "96d57ec81d0b57fad181018163184fb538202d8a",
+      "sha256": "852027ba744d7cec73f39082a0262f008a31e7b90151df5ecc4d5020a18380ee"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/consumer/dark-spacing/matrix.png",
+      "mode": "100644",
+      "blob": "9cd9af0d42dfb1e6c80f65116b8f09ec43454d4d",
+      "sha256": "775f140b9e1c58495e72c03b937f1c229578dee6315a57e6be0fb58ad4f01698"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/consumer/dark-spacing/native-links-form.png",
+      "mode": "100644",
+      "blob": "96d57ec81d0b57fad181018163184fb538202d8a",
+      "sha256": "852027ba744d7cec73f39082a0262f008a31e7b90151df5ecc4d5020a18380ee"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/consumer/dark-spacing/result.json",
+      "mode": "100644",
+      "blob": "d88f267d206bf910716d96d665b66d2680147653",
+      "sha256": "6ad82cf83aa7e92f53b67637db0f5afaa4455770c1814087df8ea54d20fde5a0"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/consumer/dark-spacing/tree.yml",
+      "mode": "100644",
+      "blob": "c6aac17922df602f1544d9b45fa90051f7068079",
+      "sha256": "6849eee3d9ae31169ce84caf5a08887433cadb03bc00fb9e57ee34dfeb761311"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/consumer/dark-text-200/loading-complete.png",
+      "mode": "100644",
+      "blob": "ea2095234b4adaac3af8176ad40ca0815e00cc71",
+      "sha256": "0762a54255480ba586cdaec632746d566a61e5466215eeaad33bae52ad8d1089"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/consumer/dark-text-200/matrix.png",
+      "mode": "100644",
+      "blob": "5e82e023ba167d4945a3a7e727231a1636f4c20b",
+      "sha256": "5c00b2e95b93955448b7d9a2cbc970487e35d32b26a940ae28868c7cddca0937"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/consumer/dark-text-200/native-links-form.png",
+      "mode": "100644",
+      "blob": "ea2095234b4adaac3af8176ad40ca0815e00cc71",
+      "sha256": "0762a54255480ba586cdaec632746d566a61e5466215eeaad33bae52ad8d1089"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/consumer/dark-text-200/result.json",
+      "mode": "100644",
+      "blob": "ddeb3db50aede76986541ddca9f1d1ff32a70067",
+      "sha256": "9604832a47c9713a06a5f7ccdf72873fab67b9deaf780f0124af8257e0c637c9"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/consumer/dark-text-200/tree.yml",
+      "mode": "100644",
+      "blob": "c6aac17922df602f1544d9b45fa90051f7068079",
+      "sha256": "6849eee3d9ae31169ce84caf5a08887433cadb03bc00fb9e57ee34dfeb761311"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/consumer/dark-zoom-200/loading-complete.png",
+      "mode": "100644",
+      "blob": "fbc360bf296f84194b30c7dcf677ba5a4a2e4952",
+      "sha256": "e67d52511e8c81299272013505f23e9fe4ef49916eb41bae9d8941865355251d"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/consumer/dark-zoom-200/matrix.png",
+      "mode": "100644",
+      "blob": "d6ec76b7b46af1b31e041a67364032b5ce17f64d",
+      "sha256": "ccf9d63a4dd19d501a927bab90af61a217720005111508b7596c64f3cb08c161"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/consumer/dark-zoom-200/native-links-form.png",
+      "mode": "100644",
+      "blob": "fbc360bf296f84194b30c7dcf677ba5a4a2e4952",
+      "sha256": "e67d52511e8c81299272013505f23e9fe4ef49916eb41bae9d8941865355251d"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/consumer/dark-zoom-200/result.json",
+      "mode": "100644",
+      "blob": "eebb807e4ae3a61018716ff262d12207e6dcadb8",
+      "sha256": "d29398b36a987bfd313edb98205e342db7ceba26e2e5a8d81d516a9998d73a92"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/consumer/dark-zoom-200/tree.yml",
+      "mode": "100644",
+      "blob": "c6aac17922df602f1544d9b45fa90051f7068079",
+      "sha256": "6849eee3d9ae31169ce84caf5a08887433cadb03bc00fb9e57ee34dfeb761311"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/consumer/dark-zoom-400-spacing/loading-complete.png",
+      "mode": "100644",
+      "blob": "f0714edf2833acccd8e3b8edb5e26b519334877a",
+      "sha256": "41be46b06afccdc92c4f2fbc2c0348fe0de587f944208d7da92d24b1648f06e0"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/consumer/dark-zoom-400-spacing/matrix.png",
+      "mode": "100644",
+      "blob": "70b8f99dd9d1808566be2211f8e8c5b98cb0e33c",
+      "sha256": "2adf32a14c0078912b41e367b66affabc7c5a5b7c695d4d2ddc8436fb8135af6"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/consumer/dark-zoom-400-spacing/native-links-form.png",
+      "mode": "100644",
+      "blob": "e66db3b743d2b7434ac43f3c1b51a7043c41b42f",
+      "sha256": "24a402d4e4f5c9568a6e89ce82ac73b8408439ceb501bb938687c714cc0a23d8"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/consumer/dark-zoom-400-spacing/result.json",
+      "mode": "100644",
+      "blob": "716976c930a98d7586348c9dfff7c6d4a26b00c0",
+      "sha256": "b0b0feee050d4bf79ee953b6ae4af4dfff061f08092e59d1936a647bb79cd696"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/consumer/dark-zoom-400-spacing/tree.yml",
+      "mode": "100644",
+      "blob": "c6aac17922df602f1544d9b45fa90051f7068079",
+      "sha256": "6849eee3d9ae31169ce84caf5a08887433cadb03bc00fb9e57ee34dfeb761311"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/consumer/dark-zoom-400/loading-complete.png",
+      "mode": "100644",
+      "blob": "1fdfb6a02b216090b61da45b8b129e7c65d1c9f3",
+      "sha256": "6354a23a896402d7d95ee13ed72e58ff79fe01d7fdee589732a6f2a25abc5cfd"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/consumer/dark-zoom-400/matrix.png",
+      "mode": "100644",
+      "blob": "4b7b109e79da054e41ce025c2417820d1a0e0167",
+      "sha256": "d937cf4ae4657803d0bc1a4051f577d31dc6c9798874546b0c70ccb6d5c0de21"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/consumer/dark-zoom-400/native-links-form.png",
+      "mode": "100644",
+      "blob": "dc6757d617d8f1dfcb5831d51f590d19354af4dd",
+      "sha256": "52cc083b3795ed36d726f50e18185ead3fa5e3a902cd965821df9c87e8599bb0"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/consumer/dark-zoom-400/result.json",
+      "mode": "100644",
+      "blob": "ed519f41260d350ca6b2003ba9c275f83698cf9c",
+      "sha256": "24eaa6a20d675c8ab7b0da6a7efca5fc30c5027168014aed54167df9f836d472"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/consumer/dark-zoom-400/tree.yml",
+      "mode": "100644",
+      "blob": "c6aac17922df602f1544d9b45fa90051f7068079",
+      "sha256": "6849eee3d9ae31169ce84caf5a08887433cadb03bc00fb9e57ee34dfeb761311"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/consumer/light-normal/loading-complete.png",
+      "mode": "100644",
+      "blob": "b88a60a5bc5c949f0f0ba98d2a903fc540a75245",
+      "sha256": "b6948eca950cb70c8443e4330afed8dd774ab785751ad62889fce002a8f5de80"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/consumer/light-normal/matrix.png",
+      "mode": "100644",
+      "blob": "9a21356bd91c4a9e2ec8b8a1f56a0d17f6093938",
+      "sha256": "58ac55fd391b47b977211a119b0cf488bdf96b09feb9e2aa9e32365de4664b26"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/consumer/light-normal/native-links-form.png",
+      "mode": "100644",
+      "blob": "b88a60a5bc5c949f0f0ba98d2a903fc540a75245",
+      "sha256": "b6948eca950cb70c8443e4330afed8dd774ab785751ad62889fce002a8f5de80"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/consumer/light-normal/result.json",
+      "mode": "100644",
+      "blob": "328e22a576593156132d2439daa9c7120701486b",
+      "sha256": "2cb746ab67800a28fc64a9a411d3c9b833b76e3e7dbfb470465c2fc4c9236bdd"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/consumer/light-normal/tree.yml",
+      "mode": "100644",
+      "blob": "c6aac17922df602f1544d9b45fa90051f7068079",
+      "sha256": "6849eee3d9ae31169ce84caf5a08887433cadb03bc00fb9e57ee34dfeb761311"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/consumer/light-spacing/loading-complete.png",
+      "mode": "100644",
+      "blob": "5b6000edeeaf2749bb107c14804d549f3ea1653b",
+      "sha256": "2006489828404b1bbaa3e2edc020c1194d183d2f1e98da3eff71dac95e2ab0c5"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/consumer/light-spacing/matrix.png",
+      "mode": "100644",
+      "blob": "addc801194fa206934293e69be48b93e197129de",
+      "sha256": "8c1e3dbd504c012715380e32bb623edf67b9ac9043c78726dbd7ad797bec61c7"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/consumer/light-spacing/native-links-form.png",
+      "mode": "100644",
+      "blob": "5b6000edeeaf2749bb107c14804d549f3ea1653b",
+      "sha256": "2006489828404b1bbaa3e2edc020c1194d183d2f1e98da3eff71dac95e2ab0c5"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/consumer/light-spacing/result.json",
+      "mode": "100644",
+      "blob": "41b57ccca8b8a073c2c7e3888bd399466bc79273",
+      "sha256": "8d3ba60cdda536fe26d4d75e66b0c2d35c057945f9821d18ca0c12c596723f7f"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/consumer/light-spacing/tree.yml",
+      "mode": "100644",
+      "blob": "c6aac17922df602f1544d9b45fa90051f7068079",
+      "sha256": "6849eee3d9ae31169ce84caf5a08887433cadb03bc00fb9e57ee34dfeb761311"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/consumer/light-text-200/loading-complete.png",
+      "mode": "100644",
+      "blob": "c15820513d3464fc56f4b1069bd80b7cb4672e25",
+      "sha256": "b1e8fa1c3f2730a78bde6ab7781e444c6f4ba00b026f641c54d027573021653d"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/consumer/light-text-200/matrix.png",
+      "mode": "100644",
+      "blob": "d194572c40308955599843b1f6f1cf002c9ebde8",
+      "sha256": "381285d99edf37cb75e51056dc16e1cb46efafcffc1e2f523343c6749b68fd4f"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/consumer/light-text-200/native-links-form.png",
+      "mode": "100644",
+      "blob": "c15820513d3464fc56f4b1069bd80b7cb4672e25",
+      "sha256": "b1e8fa1c3f2730a78bde6ab7781e444c6f4ba00b026f641c54d027573021653d"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/consumer/light-text-200/result.json",
+      "mode": "100644",
+      "blob": "5da311e346cc41d62ff5bbecd7a41cb0d8afd499",
+      "sha256": "5cf00cf3d3634a0400b0d8091360314b66ca216d5c425eacb04c356da079d0e0"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/consumer/light-text-200/tree.yml",
+      "mode": "100644",
+      "blob": "c6aac17922df602f1544d9b45fa90051f7068079",
+      "sha256": "6849eee3d9ae31169ce84caf5a08887433cadb03bc00fb9e57ee34dfeb761311"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/consumer/light-zoom-200/loading-complete.png",
+      "mode": "100644",
+      "blob": "cf173d87145e92f89fbeb4e723c2a46c049100c5",
+      "sha256": "25e32d92701ac2b39a160a567bf138ccaac1cf8620e005fe4ae5464b4a71faf0"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/consumer/light-zoom-200/matrix.png",
+      "mode": "100644",
+      "blob": "2e1f8ff3f81544dd5c8512192f9a569f13c99732",
+      "sha256": "bc80e454b14985ecbc52f71fe7cdf8cb299251fcfa9c2e88bf473d5635c958db"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/consumer/light-zoom-200/native-links-form.png",
+      "mode": "100644",
+      "blob": "cf173d87145e92f89fbeb4e723c2a46c049100c5",
+      "sha256": "25e32d92701ac2b39a160a567bf138ccaac1cf8620e005fe4ae5464b4a71faf0"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/consumer/light-zoom-200/result.json",
+      "mode": "100644",
+      "blob": "c2a5f2d7e4bd186957adc71a347314c703c31dfc",
+      "sha256": "f33849bc7648237162a78ea307753208a7afd35a777287ad57bf2c767f7a27c2"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/consumer/light-zoom-200/tree.yml",
+      "mode": "100644",
+      "blob": "c6aac17922df602f1544d9b45fa90051f7068079",
+      "sha256": "6849eee3d9ae31169ce84caf5a08887433cadb03bc00fb9e57ee34dfeb761311"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/consumer/light-zoom-400-spacing/loading-complete.png",
+      "mode": "100644",
+      "blob": "eef3ca77dc76ea836a2ab75e13f6f2db07ef92f7",
+      "sha256": "0865a6000375cb916ca74b0b40292455412f39f1f387c6219ccced12006d4235"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/consumer/light-zoom-400-spacing/matrix.png",
+      "mode": "100644",
+      "blob": "388d7aaf5c4374886d8db454619e0f9b81142845",
+      "sha256": "ba16c769c046f5eb8770d3c15d007c168a988551ff4f4b4f856e92d6d8937dc3"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/consumer/light-zoom-400-spacing/native-links-form.png",
+      "mode": "100644",
+      "blob": "cd6924101f8316b629579e3cad172b04f46ddcef",
+      "sha256": "6fdbd3d3382602e9f4c643d24edd3b499884b80f8a27d3d92dc1843ca68c3196"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/consumer/light-zoom-400-spacing/result.json",
+      "mode": "100644",
+      "blob": "bd65aed60d5252f6392f149f926c90de1e1b895f",
+      "sha256": "e498d9514b022280af7266eaf8f1d3aa469402b65d80a575dbbe3cec1db0bf70"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/consumer/light-zoom-400-spacing/tree.yml",
+      "mode": "100644",
+      "blob": "c6aac17922df602f1544d9b45fa90051f7068079",
+      "sha256": "6849eee3d9ae31169ce84caf5a08887433cadb03bc00fb9e57ee34dfeb761311"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/consumer/light-zoom-400/loading-complete.png",
+      "mode": "100644",
+      "blob": "800f3b12ce38b265eeb1adfc05f12642cd6c75fa",
+      "sha256": "95adc4ba2948bca7bf91d2e65b02d8c8c9b24626008540cdb8a2543bf4e64570"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/consumer/light-zoom-400/matrix.png",
+      "mode": "100644",
+      "blob": "8727a62b3130d6b3a1dbaedd89811b04ec862f64",
+      "sha256": "18baf9149d0bf3f30c885a62eda329c36e65336a9033f51c81f24df4edd1b58c"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/consumer/light-zoom-400/native-links-form.png",
+      "mode": "100644",
+      "blob": "011b04d6deb5df01bd7d535c2cdf6f13762ba2a4",
+      "sha256": "965229a1b2cded1853f8eecb80bdd9e67ba1fa381fad9d6d5c84cdcb72c4cc02"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/consumer/light-zoom-400/result.json",
+      "mode": "100644",
+      "blob": "73fb34c45f7655968dd7c1887f47628091ee29c8",
+      "sha256": "e319e0912e7d522731ada3964f4b3ddb3972a6239c1b307826a3642431a40edf"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/consumer/light-zoom-400/tree.yml",
+      "mode": "100644",
+      "blob": "c6aac17922df602f1544d9b45fa90051f7068079",
+      "sha256": "6849eee3d9ae31169ce84caf5a08887433cadb03bc00fb9e57ee34dfeb761311"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/consumer/settings-normal.png",
+      "mode": "100644",
+      "blob": "a87cf159880efa503a6f068ea0125cf93303cfcb",
+      "sha256": "737f2a1144009be0283effbce125dae062a35c26a6a180aac2509bca80007673"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/consumer/settings-spacing.png",
+      "mode": "100644",
+      "blob": "7365e68aa13a327972ac08860b0d018f6de33088",
+      "sha256": "22e0dfbbf06191a84941fa5eea3825bbd0b953c90d0520dc358508788f3fe493"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/consumer/settings-text-200.png",
+      "mode": "100644",
+      "blob": "f5e561470e3ffdf8e08a9d108ac5a1d1128ed2d5",
+      "sha256": "abfaf4879df4ceb761c3a36fc3a1eefa7439327032c20e1e67c11d016b6f6570"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/consumer/settings-zoom-200.png",
+      "mode": "100644",
+      "blob": "79921ff2622f2a999bc4b6c9197cfb9e139e93fc",
+      "sha256": "449228fa9712443915b4bafb21e78e722845a73af1e389aa0831c74110d661e0"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/consumer/settings-zoom-400-spacing.png",
+      "mode": "100644",
+      "blob": "c1ad96bacdff0d1d119c979f8d925bd20ad22f3a",
+      "sha256": "d08cf6fe3ee023d7bff8765f2db922c8557b608c7b0f64516c920f6f0e2c3edb"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/consumer/settings-zoom-400.png",
+      "mode": "100644",
+      "blob": "03bd067394e57cf1b8b7474432f0e929c32ba0bb",
+      "sha256": "b5265615477ca8ab14bacf1c51d3d1367d1625b541f69167d25d6ceb852424ea"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/dependencies.json",
+      "mode": "100644",
+      "blob": "b2746511a9707529c8bc8cbfabfa4ebcf7e7a39a",
+      "sha256": "1b047a5f6f604d8cb8d245946480233216ac65ac09a3b311b988683c1ea485f2"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/green/sidebar.json",
+      "mode": "100644",
+      "blob": "24371b00dbb4fc00e2c0f1ebf6dc113e736a1627",
+      "sha256": "73e60cdd986dc29729ba1297d2e5c67d80b109d456270d418bd60e63e928fccd"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/green/text-resize-sidebar.png",
+      "mode": "100644",
+      "blob": "49e2e6cff488f4b8dedc86fdb762a06b9853d087",
+      "sha256": "460b3b84d395ca760624e5d3202b4cf0f0bae6140a613eb32d77efc586d09777"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/installed/main.tsx.txt",
+      "mode": "100644",
+      "blob": "ded5ba2ada9fdeb34ff5e05faa57950d80c397f3",
+      "sha256": "308adf6cb33be865839e3b5dc6d05997ea8db73da4b46c9d64a12d077327723d"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/installed/package.json",
+      "mode": "100644",
+      "blob": "ff38f834ca59a3ae2ae2f48bc365d1791028d631",
+      "sha256": "f6e8f5dac7745773284482e60427f8f79f4520a2f34d303319bbfde1c2b33c49"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/installed/pnpm-lock.yaml.txt",
+      "mode": "100644",
+      "blob": "4c792fa09224db3354554fe6bfaebbcc3a0e2189",
+      "sha256": "d0089c391f7ed8cbc1214713d9fbe0cfe2aa305821297f94c0a18cb65a47b7c3"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/installed/registry-button.json",
+      "mode": "100644",
+      "blob": "46b65cdff53d7dda5341c845d9c32800d0ba15e6",
+      "sha256": "e2aaf5322418028f56303d81ebc1ca3cdfd05eac76573e56cbb183d6c786ea5d"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/installed/styles.css.txt",
+      "mode": "100644",
+      "blob": "f1ee868cd57d6f64bfeff227df9ab885a352f836",
+      "sha256": "275d49442d9d6d8792c5445e28ac570253b63ed5656663f3b907122d0adb68db"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/issue.json",
+      "mode": "100644",
+      "blob": "665d5812bd42412121d5efd831f92e3411fdf530",
+      "sha256": "8b9910c5c7bad0f920830bacf377679691ac0b6f1790275d7c3fd62db9256bc4"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/logs/baseline-build.json",
+      "mode": "100644",
+      "blob": "adccbddd495c082682b2ace2ca5d38a46a485098",
+      "sha256": "bd4587c3f238215548bfa6f2243e939f19bf15d7bf77cb4dad5395d011aa1979"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/logs/button-docs.json",
+      "mode": "100644",
+      "blob": "0943e673d9cd6676fbc813e38a30bcee4978281d",
+      "sha256": "70908a490e62a4b25d5b7bbe066aabbbfb5b8d43bc84eb7de1820830b675170e"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/logs/button-gallery.json",
+      "mode": "100644",
+      "blob": "7cfca093b4455d3360c93ba5596f4383c90d50e6",
+      "sha256": "8574250112b3469027e9fa615b2e236965b4b4de67df663ce8bb5f606eab5901"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/logs/button-links.json",
+      "mode": "100644",
+      "blob": "feb251d11e2496a26522bed102ecb724b062e418",
+      "sha256": "0b79ca537c4bb3f84bff8e3073cd7c0fb9162fe7bd6776e95ea1dc520413a4d7"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/logs/button-page.json",
+      "mode": "100644",
+      "blob": "3afeb5d73f7630cf6ba8d601005fe62eaded6274",
+      "sha256": "9b85f032d26e9fc9578ccc83c55ab8ddcac64a493760b2941448897515f9cedd"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/logs/cleanup-inspection.json",
+      "mode": "100644",
+      "blob": "8bf2ca32ace5db606b03865b69d90744dbe38dfe",
+      "sha256": "0af9b97e71d021609dbddef4eb0c243b10b87a2af105bb964b9b19be8dbbdad9"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/logs/consumer-escaping.json",
+      "mode": "100644",
+      "blob": "ff1cdfb107bad29cb93a800b89018903ffc2924c",
+      "sha256": "8cf3715610f811f614088e0be51d07b7dac3d819c484b21a0c8458995bc6bc5c"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/logs/consumer-layout.json",
+      "mode": "100644",
+      "blob": "d1dd951cdaefe18302efc7d1f2293c8efb172f3f",
+      "sha256": "91b144319e66f7e59e945c6a4affa971fe9b70d35a4ee3ab8bb5e1dfd23a4b7f"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/logs/diff-check-initial.json",
+      "mode": "100644",
+      "blob": "e857d989d4aa8262e13bf89a8106d4152b65ed7a",
+      "sha256": "ed41c991e9d4b231d24a6f8d529033dda9e729b9afd45748445e9b1654dfc650"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/logs/green-build.json",
+      "mode": "100644",
+      "blob": "285388bbaacabf6d83ae8de811a022eee9a2bf9e",
+      "sha256": "f122b666d2ff7d9870666a8ef1a81468f8d918da5c5af05cbe900f280115f9b2"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/logs/green.json",
+      "mode": "100644",
+      "blob": "9676197991310796cc3d9e71d5defbbe9ad2c7a1",
+      "sha256": "5f3b7cbcb6ec903ca9d14528615b4c329ab095430e32f656d95f716a8a0b24bd"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/logs/harness-code-scroll-end.json",
+      "mode": "100644",
+      "blob": "4b8623936d33675cc3cca57259c18d5cfa9b5da4",
+      "sha256": "05ba39ef91e3cd95343c75a4e4b6e99d5cabf277b97cbf1ade7d5248eaaaa300"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/logs/harness-first-button.json",
+      "mode": "100644",
+      "blob": "9e19f361c18a35a4053a5832ddc04c7f1280d948",
+      "sha256": "cbbea45a5b7eb2d4db0df15627a2718d5216ee4131ff70a13a9adc2a4f579481"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/logs/harness-retained-fragment.json",
+      "mode": "100644",
+      "blob": "2b15df3ab76d9bb4699df92d4890f9f0530b8f35",
+      "sha256": "f4540de6d794e43f6e2cbb808688a9b69942059a9156b44f6da0e613474cb616"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/logs/homepage-contracts.json",
+      "mode": "100644",
+      "blob": "375f0982cd524ab6a04cf931ba054f2e10025b43",
+      "sha256": "c9823373be818cc2f06d36fdea14ede7277f2c5b9f6af892d49d088e764cb01c"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/logs/red.json",
+      "mode": "100644",
+      "blob": "445340d602511fa8b8ec5d4c0c87a061cb5e63d3",
+      "sha256": "3fdb938fe7282bd7d81c7971c898a79e16b7815a1ef2411b2084c3f2bc646bb0"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/logs/release-build.json",
+      "mode": "100644",
+      "blob": "42656f11329c04c32cdf0360506ed6b2818044b3",
+      "sha256": "6da0b11a35bda355a1df791ec1c108dfe4eb664e9676ca3356bc2fa60f882c8b"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/logs/release-check.json",
+      "mode": "100644",
+      "blob": "34c35b63ac5d4d049447f0bf5ae5ea06e8f7fdda",
+      "sha256": "43d665b93d4a871286153f0129882e5b26a1218c38c8f1e74dbb1cb44ac812c4"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/logs/scoped-axe.json",
+      "mode": "100644",
+      "blob": "caaabe504bdccd6eec7fc0870329586670f7742f",
+      "sha256": "56e5bd025748d00a305d418c408e8d6f8974dc6bd14901fa8402adeca665fdb5"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/logs/settings-controls.json",
+      "mode": "100644",
+      "blob": "b0243cc527f96239d3138230a59cf5dfbbeb471d",
+      "sha256": "34c90683bf9a68f8b3e9248a0be900087fe4d78bebdf261a9380114fc0eca33a"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/logs/settings-stale-ui.json",
+      "mode": "100644",
+      "blob": "26b99cef1329634c170b20acfa7e0c3a86ad74e0",
+      "sha256": "9fc980f37e255496613246a2dfcbdd23f2b778ccaf606b8deef475ad3ab44f5e"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/logs/shared-choices.json",
+      "mode": "100644",
+      "blob": "6c1ddd852b47afbd11f22fe5dd65a0fa06a300fe",
+      "sha256": "f0be73cb764fd83d6705ff29d863914e3b1439e0f502296358149013adbe4c3e"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/logs/showcase-layout.json",
+      "mode": "100644",
+      "blob": "536d5c52c67a48c8a43f4a11fc0724449f5e2258",
+      "sha256": "ed1daef161f2bc003e211b950e6e04923c51e89e406f6c739efd03b8c97bcc87"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/logs/switch-page.json",
+      "mode": "100644",
+      "blob": "11b19fd1fe0920fea7cf68f9bc80d4cb5efdd5f5",
+      "sha256": "97de19192035e0c0e03dbae31405abc343d9065c53aeb3bd03400c83c21cd242"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/logs/typecheck-1.json",
+      "mode": "100644",
+      "blob": "b0ca8705d5a224626e1af2ca2047753fd0cded39",
+      "sha256": "7ab45f0abfaf94fdc8bb2cb5fc0b5a03e6a2da0caa9212c0135b64d524e6c8d5"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/logs/zoom-capability-persistent.json",
+      "mode": "100644",
+      "blob": "a6c4c5515eaa10a88aa098e560812a421090891f",
+      "sha256": "c2e40aa5c88d7787e97237413ee1ed8d5d94df606b685c835f005584c187af11"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/logs/zoom-capability.json",
+      "mode": "100644",
+      "blob": "9331f4d8e3342d582d75737a68a6e127f08fb20c",
+      "sha256": "69c85a8d11a0e36b6875dbab606f5fef73d341db8c132edd3f67d9f74c903501"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/logs/zoom-probe.json",
+      "mode": "100644",
+      "blob": "1aa4f8b1366274f3d29f164245bbe045d3fd0381",
+      "sha256": "1e87be6393228a62335fca0a07add6ad298d19a6e0bac58963288a6536dea7b6"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/parent.json",
+      "mode": "100644",
+      "blob": "639071fe19ec4d9e13488bb0e33a1695e2ee29ba",
+      "sha256": "a0cd2a8dc60b08d55394ef6afc8f8af541e0af9a5025d8102e32cef3d6caae17"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/red/sidebar.json",
+      "mode": "100644",
+      "blob": "b661702a06c41aae142c26546e2d6122cfa30dc7",
+      "sha256": "38b4546f5aab176dac0ca6a1dd820d216fc553626a788fff344575821ec98f18"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/red/text-resize-sidebar.png",
+      "mode": "100644",
+      "blob": "bac8cb00ba4ef9119377e4d84ac0a0f380ffd5d5",
+      "sha256": "b0408f7cb740ba856ea51c323f9792db1268a942e5069bcac970e57d5477b3bb"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/reflow.txt",
+      "mode": "100644",
+      "blob": "3ca1ea382519227b5ca7e910c2709506b23539f9",
+      "sha256": "6a031358324bc89c548635a3de938a54d5af04544e5ddbd2fcb4a18a68568254"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/resize-text.txt",
+      "mode": "100644",
+      "blob": "3e4e63c924fcea7253ed24a6f4b480c392e7236b",
+      "sha256": "f687f4022a5da1796e07f652f9344d8b0dd3812bb90c2fb7d51f18a5645df990"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/run-check.py.txt",
+      "mode": "100644",
+      "blob": "6fa8fdd068b0a8b4735a692dacb9d834a91e85d2",
+      "sha256": "3753e0ef6aa987f2112a07f6d088d43a31f819bf4af1db48ab8d4f65b2a8e1c7"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/run-owned.mjs.txt",
+      "mode": "100644",
+      "blob": "c33921e818fc703964b3d45551e8170ccee4f774",
+      "sha256": "85fe446c8edd98aadb3e52b056cdc4294468a589ffe4c1b3aec58cbedec14b4b"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/settings-evidence.mjs.txt",
+      "mode": "100644",
+      "blob": "2ddac3a30fe1a2e1bd91ddcf594d799c81640dc2",
+      "sha256": "e3b6d5e1b13140cc70980b2cdb02c47f2b431bace096544995b1e0a7b5383985"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/settings-normal-zoom-control.png",
+      "mode": "100644",
+      "blob": "ca1eb9d961024337fea6949b8060b62e19b17e79",
+      "sha256": "9703d20fedb000d7183743e5528774c8d10013fb9655816fde0a48a99d7075a4"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/settings-spacing-zoom-control.png",
+      "mode": "100644",
+      "blob": "c3c1a3b8c2bcd273e60cbca324a39005a4be3183",
+      "sha256": "57cbe76ae0a60c076dc4ae7794710a9773ca533946d958603ceff55baa7ca058"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/settings-text-200-font-control.png",
+      "mode": "100644",
+      "blob": "9cd9207a7a7d59f102837b505c0fe7e43cc8b460",
+      "sha256": "b6d696f4059e38e681e59fb3597dd3c7e40ad19777f8bdeba4dbce1fe1a01e22"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/settings-text-200-zoom-control.png",
+      "mode": "100644",
+      "blob": "07d80770333acedce92c7441a00a6ea739f7ce1e",
+      "sha256": "d98c68d49054798b2933aa6d9bcb7535da9a9b54714aa831a5c165b3e294a3c1"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/settings-zoom-200-zoom-control.png",
+      "mode": "100644",
+      "blob": "8ede7c2a2051e31425a0b789859741219723de06",
+      "sha256": "b760f82131a4ddb44bd3f775089d25bc7ad53eaa72f8256f7224a456a7313d76"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/settings-zoom-400-spacing-zoom-control.png",
+      "mode": "100644",
+      "blob": "115bfd4430cdf8fdfaff636d734ea7e352835437",
+      "sha256": "3b818204b0114ed493197103df8f58fa51292ba2482b4148d23d3a2eeb7ddfae"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/settings-zoom-400-zoom-control.png",
+      "mode": "100644",
+      "blob": "b112576327127a0dada518b8b43fb12a9aa1490e",
+      "sha256": "e906921aa101f181e5129810b27de26b9ca6e11afb62aa72eebe9847a65c2887"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/Dark-normal/api-left.png",
+      "mode": "100644",
+      "blob": "7eccff1fec1aa651494e18d69edc96c97baf280b",
+      "sha256": "c4e038358edfad6798fd43a195bb1715fdd81ae5f00a84b754b226e114830ea5"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/Dark-normal/api-local-scroll.png",
+      "mode": "100644",
+      "blob": "7eccff1fec1aa651494e18d69edc96c97baf280b",
+      "sha256": "c4e038358edfad6798fd43a195bb1715fdd81ae5f00a84b754b226e114830ea5"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/Dark-normal/controls.png",
+      "mode": "100644",
+      "blob": "0c094efc76ae92f78d7bec36e8d057c3dbbdf26f",
+      "sha256": "bce22c4583a95bc04440e07c3959dfe606e3a9fe7c7438105c81892b5b21678a"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/Dark-normal/loading-complete.png",
+      "mode": "100644",
+      "blob": "a7acb29411ec88365a8de733ea32d8afd5ad99e5",
+      "sha256": "5e2294c47524f1785f1a151fa035fda752d25b11a351ca6e282389440a8d539f"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/Dark-normal/opening.png",
+      "mode": "100644",
+      "blob": "5bef16ec4bcc0034ec8e9f80971af874edd95054",
+      "sha256": "75f99a77867a0c57b374006bed44007e62999d5ef73bc0b80d2c9f33cc34a275"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/Dark-normal/result.json",
+      "mode": "100644",
+      "blob": "8538594faabad5a60f8d2569bd20f6ba8562d149",
+      "sha256": "d0d74ecd217eaf610351b9d9db326cfe65377db9cb98ca5ffacc1be366c26f1c"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/Dark-normal/tree.yml",
+      "mode": "100644",
+      "blob": "b42fff8c1cf5550b1973c8a23a74141b5073efff",
+      "sha256": "e2457fd9a8ad3615f58ef51f768441da09fb973a1166742d9464165cc191ba63"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/Dark-spacing/api-left.png",
+      "mode": "100644",
+      "blob": "7ecd3eb3b839a6c7e87483eca8d529c72d84f945",
+      "sha256": "9c7ce3e623e52b6ef32804ffbecbaffab0ce5aa6614f123a9669f1a906ece6fa"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/Dark-spacing/api-local-scroll.png",
+      "mode": "100644",
+      "blob": "7ecd3eb3b839a6c7e87483eca8d529c72d84f945",
+      "sha256": "9c7ce3e623e52b6ef32804ffbecbaffab0ce5aa6614f123a9669f1a906ece6fa"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/Dark-spacing/controls.png",
+      "mode": "100644",
+      "blob": "9ab47f71f71c2a94f3ce53a1b9706756abe0c0b5",
+      "sha256": "8b500b773b4a472e3c864d8adf98c419e1ca1b886e38578965342e4a0ac4cc7d"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/Dark-spacing/loading-complete.png",
+      "mode": "100644",
+      "blob": "a409ee3c658cb9a6f2e7f05f9b6cb536e71eedd2",
+      "sha256": "fee67ef31dfa35cd35cda9b9244208999f2642dc5e2eda11d27b156a5ee1a0fb"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/Dark-spacing/opening.png",
+      "mode": "100644",
+      "blob": "92b3ed6a91d281289bf3b34ba796a24e0da67f62",
+      "sha256": "9c2009e8733eb1753d025bd25d537f85f43e4e16ef354f99732a00e4c177eda4"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/Dark-spacing/result.json",
+      "mode": "100644",
+      "blob": "9476237d84b616a1f749aaa6490e74dff1f61ca6",
+      "sha256": "608eadb7e2282e7e93ac87cafbfb2e88699b0a42dbecb4b1dd88d5595352a521"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/Dark-spacing/tree.yml",
+      "mode": "100644",
+      "blob": "b42fff8c1cf5550b1973c8a23a74141b5073efff",
+      "sha256": "e2457fd9a8ad3615f58ef51f768441da09fb973a1166742d9464165cc191ba63"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/Dark-text-200/api-left.png",
+      "mode": "100644",
+      "blob": "3ca727984567b1e5fbc2b8b13d709d73e5d77d85",
+      "sha256": "fcf299bd84a1c29c6c09d533ff9874dc07e52010f489b43d71c5ef91b2d312bb"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/Dark-text-200/api-local-scroll.png",
+      "mode": "100644",
+      "blob": "7ba6d15cfdd55bbbe26f9d2407a12afb07b2060d",
+      "sha256": "27f0c18bd3ec590f679435467a2d7bbeac1a0cdd5aeab43c8f555992779d100b"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/Dark-text-200/controls.png",
+      "mode": "100644",
+      "blob": "b1664412cfd72ebd8730c0e87d6194232b1f4e38",
+      "sha256": "c765181c83969b3d79f9fb51f543d5352c2fc23c35402f7ababd7e55689fb41f"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/Dark-text-200/loading-complete.png",
+      "mode": "100644",
+      "blob": "17ab3e7dd283851bef2ee3bccbd227ce4be84e61",
+      "sha256": "3945aad959eb95846039017ded1ac4776b9207c066daa081e5645fefc08c07f7"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/Dark-text-200/opening.png",
+      "mode": "100644",
+      "blob": "049c320150de2fa792b3502978acb3842d8e5547",
+      "sha256": "2910eb6abb631dcd283a27a700aafa7f9f7e714de2d260fc645d5514760baf12"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/Dark-text-200/result.json",
+      "mode": "100644",
+      "blob": "852865235318327d74726a3247f81618e013558d",
+      "sha256": "ab497727b94f0dc264c9d7ccd902d2ecc6d29ce96edd075e90651821c39ad906"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/Dark-text-200/sidebar.json",
+      "mode": "100644",
+      "blob": "24371b00dbb4fc00e2c0f1ebf6dc113e736a1627",
+      "sha256": "73e60cdd986dc29729ba1297d2e5c67d80b109d456270d418bd60e63e928fccd"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/Dark-text-200/text-resize-sidebar.png",
+      "mode": "100644",
+      "blob": "e6552d5a23ca065a0265c6c86c8a876c18408838",
+      "sha256": "1bad1fc699b584e77fcdbfcf9b06032e6917f633507da466d7eaea265a3f3d8e"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/Dark-text-200/tree.yml",
+      "mode": "100644",
+      "blob": "b42fff8c1cf5550b1973c8a23a74141b5073efff",
+      "sha256": "e2457fd9a8ad3615f58ef51f768441da09fb973a1166742d9464165cc191ba63"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/Dark-zoom-200/api-left.png",
+      "mode": "100644",
+      "blob": "63d779f16a6a348f456d3106e7ace27fb30a0ac0",
+      "sha256": "d68a70e35edd54d8e42db5c8842265775c8d971da941eed2da699c13cc96072e"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/Dark-zoom-200/api-local-scroll.png",
+      "mode": "100644",
+      "blob": "74cdb9c9df6c205fbbc90b46fad2f8541b4aa8d6",
+      "sha256": "722fa0d18be5e3757748593d3285c567b986a20bad38440ba026f8c5ccf4bc62"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/Dark-zoom-200/controls.png",
+      "mode": "100644",
+      "blob": "d322a6f5a92a64262855c604daab18fcc9a9bb71",
+      "sha256": "47a1105b037d8577183ee20a96d7f13c09ee8fac6cca2127984de331e560c920"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/Dark-zoom-200/loading-complete.png",
+      "mode": "100644",
+      "blob": "4c523226271337c29b4be0ac81d8a15ec9d30283",
+      "sha256": "2f7a47e4d044686c41de246881356c96c46dda4f87ada81b6889a637f8d0811d"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/Dark-zoom-200/opening.png",
+      "mode": "100644",
+      "blob": "7691299bcba9b0890259bd17cefd13e2a8afad04",
+      "sha256": "d1315a5688ac2e227d6d1391875b1694530b11d70166b9bda4795c0d11dcabc3"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/Dark-zoom-200/result.json",
+      "mode": "100644",
+      "blob": "7a0dbbb7dadb7e2324bcf7119cc24efdf5afb7f4",
+      "sha256": "288de5db3b63c92ce713da706cfe9f2662b0502c07a29ac891e81c0972411ebf"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/Dark-zoom-200/tree.yml",
+      "mode": "100644",
+      "blob": "18746225352a3921f826ab939e76fa48edf0a4d5",
+      "sha256": "b791b3b8b978148b56dd5e0d6bde8e3125d35b5a35057dc4c4068c88334d1b45"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/Dark-zoom-400-spacing/api-left.png",
+      "mode": "100644",
+      "blob": "f116a43a535c83e85faf4c661c2f599cebca9bb4",
+      "sha256": "cece19bbff235580afce6d49ff7a27e9cb4877c465af86cae2d0802cc04277b3"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/Dark-zoom-400-spacing/api-local-scroll.png",
+      "mode": "100644",
+      "blob": "c9f91f0dffa909bbd8f2444bc0de5371c9eaa654",
+      "sha256": "0ddb40ce8a0cf9c4b5fc7b32586cefd173c0d6ef2f82a8037d44864a372f1314"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/Dark-zoom-400-spacing/controls.png",
+      "mode": "100644",
+      "blob": "d7943d83a96c5a01556042ceaea196f7591858d9",
+      "sha256": "05425e9bb3816842929f27a1191281c94f666d57076b5d078aa3630188fb1343"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/Dark-zoom-400-spacing/loading-complete.png",
+      "mode": "100644",
+      "blob": "739b6d1ab21fd2d3b1a5c6db3ac38e45df8bbf96",
+      "sha256": "0c58b2fefde31155bdc2d9d700302bfa0770ea1148bf2fc0eb1876cde9c5662c"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/Dark-zoom-400-spacing/opening.png",
+      "mode": "100644",
+      "blob": "3f4ad948c9f5cf7c3c74d4fd3edd4ce13e44cf5a",
+      "sha256": "262bb82c346c6120976ecec86cb9545b0cfb8905e2d17f057edaa06e7b703cd8"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/Dark-zoom-400-spacing/result.json",
+      "mode": "100644",
+      "blob": "e3afe7915ba288c1791ef52747b0a7b1b51ebd46",
+      "sha256": "8abfa349a3156caad60a38adbeefa51ac1c1b28d13e2257869bf813ddc36cf33"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/Dark-zoom-400-spacing/tree.yml",
+      "mode": "100644",
+      "blob": "18746225352a3921f826ab939e76fa48edf0a4d5",
+      "sha256": "b791b3b8b978148b56dd5e0d6bde8e3125d35b5a35057dc4c4068c88334d1b45"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/Dark-zoom-400/api-left.png",
+      "mode": "100644",
+      "blob": "4aa215a49b94603bc3f2b81018602f035f667107",
+      "sha256": "a5abd204b48d7fa85f1acd4cfc24dee677a0da9d1491700d5f01d3deaeaf72e2"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/Dark-zoom-400/api-local-scroll.png",
+      "mode": "100644",
+      "blob": "4ccf0f279ed70d0b99afd2444551ddcec78bf281",
+      "sha256": "6752d7598bff86e3046a3bde3a7e9789ba5a74372a73217f8492af013db61e9d"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/Dark-zoom-400/controls.png",
+      "mode": "100644",
+      "blob": "c9fef475730fdd471eebc3dfe721ab50b0a6d471",
+      "sha256": "08988ecbcfb3b91cb2e2f0ddb8566c1e230d9d89737e8057cdc415eee4e083d6"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/Dark-zoom-400/loading-complete.png",
+      "mode": "100644",
+      "blob": "45a83ae406823ef15baf907293fba8c77487e2a5",
+      "sha256": "f600e72656645ce461468e83c40a1cced78335c8cc8a8db8625a802cfeb0cc80"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/Dark-zoom-400/opening.png",
+      "mode": "100644",
+      "blob": "b9c59f14224c6738bb72f6e132963cd74e8194b2",
+      "sha256": "2434b73a51bd8e474cc74c3401018f42d8e2fe3d6c65711a59e94ab39da3ee86"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/Dark-zoom-400/result.json",
+      "mode": "100644",
+      "blob": "199602aacb11ea279cce83de31d76563950fe9a0",
+      "sha256": "31a77e67b0816bf84c1b69e735f5b3792e113d20e5cd71137724e888267bde0d"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/Dark-zoom-400/tree.yml",
+      "mode": "100644",
+      "blob": "18746225352a3921f826ab939e76fa48edf0a4d5",
+      "sha256": "b791b3b8b978148b56dd5e0d6bde8e3125d35b5a35057dc4c4068c88334d1b45"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/Light-normal/api-left.png",
+      "mode": "100644",
+      "blob": "6ac97f02c65ef52d41bea85ebb23a8410b1571a4",
+      "sha256": "313f837fe16f9494dfe5cf0f0ecc009024fc4dc8bc9c63625484ec656d08071c"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/Light-normal/api-local-scroll.png",
+      "mode": "100644",
+      "blob": "6ac97f02c65ef52d41bea85ebb23a8410b1571a4",
+      "sha256": "313f837fe16f9494dfe5cf0f0ecc009024fc4dc8bc9c63625484ec656d08071c"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/Light-normal/controls.png",
+      "mode": "100644",
+      "blob": "9e176e9e859d261ed72e9a2fde73fe54018994bc",
+      "sha256": "aa7495f31e130d6cb7541a6e82a3a9412b3c89594597b33cd57147eb5d8b9e51"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/Light-normal/loading-complete.png",
+      "mode": "100644",
+      "blob": "606cddb8ff2df37a79f3cd130e2ba4b3ccedc778",
+      "sha256": "b55158500824579037d7f66404702fffcc7df03dec825def647140eddb7bb216"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/Light-normal/opening.png",
+      "mode": "100644",
+      "blob": "f4eec7c0cf183cf20cd6fd130e80787cf6711c86",
+      "sha256": "1f4ced076f756748b650f2820c4f36753cea0a13d99a432e511892a8af52e5f6"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/Light-normal/result.json",
+      "mode": "100644",
+      "blob": "90620658cea2da6651f1df96fafe774f31f98c46",
+      "sha256": "1d0a8277e4b54a7b86ed17d199b78832ff7ea6f26667830eed4589801796cdab"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/Light-normal/tree.yml",
+      "mode": "100644",
+      "blob": "b42fff8c1cf5550b1973c8a23a74141b5073efff",
+      "sha256": "e2457fd9a8ad3615f58ef51f768441da09fb973a1166742d9464165cc191ba63"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/Light-spacing/api-left.png",
+      "mode": "100644",
+      "blob": "88fbf71c4f050fec38e4b4450d14b7477df30a93",
+      "sha256": "a05fa3a75e75118cc2d0a87ab1651f590763d39cb99b64df66a0f4219dd11ada"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/Light-spacing/api-local-scroll.png",
+      "mode": "100644",
+      "blob": "88fbf71c4f050fec38e4b4450d14b7477df30a93",
+      "sha256": "a05fa3a75e75118cc2d0a87ab1651f590763d39cb99b64df66a0f4219dd11ada"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/Light-spacing/controls.png",
+      "mode": "100644",
+      "blob": "d505e036573b773b536736e544b374789e05b393",
+      "sha256": "d1365540982b18bdee7d5fdfe05fc349967fa315018eb560140dd80f3af2ca4e"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/Light-spacing/loading-complete.png",
+      "mode": "100644",
+      "blob": "dc1ab22de1ee4c6d49829fc7dcf52bd5f5dae20f",
+      "sha256": "b10210dae8a52103f71ef41dadc1740af0447a9650a16a00a9e9fe316faccaa8"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/Light-spacing/opening.png",
+      "mode": "100644",
+      "blob": "c06ab67f1a298c3c9913e671ec001356462a6ccf",
+      "sha256": "b4df3f98315708dc7b6b88fbc758a016b408d3b3d58da99632369894cea7534b"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/Light-spacing/result.json",
+      "mode": "100644",
+      "blob": "68666eefdbd631c99f973fd8215fd4d2f09fa028",
+      "sha256": "4ad74223e3b9d99d35974cd2c0029754af57a33e29cfe61b3fd71f0be8474fb0"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/Light-spacing/tree.yml",
+      "mode": "100644",
+      "blob": "b42fff8c1cf5550b1973c8a23a74141b5073efff",
+      "sha256": "e2457fd9a8ad3615f58ef51f768441da09fb973a1166742d9464165cc191ba63"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/Light-text-200/api-left.png",
+      "mode": "100644",
+      "blob": "351e051e701b407d568aca26a90f4e2179ab055e",
+      "sha256": "9393a02fb7d2d4ce96790c8310aa17b2f25180ad883fd015f6b1520e0e944c8c"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/Light-text-200/api-local-scroll.png",
+      "mode": "100644",
+      "blob": "e56d5f964a9697868d6a46e20796315f749e5d38",
+      "sha256": "ed4d0016ef777ccb2a06df6fcccb0f0e0e4b47a19e1b5c9a7c4725d2edfbae24"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/Light-text-200/controls.png",
+      "mode": "100644",
+      "blob": "5004672d1edb7926ebae4e162f72b9f64a5790a2",
+      "sha256": "2ec9f4c3a1bd12ddac6ae01cb177b8b06162b011ad43933ead2dbff060aec134"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/Light-text-200/loading-complete.png",
+      "mode": "100644",
+      "blob": "b31867fa1ff0e9ab51355ff52ac24f1042babecf",
+      "sha256": "a250200ea7f505d3e21cbb652f745b6de6b89536ec05b4c4e986cf024dfd0419"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/Light-text-200/opening.png",
+      "mode": "100644",
+      "blob": "b7b025a17f0502249b714485ce79ff127ea7bf36",
+      "sha256": "35330e34964a1d03826f6658f634f55053f244bbb75d00f1a799da58ac01b17b"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/Light-text-200/result.json",
+      "mode": "100644",
+      "blob": "0ede4ca94a573bdc7fb0452b350ea5a19291058c",
+      "sha256": "107905badefef25756be79a5719bb1d81b18a5ae93bd1a77490906ba2cb0d8c1"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/Light-text-200/sidebar.json",
+      "mode": "100644",
+      "blob": "24371b00dbb4fc00e2c0f1ebf6dc113e736a1627",
+      "sha256": "73e60cdd986dc29729ba1297d2e5c67d80b109d456270d418bd60e63e928fccd"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/Light-text-200/text-resize-sidebar.png",
+      "mode": "100644",
+      "blob": "bc53c1e4f95e72a53810283b7339c2812714746e",
+      "sha256": "9582ac15cb548a39cb29c60fa716b8263e3f750a6ca561b1db6ebd255370b63a"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/Light-text-200/tree.yml",
+      "mode": "100644",
+      "blob": "b42fff8c1cf5550b1973c8a23a74141b5073efff",
+      "sha256": "e2457fd9a8ad3615f58ef51f768441da09fb973a1166742d9464165cc191ba63"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/Light-zoom-200/api-left.png",
+      "mode": "100644",
+      "blob": "4f76f01ec2f3fb59e807f5b7dd7377b717119c76",
+      "sha256": "99851d37ab83d283d369dd9f7f97ac4349dc48ad060b3504aa70b5029aa97bb6"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/Light-zoom-200/api-local-scroll.png",
+      "mode": "100644",
+      "blob": "a2650202cb1387fe451a8112aa89ad530934e73c",
+      "sha256": "e75083fc794c62c973777a1d1efae727759999a02b903fa78bf75aa34c8f6d07"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/Light-zoom-200/controls.png",
+      "mode": "100644",
+      "blob": "7176254584d0e6acb443c6e5ccfe1000bdc5f9a5",
+      "sha256": "d34ed1df76ec533664dc8a1b36a598efb5eb0c8f0fecfddc718174d56f65848b"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/Light-zoom-200/loading-complete.png",
+      "mode": "100644",
+      "blob": "8f2cb6dcbb29ccb55a1cd1c54447c31e957e6fa5",
+      "sha256": "36d6997c287da280565e2f2717e3a6c9776516ea7f5102ce1cad8d845d001ad8"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/Light-zoom-200/opening.png",
+      "mode": "100644",
+      "blob": "3ef8a2f456b1d6c7b133ab158cd8f0f1ca36396a",
+      "sha256": "bc8044451097c9396bb880f95c19e795a0b6cf5bc111ba3c1f3c2fde4dcacbda"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/Light-zoom-200/result.json",
+      "mode": "100644",
+      "blob": "a3038c3101835850b96dcabf1235023bc2dc39a9",
+      "sha256": "c8b634f8af87c110ae33031cd7a900b0450c9a3cbd0d3d175d2db22ad5d9add0"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/Light-zoom-200/tree.yml",
+      "mode": "100644",
+      "blob": "18746225352a3921f826ab939e76fa48edf0a4d5",
+      "sha256": "b791b3b8b978148b56dd5e0d6bde8e3125d35b5a35057dc4c4068c88334d1b45"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/Light-zoom-400-spacing/api-left.png",
+      "mode": "100644",
+      "blob": "ca6ebb74206b58e31de00525212930443be040bb",
+      "sha256": "50c37e03f3c5fdb8bad4ce7e085e239bdae25dedf71c1c22aa55561dde48ead8"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/Light-zoom-400-spacing/api-local-scroll.png",
+      "mode": "100644",
+      "blob": "8f8977aad1ec79d71eb3c7dc636671651fa7fa51",
+      "sha256": "98243b7054289e46901bbc3368596551f17c0f0d3a4caef694251d774b8b1c5f"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/Light-zoom-400-spacing/controls.png",
+      "mode": "100644",
+      "blob": "feede472e440323928acdc27c5535b2668a165e6",
+      "sha256": "320ddcb081ca09b3464c0c2bec185ea7e4fdb2ab51a57486626317189d4c7fd9"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/Light-zoom-400-spacing/loading-complete.png",
+      "mode": "100644",
+      "blob": "c62f9f5ec3d8f7ef9cad038d7a0dd9b715449c87",
+      "sha256": "ec9f305d1c4574fea81cb58a10f30754bd14308a5ddea95b235142b58d2c8d1c"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/Light-zoom-400-spacing/opening.png",
+      "mode": "100644",
+      "blob": "08af4af6956dfea692b59f5ad6d76993be581ba5",
+      "sha256": "7096003cd4262a6a617a40dcc0082c5b280ee879e152ec5c4356a9965b2df184"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/Light-zoom-400-spacing/result.json",
+      "mode": "100644",
+      "blob": "daf6a204989a347ecd2e600814152b92162b9294",
+      "sha256": "ff4e006ed424c1846e31355bb45cbca2ec668891cf24246055fd62d1d015a0d8"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/Light-zoom-400-spacing/tree.yml",
+      "mode": "100644",
+      "blob": "18746225352a3921f826ab939e76fa48edf0a4d5",
+      "sha256": "b791b3b8b978148b56dd5e0d6bde8e3125d35b5a35057dc4c4068c88334d1b45"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/Light-zoom-400/api-left.png",
+      "mode": "100644",
+      "blob": "f6f4d6e1563627c584ae1c6b12b4b691762430c8",
+      "sha256": "408cca1e3a2b826ee910754f8f22134ac1c60d77d2a0b94c755565d2cd9d2029"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/Light-zoom-400/api-local-scroll.png",
+      "mode": "100644",
+      "blob": "f40003896250064588c69f9b4d0237477368ceca",
+      "sha256": "af4b53ae5ae598fa27cfc6c3eaa786b0486bac133d30bba2f63b7709e103651e"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/Light-zoom-400/controls.png",
+      "mode": "100644",
+      "blob": "e06945614c6b9e699d4cde276b21089a2572d42d",
+      "sha256": "766905d897468b1cea1452927aacf2ebe32c47fa587555b4fc460c2af3405445"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/Light-zoom-400/loading-complete.png",
+      "mode": "100644",
+      "blob": "905b13f022888e9abeacedb157c01e3e837b28e0",
+      "sha256": "7db96384ee9a305f596c968aae075790234fcb6ba92e2fbe8118197ab0e94564"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/Light-zoom-400/opening.png",
+      "mode": "100644",
+      "blob": "6f2026074069dca6f3da7edb450298677ccf0c40",
+      "sha256": "62b63ede590ffc15c79478a27e24b4adff704e9074e6dedac666855b2978195c"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/Light-zoom-400/result.json",
+      "mode": "100644",
+      "blob": "07466379fb9c29e61d344b1dba49895431270c61",
+      "sha256": "e98c995da17b1dce2f484599ac353f6d6daf36701f930852629d45344974499f"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/Light-zoom-400/tree.yml",
+      "mode": "100644",
+      "blob": "18746225352a3921f826ab939e76fa48edf0a4d5",
+      "sha256": "b791b3b8b978148b56dd5e0d6bde8e3125d35b5a35057dc4c4068c88334d1b45"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/settings-normal.png",
+      "mode": "100644",
+      "blob": "dd9b3f4a432e9de905bc1c134d9b79d687effc1a",
+      "sha256": "8fba07273a1a3445748a0a832e91ffa7de2fb67476f30bf8f5f42491101cc78f"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/settings-spacing.png",
+      "mode": "100644",
+      "blob": "7365e68aa13a327972ac08860b0d018f6de33088",
+      "sha256": "22e0dfbbf06191a84941fa5eea3825bbd0b953c90d0520dc358508788f3fe493"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/settings-text-200.png",
+      "mode": "100644",
+      "blob": "f5e561470e3ffdf8e08a9d108ac5a1d1128ed2d5",
+      "sha256": "abfaf4879df4ceb761c3a36fc3a1eefa7439327032c20e1e67c11d016b6f6570"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/settings-zoom-200.png",
+      "mode": "100644",
+      "blob": "79921ff2622f2a999bc4b6c9197cfb9e139e93fc",
+      "sha256": "449228fa9712443915b4bafb21e78e722845a73af1e389aa0831c74110d661e0"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/settings-zoom-400-spacing.png",
+      "mode": "100644",
+      "blob": "c1ad96bacdff0d1d119c979f8d925bd20ad22f3a",
+      "sha256": "d08cf6fe3ee023d7bff8765f2db922c8557b608c7b0f64516c920f6f0e2c3edb"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/showcase/settings-zoom-400.png",
+      "mode": "100644",
+      "blob": "03bd067394e57cf1b8b7474432f0e929c32ba0bb",
+      "sha256": "b5265615477ca8ab14bacf1c51d3d1367d1625b541f69167d25d6ceb852424ea"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/source-validation.json",
+      "mode": "100644",
+      "blob": "8ea1fbea89242cf576a2f0779969217727bbf2d9",
+      "sha256": "4924919076fd817995cd71c02f103042b18102a4ef078cdd6ea8f2e591f433d2"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/standards-sources.txt",
+      "mode": "100644",
+      "blob": "bcc1d4a36ba244f7b6d478e1be153b9148ccd764",
+      "sha256": "d3fae53fb9850caac8edfa4c79ab373865ee54e17516b2f776c021701fe4074a"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/tested-code-manifest.json",
+      "mode": "100644",
+      "blob": "9cd1a7ba507be25c20ee7bc500303c67af695b17",
+      "sha256": "d86a748a8e5f9ebcd302c15f8386929ee50f8eb24aeaba69b1c6562b569adae0"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/tested-code.diff.json",
+      "mode": "100644",
+      "blob": "d104d88d92dc23a76c1c69670e5b6b264a2dd537",
+      "sha256": "97e253eb1ecc6ccd97c158bdeaa56ea3ed8bc4dff4a80a0b7ecbc6db0399bec7"
+    },
+    {
+      "path": "docs/evidence/button-layout-79/text-spacing.txt",
+      "mode": "100644",
+      "blob": "ed5ace76573ef9a67216fd6590b5fb08517108c7",
+      "sha256": "e5bb01b30b96fefa8028b69b867dd55b39aceaf11732539a4e044ff025120e1c"
+    },
+    {
+      "path": "package.json",
+      "mode": "100644",
+      "blob": "316df4c0cfea1d6cc682be9ada9d37886f3e0334",
+      "sha256": "4410a824c9eb5c377246e2dcb74f3fe6f7e502c5faa85334d82c39116d5c49ee"
+    },
+    {
+      "path": "src/components/ui/sidebar.tsx",
+      "mode": "100644",
+      "blob": "31bbccab3e388023e0cc35db4a4e25de2aae6033",
+      "sha256": "8d7475a9d7d8dcc29bcde5e194fa93fca8910595b92d7fc6c6eeb040a3541b80"
+    },
+    {
+      "path": "tests/button-layout-smoke.mjs",
+      "mode": "100644",
+      "blob": "759c145f9b3129861e71f9a7022702fd3d08c788",
+      "sha256": "e0a3015fd79fafebc177ee394e21316d42ebc89baaad2cd608ba1f98e006bbf3"
+    },
+    {
+      "path": "tests/button-registry-consumer.mjs",
+      "mode": "100644",
+      "blob": "e87d4d25c9dfcca0e013823df72e5f9166d587f2",
+      "sha256": "c92e82534d7a0a8410b171a26998b95a8538298c3df6a61b9b6c2eb04c394c1e"
+    },
+    {
+      "path": "tests/fixtures/button-registry/src/main.tsx.template",
+      "mode": "100644",
+      "blob": "ded5ba2ada9fdeb34ff5e05faa57950d80c397f3",
+      "sha256": "308adf6cb33be865839e3b5dc6d05997ea8db73da4b46c9d64a12d077327723d"
+    },
+    {
+      "path": "tests/helpers/button-layout.mjs",
+      "mode": "100644",
+      "blob": "0d27a45258c75473a8a15fcc76bce4d73228eb20",
+      "sha256": "2667236476179a2eb59e5157fb736cab842ed79e53ac5783ea36513cba528a07"
+    }
+  ]
+}

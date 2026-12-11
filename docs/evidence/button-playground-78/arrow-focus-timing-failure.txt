@@ -1,0 +1,46 @@
+> node tests/playground-choice-smoke.mjs
+Passed Light/button: Variant, Size, Icon placement initial/changed/reset names, checked selection, Enter/Space/Escape, restored focus
+Passed Light/switch: Label position initial/changed/reset names, checked selection, Enter/Space/Escape, restored focus
+Passed Light/checkbox: State initial/changed/reset names, checked selection, Enter/Space/Escape, restored focus
+Passed Light/input: Field state initial/changed/reset names, checked selection, Enter/Space/Escape, restored focus
+Passed Light/textarea: Field state initial/changed/reset names, checked selection, Enter/Space/Escape, restored focus
+Passed Light/native-select: Field state initial/changed/reset names, checked selection, Enter/Space/Escape, restored focus
+Passed Light/input-group: Field state initial/changed/reset names, checked selection, Enter/Space/Escape, restored focus
+Passed Light/field: Orientation initial/changed/reset names, checked selection, Enter/Space/Escape, restored focus
+Passed Light/radio-group: Orientation, Group state initial/changed/reset names, checked selection, Enter/Space/Escape, restored focus
+Passed Light/select: Select state initial/changed/reset names, checked selection, Enter/Space/Escape, restored focus
+Passed Light/slider: Thumbs, Orientation, Availability initial/changed/reset names, checked selection, Enter/Space/Escape, restored focus
+Passed Light/accordion: Expansion mode, Single collapse, Availability initial/changed/reset names, checked selection, Enter/Space/Escape, restored focus
+Passed Light/tabs: Orientation, Activation mode, Access tab initial/changed/reset names, checked selection, Enter/Space/Escape, restored focus
+Passed Light/popover: Side, Mode initial/changed/reset names, checked selection, Enter/Space/Escape, restored focus
+Passed Light/tooltip: Side, Hover delay initial/changed/reset names, checked selection, Enter/Space/Escape, restored focus
+Passed Light/badge: Variant initial/changed/reset names, checked selection, Enter/Space/Escape, restored focus
+Passed Light/alert: Variant, Semantics, Content initial/changed/reset names, checked selection, Enter/Space/Escape, restored focus
+Passed Light/progress: Value, Maximum initial/changed/reset names, checked selection, Enter/Space/Escape, restored focus
+Passed Light/table: Data initial/changed/reset names, checked selection, Enter/Space/Escape, restored focus
+Passed Light/avatar: Fallback delay, Identity initial/changed/reset names, checked selection, Enter/Space/Escape, restored focus
+Passed Light/skeleton: Preview state initial/changed/reset names, checked selection, Enter/Space/Escape, restored focus
+Passed Light/separator: Orientation, Meaning initial/changed/reset names, checked selection, Enter/Space/Escape, restored focus
+Passed Light/breadcrumb: Separator initial/changed/reset names, checked selection, Enter/Space/Escape, restored focus
+Passed Light/collapsible: Availability, Mounting initial/changed/reset names, checked selection, Enter/Space/Escape, restored focus
+Passed Light/toggle: Availability, Label initial/changed/reset names, checked selection, Enter/Space/Escape, restored focus
+Passed Light/toggle-group: Selection, Availability, Orientation, Direction initial/changed/reset names, checked selection, Enter/Space/Escape, restored focus
+Passed Light/aspect-ratio: Ratio, Parent width, Media fit initial/changed/reset names, checked selection, Enter/Space/Escape, restored focus
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+
+  assert.ok(await page.getByRole('menuitemradio', { name: 'Icon only', exact: true }).evaluate(el => el === document.activeElement))
+
+    at file:///Users/mattbiehl/Documents/Mappings/yads-component-worktrees/button-accessibility-audit/tests/playground-choice-smoke.mjs:105:14 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+Node.js v24.10.0

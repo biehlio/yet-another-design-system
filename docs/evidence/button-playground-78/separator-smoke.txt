@@ -1,0 +1,3 @@
+> node tests/separator-smoke.mjs
+Separator built showcase: http://127.0.0.1:63630
+Passed Separator isolated registry/discovery, pinned command/resources/clipboard, four orientation/meaning states, decorative/semantic role/orientation/dimensions, customization, navigation/fragments/API and light/dark 1440/1024/768/390/320px layouts.

@@ -1,0 +1,9 @@
+revision: 8904f100d6ce226b9fd1883e6e89ef155d8c1cdb
+status-before: clean
+command: node tests/field-smoke.mjs
+started: 2026-12-09T00:20:54.070Z
+Field built documentation: http://127.0.0.1:64711
+Passed Field source/registry isolation, discovery/resources, pinned command and complete clipboard samples, native labels/helper/errors/fieldset/legend, keyboard/focus/checkbox, form constraints/submit/reset, responsive layouts and navigation at light/dark 1440/1024/768/390/320.
+
+exit-code: 0
+finished: 2026-12-09T00:20:59.275Z

@@ -1,0 +1,878 @@
+[
+  {
+    "html": "<a href=\"#main-content\" class=\"sr-only z-50 bg-background p-3 focus:not-sr-only focus:absolute focus:left-4 focus:top-4\">Skip to content</a>",
+    "box": {
+      "x": 16,
+      "y": 16,
+      "width": 144,
+      "height": 24,
+      "top": 16,
+      "right": 160,
+      "bottom": 40,
+      "left": 16
+    },
+    "scrollY": 0,
+    "innerWidth": 390,
+    "innerHeight": 900,
+    "dpr": 1,
+    "focusVisible": true,
+    "outline": "rgb(0, 95, 204) auto 1px",
+    "outlineOffset": "1px",
+    "boxShadow": "none",
+    "points": [
+      {
+        "x": 30.4,
+        "y": 18.4,
+        "visible": true,
+        "top": "<a href=\"#main-content\" class=\"sr-only z-50 bg-background p-3 focus:not-sr-only focus:absolute focus:left-4 focus:top-4\">Skip to content</a>"
+      },
+      {
+        "x": 30.4,
+        "y": 23.2,
+        "visible": true,
+        "top": "<a href=\"#main-content\" class=\"sr-only z-50 bg-background p-3 focus:not-sr-only focus:absolute focus:left-4 focus:top-4\">Skip to content</a>"
+      },
+      {
+        "x": 30.4,
+        "y": 28,
+        "visible": true,
+        "top": "<a href=\"#main-content\" class=\"sr-only z-50 bg-background p-3 focus:not-sr-only focus:absolute focus:left-4 focus:top-4\">Skip to content</a>"
+      },
+      {
+        "x": 30.4,
+        "y": 32.8,
+        "visible": true,
+        "top": "<a href=\"#main-content\" class=\"sr-only z-50 bg-background p-3 focus:not-sr-only focus:absolute focus:left-4 focus:top-4\">Skip to content</a>"
+      },
+      {
+        "x": 30.4,
+        "y": 37.6,
+        "visible": true,
+        "top": "<a href=\"#main-content\" class=\"sr-only z-50 bg-background p-3 focus:not-sr-only focus:absolute focus:left-4 focus:top-4\">Skip to content</a>"
+      },
+      {
+        "x": 59.199999999999996,
+        "y": 18.4,
+        "visible": true,
+        "top": "<a href=\"#main-content\" class=\"sr-only z-50 bg-background p-3 focus:not-sr-only focus:absolute focus:left-4 focus:top-4\">Skip to content</a>"
+      },
+      {
+        "x": 59.199999999999996,
+        "y": 23.2,
+        "visible": true,
+        "top": "<a href=\"#main-content\" class=\"sr-only z-50 bg-background p-3 focus:not-sr-only focus:absolute focus:left-4 focus:top-4\">Skip to content</a>"
+      },
+      {
+        "x": 59.199999999999996,
+        "y": 28,
+        "visible": true,
+        "top": "<a href=\"#main-content\" class=\"sr-only z-50 bg-background p-3 focus:not-sr-only focus:absolute focus:left-4 focus:top-4\">Skip to content</a>"
+      },
+      {
+        "x": 59.199999999999996,
+        "y": 32.8,
+        "visible": true,
+        "top": "<a href=\"#main-content\" class=\"sr-only z-50 bg-background p-3 focus:not-sr-only focus:absolute focus:left-4 focus:top-4\">Skip to content</a>"
+      },
+      {
+        "x": 59.199999999999996,
+        "y": 37.6,
+        "visible": true,
+        "top": "<a href=\"#main-content\" class=\"sr-only z-50 bg-background p-3 focus:not-sr-only focus:absolute focus:left-4 focus:top-4\">Skip to content</a>"
+      },
+      {
+        "x": 88,
+        "y": 18.4,
+        "visible": true,
+        "top": "<a href=\"#main-content\" class=\"sr-only z-50 bg-background p-3 focus:not-sr-only focus:absolute focus:left-4 focus:top-4\">Skip to content</a>"
+      },
+      {
+        "x": 88,
+        "y": 23.2,
+        "visible": true,
+        "top": "<a href=\"#main-content\" class=\"sr-only z-50 bg-background p-3 focus:not-sr-only focus:absolute focus:left-4 focus:top-4\">Skip to content</a>"
+      },
+      {
+        "x": 88,
+        "y": 28,
+        "visible": true,
+        "top": "<a href=\"#main-content\" class=\"sr-only z-50 bg-background p-3 focus:not-sr-only focus:absolute focus:left-4 focus:top-4\">Skip to content</a>"
+      },
+      {
+        "x": 88,
+        "y": 32.8,
+        "visible": true,
+        "top": "<a href=\"#main-content\" class=\"sr-only z-50 bg-background p-3 focus:not-sr-only focus:absolute focus:left-4 focus:top-4\">Skip to content</a>"
+      },
+      {
+        "x": 88,
+        "y": 37.6,
+        "visible": true,
+        "top": "<a href=\"#main-content\" class=\"sr-only z-50 bg-background p-3 focus:not-sr-only focus:absolute focus:left-4 focus:top-4\">Skip to content</a>"
+      },
+      {
+        "x": 116.8,
+        "y": 18.4,
+        "visible": true,
+        "top": "<a href=\"#main-content\" class=\"sr-only z-50 bg-background p-3 focus:not-sr-only focus:absolute focus:left-4 focus:top-4\">Skip to content</a>"
+      },
+      {
+        "x": 116.8,
+        "y": 23.2,
+        "visible": true,
+        "top": "<a href=\"#main-content\" class=\"sr-only z-50 bg-background p-3 focus:not-sr-only focus:absolute focus:left-4 focus:top-4\">Skip to content</a>"
+      },
+      {
+        "x": 116.8,
+        "y": 28,
+        "visible": true,
+        "top": "<a href=\"#main-content\" class=\"sr-only z-50 bg-background p-3 focus:not-sr-only focus:absolute focus:left-4 focus:top-4\">Skip to content</a>"
+      },
+      {
+        "x": 116.8,
+        "y": 32.8,
+        "visible": true,
+        "top": "<a href=\"#main-content\" class=\"sr-only z-50 bg-background p-3 focus:not-sr-only focus:absolute focus:left-4 focus:top-4\">Skip to content</a>"
+      },
+      {
+        "x": 116.8,
+        "y": 37.6,
+        "visible": true,
+        "top": "<a href=\"#main-content\" class=\"sr-only z-50 bg-background p-3 focus:not-sr-only focus:absolute focus:left-4 focus:top-4\">Skip to content</a>"
+      },
+      {
+        "x": 145.6,
+        "y": 18.4,
+        "visible": true,
+        "top": "<a href=\"#main-content\" class=\"sr-only z-50 bg-background p-3 focus:not-sr-only focus:absolute focus:left-4 focus:top-4\">Skip to content</a>"
+      },
+      {
+        "x": 145.6,
+        "y": 23.2,
+        "visible": true,
+        "top": "<a href=\"#main-content\" class=\"sr-only z-50 bg-background p-3 focus:not-sr-only focus:absolute focus:left-4 focus:top-4\">Skip to content</a>"
+      },
+      {
+        "x": 145.6,
+        "y": 28,
+        "visible": true,
+        "top": "<a href=\"#main-content\" class=\"sr-only z-50 bg-background p-3 focus:not-sr-only focus:absolute focus:left-4 focus:top-4\">Skip to content</a>"
+      },
+      {
+        "x": 145.6,
+        "y": 32.8,
+        "visible": true,
+        "top": "<a href=\"#main-content\" class=\"sr-only z-50 bg-background p-3 focus:not-sr-only focus:absolute focus:left-4 focus:top-4\">Skip to content</a>"
+      },
+      {
+        "x": 145.6,
+        "y": 37.6,
+        "visible": true,
+        "top": "<a href=\"#main-content\" class=\"sr-only z-50 bg-background p-3 focus:not-sr-only focus:absolute focus:left-4 focus:top-4\">Skip to content</a>"
+      }
+    ],
+    "visiblePoints": 25,
+    "tree": "- link \"Skip to content\":\n  - /url: \"#main-content\""
+  },
+  {
+    "html": "<a class=\"text-sm font-semibold\" href=\"/\"><p class=\"text-xl font-bold leading-tight\">yet-another<br><span class=\"text-xs font-medium uppercase tracking-tighter opacity-75\">design system</span></p></a>",
+    "box": {
+      "x": 16,
+      "y": 16,
+      "width": 132,
+      "height": 50,
+      "top": 16,
+      "right": 148,
+      "bottom": 66,
+      "left": 16
+    },
+    "scrollY": 0,
+    "innerWidth": 390,
+    "innerHeight": 900,
+    "dpr": 1,
+    "focusVisible": true,
+    "outline": "rgb(0, 95, 204) auto 1px",
+    "outlineOffset": "1px",
+    "boxShadow": "none",
+    "points": [
+      {
+        "x": 29.200000000000003,
+        "y": 21,
+        "visible": true,
+        "top": "<p class=\"text-xl font-bold leading-tight\">yet-another<br><span class=\"text-xs font-medium uppercase tracking-tighter opacity-75\">design system</span></p>"
+      },
+      {
+        "x": 29.200000000000003,
+        "y": 31,
+        "visible": true,
+        "top": "<p class=\"text-xl font-bold leading-tight\">yet-another<br><span class=\"text-xs font-medium uppercase tracking-tighter opacity-75\">design system</span></p>"
+      },
+      {
+        "x": 29.200000000000003,
+        "y": 41,
+        "visible": true,
+        "top": "<p class=\"text-xl font-bold leading-tight\">yet-another<br><span class=\"text-xs font-medium uppercase tracking-tighter opacity-75\">design system</span></p>"
+      },
+      {
+        "x": 29.200000000000003,
+        "y": 51,
+        "visible": true,
+        "top": "<span class=\"text-xs font-medium uppercase tracking-tighter opacity-75\">design system</span>"
+      },
+      {
+        "x": 29.200000000000003,
+        "y": 61,
+        "visible": true,
+        "top": "<span class=\"text-xs font-medium uppercase tracking-tighter opacity-75\">design system</span>"
+      },
+      {
+        "x": 55.6,
+        "y": 21,
+        "visible": true,
+        "top": "<p class=\"text-xl font-bold leading-tight\">yet-another<br><span class=\"text-xs font-medium uppercase tracking-tighter opacity-75\">design system</span></p>"
+      },
+      {
+        "x": 55.6,
+        "y": 31,
+        "visible": true,
+        "top": "<p class=\"text-xl font-bold leading-tight\">yet-another<br><span class=\"text-xs font-medium uppercase tracking-tighter opacity-75\">design system</span></p>"
+      },
+      {
+        "x": 55.6,
+        "y": 41,
+        "visible": true,
+        "top": "<p class=\"text-xl font-bold leading-tight\">yet-another<br><span class=\"text-xs font-medium uppercase tracking-tighter opacity-75\">design system</span></p>"
+      },
+      {
+        "x": 55.6,
+        "y": 51,
+        "visible": true,
+        "top": "<span class=\"text-xs font-medium uppercase tracking-tighter opacity-75\">design system</span>"
+      },
+      {
+        "x": 55.6,
+        "y": 61,
+        "visible": true,
+        "top": "<span class=\"text-xs font-medium uppercase tracking-tighter opacity-75\">design system</span>"
+      },
+      {
+        "x": 82,
+        "y": 21,
+        "visible": true,
+        "top": "<p class=\"text-xl font-bold leading-tight\">yet-another<br><span class=\"text-xs font-medium uppercase tracking-tighter opacity-75\">design system</span></p>"
+      },
+      {
+        "x": 82,
+        "y": 31,
+        "visible": true,
+        "top": "<p class=\"text-xl font-bold leading-tight\">yet-another<br><span class=\"text-xs font-medium uppercase tracking-tighter opacity-75\">design system</span></p>"
+      },
+      {
+        "x": 82,
+        "y": 41,
+        "visible": true,
+        "top": "<p class=\"text-xl font-bold leading-tight\">yet-another<br><span class=\"text-xs font-medium uppercase tracking-tighter opacity-75\">design system</span></p>"
+      },
+      {
+        "x": 82,
+        "y": 51,
+        "visible": true,
+        "top": "<span class=\"text-xs font-medium uppercase tracking-tighter opacity-75\">design system</span>"
+      },
+      {
+        "x": 82,
+        "y": 61,
+        "visible": true,
+        "top": "<span class=\"text-xs font-medium uppercase tracking-tighter opacity-75\">design system</span>"
+      },
+      {
+        "x": 108.39999999999999,
+        "y": 21,
+        "visible": true,
+        "top": "<p class=\"text-xl font-bold leading-tight\">yet-another<br><span class=\"text-xs font-medium uppercase tracking-tighter opacity-75\">design system</span></p>"
+      },
+      {
+        "x": 108.39999999999999,
+        "y": 31,
+        "visible": true,
+        "top": "<p class=\"text-xl font-bold leading-tight\">yet-another<br><span class=\"text-xs font-medium uppercase tracking-tighter opacity-75\">design system</span></p>"
+      },
+      {
+        "x": 108.39999999999999,
+        "y": 41,
+        "visible": true,
+        "top": "<p class=\"text-xl font-bold leading-tight\">yet-another<br><span class=\"text-xs font-medium uppercase tracking-tighter opacity-75\">design system</span></p>"
+      },
+      {
+        "x": 108.39999999999999,
+        "y": 51,
+        "visible": true,
+        "top": "<p class=\"text-xl font-bold leading-tight\">yet-another<br><span class=\"text-xs font-medium uppercase tracking-tighter opacity-75\">design system</span></p>"
+      },
+      {
+        "x": 108.39999999999999,
+        "y": 61,
+        "visible": true,
+        "top": "<p class=\"text-xl font-bold leading-tight\">yet-another<br><span class=\"text-xs font-medium uppercase tracking-tighter opacity-75\">design system</span></p>"
+      },
+      {
+        "x": 134.8,
+        "y": 21,
+        "visible": true,
+        "top": "<p class=\"text-xl font-bold leading-tight\">yet-another<br><span class=\"text-xs font-medium uppercase tracking-tighter opacity-75\">design system</span></p>"
+      },
+      {
+        "x": 134.8,
+        "y": 31,
+        "visible": true,
+        "top": "<p class=\"text-xl font-bold leading-tight\">yet-another<br><span class=\"text-xs font-medium uppercase tracking-tighter opacity-75\">design system</span></p>"
+      },
+      {
+        "x": 134.8,
+        "y": 41,
+        "visible": true,
+        "top": "<p class=\"text-xl font-bold leading-tight\">yet-another<br><span class=\"text-xs font-medium uppercase tracking-tighter opacity-75\">design system</span></p>"
+      },
+      {
+        "x": 134.8,
+        "y": 51,
+        "visible": true,
+        "top": "<p class=\"text-xl font-bold leading-tight\">yet-another<br><span class=\"text-xs font-medium uppercase tracking-tighter opacity-75\">design system</span></p>"
+      },
+      {
+        "x": 134.8,
+        "y": 61,
+        "visible": true,
+        "top": "<p class=\"text-xl font-bold leading-tight\">yet-another<br><span class=\"text-xs font-medium uppercase tracking-tighter opacity-75\">design system</span></p>"
+      }
+    ],
+    "visiblePoints": 25,
+    "tree": "- link \"yet-another design system\":\n  - /url: /\n  - paragraph: yet-another design system"
+  },
+  {
+    "html": "<button class=\"HjQxJG_button HjQxJG_ghost HjQxJG_icon\" type=\"button\" id=\"radix-_R_cptb_\" aria-haspopup=\"menu\" aria-expanded=\"false\" data-state=\"closed\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"tabler-icon tabler-icon-sun h-[1.2rem] w-[1.2rem] rotate-0 scale-100 transition-all dark:-rotate-90 dark:scale-0\"><path d=\"M8 12a4 4 0 1 0 8 0a4 4 0 1 0 -8 0\"></path><path d=\"M3 12h1m8 -9v1m8 8h1m-9 8v1m-6.4 -15.4l.7 .7m12.1 -.7l-.7 .7m0 11.4l.7 .7m-12.1 -.7l-.7 .7\"></path></svg><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"tabler-icon tabler-icon-moon absolute h-[1.2rem] w-[1.2rem] rotate-90 scale-0 transition-all dark:rotate-0 dark:scale-100\"><path d=\"M12 3c.132 0 .263 0 .393 0a7.5 7.5 0 0 0 7.92 12.446a9 9 0 1 1 -8.313 -12.454l0 .008\"></path></svg><span class=\"sr-only\">Toggle theme</span></button>",
+    "box": {
+      "x": 286,
+      "y": 21,
+      "width": 40,
+      "height": 40,
+      "top": 21,
+      "right": 326,
+      "bottom": 61,
+      "left": 286
+    },
+    "scrollY": 0,
+    "innerWidth": 390,
+    "innerHeight": 900,
+    "dpr": 1,
+    "focusVisible": true,
+    "outline": "rgb(10, 10, 10) solid 2px",
+    "outlineOffset": "2px",
+    "boxShadow": "none",
+    "points": [
+      {
+        "x": 290,
+        "y": 25,
+        "visible": true,
+        "top": "<button class=\"HjQxJG_button HjQxJG_ghost HjQxJG_icon\" type=\"button\" id=\"radix-_R_cptb_\" aria-haspopup=\"menu\" aria-expanded=\"false\" data-state=\"closed\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" str"
+      },
+      {
+        "x": 290,
+        "y": 33,
+        "visible": true,
+        "top": "<button class=\"HjQxJG_button HjQxJG_ghost HjQxJG_icon\" type=\"button\" id=\"radix-_R_cptb_\" aria-haspopup=\"menu\" aria-expanded=\"false\" data-state=\"closed\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" str"
+      },
+      {
+        "x": 290,
+        "y": 41,
+        "visible": true,
+        "top": "<button class=\"HjQxJG_button HjQxJG_ghost HjQxJG_icon\" type=\"button\" id=\"radix-_R_cptb_\" aria-haspopup=\"menu\" aria-expanded=\"false\" data-state=\"closed\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" str"
+      },
+      {
+        "x": 290,
+        "y": 49,
+        "visible": true,
+        "top": "<button class=\"HjQxJG_button HjQxJG_ghost HjQxJG_icon\" type=\"button\" id=\"radix-_R_cptb_\" aria-haspopup=\"menu\" aria-expanded=\"false\" data-state=\"closed\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" str"
+      },
+      {
+        "x": 290,
+        "y": 57,
+        "visible": true,
+        "top": "<button class=\"HjQxJG_button HjQxJG_ghost HjQxJG_icon\" type=\"button\" id=\"radix-_R_cptb_\" aria-haspopup=\"menu\" aria-expanded=\"false\" data-state=\"closed\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" str"
+      },
+      {
+        "x": 298,
+        "y": 25,
+        "visible": true,
+        "top": "<button class=\"HjQxJG_button HjQxJG_ghost HjQxJG_icon\" type=\"button\" id=\"radix-_R_cptb_\" aria-haspopup=\"menu\" aria-expanded=\"false\" data-state=\"closed\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" str"
+      },
+      {
+        "x": 298,
+        "y": 33,
+        "visible": true,
+        "top": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"tabler-icon tabler-icon-sun h-[1.2rem] w-[1.2rem] rotate-0 sca"
+      },
+      {
+        "x": 298,
+        "y": 41,
+        "visible": true,
+        "top": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"tabler-icon tabler-icon-sun h-[1.2rem] w-[1.2rem] rotate-0 sca"
+      },
+      {
+        "x": 298,
+        "y": 49,
+        "visible": true,
+        "top": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"tabler-icon tabler-icon-sun h-[1.2rem] w-[1.2rem] rotate-0 sca"
+      },
+      {
+        "x": 298,
+        "y": 57,
+        "visible": true,
+        "top": "<button class=\"HjQxJG_button HjQxJG_ghost HjQxJG_icon\" type=\"button\" id=\"radix-_R_cptb_\" aria-haspopup=\"menu\" aria-expanded=\"false\" data-state=\"closed\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" str"
+      },
+      {
+        "x": 306,
+        "y": 25,
+        "visible": true,
+        "top": "<button class=\"HjQxJG_button HjQxJG_ghost HjQxJG_icon\" type=\"button\" id=\"radix-_R_cptb_\" aria-haspopup=\"menu\" aria-expanded=\"false\" data-state=\"closed\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" str"
+      },
+      {
+        "x": 306,
+        "y": 33,
+        "visible": true,
+        "top": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"tabler-icon tabler-icon-sun h-[1.2rem] w-[1.2rem] rotate-0 sca"
+      },
+      {
+        "x": 306,
+        "y": 41,
+        "visible": true,
+        "top": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"tabler-icon tabler-icon-sun h-[1.2rem] w-[1.2rem] rotate-0 sca"
+      },
+      {
+        "x": 306,
+        "y": 49,
+        "visible": true,
+        "top": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"tabler-icon tabler-icon-sun h-[1.2rem] w-[1.2rem] rotate-0 sca"
+      },
+      {
+        "x": 306,
+        "y": 57,
+        "visible": true,
+        "top": "<button class=\"HjQxJG_button HjQxJG_ghost HjQxJG_icon\" type=\"button\" id=\"radix-_R_cptb_\" aria-haspopup=\"menu\" aria-expanded=\"false\" data-state=\"closed\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" str"
+      },
+      {
+        "x": 314,
+        "y": 25,
+        "visible": true,
+        "top": "<button class=\"HjQxJG_button HjQxJG_ghost HjQxJG_icon\" type=\"button\" id=\"radix-_R_cptb_\" aria-haspopup=\"menu\" aria-expanded=\"false\" data-state=\"closed\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" str"
+      },
+      {
+        "x": 314,
+        "y": 33,
+        "visible": true,
+        "top": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"tabler-icon tabler-icon-sun h-[1.2rem] w-[1.2rem] rotate-0 sca"
+      },
+      {
+        "x": 314,
+        "y": 41,
+        "visible": true,
+        "top": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"tabler-icon tabler-icon-sun h-[1.2rem] w-[1.2rem] rotate-0 sca"
+      },
+      {
+        "x": 314,
+        "y": 49,
+        "visible": true,
+        "top": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"tabler-icon tabler-icon-sun h-[1.2rem] w-[1.2rem] rotate-0 sca"
+      },
+      {
+        "x": 314,
+        "y": 57,
+        "visible": true,
+        "top": "<button class=\"HjQxJG_button HjQxJG_ghost HjQxJG_icon\" type=\"button\" id=\"radix-_R_cptb_\" aria-haspopup=\"menu\" aria-expanded=\"false\" data-state=\"closed\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" str"
+      },
+      {
+        "x": 322,
+        "y": 25,
+        "visible": true,
+        "top": "<button class=\"HjQxJG_button HjQxJG_ghost HjQxJG_icon\" type=\"button\" id=\"radix-_R_cptb_\" aria-haspopup=\"menu\" aria-expanded=\"false\" data-state=\"closed\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" str"
+      },
+      {
+        "x": 322,
+        "y": 33,
+        "visible": true,
+        "top": "<button class=\"HjQxJG_button HjQxJG_ghost HjQxJG_icon\" type=\"button\" id=\"radix-_R_cptb_\" aria-haspopup=\"menu\" aria-expanded=\"false\" data-state=\"closed\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" str"
+      },
+      {
+        "x": 322,
+        "y": 41,
+        "visible": true,
+        "top": "<button class=\"HjQxJG_button HjQxJG_ghost HjQxJG_icon\" type=\"button\" id=\"radix-_R_cptb_\" aria-haspopup=\"menu\" aria-expanded=\"false\" data-state=\"closed\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" str"
+      },
+      {
+        "x": 322,
+        "y": 49,
+        "visible": true,
+        "top": "<button class=\"HjQxJG_button HjQxJG_ghost HjQxJG_icon\" type=\"button\" id=\"radix-_R_cptb_\" aria-haspopup=\"menu\" aria-expanded=\"false\" data-state=\"closed\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" str"
+      },
+      {
+        "x": 322,
+        "y": 57,
+        "visible": true,
+        "top": "<button class=\"HjQxJG_button HjQxJG_ghost HjQxJG_icon\" type=\"button\" id=\"radix-_R_cptb_\" aria-haspopup=\"menu\" aria-expanded=\"false\" data-state=\"closed\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" str"
+      }
+    ],
+    "visiblePoints": 25,
+    "tree": "- button \"Toggle theme\":\n  - img\n  - img\n  - text: Toggle theme"
+  },
+  {
+    "html": "<button class=\"HjQxJG_button HjQxJG_ghost HjQxJG_icon h-11 w-11\" type=\"button\" aria-label=\"Open navigation\" aria-expanded=\"false\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"tabler-icon tabler-icon-menu-2\" aria-hidden=\"true\"><path d=\"M4 6l16 0\"></path><path d=\"M4 12l16 0\"></path><path d=\"M4 18l16 0\"></path></svg></button>",
+    "box": {
+      "x": 334,
+      "y": 21,
+      "width": 40,
+      "height": 40,
+      "top": 21,
+      "right": 374,
+      "bottom": 61,
+      "left": 334
+    },
+    "scrollY": 0,
+    "innerWidth": 390,
+    "innerHeight": 900,
+    "dpr": 1,
+    "focusVisible": true,
+    "outline": "rgb(10, 10, 10) solid 2px",
+    "outlineOffset": "2px",
+    "boxShadow": "none",
+    "points": [
+      {
+        "x": 338,
+        "y": 25,
+        "visible": true,
+        "top": "<button class=\"HjQxJG_button HjQxJG_ghost HjQxJG_icon h-11 w-11\" type=\"button\" aria-label=\"Open navigation\" aria-expanded=\"false\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" str"
+      },
+      {
+        "x": 338,
+        "y": 33,
+        "visible": true,
+        "top": "<button class=\"HjQxJG_button HjQxJG_ghost HjQxJG_icon h-11 w-11\" type=\"button\" aria-label=\"Open navigation\" aria-expanded=\"false\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" str"
+      },
+      {
+        "x": 338,
+        "y": 41,
+        "visible": true,
+        "top": "<button class=\"HjQxJG_button HjQxJG_ghost HjQxJG_icon h-11 w-11\" type=\"button\" aria-label=\"Open navigation\" aria-expanded=\"false\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" str"
+      },
+      {
+        "x": 338,
+        "y": 49,
+        "visible": true,
+        "top": "<button class=\"HjQxJG_button HjQxJG_ghost HjQxJG_icon h-11 w-11\" type=\"button\" aria-label=\"Open navigation\" aria-expanded=\"false\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" str"
+      },
+      {
+        "x": 338,
+        "y": 57,
+        "visible": true,
+        "top": "<button class=\"HjQxJG_button HjQxJG_ghost HjQxJG_icon h-11 w-11\" type=\"button\" aria-label=\"Open navigation\" aria-expanded=\"false\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" str"
+      },
+      {
+        "x": 346,
+        "y": 25,
+        "visible": true,
+        "top": "<button class=\"HjQxJG_button HjQxJG_ghost HjQxJG_icon h-11 w-11\" type=\"button\" aria-label=\"Open navigation\" aria-expanded=\"false\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" str"
+      },
+      {
+        "x": 346,
+        "y": 33,
+        "visible": true,
+        "top": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"tabler-icon tabler-icon-menu-2\" aria-hidden=\"true\"><path d=\"M4"
+      },
+      {
+        "x": 346,
+        "y": 41,
+        "visible": true,
+        "top": "<path d=\"M4 12l16 0\"></path>"
+      },
+      {
+        "x": 346,
+        "y": 49,
+        "visible": true,
+        "top": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"tabler-icon tabler-icon-menu-2\" aria-hidden=\"true\"><path d=\"M4"
+      },
+      {
+        "x": 346,
+        "y": 57,
+        "visible": true,
+        "top": "<button class=\"HjQxJG_button HjQxJG_ghost HjQxJG_icon h-11 w-11\" type=\"button\" aria-label=\"Open navigation\" aria-expanded=\"false\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" str"
+      },
+      {
+        "x": 354,
+        "y": 25,
+        "visible": true,
+        "top": "<button class=\"HjQxJG_button HjQxJG_ghost HjQxJG_icon h-11 w-11\" type=\"button\" aria-label=\"Open navigation\" aria-expanded=\"false\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" str"
+      },
+      {
+        "x": 354,
+        "y": 33,
+        "visible": true,
+        "top": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"tabler-icon tabler-icon-menu-2\" aria-hidden=\"true\"><path d=\"M4"
+      },
+      {
+        "x": 354,
+        "y": 41,
+        "visible": true,
+        "top": "<path d=\"M4 12l16 0\"></path>"
+      },
+      {
+        "x": 354,
+        "y": 49,
+        "visible": true,
+        "top": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"tabler-icon tabler-icon-menu-2\" aria-hidden=\"true\"><path d=\"M4"
+      },
+      {
+        "x": 354,
+        "y": 57,
+        "visible": true,
+        "top": "<button class=\"HjQxJG_button HjQxJG_ghost HjQxJG_icon h-11 w-11\" type=\"button\" aria-label=\"Open navigation\" aria-expanded=\"false\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" str"
+      },
+      {
+        "x": 362,
+        "y": 25,
+        "visible": true,
+        "top": "<button class=\"HjQxJG_button HjQxJG_ghost HjQxJG_icon h-11 w-11\" type=\"button\" aria-label=\"Open navigation\" aria-expanded=\"false\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" str"
+      },
+      {
+        "x": 362,
+        "y": 33,
+        "visible": true,
+        "top": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"tabler-icon tabler-icon-menu-2\" aria-hidden=\"true\"><path d=\"M4"
+      },
+      {
+        "x": 362,
+        "y": 41,
+        "visible": true,
+        "top": "<path d=\"M4 12l16 0\"></path>"
+      },
+      {
+        "x": 362,
+        "y": 49,
+        "visible": true,
+        "top": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"tabler-icon tabler-icon-menu-2\" aria-hidden=\"true\"><path d=\"M4"
+      },
+      {
+        "x": 362,
+        "y": 57,
+        "visible": true,
+        "top": "<button class=\"HjQxJG_button HjQxJG_ghost HjQxJG_icon h-11 w-11\" type=\"button\" aria-label=\"Open navigation\" aria-expanded=\"false\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" str"
+      },
+      {
+        "x": 370,
+        "y": 25,
+        "visible": true,
+        "top": "<button class=\"HjQxJG_button HjQxJG_ghost HjQxJG_icon h-11 w-11\" type=\"button\" aria-label=\"Open navigation\" aria-expanded=\"false\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" str"
+      },
+      {
+        "x": 370,
+        "y": 33,
+        "visible": true,
+        "top": "<button class=\"HjQxJG_button HjQxJG_ghost HjQxJG_icon h-11 w-11\" type=\"button\" aria-label=\"Open navigation\" aria-expanded=\"false\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" str"
+      },
+      {
+        "x": 370,
+        "y": 41,
+        "visible": true,
+        "top": "<button class=\"HjQxJG_button HjQxJG_ghost HjQxJG_icon h-11 w-11\" type=\"button\" aria-label=\"Open navigation\" aria-expanded=\"false\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" str"
+      },
+      {
+        "x": 370,
+        "y": 49,
+        "visible": true,
+        "top": "<button class=\"HjQxJG_button HjQxJG_ghost HjQxJG_icon h-11 w-11\" type=\"button\" aria-label=\"Open navigation\" aria-expanded=\"false\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" str"
+      },
+      {
+        "x": 370,
+        "y": 57,
+        "visible": true,
+        "top": "<button class=\"HjQxJG_button HjQxJG_ghost HjQxJG_icon h-11 w-11\" type=\"button\" aria-label=\"Open navigation\" aria-expanded=\"false\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" str"
+      }
+    ],
+    "visiblePoints": 25,
+    "tree": "- button \"Open navigation\""
+  },
+  {
+    "html": "<summary>On this page <span>Introduction</span></summary>",
+    "section": "button",
+    "box": {
+      "x": 25,
+      "y": 107,
+      "width": 340,
+      "height": 42,
+      "top": 107,
+      "right": 365,
+      "bottom": 149,
+      "left": 25
+    },
+    "scrollY": 0,
+    "innerWidth": 390,
+    "innerHeight": 900,
+    "dpr": 1,
+    "focusVisible": true,
+    "outline": "rgb(18, 18, 18) solid 2px",
+    "outlineOffset": "3px",
+    "boxShadow": "none",
+    "points": [
+      {
+        "x": 59,
+        "y": 111.2,
+        "visible": true,
+        "top": "<summary>On this page <span>Introduction</span></summary>"
+      },
+      {
+        "x": 59,
+        "y": 119.6,
+        "visible": true,
+        "top": "<summary>On this page <span>Introduction</span></summary>"
+      },
+      {
+        "x": 59,
+        "y": 128,
+        "visible": true,
+        "top": "<summary>On this page <span>Introduction</span></summary>"
+      },
+      {
+        "x": 59,
+        "y": 136.4,
+        "visible": true,
+        "top": "<summary>On this page <span>Introduction</span></summary>"
+      },
+      {
+        "x": 59,
+        "y": 144.8,
+        "visible": true,
+        "top": "<summary>On this page <span>Introduction</span></summary>"
+      },
+      {
+        "x": 127,
+        "y": 111.2,
+        "visible": true,
+        "top": "<summary>On this page <span>Introduction</span></summary>"
+      },
+      {
+        "x": 127,
+        "y": 119.6,
+        "visible": true,
+        "top": "<summary>On this page <span>Introduction</span></summary>"
+      },
+      {
+        "x": 127,
+        "y": 128,
+        "visible": true,
+        "top": "<summary>On this page <span>Introduction</span></summary>"
+      },
+      {
+        "x": 127,
+        "y": 136.4,
+        "visible": true,
+        "top": "<summary>On this page <span>Introduction</span></summary>"
+      },
+      {
+        "x": 127,
+        "y": 144.8,
+        "visible": true,
+        "top": "<summary>On this page <span>Introduction</span></summary>"
+      },
+      {
+        "x": 195,
+        "y": 111.2,
+        "visible": true,
+        "top": "<summary>On this page <span>Introduction</span></summary>"
+      },
+      {
+        "x": 195,
+        "y": 119.6,
+        "visible": true,
+        "top": "<span>Introduction</span>"
+      },
+      {
+        "x": 195,
+        "y": 128,
+        "visible": true,
+        "top": "<span>Introduction</span>"
+      },
+      {
+        "x": 195,
+        "y": 136.4,
+        "visible": true,
+        "top": "<summary>On this page <span>Introduction</span></summary>"
+      },
+      {
+        "x": 195,
+        "y": 144.8,
+        "visible": true,
+        "top": "<summary>On this page <span>Introduction</span></summary>"
+      },
+      {
+        "x": 263,
+        "y": 111.2,
+        "visible": true,
+        "top": "<summary>On this page <span>Introduction</span></summary>"
+      },
+      {
+        "x": 263,
+        "y": 119.6,
+        "visible": true,
+        "top": "<summary>On this page <span>Introduction</span></summary>"
+      },
+      {
+        "x": 263,
+        "y": 128,
+        "visible": true,
+        "top": "<summary>On this page <span>Introduction</span></summary>"
+      },
+      {
+        "x": 263,
+        "y": 136.4,
+        "visible": true,
+        "top": "<summary>On this page <span>Introduction</span></summary>"
+      },
+      {
+        "x": 263,
+        "y": 144.8,
+        "visible": true,
+        "top": "<summary>On this page <span>Introduction</span></summary>"
+      },
+      {
+        "x": 331,
+        "y": 111.2,
+        "visible": true,
+        "top": "<summary>On this page <span>Introduction</span></summary>"
+      },
+      {
+        "x": 331,
+        "y": 119.6,
+        "visible": true,
+        "top": "<summary>On this page <span>Introduction</span></summary>"
+      },
+      {
+        "x": 331,
+        "y": 128,
+        "visible": true,
+        "top": "<summary>On this page <span>Introduction</span></summary>"
+      },
+      {
+        "x": 331,
+        "y": 136.4,
+        "visible": true,
+        "top": "<summary>On this page <span>Introduction</span></summary>"
+      },
+      {
+        "x": 331,
+        "y": 144.8,
+        "visible": true,
+        "top": "<summary>On this page <span>Introduction</span></summary>"
+      }
+    ],
+    "visiblePoints": 25,
+    "tree": "- text: On this page Introduction"
+  }
+]

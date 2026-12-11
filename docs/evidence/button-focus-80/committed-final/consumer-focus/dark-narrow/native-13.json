@@ -1,0 +1,153 @@
+{
+  "html": "<a class=\"_button_1ghph_1 _default_1ghph_21 _regular_1ghph_39 _loading_1ghph_45\" role=\"link\" tabindex=\"0\" aria-disabled=\"true\" aria-busy=\"true\">Destination</a>",
+  "section": "Native loading contract",
+  "box": {
+    "x": 158.40625,
+    "y": 754,
+    "width": 126.40625,
+    "height": 40,
+    "top": 754,
+    "right": 284.8125,
+    "bottom": 794,
+    "left": 158.40625
+  },
+  "scrollY": 485,
+  "innerWidth": 390,
+  "innerHeight": 900,
+  "dpr": 1,
+  "focusVisible": true,
+  "outline": "rgb(255, 233, 122) solid 2px",
+  "outlineOffset": "2px",
+  "outlineStyle": "solid",
+  "outlineWidth": "2px",
+  "boxShadow": "none",
+  "points": [
+    {
+      "x": 171.046875,
+      "y": 758,
+      "visible": true
+    },
+    {
+      "x": 171.046875,
+      "y": 766,
+      "visible": true
+    },
+    {
+      "x": 171.046875,
+      "y": 774,
+      "visible": true
+    },
+    {
+      "x": 171.046875,
+      "y": 782,
+      "visible": true
+    },
+    {
+      "x": 171.046875,
+      "y": 790,
+      "visible": true
+    },
+    {
+      "x": 196.328125,
+      "y": 758,
+      "visible": true
+    },
+    {
+      "x": 196.328125,
+      "y": 766,
+      "visible": true
+    },
+    {
+      "x": 196.328125,
+      "y": 774,
+      "visible": true
+    },
+    {
+      "x": 196.328125,
+      "y": 782,
+      "visible": true
+    },
+    {
+      "x": 196.328125,
+      "y": 790,
+      "visible": true
+    },
+    {
+      "x": 221.609375,
+      "y": 758,
+      "visible": true
+    },
+    {
+      "x": 221.609375,
+      "y": 766,
+      "visible": true
+    },
+    {
+      "x": 221.609375,
+      "y": 774,
+      "visible": true
+    },
+    {
+      "x": 221.609375,
+      "y": 782,
+      "visible": true
+    },
+    {
+      "x": 221.609375,
+      "y": 790,
+      "visible": true
+    },
+    {
+      "x": 246.890625,
+      "y": 758,
+      "visible": true
+    },
+    {
+      "x": 246.890625,
+      "y": 766,
+      "visible": true
+    },
+    {
+      "x": 246.890625,
+      "y": 774,
+      "visible": true
+    },
+    {
+      "x": 246.890625,
+      "y": 782,
+      "visible": true
+    },
+    {
+      "x": 246.890625,
+      "y": 790,
+      "visible": true
+    },
+    {
+      "x": 272.171875,
+      "y": 758,
+      "visible": true
+    },
+    {
+      "x": 272.171875,
+      "y": 766,
+      "visible": true
+    },
+    {
+      "x": 272.171875,
+      "y": 774,
+      "visible": true
+    },
+    {
+      "x": 272.171875,
+      "y": 782,
+      "visible": true
+    },
+    {
+      "x": 272.171875,
+      "y": 790,
+      "visible": true
+    }
+  ],
+  "visiblePoints": 25,
+  "tree": "- link \"Destination\" [disabled]"
+}

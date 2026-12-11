@@ -1,0 +1,40 @@
+{
+  "label": "sections-build",
+  "command": [
+    "pnpm",
+    "build"
+  ],
+  "root": "/Users/mattbiehl/Documents/Mappings/yads-component-worktrees/button-accessibility-audit",
+  "base": "3af9c00df1e9e8244614ea4b539bc41aebabbfd3",
+  "head": "3af9c00df1e9e8244614ea4b539bc41aebabbfd3",
+  "status": " M src/components/docs/page-navigation.tsx\n?? tests/button-contrast-smoke.mjs\n?? tests/button-focus-smoke.mjs\n?? tests/helpers/button-contrast.mjs\n?? tests/helpers/button-focus.mjs\n",
+  "manifest": [
+    {
+      "path": "tests/button-contrast-smoke.mjs",
+      "sha256": "765ef1c230d5e3c99d816ab3a5f1530e26eb019a704ddf5998600df7a609c474"
+    },
+    {
+      "path": "tests/button-focus-smoke.mjs",
+      "sha256": "9cfe8d04413ff3eab9f6778c896f74ef2640c524c1614500829282376981183f"
+    },
+    {
+      "path": "tests/helpers/button-contrast.mjs",
+      "sha256": "6b6997ce0b8f11a7e68817b3938dd079f57fdd31d3c006ba3e5cb019964d20ae"
+    },
+    {
+      "path": "tests/helpers/button-focus.mjs",
+      "sha256": "b5adca622b661849fd2507e335748b865a42c2809a279982a215ffff06cf5767"
+    },
+    {
+      "path": "src/components/docs/page-navigation.tsx",
+      "sha256": "431657b305de587d00898ee1f2a2d66c7931d3db9881da9ee62a33489a6030bb"
+    }
+  ],
+  "identity": "c79f94b3f4b6e9ae6d2843cfbd57e5b3d056e458607508a840db6d3b4d40a1f5",
+  "start": "2026-12-09T01:33:54.016Z",
+  "end": "2026-12-09T01:33:58.258Z",
+  "exitCode": 0,
+  "signal": null,
+  "stdout": "\n> yet-another-design-system@0.1.0 build /Users/mattbiehl/Documents/Mappings/yads-component-worktrees/button-accessibility-audit\n> next build\n\n▲ Next.js 16.4.6 (Turbopack)\n✓ Running next.config.mjs took 19ms\n\n  Creating an optimized production build ...\n✓ Compiled successfully in 713ms\n  Running TypeScript ...\n  Finished TypeScript in 1787ms ...\n  Collecting page data using 5 workers ...\n  Generating static pages using 5 workers (0/38) ...\n  Generating static pages using 5 workers (9/38) \r\n  Generating static pages using 5 workers (18/38) \r\n  Generating static pages using 5 workers (28/38) \r\n✓ Generating static pages using 5 workers (38/38) in 465ms\n  Finalizing page optimization ...\n\nRoute (app)\n┌ ○ /_not-found\n└   /[[...slug]]\n  ├ ● /\n  ├ ● /colors\n  ├ ● /accordion\n  └ ● [+32 more paths]\n\n\n○  (Static)  prerendered as static content\n●  (SSG)     prerendered as static HTML (uses generateStaticParams)\n\n",
+  "stderr": ""
+}

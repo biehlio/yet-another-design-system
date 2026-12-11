@@ -129,7 +129,7 @@ export const Playground: Story = {
     const preview = within(canvas.getByRole('region', { name: 'Live preview' }));
     await userEvent.clear(canvas.getByRole('textbox', { name: 'Label' }));
     await userEvent.type(canvas.getByRole('textbox', { name: 'Label' }), 'Save draft');
-    await userEvent.click(canvas.getByRole('button', { name: 'Icon placement' }));
+    await userEvent.click(canvas.getByRole('button', { name: /(?=.*\bIcon placement\b)(?=.*\bNone\b)/ }));
     await userEvent.click(within(canvasElement.ownerDocument.body).getByRole('menuitemradio', { name: 'Icon only' }));
     await expect(preview.getByRole('button', { name: 'Save draft' })).toHaveAccessibleName('Save draft');
     await expect(preview.getByRole('button').textContent).toBe('');
@@ -145,6 +145,6 @@ export const Playground: Story = {
     await expect(preview.getByRole('button', { name: 'Add item' })).toBeEnabled();
     await expect(preview.getByRole('button')).not.toHaveAttribute('aria-busy');
     await expect(canvas.getByRole('checkbox', { name: 'Loading' })).not.toBeChecked();
-    await expect(canvas.getByRole('button', { name: 'Icon placement' })).toHaveAttribute('data-value', 'none');
+    await expect(canvas.getByRole('button', { name: /(?=.*\bIcon placement\b)(?=.*\bNone\b)/ })).toHaveAttribute('data-value', 'none');
   },
 };

@@ -1,0 +1,153 @@
+{
+  "html": "<section id=\"button-playground\" tabindex=\"-1\" aria-labelledby=\"_R_aav5utb_\" class=\"min-w-0 space-y-4\"><div class=\"flex flex-wrap items-baseline justify-between gap-2\"><h2 id=\"_R_aav5utb_\" class=\"text-xl font-semibold\"><a href=\"#button-playground\" class=\"underline-offset-4 hover:underline\">Usage playground</a></h2><span class=\"text-xs\">Configure. Preview. Copy.</span></div><div class=\"U60b7W_frame\"><div class=\"U60b7W_preview\" role=\"region\" aria-label=\"Live preview\"><button class=\"HjQxJG_button HjQxJG_secondary HjQxJG_regular\">Add item</button></div><div class=\"U60b7W_controls\"><div class=\"space-y-5 text-sm\"><div class=\"grid gap-4 sm:grid-cols-2\"><label class=\"WeEVDq_label\">Variant<button class=\"HjQxJG_button HjQxJG_outline HjQxJG_regular mt-2 w-full !justify-between\" type=\"button\" aria-label=\"Variant: secondary\" data-value=\"secondary\" id=\"radix-_R_haqaav5utb_\" aria-haspopup=\"menu\" aria-expanded=\"false\" data-state=\"closed\">secondary<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-chevron-down\" aria-hidden=\"true\"><path d=\"m6 9 6 6 6-6",
+  "section": "button-playground",
+  "box": {
+    "x": 24,
+    "y": 88,
+    "width": 592,
+    "height": 873.5,
+    "top": 88,
+    "right": 616,
+    "bottom": 961.5,
+    "left": 24
+  },
+  "scrollY": 427.5,
+  "innerWidth": 640,
+  "innerHeight": 456,
+  "dpr": 2,
+  "focusVisible": true,
+  "outline": "rgb(238, 238, 226) none 3px",
+  "outlineOffset": "0px",
+  "outlineStyle": "none",
+  "outlineWidth": "3px",
+  "boxShadow": "none",
+  "points": [
+    {
+      "x": 83.2,
+      "y": 175.35000000000002,
+      "visible": true
+    },
+    {
+      "x": 83.2,
+      "y": 350.05,
+      "visible": true
+    },
+    {
+      "x": 83.2,
+      "y": 524.75,
+      "visible": false
+    },
+    {
+      "x": 83.2,
+      "y": 699.4499999999999,
+      "visible": false
+    },
+    {
+      "x": 83.2,
+      "y": 874.15,
+      "visible": false
+    },
+    {
+      "x": 201.6,
+      "y": 175.35000000000002,
+      "visible": true
+    },
+    {
+      "x": 201.6,
+      "y": 350.05,
+      "visible": true
+    },
+    {
+      "x": 201.6,
+      "y": 524.75,
+      "visible": false
+    },
+    {
+      "x": 201.6,
+      "y": 699.4499999999999,
+      "visible": false
+    },
+    {
+      "x": 201.6,
+      "y": 874.15,
+      "visible": false
+    },
+    {
+      "x": 320,
+      "y": 175.35000000000002,
+      "visible": true
+    },
+    {
+      "x": 320,
+      "y": 350.05,
+      "visible": true
+    },
+    {
+      "x": 320,
+      "y": 524.75,
+      "visible": false
+    },
+    {
+      "x": 320,
+      "y": 699.4499999999999,
+      "visible": false
+    },
+    {
+      "x": 320,
+      "y": 874.15,
+      "visible": false
+    },
+    {
+      "x": 438.4,
+      "y": 175.35000000000002,
+      "visible": true
+    },
+    {
+      "x": 438.4,
+      "y": 350.05,
+      "visible": true
+    },
+    {
+      "x": 438.4,
+      "y": 524.75,
+      "visible": false
+    },
+    {
+      "x": 438.4,
+      "y": 699.4499999999999,
+      "visible": false
+    },
+    {
+      "x": 438.4,
+      "y": 874.15,
+      "visible": false
+    },
+    {
+      "x": 556.8000000000001,
+      "y": 175.35000000000002,
+      "visible": true
+    },
+    {
+      "x": 556.8000000000001,
+      "y": 350.05,
+      "visible": true
+    },
+    {
+      "x": 556.8000000000001,
+      "y": 524.75,
+      "visible": false
+    },
+    {
+      "x": 556.8000000000001,
+      "y": 699.4499999999999,
+      "visible": false
+    },
+    {
+      "x": 556.8000000000001,
+      "y": 874.15,
+      "visible": false
+    }
+  ],
+  "visiblePoints": 10,
+  "tree": "- region \"Usage playground\":\n  - heading \"Usage playground\" [level=2]:\n    - link \"Usage playground\":\n      - /url: \"#button-playground\"\n  - text: Configure. Preview. Copy.\n  - region \"Live preview\":\n    - button \"Add item\"\n  - text: Variant\n  - 'button \"Variant: secondary\"': secondary\n  - text: Size\n  - 'button \"Size: default\"': default\n  - text: Label\n  - textbox \"Label\": Add item\n  - text: Icon placement\n  - 'button \"Icon placement: None\"': None\n  - paragraph: Icon-only buttons use the label as their accessible name (or “Add item” when blank). Empty or whitespace-only labels always fall back to “Add item”, including leading/trailing icons and no icon. The icon size always displays only an icon.\n  - checkbox \"Disabled\"\n  - text: Disabled\n  - checkbox \"Loading\"\n  - text: Loading\n  - checkbox \"Full width\"\n  - text: Full width\n  - button \"Reset playground\"\n  - text: React / TSX\n  - button \"Copy sample\"\n  - region \"React sample\":\n    - code: \"import { Button } from \\\"@/components/ui/yads-button\\\"; export default function Example() { return ( <Button variant=\\\"secondary\\\"\"\n  - button \"Expand sample\"\n  - status"
+}

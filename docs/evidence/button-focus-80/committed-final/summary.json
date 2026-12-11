@@ -1,0 +1,500 @@
+{
+  "baseline": "3af9c00df1e9e8244614ea4b539bc41aebabbfd3",
+  "implementation": "f37f469d5ca56b9e36f1d5d529f2908e045c7952",
+  "commands": 17,
+  "failedCommands": 0,
+  "hiddenRetries": false,
+  "focus": {
+    "showcase": {
+      "Dark-narrow": {
+        "controls": 99,
+        "entirelyObscured": 0,
+        "partiallySampledVisible": 3,
+        "environment": {
+          "chrome": "158.0.8127.108",
+          "theme": "Dark",
+          "testCase": {
+            "name": "narrow",
+            "zoom": 1,
+            "font": 16,
+            "width": 390
+          },
+          "preferences": {
+            "zoom": 1,
+            "font": 16
+          },
+          "selectedZoom": "100%",
+          "metrics": {
+            "outerWidth": 1280,
+            "innerWidth": 390,
+            "dpr": 1,
+            "scale": 1,
+            "font": "16px",
+            "buttonFont": "14px"
+          }
+        },
+        "destinationChangedPixels": 960
+      },
+      "Dark-normal": {
+        "controls": 148,
+        "entirelyObscured": 0,
+        "partiallySampledVisible": 1,
+        "environment": {
+          "chrome": "158.0.8127.108",
+          "theme": "Dark",
+          "testCase": {
+            "name": "normal",
+            "zoom": 1,
+            "font": 16
+          },
+          "preferences": {
+            "zoom": 1,
+            "font": 16
+          },
+          "selectedZoom": "100%",
+          "metrics": {
+            "outerWidth": 1280,
+            "innerWidth": 1280,
+            "dpr": 1,
+            "scale": 1,
+            "font": "16px",
+            "buttonFont": "14px"
+          }
+        }
+      },
+      "Dark-zoom-200": {
+        "controls": 99,
+        "entirelyObscured": 0,
+        "partiallySampledVisible": 1,
+        "environment": {
+          "chrome": "158.0.8127.108",
+          "theme": "Dark",
+          "testCase": {
+            "name": "zoom-200",
+            "zoom": 2,
+            "font": 16
+          },
+          "preferences": {
+            "zoom": 2,
+            "font": 16
+          },
+          "selectedZoom": "200%",
+          "metrics": {
+            "outerWidth": 1280,
+            "innerWidth": 640,
+            "dpr": 2,
+            "scale": 1,
+            "font": "16px",
+            "buttonFont": "14px"
+          }
+        },
+        "destinationChangedPixels": 3840
+      },
+      "Dark-zoom-400": {
+        "controls": 99,
+        "entirelyObscured": 0,
+        "partiallySampledVisible": 14,
+        "environment": {
+          "chrome": "158.0.8127.108",
+          "theme": "Dark",
+          "testCase": {
+            "name": "zoom-400",
+            "zoom": 4,
+            "font": 16
+          },
+          "preferences": {
+            "zoom": 3.9999999999999996,
+            "font": 16
+          },
+          "selectedZoom": "400%",
+          "metrics": {
+            "outerWidth": 1280,
+            "innerWidth": 320,
+            "dpr": 4,
+            "scale": 1,
+            "font": "16px",
+            "buttonFont": "14px"
+          }
+        },
+        "destinationChangedPixels": 15360
+      },
+      "Light-narrow": {
+        "controls": 99,
+        "entirelyObscured": 0,
+        "partiallySampledVisible": 3,
+        "environment": {
+          "chrome": "158.0.8127.108",
+          "theme": "Light",
+          "testCase": {
+            "name": "narrow",
+            "zoom": 1,
+            "font": 16,
+            "width": 390
+          },
+          "preferences": {
+            "zoom": 1,
+            "font": 16
+          },
+          "selectedZoom": "100%",
+          "metrics": {
+            "outerWidth": 1280,
+            "innerWidth": 390,
+            "dpr": 1,
+            "scale": 1,
+            "font": "16px",
+            "buttonFont": "14px"
+          }
+        },
+        "destinationChangedPixels": 960
+      },
+      "Light-normal": {
+        "controls": 148,
+        "entirelyObscured": 0,
+        "partiallySampledVisible": 1,
+        "environment": {
+          "chrome": "158.0.8127.108",
+          "theme": "Light",
+          "testCase": {
+            "name": "normal",
+            "zoom": 1,
+            "font": 16
+          },
+          "preferences": {
+            "zoom": 1,
+            "font": 16
+          },
+          "selectedZoom": "100%",
+          "metrics": {
+            "outerWidth": 1280,
+            "innerWidth": 1280,
+            "dpr": 1,
+            "scale": 1,
+            "font": "16px",
+            "buttonFont": "14px"
+          }
+        }
+      },
+      "Light-zoom-200": {
+        "controls": 99,
+        "entirelyObscured": 0,
+        "partiallySampledVisible": 1,
+        "environment": {
+          "chrome": "158.0.8127.108",
+          "theme": "Light",
+          "testCase": {
+            "name": "zoom-200",
+            "zoom": 2,
+            "font": 16
+          },
+          "preferences": {
+            "zoom": 2,
+            "font": 16
+          },
+          "selectedZoom": "200%",
+          "metrics": {
+            "outerWidth": 1280,
+            "innerWidth": 640,
+            "dpr": 2,
+            "scale": 1,
+            "font": "16px",
+            "buttonFont": "14px"
+          }
+        },
+        "destinationChangedPixels": 3840
+      },
+      "Light-zoom-400": {
+        "controls": 99,
+        "entirelyObscured": 0,
+        "partiallySampledVisible": 14,
+        "environment": {
+          "chrome": "158.0.8127.108",
+          "theme": "Light",
+          "testCase": {
+            "name": "zoom-400",
+            "zoom": 4,
+            "font": 16
+          },
+          "preferences": {
+            "zoom": 3.9999999999999996,
+            "font": 16
+          },
+          "selectedZoom": "400%",
+          "metrics": {
+            "outerWidth": 1280,
+            "innerWidth": 320,
+            "dpr": 4,
+            "scale": 1,
+            "font": "16px",
+            "buttonFont": "14px"
+          }
+        },
+        "destinationChangedPixels": 15360
+      }
+    },
+    "consumer-focus": {
+      "dark-narrow": {
+        "controls": 40,
+        "entirelyObscured": 0,
+        "partiallySampledVisible": 0,
+        "environment": {
+          "chrome": "158.0.8127.108",
+          "theme": "dark",
+          "testCase": {
+            "name": "narrow",
+            "zoom": 1,
+            "font": 16,
+            "width": 390
+          },
+          "preferences": {
+            "zoom": 1,
+            "font": 16
+          },
+          "selectedZoom": "100%",
+          "metrics": {
+            "outerWidth": 1280,
+            "innerWidth": 390,
+            "dpr": 1,
+            "scale": 1,
+            "font": "16px",
+            "buttonFont": "14px"
+          }
+        }
+      },
+      "dark-normal": {
+        "controls": 40,
+        "entirelyObscured": 0,
+        "partiallySampledVisible": 0,
+        "environment": {
+          "chrome": "158.0.8127.108",
+          "theme": "dark",
+          "testCase": {
+            "name": "normal",
+            "zoom": 1,
+            "font": 16
+          },
+          "preferences": {
+            "zoom": 1,
+            "font": 16
+          },
+          "selectedZoom": "100%",
+          "metrics": {
+            "outerWidth": 1280,
+            "innerWidth": 1280,
+            "dpr": 1,
+            "scale": 1,
+            "font": "16px",
+            "buttonFont": "14px"
+          }
+        }
+      },
+      "dark-zoom-200": {
+        "controls": 40,
+        "entirelyObscured": 0,
+        "partiallySampledVisible": 0,
+        "environment": {
+          "chrome": "158.0.8127.108",
+          "theme": "dark",
+          "testCase": {
+            "name": "zoom-200",
+            "zoom": 2,
+            "font": 16
+          },
+          "preferences": {
+            "zoom": 2,
+            "font": 16
+          },
+          "selectedZoom": "200%",
+          "metrics": {
+            "outerWidth": 1280,
+            "innerWidth": 640,
+            "dpr": 2,
+            "scale": 1,
+            "font": "16px",
+            "buttonFont": "14px"
+          }
+        }
+      },
+      "dark-zoom-400": {
+        "controls": 40,
+        "entirelyObscured": 0,
+        "partiallySampledVisible": 0,
+        "environment": {
+          "chrome": "158.0.8127.108",
+          "theme": "dark",
+          "testCase": {
+            "name": "zoom-400",
+            "zoom": 4,
+            "font": 16
+          },
+          "preferences": {
+            "zoom": 3.9999999999999996,
+            "font": 16
+          },
+          "selectedZoom": "400%",
+          "metrics": {
+            "outerWidth": 1280,
+            "innerWidth": 320,
+            "dpr": 4,
+            "scale": 1,
+            "font": "16px",
+            "buttonFont": "14px"
+          }
+        }
+      },
+      "light-narrow": {
+        "controls": 40,
+        "entirelyObscured": 0,
+        "partiallySampledVisible": 0,
+        "environment": {
+          "chrome": "158.0.8127.108",
+          "theme": "light",
+          "testCase": {
+            "name": "narrow",
+            "zoom": 1,
+            "font": 16,
+            "width": 390
+          },
+          "preferences": {
+            "zoom": 1,
+            "font": 16
+          },
+          "selectedZoom": "100%",
+          "metrics": {
+            "outerWidth": 1280,
+            "innerWidth": 390,
+            "dpr": 1,
+            "scale": 1,
+            "font": "16px",
+            "buttonFont": "14px"
+          }
+        }
+      },
+      "light-normal": {
+        "controls": 40,
+        "entirelyObscured": 0,
+        "partiallySampledVisible": 0,
+        "environment": {
+          "chrome": "158.0.8127.108",
+          "theme": "light",
+          "testCase": {
+            "name": "normal",
+            "zoom": 1,
+            "font": 16
+          },
+          "preferences": {
+            "zoom": 1,
+            "font": 16
+          },
+          "selectedZoom": "100%",
+          "metrics": {
+            "outerWidth": 1280,
+            "innerWidth": 1280,
+            "dpr": 1,
+            "scale": 1,
+            "font": "16px",
+            "buttonFont": "14px"
+          }
+        }
+      },
+      "light-zoom-200": {
+        "controls": 40,
+        "entirelyObscured": 0,
+        "partiallySampledVisible": 0,
+        "environment": {
+          "chrome": "158.0.8127.108",
+          "theme": "light",
+          "testCase": {
+            "name": "zoom-200",
+            "zoom": 2,
+            "font": 16
+          },
+          "preferences": {
+            "zoom": 2,
+            "font": 16
+          },
+          "selectedZoom": "200%",
+          "metrics": {
+            "outerWidth": 1280,
+            "innerWidth": 640,
+            "dpr": 2,
+            "scale": 1,
+            "font": "16px",
+            "buttonFont": "14px"
+          }
+        }
+      },
+      "light-zoom-400": {
+        "controls": 40,
+        "entirelyObscured": 0,
+        "partiallySampledVisible": 0,
+        "environment": {
+          "chrome": "158.0.8127.108",
+          "theme": "light",
+          "testCase": {
+            "name": "zoom-400",
+            "zoom": 4,
+            "font": 16
+          },
+          "preferences": {
+            "zoom": 3.9999999999999996,
+            "font": 16
+          },
+          "selectedZoom": "400%",
+          "metrics": {
+            "outerWidth": 1280,
+            "innerWidth": 320,
+            "dpr": 4,
+            "scale": 1,
+            "font": "16px",
+            "buttonFont": "14px"
+          }
+        }
+      }
+    }
+  },
+  "contrast": {
+    "Light": {
+      "resolvedNodes": 25,
+      "minimumTextRatio": 16.024811982953157,
+      "unresolved": [],
+      "scans": {
+        "axe-initial": {
+          "violations": 0,
+          "rawIncompleteRules": 1,
+          "rawIncompleteNodes": 21
+        },
+        "axe-after-interaction": {
+          "violations": 0,
+          "rawIncompleteRules": 1,
+          "rawIncompleteNodes": 4
+        }
+      }
+    },
+    "Dark": {
+      "resolvedNodes": 25,
+      "minimumTextRatio": 15.101980392286523,
+      "unresolved": [],
+      "scans": {
+        "axe-initial": {
+          "violations": 0,
+          "rawIncompleteRules": 1,
+          "rawIncompleteNodes": 21
+        },
+        "axe-after-interaction": {
+          "violations": 0,
+          "rawIncompleteRules": 1,
+          "rawIncompleteNodes": 4
+        }
+      }
+    }
+  },
+  "namingAxe": {
+    "scans": 20,
+    "violations": 0,
+    "incomplete": 0
+  },
+  "layoutCases": {
+    "layout": 12,
+    "consumer-layout": 12
+  }
+}

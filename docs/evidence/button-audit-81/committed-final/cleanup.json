@@ -1,0 +1,12 @@
+{
+  "time": "2026-12-09T04:08:26.446593+00:00",
+  "matchingOwnedProcesses": [],
+  "noMatchingOwnedProcesses": true,
+  "processesStoppedByCollector": [],
+  "patterns": [
+    "--user-data-dir=\\S*yads-button-(focus|layout|consumer|capture)-",
+    "yads-button-consumer-[^/]+/consumer/.+vite",
+    "node (tests/button-(audit|focus|layout|contrast|capture)-smoke.mjs|/tmp/yads-a11y-ticket-81/(run-owned|run-storybook).mjs)"
+  ],
+  "note": "All tests run serially. Test-owned Chrome/server flows close in finally, consumer preview process groups awaited, Lighthouse launcher killed in finally. No unrelated processes stopped. Ancestors excluded."
+}

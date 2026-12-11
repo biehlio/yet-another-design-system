@@ -1,0 +1,5 @@
+import { chromium } from '/Users/mattbiehl/Documents/Mappings/yads-component-worktrees/button-accessibility-audit/node_modules/playwright-core/index.mjs';
+import { serveInputArtifact } from '/Users/mattbiehl/Documents/Mappings/yads-component-worktrees/button-accessibility-audit/tests/helpers/input-static-server.mjs';
+import { auditButtonPage } from '/Users/mattbiehl/Documents/Mappings/yads-component-worktrees/button-accessibility-audit/tests/helpers/button-audit.mjs';
+const site=await serveInputArtifact('out');let browser;
+try {browser=await chromium.launch({channel:'chrome'});const page=await browser.newPage({reducedMotion:'reduce',permissions:['clipboard-read','clipboard-write']});await auditButtonPage(page,`${site.url}/button/`,'/tmp/yads-a11y-ticket-81/target-evidence-red',{showcase:true});}finally{await browser?.close();await site.close();}

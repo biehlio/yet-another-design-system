@@ -1,0 +1,53 @@
+{
+  "label": "candidate-button-gallery",
+  "command": [
+    "node",
+    "/tmp/yads-a11y-ticket-80/run-owned.mjs",
+    "tests/button-gallery-smoke.mjs"
+  ],
+  "root": "/Users/mattbiehl/Documents/Mappings/yads-component-worktrees/button-accessibility-audit",
+  "base": "3af9c00df1e9e8244614ea4b539bc41aebabbfd3",
+  "head": "3af9c00df1e9e8244614ea4b539bc41aebabbfd3",
+  "status": " M package.json\n M src/components/docs/documentation-page.module.css\n M src/components/docs/page-navigation.tsx\n M tests/button-registry-consumer.mjs\n?? tests/button-contrast-smoke.mjs\n?? tests/button-focus-smoke.mjs\n?? tests/helpers/button-contrast.mjs\n?? tests/helpers/button-focus.mjs\n",
+  "manifest": [
+    {
+      "path": "tests/button-contrast-smoke.mjs",
+      "sha256": "77cd2a614f971207ab9e7636a858cf680449c551c3f4b7e683d98990a525ff47"
+    },
+    {
+      "path": "tests/button-focus-smoke.mjs",
+      "sha256": "f96c73804c9d3d1e141dd0d443f52b659184ee568cf87bfec19bc33b33bfc681"
+    },
+    {
+      "path": "tests/helpers/button-contrast.mjs",
+      "sha256": "53ab64c8d7a9d06ecac16d156b5124a0a57229ed6602e6244c4fe308ec18a303"
+    },
+    {
+      "path": "tests/helpers/button-focus.mjs",
+      "sha256": "aa904d67147e50b00fe6c108f584ce84aa25a3aa86cf11222fd60000e9ebf9a9"
+    },
+    {
+      "path": "package.json",
+      "sha256": "e2414c31c5308886f67b207f60923d22694c58f06f1a472377804933ae4c232c"
+    },
+    {
+      "path": "src/components/docs/documentation-page.module.css",
+      "sha256": "68f1ace911610ced75aaeb34bcd55be26585a9d06adf45e784377ea138725d3c"
+    },
+    {
+      "path": "src/components/docs/page-navigation.tsx",
+      "sha256": "431657b305de587d00898ee1f2a2d66c7931d3db9881da9ee62a33489a6030bb"
+    },
+    {
+      "path": "tests/button-registry-consumer.mjs",
+      "sha256": "48dfcdd1a7c4fa6d0ccc30da8aee1e161ddaf1814277b75aee0f905beb438f38"
+    }
+  ],
+  "identity": "48bd4c547929917253410d49742435aec7ee3ba7c436d3920132191113649925",
+  "start": "2026-12-09T02:00:21.368Z",
+  "end": "2026-12-09T02:00:25.308Z",
+  "exitCode": 0,
+  "signal": null,
+  "stdout": "Passed: gallery comparisons, icons, width, disabled and meaningful className/buttonVariants overrides\n",
+  "stderr": ""
+}

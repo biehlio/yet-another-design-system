@@ -1,0 +1,19 @@
+{
+  "time": "2026-12-09T03:48:27.946095+00:00",
+  "base": "6d5573f3ab6ecace0f4b89abd899d677a8e9c72a",
+  "head": "6d5573f3ab6ecace0f4b89abd899d677a8e9c72a",
+  "branch": "fix/button-accessibility-audit",
+  "testedWorkingTreeIdentity": "822772e3f479926d3fb39eef0fa095cec9c39d03a1de2fc9bbeedef8ddefb6b7",
+  "manifestStillMatches": true,
+  "previousManifestRetained": "tested-code-manifest.json",
+  "currentManifest": "target-revision/tested-code-manifest.json",
+  "noProductSourceDiff": true,
+  "realIndexStagedFiles": [],
+  "allNewAndTrackedFilesDiffCheck": {
+    "command": "GIT_INDEX_FILE=<isolated temporary index> git diff --cached --check 6d5573f3ab6ecace0f4b89abd899d677a8e9c72a",
+    "exitCode": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  "note": "Complete owned diff includes all new files. Real index untouched. This correction started from preceding uncommitted/unstaged tests, not a clean checkout. No commits/closures/merge/push. All results provisional and node applicability pending independent Spec review."
+}

@@ -1,0 +1,37 @@
+{
+  "label": "sections-red",
+  "command": [
+    "node",
+    "tests/button-focus-smoke.mjs",
+    "/tmp/yads-a11y-ticket-80/sections-red"
+  ],
+  "root": "/Users/mattbiehl/Documents/Mappings/yads-component-worktrees/button-accessibility-audit",
+  "base": "3af9c00df1e9e8244614ea4b539bc41aebabbfd3",
+  "head": "3af9c00df1e9e8244614ea4b539bc41aebabbfd3",
+  "status": "?? tests/button-contrast-smoke.mjs\n?? tests/button-focus-smoke.mjs\n?? tests/helpers/button-contrast.mjs\n?? tests/helpers/button-focus.mjs\n",
+  "manifest": [
+    {
+      "path": "tests/button-contrast-smoke.mjs",
+      "sha256": "765ef1c230d5e3c99d816ab3a5f1530e26eb019a704ddf5998600df7a609c474"
+    },
+    {
+      "path": "tests/button-focus-smoke.mjs",
+      "sha256": "9cfe8d04413ff3eab9f6778c896f74ef2640c524c1614500829282376981183f"
+    },
+    {
+      "path": "tests/helpers/button-contrast.mjs",
+      "sha256": "6b6997ce0b8f11a7e68817b3938dd079f57fdd31d3c006ba3e5cb019964d20ae"
+    },
+    {
+      "path": "tests/helpers/button-focus.mjs",
+      "sha256": "b5adca622b661849fd2507e335748b865a42c2809a279982a215ffff06cf5767"
+    }
+  ],
+  "identity": "6bba3a4cfc1216098322d23b6af3aecdbc59efc66dc44bad1a88d243f07a97cf",
+  "start": "2026-12-09T01:33:11.969Z",
+  "end": "2026-12-09T01:33:23.189Z",
+  "exitCode": 1,
+  "signal": null,
+  "stdout": "Sequential traversal: 148 focused controls; loading, menu selection/dismissal; returned to first control\nSequential traversal: 148 focused controls; loading, menu selection/dismissal; returned to first control\n",
+  "stderr": "node:internal/modules/run_main:107\n    triggerUncaughtException(\n    ^\n\nAssertionError [ERR_ASSERTION]: Sticky page sections entirely obscure next focus: - link \"Button\":\n  - /url: \"#button-introduction\"\n    at traverseButtonFocus (file:///Users/mattbiehl/Documents/Mappings/yads-component-worktrees/button-accessibility-audit/tests/helpers/button-focus.mjs:70:14)\n    at async file:///Users/mattbiehl/Documents/Mappings/yads-component-worktrees/button-accessibility-audit/tests/button-focus-smoke.mjs:48:9 {\n  generatedMessage: false,\n  code: 'ERR_ASSERTION',\n  actual: false,\n  expected: true,\n  operator: '==',\n  diff: 'simple'\n}\n\nNode.js v24.10.0\n"
+}

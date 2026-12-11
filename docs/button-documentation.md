@@ -24,7 +24,17 @@ the actual Button implementation and stylesheet. Public resource availability fo
 an unpublished candidate must be rechecked after publication.
 
 See `button-gallery.md` and `button-links.md` for the installed-example contracts,
-and `button-parity-verification.md` for the durable acceptance record.
+and `button-parity-verification.md` for the durable documentation-parity acceptance record.
+The separate [shared playground naming correction evidence](button-playground-accessibility.md)
+tracks #78's reviewed, revision-specific accessibility results. The separate
+[zoom, text resizing and spacing report](button-layout-accessibility.md) records
+#79's independently reviewed implementation and clean committed-revision rendered
+checks, pending final parent acceptance.
+The [focus and contrast implementation report](button-focus-accessibility.md)
+records #80's independently reviewed corrections and clean committed-revision
+keyboard/contrast checks, pending final parent acceptance.
+Documentation parity does not establish accessibility acceptance or complete the
+bounded Chrome audit.
 
 ## Reproduce verification
 

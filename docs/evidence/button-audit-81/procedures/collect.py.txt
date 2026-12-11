@@ -1,0 +1,78 @@
+import pathlib,subprocess,json,hashlib,shutil,datetime,os,re,platform
+root=pathlib.Path.cwd();tmp=pathlib.Path('/tmp/yads-a11y-ticket-81');dest=root/'docs/evidence/button-audit-81';base=(tmp/'base-sha.txt').read_text().strip()
+assert str(root)=='/Users/mattbiehl/Documents/Mappings/yads-component-worktrees/button-accessibility-audit'
+def git(*args):return subprocess.check_output(['git',*args],text=True)
+assert git('rev-parse','HEAD').strip()==base
+assert git('branch','--show-current').strip()=='fix/button-accessibility-audit'
+assert not git('diff','--cached','--name-only')
+assert not dest.exists()
+dest.mkdir(parents=True)
+def dump(path,value):
+ p=dest/path;p.parent.mkdir(parents=True,exist_ok=True);p.write_text(json.dumps(value,indent=2)+'\n')
+def copy(source,target):
+ p=dest/target;p.parent.mkdir(parents=True,exist_ok=True)
+ if source.is_dir():shutil.copytree(source,p)
+ else:shutil.copy2(source,p)
+for name in ['base-sha.txt','issue.json','parent.json','blockers.json','commands.jsonl']:copy(tmp/name,name)
+copy(tmp/'logs','logs');copy(tmp/'corrected-final','candidate')
+for source,target in [('first-showcase/axe/light-1440-menu-open','investigation/initial-menu-finding'),('resolved-menu-showcase/axe/light-390-completed','investigation/initial-target-finding'),('final/contrast','investigation/failed-unbounded-contrast'),('capture-invariants-corrected','investigation/failed-css-coordinate-capture'),('capture-mapping-red','investigation/unchanged-helper-isolated-pass'),('capture-dip-corrected','investigation/corrected-dip-capture')]:copy(tmp/source,target)
+for name in ['capture-probe.jsonl','capture-probe-corrected.jsonl','capture-transient.jsonl','surface-probe.json','surface-visible-probe.json','tool-install.log']:copy(tmp/name,pathlib.Path('investigation')/name)
+for name in ['run.py','run-owned.mjs','run-storybook.mjs','final-checks.py','corrected-final-checks.py','capture-probe-initial.mjs','capture-probe.mjs','capture-transient.mjs','surface-probe.mjs','surface-visible-probe.mjs','lighthouse-showcase.mjs','collect.py']:copy(tmp/name,pathlib.Path('procedures')/(name+'.txt'))
+for name in ['package.json','pnpm-lock.yaml']:copy(tmp/'tools'/name,pathlib.Path('tools')/(name+'.txt'))
+copy(tmp/'standards','standards/external')
+standards=['AGENTS.md','CONTEXT.md','docs/agents/domain.md','docs/agents/issue-tracker.md','docs/agents/triage-labels.md','README.md','docs/button-documentation.md','docs/button-parity-verification.md','docs/cloudflare-release.md','docs/button-playground-accessibility.md','docs/button-layout-accessibility.md','docs/button-focus-accessibility.md','.prettierrc','eslint.config.mjs','tsconfig.json']
+dump(pathlib.Path('standards/baseline-project.json'),{'base':base,'adrDirectory':'absent','sources':[{'path':p,'content':git('show',f'{base}:{p}')} for p in standards]})
+skills=['implement/SKILL.md','tdd/SKILL.md','tdd/tests.md','tdd/mocking.md','accessibility/SKILL.md','accessibility/references/WCAG.md','code-review/SKILL.md','design-taste-frontend/SKILL.md']
+dump(pathlib.Path('standards/skills.json'),{'precedence':'User no-spawn/serial/no-early-commit/no-closure overrides orchestration defaults. No UI redesign. No LSP tool/provider available; targeted TypeScript AST and direct source inspection used.','sources':[{'path':str(pathlib.Path.home()/'.agents/skills'/p),'content':(pathlib.Path.home()/'.agents/skills'/p).read_text()} for p in skills]})
+records=[json.loads(l) for l in (tmp/'commands.jsonl').read_text().splitlines()];final=[r for r in records if r['label'].startswith('corrected-final-')]
+assert len(final)==23 and all(r['exitCode']==0 for r in final)
+identity=final[0]['workingTreeIdentity'];assert all(r['workingTreeIdentity']==identity for r in final)
+manifest=json.loads((tmp/'logs/corrected-final-release-build.json').read_text())['manifest']
+assert all(hashlib.sha256((root/f['path']).read_bytes()).hexdigest()==f['sha256'] for f in manifest)
+dump(pathlib.Path('tested-code-manifest.json'),{'base':base,'head':base,'workingTreeIdentity':identity,'cleanCommitResult':False,'files':manifest})
+changed=git('diff','--name-only',base).splitlines()+git('ls-files','--others','--exclude-standard','--','tests').splitlines()
+diff=git('diff','--binary',base,'--',*changed)
+for p in changed:
+ if subprocess.run(['git','ls-files','--error-unmatch',p],capture_output=True).returncode:
+  r=subprocess.run(['git','diff','--no-index','--binary','--','/dev/null',p],capture_output=True,text=True);assert r.returncode==1;diff+=r.stdout
+dump(pathlib.Path('tested-code.diff.json'),{'base':base,'sha256':hashlib.sha256(diff.encode()).hexdigest(),'diff':diff})
+accepted='f37f469d5ca56b9e36f1d5d529f2908e045c7952'
+dump(pathlib.Path('integrated-source.json'),{'base':base,'accepted80Implementation':accepted,'srcTreeAtAccepted80':git('rev-parse',f'{accepted}:src').strip(),'srcTreeAtBase':git('rev-parse',f'{base}:src').strip(),'srcDiffFromBase':git('diff',base,'--','src'),'note':'All product src remains exactly the accepted #80 tree, which incorporates accepted #78/#79. Only test/package-script/report/evidence paths changed.'})
+assert git('rev-parse',f'{accepted}:src')==git('rev-parse',f'{base}:src');assert not git('diff',base,'--','src')
+log=json.loads((tmp/'logs/corrected-final-consumer.json').read_text())['stdout'];consumer=pathlib.Path(re.search(r'Consumer evidence retained: (.+)',log).group(1))
+copy(consumer/'registry/button.json','installed/button.json')
+for name in ['src','app','package.json','pnpm-lock.yaml','components.json','tsconfig.json','vite.config.mjs','index.html','next.config.mjs']:
+ if (consumer/'consumer'/name).exists():copy(consumer/'consumer'/name,pathlib.Path('installed/consumer')/name)
+for p in (dest/'installed/consumer').rglob('*'):
+ if p.is_file():p.rename(p.with_name(p.name+'.txt'))
+def filemanifest(directory):return [{'path':str(p.relative_to(directory)),'sha256':hashlib.sha256(p.read_bytes()).hexdigest(),'bytes':p.stat().st_size} for p in sorted(directory.rglob('*')) if p.is_file()]
+dump(pathlib.Path('installed/build-artifacts.json'),{'dist':filemanifest(consumer/'consumer/dist'),'out':filemanifest(consumer/'consumer/out')})
+dump(pathlib.Path('build-artifacts.json'),{'base':base,'workingTreeIdentity':identity,'release':json.loads((root/'out/release.json').read_text()),'warning':'Provisional working-tree verification, NOT a clean final commit pass. Release/source/install metadata identifies baseline HEAD. Local installed payload is the actual candidate, not published GitHub delivery.','out':filemanifest(root/'out')})
+summary={'base':base,'workingTreeIdentity':identity,'commands':[{k:r[k] for k in ['label','exitCode','start','end']} for r in final],'axe':{},'focus':{},'contrast':{},'lighthouse':{}}
+for seam in ['showcase-audit','consumer-audit']:
+ scans=[]
+ for f in sorted((dest/'candidate'/seam/'axe').glob('*/outcomes.json')):
+  r=json.loads(f.read_text());scans.append({'case':f.parent.name,'violations':[{'id':x['id'],'nodes':len(x['nodes'])} for x in r['violations']],'incomplete':[{'id':x['id'],'nodes':len(x['nodes'])} for x in r['incomplete']],'contrastMeasurements':len([x for x in r['outcomes'] if 'measurement' in x]),'qualifiedDispositions':[x for x in r['outcomes'] if 'measurement' not in x],'unresolved':r['unresolved']})
+ summary['axe'][seam]=scans
+ summary['lighthouse'][seam]=[json.loads(f.read_text()) for f in sorted((dest/'candidate'/seam/'lighthouse').glob('*/summary.json'))]
+for seam in ['showcase-focus','consumer-focus']:
+ summary['focus'][seam]={}
+ for f in sorted((dest/'candidate'/seam).glob('*/order.json')):
+  r=json.loads(f.read_text());summary['focus'][seam][f.parent.name]={'controls':len(r),'entirelyObscured':sum(not x['visiblePoints'] for x in r),'partialSamples':sum(0<x['visiblePoints']<25 for x in r)}
+for theme in ['Light','Dark']:
+ r=json.loads((dest/'candidate/contrast'/theme/'outcomes.json').read_text());summary['contrast'][theme]={'nodes':len(r),'minimumRatio':min(x['ratio'] for x in r),'unresolved':json.loads((dest/'candidate/contrast'/theme/'unresolved.json').read_text())}
+summary['variantContrast']={}
+for key in ['contrast/Light/variants','contrast/Dark/variants','consumer-focus/light-normal/variants','consumer-focus/dark-normal/variants']:
+ r=json.loads((dest/'candidate'/key/'variants.json').read_text());summary['variantContrast'][key]={'measurements':len(r),'minimumTextRatio':min(x['textRatio'] for x in r),'minimumFocusedRingRatio':min(x['focusRatio'] for x in r if x['state']=='focus')}
+r=json.loads((dest/'candidate/consumer-focus/light-normal/order.json').read_text());matrix=[x for x in r if x['section']=='Variant and size matrix'];summary['matrixTargetSize']={'buttons':len(matrix),'minWidth':min(x['box']['width'] for x in matrix),'minHeight':min(x['box']['height'] for x in matrix),'scope':'representative installed matrix on recorded backgrounds; not arbitrary CSS or every documentation link'}
+dump(pathlib.Path('summary.json'),summary)
+dump(pathlib.Path('environment.json'),{'platform':platform.platform(),'node':subprocess.check_output(['node','--version'],text=True).strip(),'pnpm':subprocess.check_output(['pnpm','--version'],text=True).strip(),'chrome':'158.0.8127.108','playwright':'1.65.2','axe':'4.14.1','lighthouse':'13.7.0','shadcn':'4.23.1','mode':'headless installed Google Chrome; single serial lane; viewport-only audits separate from genuine preference zoom checks','time':datetime.datetime.now(datetime.timezone.utc).isoformat()})
+processes=[];parents={}
+for line in subprocess.check_output(['ps','-axo','pid=,ppid=,command='],text=True).splitlines():
+ p=line.strip().split(None,2)
+ if len(p)==3:processes.append((int(p[0]),int(p[1]),p[2]));parents[int(p[0])]=int(p[1])
+ancestors=set();pid=os.getpid()
+while pid and pid not in ancestors:ancestors.add(pid);pid=parents.get(pid,0)
+matched=[{'pid':pid,'ppid':ppid,'command':args} for pid,ppid,args in processes if pid not in ancestors and (re.search(r'--user-data-dir=\S*yads-button-(focus|layout|consumer|capture)-',args) or re.search(r'yads-button-consumer-[^/]+/consumer/.+vite',args))]
+dump(pathlib.Path('cleanup.json'),{'time':datetime.datetime.now(datetime.timezone.utc).isoformat(),'matchingOwnedProcesses':matched,'noMatchingOwnedProcesses':not matched,'processesStoppedByCollector':[],'note':'Each test owns/closes browser and loopback server in finally. Consumer preview process groups terminated/awaited. Lighthouse browser disconnect/launcher kill in finally. No unrelated process stopped; ancestors excluded from supplementary inspection.'});assert not matched
+print(json.dumps({'durable':str(dest),'identity':identity,'matrix':summary['matrixTargetSize'],'files':len(filemanifest(dest))},indent=2))

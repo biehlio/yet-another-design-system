@@ -1,0 +1,42 @@
+import pathlib,json,subprocess,os,hashlib,shutil,datetime
+root=pathlib.Path.cwd();tmp=pathlib.Path('/tmp/yads-a11y-ticket-81');dest=root/'docs/evidence/button-audit-81';review=tmp/'review';review.mkdir(exist_ok=True)
+base=(tmp/'base-sha.txt').read_text().strip()
+def git(*args,env=None):return subprocess.check_output(['git',*args],text=True,env=env)
+assert git('rev-parse','HEAD').strip()==base;assert not git('diff','--cached','--name-only')
+manifest=json.loads((dest/'tested-code-manifest.json').read_text())
+assert all(hashlib.sha256((root/x['path']).read_bytes()).hexdigest()==x['sha256'] for x in manifest['files'])
+index=tmp/'review-index';assert not index.exists();env=dict(os.environ,GIT_INDEX_FILE=str(index))
+git('read-tree',base,env=env)
+paths=['package.json','tests/button-audit-smoke.mjs','tests/button-capture-smoke.mjs','tests/button-contrast-smoke.mjs','tests/button-registry-consumer.mjs','tests/helpers/button-audit.mjs','tests/helpers/button-menu-audit.mjs','tests/helpers/button-target-audit.mjs','tests/helpers/button-layout.mjs','tests/helpers/button-contrast.mjs','docs/button-accessibility-audit.md','docs/evidence/button-audit-81']
+git('add','--',*paths,env=env)
+r=subprocess.run(['git','diff','--cached','--check',base],env=env,capture_output=True,text=True)
+validation={'time':datetime.datetime.now(datetime.timezone.utc).isoformat(),'base':base,'head':git('rev-parse','HEAD').strip(),'branch':git('branch','--show-current').strip(),'testedWorkingTreeIdentity':manifest['workingTreeIdentity'],'manifestStillMatches':True,'noProductSourceDiff':not git('diff',base,'--','src'),'realIndexStagedFiles':git('diff','--cached','--name-only').splitlines(),'allNewAndTrackedFilesDiffCheck':{'command':'GIT_INDEX_FILE=<isolated temporary index> git diff --cached --check '+base,'exitCode':r.returncode,'stdout':r.stdout,'stderr':r.stderr},'note':'Temporary index includes owned new files for complete binary review diff. Real index is never staged. Final commit/acceptance not performed.'}
+(dest/'source-validation.json').write_text(json.dumps(validation,indent=2)+'\n')
+assert r.returncode==0,(r.stdout,r.stderr)
+git('add','--','docs/evidence/button-audit-81/source-validation.json',env=env)
+with (review/'changes.diff').open('wb') as f:subprocess.run(['git','diff','--cached','--binary',base],env=env,stdout=f,check=True)
+files=git('diff','--cached','--name-only',base,env=env).splitlines();(review/'files.txt').write_text('\n'.join(files)+'\n')
+for name in ['base-sha.txt','issue.json','parent.json','blockers.json','standards-sources.txt']:shutil.copy2(dest/name,review/name)
+(review/'head-sha.txt').write_text(git('rev-parse','HEAD'));(review/'commits.txt').write_text(git('log',f'{base}..HEAD','--oneline'))
+shutil.copytree(dest/'standards',review/'standards',dirs_exist_ok=True)
+for path in files:
+ if not path.startswith('docs/evidence/'):
+  p=review/'source'/path;p.parent.mkdir(parents=True,exist_ok=True);shutil.copy2(root/path,p)
+handles=[str(root/'docs/button-accessibility-audit.md'),str(dest/'README.md'),str(dest/'coverage.json'),str(dest/'summary.json'),str(dest/'commands.jsonl'),str(dest/'tested-code-manifest.json'),str(dest/'tested-code.diff.json'),str(dest/'cleanup.json'),str(dest/'source-validation.json'),str(dest/'scope-decisions.json'),str(dest/'standards-sources.txt')]
+handles += [str(p) for p in sorted(dest.rglob('*')) if p.is_file() and p.suffix in ['.json','.jsonl','.png']]
+(review/'evidence-paths.txt').write_text('\n'.join(dict.fromkeys(handles))+'\n')
+(review/'README.md').write_text('''# Read-only #81 review bundle
+
+Read changes.diff, files.txt and source/; full baseline project/skill text is in standards/. Originating issue/parent/blockers are actual JSON snapshots. Complete source/evidence handles are in evidence-paths.txt; no git/gh tooling is required. Full test outputs are JSON-encoded logs in the durable evidence path.
+
+Baseline and unchanged HEAD are pinned in the two SHA files; commits.txt is empty. Review diff includes every owned new file via an isolated temporary index, without staging the real index. No commit, closure, merge or push.
+
+Standards review: repo rules override heuristic smells; skill text includes the full Fowler smell baseline. Spec review: explicitly assess ACT6cfa84 open-menu exception and qualified sticky-target2.5.8 applicability, capture-coordinate reliability, genuine zoom, prior raster invalidation/revalidation, and exact provisional provenance. Passing commands or score100 do not accept the audit. Overall audit incomplete pending review dispositions/parent acceptance.
+''')
+result={'base':base,'head':git('rev-parse','HEAD').strip(),'changedFiles':len(files),'reviewDiffSha256':hashlib.sha256((review/'changes.diff').read_bytes()).hexdigest(),'reviewDiffBytes':(review/'changes.diff').stat().st_size,'noStagedFiles':not git('diff','--cached','--name-only'),'trackedAndNewDiffCheck':r.returncode}
+(review/'bundle.json').write_text(json.dumps(result,indent=2)+'\n')
+# Copy durable artifacts under the requested temporary ticket root as well.
+shutil.copytree(dest,tmp/'durable');shutil.copy2(root/'docs/button-accessibility-audit.md',tmp/'report.md')
+index.unlink();lock=pathlib.Path(str(index)+'.lock');assert not lock.exists()
+assert not git('diff','--cached','--name-only')
+print(json.dumps(result,indent=2))

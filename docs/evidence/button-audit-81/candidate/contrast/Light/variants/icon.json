@@ -1,0 +1,131 @@
+{
+  "text": "",
+  "foreground": [
+    18,
+    18,
+    18,
+    255
+  ],
+  "background": [
+    247,
+    247,
+    239,
+    255
+  ],
+  "outline": [
+    18,
+    18,
+    18,
+    255
+  ],
+  "border": [
+    114,
+    122,
+    96,
+    255
+  ],
+  "layers": [
+    {
+      "tag": "HTML",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "BODY",
+      "background": "rgb(238, 238, 226)"
+    },
+    {
+      "tag": "DIV",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "MAIN",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "SECTION",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "DIV",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "DIV",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "SECTION",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "DIV",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "DIV",
+      "background": "rgba(229, 230, 216, 0.45)"
+    },
+    {
+      "tag": "BUTTON",
+      "background": "rgb(247, 247, 239)"
+    }
+  ],
+  "outside": [
+    234,
+    235,
+    221,
+    255
+  ],
+  "fontSize": 14,
+  "fontWeight": 500,
+  "outlineWidth": "3px",
+  "outlineOffset": "0px",
+  "focusVisible": false,
+  "box": {
+    "x": 636,
+    "y": 436.4375,
+    "width": 40,
+    "height": 40,
+    "top": 436.4375,
+    "right": 676,
+    "bottom": 476.4375,
+    "left": 636
+  },
+  "ratio": 17.40048369632211,
+  "raster": {
+    "scale": 1,
+    "fragment": {
+      "x": 648,
+      "y": 448.4375,
+      "width": 16,
+      "height": 16,
+      "top": 448.4375,
+      "right": 664,
+      "bottom": 464.4375,
+      "left": 648
+    },
+    "foregroundDifference": 0,
+    "backgroundDifference": 0,
+    "foregroundPixel": {
+      "x": 655,
+      "y": 455,
+      "pixel": [
+        18,
+        18,
+        18,
+        255
+      ]
+    },
+    "backgroundPixel": {
+      "x": 648,
+      "y": 449,
+      "pixel": [
+        247,
+        247,
+        239,
+        255
+      ]
+    },
+    "outlineSamples": []
+  }
+}

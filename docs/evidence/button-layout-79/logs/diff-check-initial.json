@@ -1,0 +1,7 @@
+{
+  "trackedAndNewFilesChecked": true,
+  "output": "docs/evidence/button-layout-79/tested-code.diff:158: trailing whitespace.\n+ \ndocs/evidence/button-layout-79/tested-code.diff:255: trailing whitespace.\n+ \ndocs/evidence/button-layout-79/tested-code.diff:287: trailing whitespace.\n+ \n",
+  "passed": false,
+  "stagedFiles": [],
+  "testedCodeHashesUnchanged": true
+}

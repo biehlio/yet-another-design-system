@@ -1,0 +1,152 @@
+{
+  "text": "Variantoutline",
+  "foreground": [
+    238,
+    238,
+    226,
+    255
+  ],
+  "background": [
+    24,
+    25,
+    22,
+    255
+  ],
+  "outline": [
+    238,
+    238,
+    226,
+    255
+  ],
+  "border": [
+    85,
+    91,
+    72,
+    255
+  ],
+  "layers": [
+    {
+      "tag": "HTML",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "BODY",
+      "background": "rgb(24, 25, 22)"
+    },
+    {
+      "tag": "DIV",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "MAIN",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "SECTION",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "DIV",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "SECTION",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "DIV",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "DIV",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "DIV",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "DIV",
+      "background": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "tag": "LABEL",
+      "background": "rgba(0, 0, 0, 0)"
+    }
+  ],
+  "outside": [
+    24,
+    25,
+    22,
+    255
+  ],
+  "fontSize": 14,
+  "fontWeight": 500,
+  "outlineWidth": "3px",
+  "outlineOffset": "0px",
+  "focusVisible": false,
+  "box": {
+    "x": 41,
+    "y": 199,
+    "width": 308,
+    "height": 69,
+    "top": 199,
+    "right": 349,
+    "bottom": 268,
+    "left": 41
+  },
+  "ratio": 15.101980392286523,
+  "required": 4.5,
+  "fragment": {
+    "box": {
+      "x": 41,
+      "y": 200,
+      "width": 50.40625,
+      "height": 18,
+      "top": 200,
+      "right": 91.40625,
+      "bottom": 218,
+      "left": 41
+    },
+    "visible": true,
+    "top": "<label class=\"WeEVDq_label\">Variant<button class=\"HjQxJG_button HjQxJG_outline HjQxJG_regular mt-2 w-full !justify-between\" type=\"button\" aria-label=\"Variant: outline\" data-value=\"outline\" id=\"radix-_R_haqaav5utb_\" aria-haspopup=\"menu\" aria-expanded=\"false\" data-state=\"closed\">outline<svg xmlns=\"htt",
+    "scrollY": 699
+  },
+  "screenshot": "contrast-0.png",
+  "raster": {
+    "scale": 1,
+    "fragment": {
+      "x": 41,
+      "y": 200,
+      "width": 50.40625,
+      "height": 18,
+      "top": 200,
+      "right": 91.40625,
+      "bottom": 218,
+      "left": 41
+    },
+    "foregroundDifference": 0,
+    "backgroundDifference": 0,
+    "foregroundPixel": {
+      "x": 42,
+      "y": 204,
+      "pixel": [
+        238,
+        238,
+        226,
+        255
+      ]
+    },
+    "backgroundPixel": {
+      "x": 41,
+      "y": 200,
+      "pixel": [
+        24,
+        25,
+        22,
+        255
+      ]
+    },
+    "outlineSamples": []
+  }
+}

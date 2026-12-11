@@ -1,0 +1,9 @@
+revision: 8904f100d6ce226b9fd1883e6e89ef155d8c1cdb
+status-before: clean
+command: node tests/tabs-smoke.mjs
+started: 2026-12-09T00:21:23.558Z
+Tabs built showcase: http://127.0.0.1:64765
+Passed Tabs manifest/isolation, discovery, clipboard/resources, controlled playground, all orientation/activation keyboard modes, disabled/roving/associations, default unmount + forceMount retention/forms, API/navigation and light/dark 1440/1024/768/390/320 layouts.
+
+exit-code: 0
+finished: 2026-12-09T00:21:35.366Z

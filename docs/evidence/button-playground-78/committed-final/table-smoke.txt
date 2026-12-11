@@ -1,0 +1,9 @@
+revision: 8904f100d6ce226b9fd1883e6e89ef155d8c1cdb
+status-before: clean
+command: node tests/table-smoke.mjs
+started: 2026-12-09T00:22:28.043Z
+Table built showcase: http://127.0.0.1:64875
+Passed Table registry isolation, discovery, pinned install/resources, four complete clipboard modules, all data/footer states, native headers/spans/caption/footer/refs/events/link focus/scrolling, customization/navigation/fragments/API and light/dark 1440/1024/768/390/320px layouts.
+
+exit-code: 0
+finished: 2026-12-09T00:22:34.854Z

@@ -1,0 +1,45 @@
+{
+  "label": "focus-expanded",
+  "command": [
+    "node",
+    "tests/button-focus-smoke.mjs",
+    "/tmp/yads-a11y-ticket-80/focus-expanded"
+  ],
+  "root": "/Users/mattbiehl/Documents/Mappings/yads-component-worktrees/button-accessibility-audit",
+  "base": "3af9c00df1e9e8244614ea4b539bc41aebabbfd3",
+  "head": "3af9c00df1e9e8244614ea4b539bc41aebabbfd3",
+  "status": " M src/components/docs/page-navigation.tsx\n M tests/button-registry-consumer.mjs\n?? tests/button-contrast-smoke.mjs\n?? tests/button-focus-smoke.mjs\n?? tests/helpers/button-contrast.mjs\n?? tests/helpers/button-focus.mjs\n",
+  "manifest": [
+    {
+      "path": "tests/button-contrast-smoke.mjs",
+      "sha256": "765ef1c230d5e3c99d816ab3a5f1530e26eb019a704ddf5998600df7a609c474"
+    },
+    {
+      "path": "tests/button-focus-smoke.mjs",
+      "sha256": "f96c73804c9d3d1e141dd0d443f52b659184ee568cf87bfec19bc33b33bfc681"
+    },
+    {
+      "path": "tests/helpers/button-contrast.mjs",
+      "sha256": "6aadbc24211f51a8969f1a0e7fb00d05922535f9f524bb444ed992f67df3fc2a"
+    },
+    {
+      "path": "tests/helpers/button-focus.mjs",
+      "sha256": "f2789d98fae60854f44e111f45a439f6c1a4e251b71b2c3e0b55062b84b012d2"
+    },
+    {
+      "path": "src/components/docs/page-navigation.tsx",
+      "sha256": "431657b305de587d00898ee1f2a2d66c7931d3db9881da9ee62a33489a6030bb"
+    },
+    {
+      "path": "tests/button-registry-consumer.mjs",
+      "sha256": "48dfcdd1a7c4fa6d0ccc30da8aee1e161ddaf1814277b75aee0f905beb438f38"
+    }
+  ],
+  "identity": "c75733ee29e78011f526bc6ea4b22f33b7d9c4bdcdd8d56140ab857f163556c8",
+  "start": "2026-12-09T01:38:41.837Z",
+  "end": "2026-12-09T01:39:16.109Z",
+  "exitCode": 0,
+  "signal": null,
+  "stdout": "Sequential traversal: 148 focused controls; loading, menu selection/dismissal; returned to first control\nSequential traversal: 148 focused controls; loading, menu selection/dismissal; returned to first control\nSequential traversal: 99 focused controls; loading, menu selection/dismissal; returned to first control\nSequential traversal: 99 focused controls; loading, menu selection/dismissal; returned to first control\nSequential traversal: 99 focused controls; loading, menu selection/dismissal; returned to first control\nSequential traversal: 99 focused controls; loading, menu selection/dismissal; returned to first control\nSequential traversal: 99 focused controls; loading, menu selection/dismissal; returned to first control\nSequential traversal: 99 focused controls; loading, menu selection/dismissal; returned to first control\n",
+  "stderr": ""
+}

@@ -1,0 +1,2 @@
+> node tests/textarea-storybook.mjs
+Passed: eleven Textarea stories, all play functions and isolated light/dark styles at desktop/mobile widths.

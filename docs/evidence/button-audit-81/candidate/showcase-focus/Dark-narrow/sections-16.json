@@ -1,0 +1,153 @@
+{
+  "html": "<a href=\"#button-api\">API reference</a>",
+  "section": "button",
+  "box": {
+    "x": 33,
+    "y": 618,
+    "width": 324,
+    "height": 34,
+    "top": 618,
+    "right": 357,
+    "bottom": 652,
+    "left": 33
+  },
+  "scrollY": 0,
+  "innerWidth": 390,
+  "innerHeight": 900,
+  "dpr": 1,
+  "focusVisible": true,
+  "outline": "rgb(238, 238, 226) solid 2px",
+  "outlineOffset": "3px",
+  "outlineStyle": "solid",
+  "outlineWidth": "2px",
+  "boxShadow": "none",
+  "points": [
+    {
+      "x": 65.4,
+      "y": 621.4,
+      "visible": true
+    },
+    {
+      "x": 65.4,
+      "y": 628.2,
+      "visible": true
+    },
+    {
+      "x": 65.4,
+      "y": 635,
+      "visible": true
+    },
+    {
+      "x": 65.4,
+      "y": 641.8,
+      "visible": true
+    },
+    {
+      "x": 65.4,
+      "y": 648.6,
+      "visible": true
+    },
+    {
+      "x": 130.2,
+      "y": 621.4,
+      "visible": true
+    },
+    {
+      "x": 130.2,
+      "y": 628.2,
+      "visible": true
+    },
+    {
+      "x": 130.2,
+      "y": 635,
+      "visible": true
+    },
+    {
+      "x": 130.2,
+      "y": 641.8,
+      "visible": true
+    },
+    {
+      "x": 130.2,
+      "y": 648.6,
+      "visible": true
+    },
+    {
+      "x": 195,
+      "y": 621.4,
+      "visible": true
+    },
+    {
+      "x": 195,
+      "y": 628.2,
+      "visible": true
+    },
+    {
+      "x": 195,
+      "y": 635,
+      "visible": true
+    },
+    {
+      "x": 195,
+      "y": 641.8,
+      "visible": true
+    },
+    {
+      "x": 195,
+      "y": 648.6,
+      "visible": true
+    },
+    {
+      "x": 259.79999999999995,
+      "y": 621.4,
+      "visible": true
+    },
+    {
+      "x": 259.79999999999995,
+      "y": 628.2,
+      "visible": true
+    },
+    {
+      "x": 259.79999999999995,
+      "y": 635,
+      "visible": true
+    },
+    {
+      "x": 259.79999999999995,
+      "y": 641.8,
+      "visible": true
+    },
+    {
+      "x": 259.79999999999995,
+      "y": 648.6,
+      "visible": true
+    },
+    {
+      "x": 324.6,
+      "y": 621.4,
+      "visible": true
+    },
+    {
+      "x": 324.6,
+      "y": 628.2,
+      "visible": true
+    },
+    {
+      "x": 324.6,
+      "y": 635,
+      "visible": true
+    },
+    {
+      "x": 324.6,
+      "y": 641.8,
+      "visible": true
+    },
+    {
+      "x": 324.6,
+      "y": 648.6,
+      "visible": true
+    }
+  ],
+  "visiblePoints": 25,
+  "tree": "- link \"API reference\":\n  - /url: \"#button-api\""
+}

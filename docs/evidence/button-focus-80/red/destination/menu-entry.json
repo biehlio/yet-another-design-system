@@ -1,0 +1,150 @@
+{
+  "html": "<div role=\"menuitemradio\" aria-checked=\"true\" class=\"YOnR4G_item YOnR4G_inset\" data-value=\"default\" data-state=\"checked\" tabindex=\"0\" data-orientation=\"vertical\" data-radix-collection-item=\"\" data-highlighted=\"\"><span class=\"YOnR4G_indicator\" aria-hidden=\"true\"><span data-state=\"checked\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-circle YOnR4G_radio\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"10\"></circle></svg></span></span>default</div>",
+  "box": {
+    "x": 46,
+    "y": 523,
+    "width": 150,
+    "height": 33,
+    "top": 523,
+    "right": 196,
+    "bottom": 556,
+    "left": 46
+  },
+  "scrollY": 453,
+  "innerWidth": 390,
+  "innerHeight": 900,
+  "dpr": 1,
+  "focusVisible": true,
+  "outline": "rgb(18, 18, 18) solid 1px",
+  "outlineOffset": "-1px",
+  "boxShadow": "none",
+  "points": [
+    {
+      "x": 61,
+      "y": 526.3,
+      "visible": true
+    },
+    {
+      "x": 61,
+      "y": 532.9,
+      "visible": true
+    },
+    {
+      "x": 61,
+      "y": 539.5,
+      "visible": true
+    },
+    {
+      "x": 61,
+      "y": 546.1,
+      "visible": true
+    },
+    {
+      "x": 61,
+      "y": 552.7,
+      "visible": true
+    },
+    {
+      "x": 91,
+      "y": 526.3,
+      "visible": true
+    },
+    {
+      "x": 91,
+      "y": 532.9,
+      "visible": true
+    },
+    {
+      "x": 91,
+      "y": 539.5,
+      "visible": true
+    },
+    {
+      "x": 91,
+      "y": 546.1,
+      "visible": true
+    },
+    {
+      "x": 91,
+      "y": 552.7,
+      "visible": true
+    },
+    {
+      "x": 121,
+      "y": 526.3,
+      "visible": true
+    },
+    {
+      "x": 121,
+      "y": 532.9,
+      "visible": true
+    },
+    {
+      "x": 121,
+      "y": 539.5,
+      "visible": true
+    },
+    {
+      "x": 121,
+      "y": 546.1,
+      "visible": true
+    },
+    {
+      "x": 121,
+      "y": 552.7,
+      "visible": true
+    },
+    {
+      "x": 151,
+      "y": 526.3,
+      "visible": true
+    },
+    {
+      "x": 151,
+      "y": 532.9,
+      "visible": true
+    },
+    {
+      "x": 151,
+      "y": 539.5,
+      "visible": true
+    },
+    {
+      "x": 151,
+      "y": 546.1,
+      "visible": true
+    },
+    {
+      "x": 151,
+      "y": 552.7,
+      "visible": true
+    },
+    {
+      "x": 181,
+      "y": 526.3,
+      "visible": true
+    },
+    {
+      "x": 181,
+      "y": 532.9,
+      "visible": true
+    },
+    {
+      "x": 181,
+      "y": 539.5,
+      "visible": true
+    },
+    {
+      "x": 181,
+      "y": 546.1,
+      "visible": true
+    },
+    {
+      "x": 181,
+      "y": 552.7,
+      "visible": true
+    }
+  ],
+  "visiblePoints": 25,
+  "tree": "- menuitemradio \"default\" [checked]"
+}

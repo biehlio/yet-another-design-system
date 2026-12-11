@@ -1,0 +1,31 @@
+'use client';
+
+import { useState } from "react";
+import { Button } from "@/components/ui/yads-button";
+
+export default function Example() {
+  const [loading, setLoading] = useState(false);
+  const [completed, setCompleted] = useState(0);
+
+  async function save() {
+    if (loading) return;
+    setLoading(true);
+    // Simulate a request. Replace this delay with your own async operation.
+    await new Promise((resolve) => setTimeout(resolve, 1500));
+    setCompleted((count) => count + 1);
+    setLoading(false);
+  }
+
+  return (
+    <div className="w-full">
+      <Button type="button" loading={loading} onClick={save}>
+        Save changes
+      </Button>
+      <p role="status">
+        {loading ? "Saving changes…" : completed
+          ? "Changes saved. Completed saves: " + completed + "."
+          : "Ready to save."}
+      </p>
+    </div>
+  );
+}

@@ -1,0 +1,21 @@
+{
+  "source": "Blocking supervisor decisions during #81 implementation",
+  "decisions": [
+    {
+      "topic": "Open-menu aria-hidden-focus",
+      "direction": "Approved bounded investigation, not preapproved false-positive disposition. Preserve raw violations and two guard incompletes; check ACT/W3C applicability, timed immediate/microtask redirects, every flagged target, sequential keys, Escape and cleanup across relevant themes/layouts. Independent Spec review must explicitly assess disposition. Actual hidden focus reachability requires red/green correction."
+    },
+    {
+      "topic": "Sticky target-size",
+      "direction": "Investigate/classify before unconditional failure claim or redesign. Preserve exact raw scroll/state, geometry, hit-tested exposed region and screenshot. Verify ordinary-scroll full reveal, sequential keyboard arrival and function/state retention. Retain qualified node-specific applicability for independent Spec review, not universal target-area pass."
+    },
+    {
+      "topic": "Capture correction",
+      "direction": "Approved bounded coordinate/capture correction after actual failure. Distinguish CSS viewport, DIP bounds, raster dimensions, device scale and genuine zoom; corroborate known-position fill/glyph. Deterministic natural old-helper repro unavailable: preserve actual failure and isolated pass honestly, add deterministic live invariants, no manufactured product red. Invalidate affected old raster conclusions as current proof, rerun full affected sequence. No threshold weakening, product contrast claim, early commit or issue closure."
+    },
+    {
+      "topic": "Required target evidence correction",
+      "direction": "Supervisor approved developing zero-exposed-pointer-region classification for independent Spec review, not final acceptance. Preserve original raw data and synchronized7227 before/during/after state, full rectangles/viewport bounds, complete in-viewport cell hit-tests and exact targeted40x15.8/16.8 replay. Not a blanket sticky-overlay exception or size pass for zero-hit state. Separately prove keyboard focus/activation and ordinary pointer reveal with preserved loading/status/fragment. Qualified assistance if review cannot resolve. No product changes absent verified defect."
+    }
+  ]
+}

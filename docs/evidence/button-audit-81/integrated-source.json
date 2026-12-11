@@ -1,0 +1,8 @@
+{
+  "base": "6d5573f3ab6ecace0f4b89abd899d677a8e9c72a",
+  "accepted80Implementation": "f37f469d5ca56b9e36f1d5d529f2908e045c7952",
+  "srcTreeAtAccepted80": "3c287fd07de58909d58e449eaf3ef777d30e50ca",
+  "srcTreeAtBase": "3c287fd07de58909d58e449eaf3ef777d30e50ca",
+  "srcDiffFromBase": "",
+  "note": "All product src remains exactly the accepted #80 tree, which incorporates accepted #78/#79. Only test/package-script/report/evidence paths changed."
+}

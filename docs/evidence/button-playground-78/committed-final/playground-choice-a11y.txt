@@ -1,0 +1,27 @@
+revision: 8904f100d6ce226b9fd1883e6e89ef155d8c1cdb
+status-before: clean
+command: node tests/playground-choice-a11y.mjs /tmp/yads-a11y-ticket-78/committed-final/axe
+started: 2026-12-09T00:24:13.322Z
+{"theme":"Light","width":1440,"state":"initial","violations":[],"incomplete":[]}
+{"theme":"Light","width":1440,"state":"changed","violations":[],"incomplete":[]}
+{"theme":"Light","width":1440,"state":"disabled","violations":[],"incomplete":[]}
+{"theme":"Light","width":1440,"state":"reset","violations":[],"incomplete":[]}
+{"theme":"Light","width":1440,"state":"open","violations":[],"incomplete":[]}
+{"theme":"Light","width":390,"state":"initial","violations":[],"incomplete":[]}
+{"theme":"Light","width":390,"state":"changed","violations":[],"incomplete":[]}
+{"theme":"Light","width":390,"state":"disabled","violations":[],"incomplete":[]}
+{"theme":"Light","width":390,"state":"reset","violations":[],"incomplete":[]}
+{"theme":"Light","width":390,"state":"open","violations":[],"incomplete":[]}
+{"theme":"Dark","width":1440,"state":"initial","violations":[],"incomplete":[]}
+{"theme":"Dark","width":1440,"state":"changed","violations":[],"incomplete":[]}
+{"theme":"Dark","width":1440,"state":"disabled","violations":[],"incomplete":[]}
+{"theme":"Dark","width":1440,"state":"reset","violations":[],"incomplete":[]}
+{"theme":"Dark","width":1440,"state":"open","violations":[],"incomplete":[]}
+{"theme":"Dark","width":390,"state":"initial","violations":[],"incomplete":[]}
+{"theme":"Dark","width":390,"state":"changed","violations":[],"incomplete":[]}
+{"theme":"Dark","width":390,"state":"disabled","violations":[],"incomplete":[]}
+{"theme":"Dark","width":390,"state":"reset","violations":[],"incomplete":[]}
+{"theme":"Dark","width":390,"state":"open","violations":[],"incomplete":[]}
+
+exit-code: 0
+finished: 2026-12-09T00:24:18.683Z
